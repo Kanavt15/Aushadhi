@@ -1,0 +1,39 @@
+import { create } from 'zustand'
+import type { Effect, Garden, Quality } from './garden/types'
+import type { PlantId } from './plants'
+
+export const calm = matchMedia('(prefers-reduced-motion: reduce)').matches
+const START_TIME = { value: 0.64, label: 'Golden hour' }
+
+interface State {
+  /** The running engine. Null while it loads, or if the browser cannot show it. */
+  garden: Garden | null
+  status: 'loading' | 'ready' | 'failed'
+  plant: PlantId | null
+  time: { value: number; label: string }
+  effects: Record<Effect, boolean>
+  quality: Quality
+}
+
+/**
+ * What the panels show. The engine is the source of truth: panels call the engine, and its events
+ * update this store. So a move asked for by the chat will look the same as a click.
+ */
+export const useStore = create<State>(() => ({
+  garden: null,
+  status: 'loading',
+  plant: null,
+  time: START_TIME,
+  effects: { bloom: true, shafts: true, reflections: true, shadows: true, leafGlow: true, mist: true, wind: !calm },
+  quality: 'auto',
+}))
+
+export function connect(garden: Garden) {
+  const set = useStore.setState
+  garden.on('ready', () => set({ status: 'ready' }))
+  garden.on('plant', plant => set({ plant }))
+  garden.on('time', time => set({ time }))
+  garden.on('effect', ({ effect, on }) => set(s => ({ effects: { ...s.effects, [effect]: on } })))
+  garden.on('quality', quality => set({ quality }))
+  set({ garden })
+}
