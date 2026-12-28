@@ -1,5 +1,6 @@
 import { PLANTS_BY_AREA } from '../plants'
 import { useStore } from '../store'
+import { AskButton } from './AskPanel'
 
 /** The same plants as a plain page: for screen readers, by choice, or when the browser cannot draw the garden. */
 export function PlantList({ failed = false }: { failed?: boolean }) {
@@ -14,7 +15,8 @@ export function PlantList({ failed = false }: { failed?: boolean }) {
           </p>
         ) : (
           <button onClick={() => useStore.setState({ list: false })}>Back to the 3D garden</button>
-        )}
+        )}{' '}
+        <AskButton />
         {PLANTS_BY_AREA.map(({ area, name, plants }) => (
           <section key={area} aria-label={name}>
             <h2>{name}</h2>

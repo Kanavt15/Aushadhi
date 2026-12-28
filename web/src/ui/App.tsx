@@ -1,4 +1,6 @@
+import { useAsk } from '../ask/store'
 import { useStore } from '../store'
+import { AskButton, AskPanel } from './AskPanel'
 import { EffectsPanel } from './EffectsPanel'
 import { GardenView } from './GardenView'
 import { LoadingScreen } from './LoadingScreen'
@@ -11,7 +13,8 @@ export function App() {
   const failed = useStore(s => s.status === 'failed')
   const plant = useStore(s => s.plant)
   const list = useStore(s => s.list)
-  if (failed) return <PlantList failed />
+  const asking = useAsk(s => s.open)
+  if (failed) return <><PlantList failed /><AskPanel /></>
   return (
     <>
       <GardenView />
@@ -19,20 +22,22 @@ export function App() {
       <header>
         <div>
           <h1>Aushadhi</h1>
-          {!plant && <p>A medicinal garden around a tulsi altar. Drag to look, or choose a plant.</p>}
+          {!plant && !asking && <p>Ask a question, and the garden shows you the answer and its source. Or drag to look around, and choose a plant.</p>}
         </div>
         <div className="tools">
+          <AskButton />
           <button aria-pressed={list} onClick={() => useStore.setState({ list: !list })}>List</button>
           <EffectsPanel />
         </div>
       </header>
-      <PlantCard />
-      <footer>
+      {!asking && <PlantCard />}
+      <footer className={asking ? 'asking' : undefined}>
         <PlantBar />
         <TimeSlider />
       </footer>
       <LoadingScreen />
       {list && <PlantList />}
+      <AskPanel />
     </>
   )
 }
