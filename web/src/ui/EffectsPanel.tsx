@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { EFFECTS, QUALITIES, type Effect, type FrameStats, type Quality } from '../garden/types'
+import { EFFECTS, FRAME_RATES, QUALITIES, type Effect, type FrameRate, type FrameStats, type Quality } from '../garden/types'
 import { useStore } from '../store'
 
 const EFFECT_NAMES: Record<Effect, string> = {
@@ -12,10 +12,11 @@ const EFFECT_NAMES: Record<Effect, string> = {
   wind: 'Wind',
 }
 const QUALITY_NAMES: Record<Quality, string> = { auto: 'Auto', high: 'High', light: 'Light' }
+const frameRateName = (rate: FrameRate) => (rate === 'auto' ? 'Auto' : rate === 'max' ? 'Max' : String(rate))
 
 export function EffectsPanel() {
   const [open, setOpen] = useState(false)
-  const { garden, effects, quality } = useStore()
+  const { garden, effects, quality, frameRate } = useStore()
   return (
     <>
       <button className="effects-button" aria-expanded={open} aria-controls="effects" onClick={() => setOpen(!open)}>
@@ -29,17 +30,35 @@ export function EffectsPanel() {
               <input type="checkbox" checked={effects[effect]} onChange={e => garden?.setEffect(effect, e.target.checked)} />
             </label>
           ))}
-          <div className="choices" role="group" aria-label="Quality">
-            {QUALITIES.map(q => (
-              <button key={q} aria-pressed={q === quality} onClick={() => garden?.setQuality(q)}>
-                {QUALITY_NAMES[q]}
-              </button>
-            ))}
-          </div>
+          <Choices name="Quality" options={QUALITIES} value={quality} label={q => QUALITY_NAMES[q]} onChoose={q => garden?.setQuality(q)} />
+          <Choices name="Frames a second" options={FRAME_RATES} value={frameRate} label={frameRateName} onChoose={r => garden?.setFrameRate(r)} />
           <Stats />
         </section>
       )}
     </>
+  )
+}
+
+interface ChoicesProps<T> {
+  name: string
+  options: readonly T[]
+  value: T
+  label: (option: T) => string
+  onChoose: (option: T) => void
+}
+
+function Choices<T extends string | number>({ name, options, value, label, onChoose }: ChoicesProps<T>) {
+  return (
+    <div role="group" aria-label={name}>
+      <span className="choices-name">{name}</span>
+      <div className="choices">
+        {options.map(option => (
+          <button key={option} aria-pressed={option === value} onClick={() => onChoose(option)}>
+            {label(option)}
+          </button>
+        ))}
+      </div>
+    </div>
   )
 }
 

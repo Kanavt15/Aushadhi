@@ -1,5 +1,5 @@
 import { create } from 'zustand'
-import type { Effect, Garden, Quality } from './garden/types'
+import type { Effect, FrameRate, Garden, Quality } from './garden/types'
 import type { PlantId } from './plants'
 
 export const calm = matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -13,6 +13,7 @@ interface State {
   time: { value: number; label: string }
   effects: Record<Effect, boolean>
   quality: Quality
+  frameRate: FrameRate
 }
 
 /**
@@ -26,6 +27,7 @@ export const useStore = create<State>(() => ({
   time: START_TIME,
   effects: { bloom: true, shafts: true, reflections: true, shadows: true, leafGlow: true, mist: true, wind: !calm },
   quality: 'auto',
+  frameRate: 'auto',
 }))
 
 export function connect(garden: Garden) {
@@ -35,5 +37,6 @@ export function connect(garden: Garden) {
   garden.on('time', time => set({ time }))
   garden.on('effect', ({ effect, on }) => set(s => ({ effects: { ...s.effects, [effect]: on } })))
   garden.on('quality', quality => set({ quality }))
+  garden.on('frameRate', frameRate => set({ frameRate }))
   set({ garden })
 }

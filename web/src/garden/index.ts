@@ -8,7 +8,7 @@ import { createUniforms, installMist } from './core/shaders'
 import { Stage } from './core/stage'
 import { buildPlant } from './plants/build'
 import { createComposer } from './post/composer'
-import type { Effect, Garden, GardenEvents, Quality } from './types'
+import type { Effect, Garden, GardenEvents } from './types'
 import { buildAltar } from './world/altar'
 import { buildGrass } from './world/grass'
 import { buildGround } from './world/ground'
@@ -105,10 +105,12 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
   let request = 0, last = performance.now(), statsAt = 0, ready = false
   function frame(now: number) {
     request = requestAnimationFrame(frame)
-    const ms = now - last, dt = Math.min(ms / 1000, 0.05) // after a pause, continue instead of jumping ahead
+    const { draw, tierChanged } = quality.frame(now)
+    if (!draw) return
+    if (tierChanged) fit()
+    const dt = Math.min((now - last) / 1000, 0.05) // after a pause, continue instead of jumping ahead
     last = now
     uniforms.uTime.value += dt
-    if (quality.frame(ms)) fit()
     rig.update(dt)
     const sun = rig.sunOnScreen(uniforms.uSun.value)
     post.shafts.setSun(sun.x, sun.y, sun.visible, shaftsOn ? 1 - uniforms.uNight.value * 0.7 : 0)
@@ -145,10 +147,14 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
       effects[effect](on)
       emit('effect', { effect, on })
     },
-    setQuality(mode: Quality) {
-      quality.setMode(mode)
+    setQuality(mode) {
+      quality.setQuality(mode)
       fit()
       emit('quality', mode)
+    },
+    setFrameRate(rate) {
+      quality.setFrameRate(rate)
+      emit('frameRate', rate)
     },
     on(event, listener) {
       const set = ((listeners[event] as Set<typeof listener> | undefined) ??= new Set() as never)

@@ -6,6 +6,10 @@ export type Effect = (typeof EFFECTS)[number]
 export const QUALITIES = ['auto', 'high', 'light'] as const
 export type Quality = (typeof QUALITIES)[number]
 
+/** Frames a second to aim for. `auto` adapts to the machine; `max` follows the display. */
+export const FRAME_RATES = ['auto', 30, 60, 'max'] as const
+export type FrameRate = (typeof FRAME_RATES)[number]
+
 export interface FrameStats {
   fps: number
   drawCalls: number
@@ -20,6 +24,7 @@ export interface GardenEvents {
   time: { value: number; label: string }
   effect: { effect: Effect; on: boolean }
   quality: Quality
+  frameRate: FrameRate
   /** Twice a second, and only while something listens. */
   stats: FrameStats
 }
@@ -32,6 +37,7 @@ export interface Garden {
   setTime(value: number): void
   setEffect(effect: Effect, on: boolean): void
   setQuality(quality: Quality): void
+  setFrameRate(rate: FrameRate): void
   /** Listens for an event. Returns a function that stops listening. */
   on<K extends keyof GardenEvents>(event: K, listener: (value: GardenEvents[K]) => void): () => void
   /** Stops the loop, removes the canvas and every listener, and frees GPU memory. */
