@@ -26,12 +26,18 @@ class Hit:
 
 _FIELDS = "c.id, c.source_id, s.title, s.url, s.licence, s.year, c.section, c.content, c.evidence_type, c.plant_ids"
 
-# Any word may match, and passages that match more and rarer words rank higher.
-# plainto_tsquery joins words with & (all must match), which finds nothing for a full question, so & becomes |.
+# Any word of the question may match. Postgres does not know that a rare word says more than a common one, so each word is
+# weighted by ln(passages / passages with the word), counted among the passages of the chosen plants. The plant's own name is
+# in nearly all of those, so it weighs almost nothing and words such as "liver" decide.
 _KEYWORD = """
-  SELECT c.id, row_number() OVER (ORDER BY ts_rank_cd(c.keywords, q.query, 1) DESC, c.id) AS place
-  FROM chunks c, (SELECT replace(plainto_tsquery('english', %(question)s)::text, '&', '|')::tsquery AS query) q
-  WHERE c.keywords @@ q.query AND (%(plants)s::text[] IS NULL OR c.plant_ids && %(plants)s::text[])
+  SELECT id, row_number() OVER (ORDER BY sum(rarity * ts_rank(keywords, word)) DESC, id) AS place
+  FROM (
+    SELECT c.id, c.keywords, w.word, ln(p.total::float / count(*) OVER (PARTITION BY w.word)) AS rarity
+    FROM (SELECT quote_literal(lexeme)::tsquery AS word FROM unnest(to_tsvector('english', %(question)s))) w
+    JOIN chunks c ON c.keywords @@ w.word AND (%(plants)s::text[] IS NULL OR c.plant_ids && %(plants)s::text[])
+    CROSS JOIN (SELECT count(*) AS total FROM chunks WHERE %(plants)s::text[] IS NULL OR plant_ids && %(plants)s::text[]) p
+  ) matches
+  GROUP BY id
   ORDER BY place LIMIT %(pool)s"""
 
 # <=> is the cosine distance: 0 for the same direction.

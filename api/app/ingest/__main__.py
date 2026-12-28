@@ -92,6 +92,8 @@ def from_pmc(skipped: Counter[str]) -> list[Source]:
 def chunks_of(source: Source) -> list[dict]:
     rows = []
     for n, p in enumerate(split(source.root)):
+        if evidence.is_borrowed(source.evidence_type, p.section):
+            continue
         embedded = f"{source.title}\n{p.section}\n{p.text}"  # a paragraph often says "the extract" and only the title names the plant
         rows.append({
             "id": f"{source.id}#{n:03}", "source_id": source.id, "section": p.section, "content": p.text, "title": source.title,
@@ -131,6 +133,7 @@ def store(sources: list[Source]) -> dict[str, int]:
             cursor.executemany("UPDATE chunks SET plant_ids = %(plant_ids)s, evidence_type = %(evidence_type)s WHERE id = %(id)s", rows)
         connection.execute("DELETE FROM chunks WHERE NOT id = ANY(%s)", ([r["id"] for r in rows],))
         connection.execute("DELETE FROM sources WHERE NOT id = ANY(%s)", ([s.id for s in sources],))
+        connection.execute("DELETE FROM answers")  # they may cite passages that changed
         write_csv(connection)
     return {"sources": len(sources), "chunks": len(rows), "embedded now": len(changed)}
 

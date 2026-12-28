@@ -57,7 +57,10 @@ def classify(title: str, abstract: str, publication_types: set[str], mesh: set[s
 
 
 def of_section(article: str, section: str) -> str:
-    """A review mixes kinds of evidence, so its sections are labelled one by one."""
+    """A review mixes kinds of evidence, so its sections are labelled one by one. So does the discussion of a trial, which
+    compares it with other studies. For an animal study the label stays, because "review" would make it look stronger."""
+    if article in ("human_trial", "systematic_review") and re.match(r"[\W\dIVX]*(general )?discussion\b", section, re.I) and "conclusion" not in section.lower():
+        return "review"
     if article != "review":
         return article
     if re.search(r"\bcase reports?\b", section, re.I):
@@ -67,3 +70,8 @@ def of_section(article: str, section: str) -> str:
     if ANIMAL_OR_LAB.search(section):
         return "animal_or_lab"
     return "review"
+
+
+def is_borrowed(article: str, section: str) -> bool:
+    """True for the introduction of a study. It retells other people's work, so the label of this study would be wrong for it."""
+    return article != "review" and bool(re.match(r"[\W\dIVX]*(introduction|background)\b", section, re.I))

@@ -1,6 +1,6 @@
 import pytest
 
-from app.ingest.evidence import classify, of_section
+from app.ingest.evidence import classify, is_borrowed, of_section
 
 RCT, REVIEW, SYSTEMATIC, CASE = {"Randomized Controlled Trial"}, {"Review"}, {"Systematic Review"}, {"Case Reports"}
 
@@ -40,6 +40,17 @@ def test_sections_of_a_review_are_labelled_one_by_one():
     assert of_section("review", "Hepatotoxicity") == "review"
 
 
+def test_the_discussion_of_a_trial_is_not_shown_as_a_trial():
+    assert of_section("human_trial", "4. Discussion > Mechanism") == "review"
+    assert of_section("human_trial", "Results") == of_section("human_trial", "Discussion > Conclusions") == "human_trial"
+    assert of_section("animal_or_lab", "Discussion") == "animal_or_lab"
+
+
 def test_a_section_never_upgrades_a_study():
     for section in ("Clinical trials", "Traditional uses", "Results"):
         assert of_section("animal_or_lab", section) == "animal_or_lab"
+
+
+def test_the_introduction_of_a_study_is_left_out_because_it_retells_other_studies():
+    assert is_borrowed("human_trial", "1. Introduction > Previous work") and is_borrowed("animal_or_lab", "Background")
+    assert not is_borrowed("human_trial", "Results") and not is_borrowed("review", "1. Introduction")

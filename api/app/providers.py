@@ -24,7 +24,7 @@ def embed(texts: list[str]) -> list[list[float]]:
 def _reranker():
     from fastembed.rerank.cross_encoder import TextCrossEncoder  # slow to import, so only when it is used
 
-    return TextCrossEncoder(config.RERANK_MODEL, cache_dir=str(config.CACHE / "models"))
+    return TextCrossEncoder(config.RERANK_MODEL, cache_dir=str(config.CACHE / "models"), threads=config.RERANK_THREADS)
 
 
 def rerank(question: str, texts: list[str]) -> list[float]:

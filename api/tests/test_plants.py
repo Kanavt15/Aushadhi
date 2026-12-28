@@ -37,3 +37,20 @@ def test_part_of_a_word_is_not_a_name():
 ])
 def test_a_related_species_is_not_our_plant(title, relative):
     assert only_a_relative(title) == relative
+
+
+@pytest.mark.parametrize(("text", "found", "unclear"), [
+    ("Does Brahmi improve memory?", ["brahmi"], True),
+    ("क्या ब्राह्मी अच्छी है?", ["brahmi"], True),
+    ("Does Brahmi (Bacopa monnieri) help?", ["brahmi"], False),
+    ("Does Brahmi, I mean Centella asiatica, help?", ["mandukaparni"], False),
+    ("Does bacopa help?", ["brahmi"], False),
+    ("Is neem safe?", ["neem"], False),
+])
+def test_brahmi_alone_is_unclear(text, found, unclear):
+    assert plants.find_clear(text) == (found, unclear)
+
+
+def test_the_name_used_in_papers_is_added_when_it_is_missing():
+    assert plants.with_paper_name("Does methi help?", ["methi"]) == "Does methi help? (fenugreek)"
+    assert plants.with_paper_name("Does Fenugreek help?", ["methi"]) == "Does Fenugreek help?"

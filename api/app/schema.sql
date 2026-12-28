@@ -32,3 +32,27 @@ CREATE INDEX IF NOT EXISTS chunks_keywords ON chunks USING gin (keywords);
 CREATE INDEX IF NOT EXISTS chunks_plants   ON chunks USING gin (plant_ids);
 CREATE INDEX IF NOT EXISTS chunks_source   ON chunks (source_id);
 -- No index on the vectors: with some ten thousand chunks an exact scan takes milliseconds and never misses a match.
+
+-- Answers to repeated questions. The key is a hash, so the question itself is not stored. Ingestion empties this table.
+CREATE TABLE IF NOT EXISTS answers (
+  key     text PRIMARY KEY,
+  events  jsonb NOT NULL,
+  made_at timestamptz NOT NULL DEFAULT now()
+);
+
+-- One row for each request, for speed, cost and the daily limit. No question, no address, nothing about a person.
+CREATE TABLE IF NOT EXISTS requests (
+  id         bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  at         timestamptz NOT NULL DEFAULT now(),
+  outcome    text NOT NULL,
+  language   text,
+  plants     text[] NOT NULL,
+  cached     boolean NOT NULL,
+  first_ms   int NOT NULL,
+  total_ms   int NOT NULL,
+  tokens_in  int NOT NULL,
+  tokens_out int NOT NULL,
+  cost       numeric NOT NULL,
+  top_score  real
+);
+CREATE INDEX IF NOT EXISTS requests_at ON requests (at);
