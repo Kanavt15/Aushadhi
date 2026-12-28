@@ -19,7 +19,7 @@ export function EffectsPanel() {
   const { garden, effects, quality, frameRate } = useStore()
   return (
     <>
-      <button className="effects-button" aria-expanded={open} aria-controls="effects" onClick={() => setOpen(!open)}>
+      <button aria-expanded={open} aria-controls="effects" onClick={() => setOpen(!open)}>
         Effects
       </button>
       {open && (

@@ -10,7 +10,8 @@ import { TimeSlider } from './TimeSlider'
 export function App() {
   const failed = useStore(s => s.status === 'failed')
   const plant = useStore(s => s.plant)
-  if (failed) return <PlantList />
+  const list = useStore(s => s.list)
+  if (failed) return <PlantList failed />
   return (
     <>
       <GardenView />
@@ -20,7 +21,10 @@ export function App() {
           <h1>Aushadhi</h1>
           {!plant && <p>A medicinal garden around a tulsi altar. Drag to look, or choose a plant.</p>}
         </div>
-        <EffectsPanel />
+        <div className="tools">
+          <button aria-pressed={list} onClick={() => useStore.setState({ list: !list })}>List</button>
+          <EffectsPanel />
+        </div>
       </header>
       <PlantCard />
       <footer>
@@ -28,6 +32,7 @@ export function App() {
         <TimeSlider />
       </footer>
       <LoadingScreen />
+      {list && <PlantList />}
     </>
   )
 }
