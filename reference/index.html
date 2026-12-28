@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aushadhi garden</title>
+<meta name="claude:search" content="An interactive 3D medicinal herb garden drawn in real time: a tulsi altar on a reflecting lotus pond, with wind-blown grass, neem trees, turmeric and aloe. Drag to look around, choose a plant to fly to it, slide from dawn to night, and switch each visual effect on or off to see what it adds.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Mukta:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#fff8ec;--soft:#e6dccb;--glass:#1d2320d9;--line:#ffffff2e;--mari:#ffb02e}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#4a4038;color:var(--ink);font:16px/1.5 Mukta,system-ui,sans-serif;overflow:hidden}
+h1,h2{font-family:"Yatra One",Mukta,serif;font-weight:400;line-height:1.05;margin:0}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border:1px solid var(--line);background:var(--glass);border-radius:12px;padding:0 16px}
+button:hover{border-color:#ffffff80}
+button[aria-pressed=true],button[aria-expanded=true]{background:var(--mari);color:#2b1a00;border-color:var(--mari)}
+:focus-visible{outline:3px solid var(--mari);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline-offset:-4px}
+#shade{position:fixed;inset:0;pointer-events:none;background:linear-gradient(#0f141200 76%,#0f141299)}
+header{position:fixed;top:22px;left:24px;right:24px;display:flex;justify-content:space-between;align-items:flex-start;pointer-events:none;gap:16px}
+header>*{pointer-events:auto}#fxb{flex:none}
+h1{font-size:clamp(32px,4.4vw,52px);text-shadow:0 2px 18px #0008}
+header p{margin:4px 0 0;color:var(--soft);text-shadow:0 1px 3px #000c,0 0 14px #000a;max-width:34ch}
+#wait{position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:#4a4038;transition:opacity 1.2s;padding:24px}
+#wait.gone{opacity:0;pointer-events:none}
+</style>
+<canvas id="view" tabindex="0" aria-label="3D garden. Drag to look around, scroll or pinch to move closer."></canvas>
+<div id="shade"></div>
+<header><div><h1>Aushadhi</h1><p id="lead">A medicinal garden around a tulsi altar. Drag to look, or choose a plant.</p></div>
+<button id="fxb" aria-expanded="false" aria-controls="fx">Effects</button></header>
+<style>
+#fx{position:fixed;top:80px;right:24px;width:272px;background:var(--glass);border:1px solid var(--line);border-radius:16px;padding:14px 16px;max-height:calc(100vh - 190px);overflow:auto}
+#fx label{display:flex;justify-content:space-between;align-items:center;min-height:36px;cursor:pointer}
+#fx input{width:20px;height:20px;accent-color:var(--mari)}
+#fx .q{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0 10px}#fx .q button{padding:0;border-radius:10px}
+#stat{font-size:14px;color:var(--soft);margin:0;font-variant-numeric:tabular-nums}
+#card{position:fixed;left:24px;bottom:150px;width:min(360px,calc(100vw - 48px));background:var(--glass);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+#card h2{font-size:30px}#card p{margin:8px 0 0}#card i{color:var(--mari)}
+#card button{margin-top:14px}
+</style>
+<section id="fx" hidden aria-label="Visual effects"><div id="tog"></div><div class="q" id="qual"></div><p id="stat"></p></section>
+<section id="card" hidden aria-live="polite"><h2 id="cn"></h2><i id="cl"></i><p id="cb"></p><p id="ct"></p><button id="back">Back to the garden</button></section>
+<style>
+footer{position:fixed;left:24px;right:24px;bottom:22px;display:flex;gap:20px;justify-content:space-between;align-items:flex-end}
+#plants{display:flex;gap:8px;overflow-x:auto;padding:3px}#plants button{flex:none}
+#time{flex:0 1 340px}#time output{display:block;text-align:right;text-shadow:0 1px 8px #000}
+#time input{width:100%;height:44px;margin:0;accent-color:var(--mari)}
+@media(max-width:760px){header{top:14px;left:16px;right:16px}footer{left:16px;right:16px;bottom:12px;flex-direction:column-reverse;align-items:stretch;gap:2px}#time{flex:none}#time input{height:32px}#card{left:16px;bottom:138px;width:calc(100vw - 32px);padding:14px 16px}#card h2{font-size:24px}#card p{font-size:15px;margin-top:5px}#fx{right:16px;top:70px}}
+</style>
+<footer><nav id="plants" aria-label="Plants"></nav><label id="time"><output id="tl" for="t">Golden hour</output><input id="t" type="range" min="0" max="1" step="0.002" value="0.64" aria-label="Time of day"></label></footer>
+<div id="wait"><h2 style="font-size:34px">Growing the garden</h2><p id="wm">Loading the 3D engine…</p></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script>
+addEventListener('error',e=>{if(!window.ready)document.getElementById('wm').textContent='The 3D view could not start in this browser. Try Chrome, Edge or Safari with hardware acceleration on.'},true)
+addEventListener('unhandledrejection',e=>{if(!window.ready)document.getElementById('wm').textContent='The 3D view could not start in this browser. Try Chrome, Edge or Safari with hardware acceleration on.'})
+</script>
+<script type="module" src="./garden.js"></script>
+</body></html>

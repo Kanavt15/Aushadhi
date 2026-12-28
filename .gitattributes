@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# The reference prototype is frozen: keep its bytes exactly as they were.
+reference/* -text
+*.png binary

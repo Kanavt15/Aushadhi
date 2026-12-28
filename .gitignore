@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.tsbuildinfo
+test-results/
+playwright-report/
+web/tests/visual/output/
+.env
+.env.*
+!.env.example
+__pycache__/
+.venv/
+.vscode/
+.DS_Store
