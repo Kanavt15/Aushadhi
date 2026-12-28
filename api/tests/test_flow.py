@@ -14,11 +14,13 @@ def hit(n: int, evidence: str = "human_trial", text: str = "The root was given t
 @pytest.fixture
 def run(monkeypatch):
     """Runs a question with a scripted model and search. Returns the events."""
-    def go(question, claims=(), hits=(hit(1), hit(2, "animal_or_lab")), intent="information", answerable=True, fails=False, **more):
+    def go(question, claims=(), hits=(hit(1), hit(2, "animal_or_lab")), intent="information", answerable=True, fails=False, no_hindi=False, writes=("en", "hi", "mr"), **more):
         prompts = []
 
         def write(system, prompt, shape, usage, effort="low"):
             prompts.append(prompt)
+            if no_hindi and "in Hindi" in prompt:
+                raise ModelError("length")
             if shape is flow.Understanding:
                 yield json.dumps({"english_question": question, "intent": intent})
                 return
@@ -30,6 +32,7 @@ def run(monkeypatch):
 
         monkeypatch.setattr(flow, "write", write)
         monkeypatch.setattr(flow, "search", lambda *a, **k: list(hits))
+        monkeypatch.setattr(flow.config, "LLM_WRITES", writes)
         monkeypatch.setattr(flow.db, "connect", lambda: __import__("contextlib").nullcontext())
         events = [e for e in flow.ask(question, **more) if e["event"] != "status"]
         go.prompts = prompts
@@ -69,6 +72,22 @@ def test_a_repeated_claim_is_shown_once(run):
 def test_checked_claims_stay_when_the_model_fails_halfway(run):
     assert names(run("Does ashwagandha help sleep?", [("It helped.", [1])], fails=True)) == ["claim", "answered", "done"]
     assert names(run("Does ashwagandha help sleep?", [], fails=True)) == ["error", "done"]
+
+
+def test_an_emergency_that_only_the_model_sees_shows_112_first_and_still_answers(run):
+    events = run("What if a child swallows neem oil?", [("It can cause vomiting.", [1])], intent="emergency")
+    assert names(events)[0] == "urgent" and "112" in events[0]["text"] and "claim" in names(events)
+
+
+@pytest.mark.parametrize("weak", [{"no_hindi": True}, {"writes": ("en",)}])
+def test_english_is_used_and_said_so_when_the_model_cannot_write_hindi(run, weak):
+    events = run("क्या अश्वगंधा से नींद आती है?", [("It helped.", [1])], **weak)
+    assert names(events)[:2] == ["safety", "claim"] and events[1]["language"] == "en" and "अंग्रेज़ी" in events[0]["text"]
+
+
+def test_a_hindi_answer_is_told_the_hindi_name_of_the_plant(run):
+    events = run("क्या अश्वगंधा से नींद आती है?", [("इससे मदद मिली।", [1])])
+    assert events[0]["language"] == "hi" and "Call the plant अश्वगंधा." in run.prompts[-1]
 
 
 def test_no_answer_shows_the_closest_passages(run):

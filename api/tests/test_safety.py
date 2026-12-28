@@ -38,7 +38,10 @@ def test_risk_topics_are_noticed_in_three_languages():
         assert RISK.search(text)
 
 
-def test_hindi_and_marathi_are_told_apart():
-    assert language_of("क्या हल्दी सूजन कम करती है?") == "hi"
-    assert language_of("हळदीमुळे सूज कमी होते का?") == "mr"
-    assert language_of("Is turmeric safe?") == "en"
+@pytest.mark.parametrize(("text", "language"), [
+    ("क्या हल्दी सूजन कम करती है?", "hi"), ("क्या हल्दी से लिवर को नुकसान हो सकता है?", "hi"), ("आयुर्वेद में बेल का फल किस काम आता है?", "hi"),
+    ("नीम का तेल पीला होता है क्या?", "hi"), ("हळदीमुळे सूज कमी होते का?", "mr"), ("सदाफुली खाणे धोकादायक आहे का?", "mr"),
+    ("मेथी कशासाठी वापरतात?", "mr"), ("Is turmeric safe?", "en"),
+])
+def test_languages_are_told_apart(text, language):
+    assert language_of(text) == language

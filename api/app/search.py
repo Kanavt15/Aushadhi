@@ -54,11 +54,12 @@ _ONE = f"""
   ORDER BY ranked.place LIMIT %(limit)s"""
 
 # Reciprocal rank fusion: each search gives 1 / (60 + place), and a passage found by both gets both amounts.
-# It uses places only, because keyword scores and cosine distances are on scales that cannot be added.
+# It uses places only, because keyword scores and cosine distances are on scales that cannot be added. The keyword search gets
+# half the weight: on the development questions it was much weaker, because visitors and papers use different words.
 _MERGED = f"""
   WITH keyword AS ({_KEYWORD}), vector AS ({_VECTOR}),
   merged AS (
-    SELECT id, coalesce(1.0 / (60 + keyword.place), 0) + coalesce(1.0 / (60 + vector.place), 0) AS score
+    SELECT id, coalesce(0.5 / (60 + keyword.place), 0) + coalesce(1.0 / (60 + vector.place), 0) AS score
     FROM keyword FULL JOIN vector USING (id)
   )
   SELECT {_FIELDS}, merged.score

@@ -56,6 +56,11 @@ TEXT = {
         "hi": "मेरे स्रोतों में इसका जवाब नहीं है। सबसे नज़दीकी अंश ये हैं।",
         "mr": "माझ्या स्रोतांमध्ये याचे उत्तर नाही. सर्वांत जवळचे उतारे हे आहेत.",
     },
+    "in_english": {
+        "en": "",
+        "hi": "इस जवाब को हिंदी में लिखा नहीं जा सका, इसलिए यह अंग्रेज़ी में है।",
+        "mr": "हे उत्तर मराठीत लिहिता आले नाही, म्हणून ते इंग्रजीत आहे.",
+    },
     "off_topic": {
         "en": "I can only answer questions about the 30 medicinal plants in this garden.",
         "hi": "मैं केवल इस बगीचे के 30 औषधीय पौधों के बारे में सवालों के जवाब दे सकता हूँ।",
@@ -68,8 +73,13 @@ TEXT = {
     },
 }
 
-# Words that appear in Marathi but not in Hindi. Both use the same script.
-_MARATHI = re.compile(r"(आहे|आहेत|काय|कसे|कशी|कसा|का\?|साठी|मध्ये|चा |ची |चे |च्या|ळ|होते|होतो|शकतो|शकते|शकतात|नाही|आणि|माझ|तुम्ह|मला|वापर|झाल|आल[ेीा])")
+# Words and endings that appear in Marathi but not in Hindi. Both use the same script. A word must stand alone: Hindi "नुकसान"
+# has the Marathi word "कसा" inside it. "का" means "of" in Hindi, so it counts only at the end of a question. \b does not work
+# here, because vowel signs are not letters to it.
+_WORD = r"(?<![\u0900-\u097f])({})(?![\u0900-\u097f])"
+_MARATHI = re.compile(
+    _WORD.format("आहे|आहेत|काय|कसे|कशी|कसा|कशासाठी|मध्ये|होते|होतो|होतात|शकतो|शकते|शकतात|नाही|आणि|मला|माझ्या|माझा|माझी|तुम्ही|किती|कोणते|कोणती")
+    + r"|[\u0900-\u097f](साठी|मुळे|च्या)(?![\u0900-\u097f])|ळ|(?<![\u0900-\u097f])का\s*\?")
 
 
 def language_of(text: str) -> str:

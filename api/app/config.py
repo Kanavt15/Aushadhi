@@ -12,6 +12,9 @@ EMBED_MODEL = os.environ.get("EMBED_MODEL", "bge-m3")
 # 'ollama' runs a local model and needs no key. 'anthropic' reads ANTHROPIC_API_KEY.
 LLM_PROVIDER = os.environ.get("LLM_PROVIDER", "ollama")
 LLM_MODEL = os.environ.get("LLM_MODEL", {"ollama": "qwen3:8b", "anthropic": "claude-opus-5-6"}[LLM_PROVIDER])
+# Languages the model may write answers in; for the others it answers in English and the app says so. qwen3:8b called turmeric
+# "तूर" (pigeon pea) in Hindi and wrote Marathi that made no sense, so it writes English only.
+LLM_WRITES = os.environ.get("LLM_WRITES", {"ollama": "en", "anthropic": "en,hi,mr"}[LLM_PROVIDER]).split(",")
 # US dollars for a million tokens in and out, for the spending cap. Local models cost nothing.
 PRICE_IN, PRICE_OUT = (float(p) for p in os.environ.get("LLM_PRICE", {"ollama": "0,0", "anthropic": "4,20"}[LLM_PROVIDER]).split(","))
 
