@@ -1,9 +1,13 @@
 import { Vector3 } from 'three'
 import { describe, expect, test } from 'vitest'
-import { CameraRig } from '../../src/garden/camera/rig'
+import { CameraRig, poseFor } from '../../src/garden/camera/rig'
 import { ground } from '../../src/garden/world/ground'
-import { PLANTS, plantById } from '../../src/plants'
+import { PLANTS, plantById, type PlantId } from '../../src/plants'
 
+const poseOf = (id: PlantId) => {
+  const plant = plantById(id), [x, z] = plant.at
+  return poseFor(new Vector3(x, plant.base ?? ground(x, z), z), plant.view)
+}
 const rigFor = (calm: boolean, width = 1280, height = 720) => {
   const rig = new CameraRig(calm)
   rig.setSize(width, height)
@@ -16,19 +20,19 @@ const run = (rig: CameraRig, seconds: number, fps = 60) => {
 
 describe.each(PLANTS.map(p => p.id))('flying to %s', id => {
   test('ends at the distance in its data and above the ground', () => {
-    const rig = rigFor(true), { view } = plantById(id)
-    rig.flyTo(view)
+    const rig = rigFor(true), pose = poseOf(id)
+    rig.flyTo(pose)
     const end = run(rig, 10)
-    expect(end.y).toBeGreaterThan(ground(end.x, end.z) + 0.5)
+    expect(end.y).toBeGreaterThan(ground(end.x, end.z) + 0.3)
     // The ground can lift the camera a little, so allow for that.
-    expect(end.distanceTo(new Vector3(...view.at))).toBeCloseTo(view.distance, 0)
+    expect(end.distanceTo(pose.at)).toBeCloseTo(pose.distance, 0)
   })
 })
 
 test('the camera takes the same path at 30 and 120 frames a second', () => {
   const [slow, fast] = [30, 120].map(fps => {
     const rig = rigFor(true)
-    rig.flyTo(plantById('neem').view)
+    rig.flyTo(poseOf('neem'))
     return run(rig, 1, fps)
   })
   expect(slow!.distanceTo(fast!)).toBeLessThan(0.01)

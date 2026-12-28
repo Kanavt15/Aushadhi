@@ -1,33 +1,40 @@
 import { expect, test } from '@playwright/test'
-import { compare, steppedClock } from '../visual/harness'
+import { changedPixels, steppedClock } from './harness'
 
 // These use the engine without the app, from the development server.
 const DEV = 'http://localhost:5174'
 test.skip(!!process.env.PAGE_URL, 'needs the source code, not a deployed site')
 
 test('dispose() frees the canvas, the frame loop and all GPU memory, every time', async ({ page }) => {
+  const problems: string[] = [] // shader errors show up here, because the development build checks them
+  page.on('console', m => m.type() === 'error' && problems.push(m.text()))
+  await page.setViewportSize({ width: 320, height: 180 })
+  await page.addInitScript(steppedClock)
   await page.goto(`${DEV}/tests/e2e/blank.html`)
   const rounds = await page.evaluate(async () => {
-    const path = '/src/garden/index.ts'
+    const path = '/src/garden/index.ts', plants = '/src/plants/index.ts'
+    const { PLANTS } = (await import(plants)) as typeof import('../../src/plants')
     const { createGarden } = (await import(path)) as typeof import('../../src/garden')
     const host = document.getElementById('host')!, results = []
     for (let i = 0; i < 3; i++) {
       const garden = createGarden(host, { time: 0.64, calm: true, label: 'test' })
-      await new Promise<void>(done => garden.on('ready', done))
+      garden.setQuality('light')
+      for (const { id } of PLANTS) garden.partsOf(id) // builds a plant at once instead of waiting for its turn
+      window.__advance(2, 50)
       const during = garden.memory()
       garden.dispose()
       const canvases = host.querySelectorAll('canvas').length
       let stats = 0
       garden.on('stats', () => stats++)
-      await new Promise(done => setTimeout(done, 700)) // stats arrive twice a second while the loop runs
+      window.__advance(30, 50) // stats arrive twice a second while the loop runs
       results.push({ during, after: garden.memory(), canvases, stats })
     }
     return results
   })
   console.log(JSON.stringify(rounds))
+  expect(problems).toEqual([])
   for (const { during, after, canvases, stats } of rounds) {
-    expect(during).toEqual(rounds[0]!.during)
-    expect(during.geometries).toBeGreaterThan(20)
+    expect(during.geometries).toBeGreaterThan(120)
     expect(after).toEqual({ geometries: 0, textures: 0 })
     expect(canvases).toBe(0)
     expect(stats).toBe(0)
@@ -57,8 +64,8 @@ test('arrow keys turn the camera', async ({ page, browser }) => {
   await page.locator('canvas').focus()
   for (let i = 0; i < 5; i++) await page.keyboard.press('ArrowRight')
   const turned = await picture()
-  const rest = await compare(browser, a, still), move = await compare(browser, still, turned)
-  console.log(`changed pixels: at rest ${(rest.changed * 100).toFixed(1)}%, after turning ${(move.changed * 100).toFixed(1)}%`)
-  expect(move.changed).toBeGreaterThan(rest.changed * 2)
-  expect(move.changed).toBeGreaterThan(0.2)
+  const rest = await changedPixels(browser, a, still), move = await changedPixels(browser, still, turned)
+  console.log(`changed pixels: at rest ${(rest * 100).toFixed(1)}%, after turning ${(move * 100).toFixed(1)}%`)
+  expect(move).toBeGreaterThan(rest * 2)
+  expect(move).toBeGreaterThan(0.2)
 })

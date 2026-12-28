@@ -27,7 +27,6 @@ jobs:
       - run: npm run typecheck
       - run: npm test
 
-  # The pixel comparison with the prototype needs a GPU, so it runs locally: npm run test:visual
   browser:
     runs-on: ubuntu-latest
     timeout-minutes: 20

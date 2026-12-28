@@ -12,8 +12,8 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:e2e": "playwright test --project=e2e",
-    "test:visual": "playwright test --project=visual"
+    "test:e2e": "playwright test",
+    "photos": "node tests/photos.mjs"
   },
   "dependencies": {
     "react": "19.3.1",

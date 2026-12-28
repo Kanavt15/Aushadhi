@@ -1,6 +1,6 @@
 import { expect, test as base, type Page } from '@playwright/test'
-import { PLANTS } from '../../src/plants'
-import { steppedClock } from '../visual/harness'
+import { AREA_NAMES, PLANTS, PLANTS_BY_AREA } from '../../src/plants'
+import { steppedClock } from './harness'
 
 // Without a GPU a frame takes seconds. In CI the clock is stepped by hand, so only the frames a test
 // asks for are drawn. On a normal machine the garden runs live.
@@ -25,17 +25,42 @@ const test = base.extend<{ garden: Page }>({
 // Software rendering in CI is slow, so draw fewer pixels there.
 if (stepped) test.use({ viewport: { width: 800, height: 600 } })
 
-test('each plant button opens its own card, and Back closes it', async ({ garden }) => {
-  for (const plant of PLANTS) {
-    const button = garden.getByRole('button', { name: plant.name, exact: true })
-    await button.click()
-    await expect(button).toHaveAttribute('aria-pressed', 'true')
-    const card = garden.getByRole('region', { name: plant.name })
-    await expect(card).toContainText(plant.botanicalName)
-    await expect(card).toContainText(plant.description)
+test('each area shows its plants, and each plant opens its own card', async ({ garden }) => {
+  for (const { name, plants } of PLANTS_BY_AREA) {
+    await garden.getByRole('button', { name, exact: true }).click()
+    for (const plant of plants) {
+      const button = garden.getByRole('button', { name: plant.name, exact: true })
+      await button.click()
+      await expect(button).toHaveAttribute('aria-pressed', 'true')
+      const card = garden.getByRole('region', { name: plant.name, exact: true })
+      await expect(card).toContainText(plant.botanicalName)
+      await expect(card).toContainText(plant.description)
+    }
   }
   await garden.getByRole('button', { name: 'Back to the garden' }).click()
   await expect(garden.getByRole('heading', { level: 2 })).toHaveCount(0)
+})
+
+test('a part can be lit, and lighting the root opens the ground', async ({ garden }) => {
+  await garden.getByRole('button', { name: AREA_NAMES.shade, exact: true }).click()
+  await garden.getByRole('button', { name: 'Turmeric', exact: true }).click()
+  const parts = garden.getByRole('group', { name: 'Light up a part' })
+  const [leaves, roots] = ['Leaves', 'Roots'].map(name => parts.getByRole('button', { name }))
+  await leaves!.click()
+  await expect(leaves!).toHaveAttribute('aria-pressed', 'true')
+  await roots!.click()
+  await expect(roots!).toHaveAttribute('aria-pressed', 'true')
+  await expect(leaves!).toHaveAttribute('aria-pressed', 'false')
+  if (stepped) await garden.evaluate(() => window.__advance(2, 50)) // draw the open ground; a shader error fails the test
+  await roots!.click()
+  await expect(roots!).toHaveAttribute('aria-pressed', 'false')
+})
+
+test('the list shows all 30 plants and leads back to the garden', async ({ garden }) => {
+  await garden.getByRole('button', { name: 'List' }).click()
+  await expect(garden.getByRole('listitem')).toHaveCount(30)
+  await garden.getByRole('button', { name: 'Back to the 3D garden' }).click()
+  await expect(garden.getByRole('listitem')).toHaveCount(0)
 })
 
 test('the time slider works from the keyboard and names the time of day', async ({ garden }) => {
@@ -67,20 +92,21 @@ test('every effect, quality and frame rate can be switched', async ({ garden }) 
 
 test('everything can be reached with Tab', async ({ garden }) => {
   const reached = new Set<string>()
-  for (let i = 0; i < 12; i++) {
+  for (let i = 0; i < 20; i++) {
     await garden.keyboard.press('Tab')
     reached.add(await garden.evaluate(() => {
       const e = document.activeElement!
       return e.tagName === 'CANVAS' ? 'canvas' : e.getAttribute('aria-label') ?? e.textContent ?? ''
     }))
   }
-  for (const name of ['canvas', 'Effects', 'Time of day', ...PLANTS.map(p => p.name)]) expect([...reached]).toContain(name)
+  for (const name of ['canvas', 'Effects', 'Time of day', ...Object.values(AREA_NAMES), ...PLANTS.filter(p => p.area === 'kitchen').map(p => p.name)])
+    expect([...reached]).toContain(name)
 })
 
 test('on a phone, the controls fit the screen', async ({ garden }) => {
   await garden.setViewportSize({ width: 390, height: 844 })
-  await garden.getByRole('button', { name: 'Tulsi' }).click()
-  for (const target of [garden.getByRole('region', { name: 'Tulsi' }), garden.getByLabel('Time of day'), garden.getByRole('button', { name: 'Effects' })]) {
+  await garden.getByRole('button', { name: 'Tulsi', exact: true }).click()
+  for (const target of [garden.getByRole('region', { name: 'Tulsi', exact: true }), garden.getByLabel('Time of day'), garden.getByRole('button', { name: 'Effects' })]) {
     const box = (await target.boundingBox())!
     expect(box.x).toBeGreaterThanOrEqual(0)
     expect(box.x + box.width).toBeLessThanOrEqual(390)

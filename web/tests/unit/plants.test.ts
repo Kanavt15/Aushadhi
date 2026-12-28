@@ -1,5 +1,6 @@
 import { describe, expect, test } from 'vitest'
-import { isPlantId, PLANTS } from '../../src/plants'
+import { pathDistance } from '../../src/garden/world/ground'
+import { isPlantId, plantById, PLANTS, PLANTS_BY_AREA } from '../../src/plants'
 import type { Plant } from '../../src/plants/schema'
 
 const HEX = /^#[0-9a-f]{6}$/
@@ -12,6 +13,25 @@ const colours = (value: unknown): string[] =>
 test('ids and botanical names are unique', () => {
   expect(new Set(PLANTS.map(p => p.id)).size).toBe(PLANTS.length)
   expect(new Set(PLANTS.map(p => p.botanicalName)).size).toBe(PLANTS.length)
+})
+
+test('there are 30 plants, and every area has some', () => {
+  expect(PLANTS).toHaveLength(30)
+  for (const { plants } of PLANTS_BY_AREA) expect(plants.length).toBeGreaterThan(1)
+})
+
+test('no plant grows inside another or on a path', () => {
+  const standing = PLANTS.filter(p => p.footprint > 0)
+  for (const [i, a] of standing.entries()) {
+    expect(pathDistance(a.at[0], a.at[1]), a.id).toBeGreaterThan(0)
+    // Half of each footprint: crowns and beds may touch, but stems may not mix.
+    for (const b of standing.slice(i + 1)) expect(Math.hypot(a.at[0] - b.at[0], a.at[1] - b.at[1]), `${a.id} and ${b.id}`).toBeGreaterThan((a.footprint + b.footprint) / 2)
+  }
+})
+
+test('the plants known for their roots have a root model', () => {
+  for (const id of ['turmeric', 'ginger', 'ashwagandha', 'shatavari', 'mulethi', 'sarpagandha'] as const)
+    expect(plantById(id).model.root, id).toBeDefined()
 })
 
 test('unknown ids are rejected', () => {
@@ -30,9 +50,10 @@ describe.each(PLANTS.map(p => [p.name, p as Plant] as const))('%s', (_, plant) =
     expect(plant.description).not.toMatch(/\b(treats?|cures?|heals?|remedy|traditionally|used (on|for|to))\b/i)
   })
 
-  test('a name marked as checked says where and when', () => {
-    if (!plant.nameCheck) return
-    expect(plant.nameCheck.url).toMatch(/^https:\/\/powo\.science\.kew\.org\//)
+  test('its name was checked against the Kew checklist, and any newer name is kept', () => {
+    // The only accepted name that differs from ours is the hybrid sign in Hibiscus × rosa-sinensis.
+    expect(plant.nameCheck.acceptedName.replace('× ', '')).toBe(plant.botanicalName)
+    expect(plant.nameCheck.powoId).toMatch(/^\d+-\d$/)
     expect(plant.nameCheck.checkedOn).toMatch(/^\d{4}-\d{2}-\d{2}$/)
   })
 
