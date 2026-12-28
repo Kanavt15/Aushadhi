@@ -30,7 +30,7 @@ declare global {
 }
 
 /** Replaces the page's clock, so both versions draw exactly the same moments. */
-function steppedClock() {
+export function steppedClock() {
   let now = 1000
   let id = 0
   let queue = new Map<number, FrameRequestCallback>()

@@ -9,7 +9,7 @@ export default defineConfig({
   outputDir: 'test-results',
   fullyParallel: true,
   workers: process.env.CI ? 2 : 4,
-  timeout: process.env.CI ? 90_000 : 45_000,
+  timeout: process.env.CI ? 180_000 : 45_000,
   reporter: [['list']],
   use: {
     baseURL: deployed ?? local,
@@ -18,7 +18,7 @@ export default defineConfig({
     channel: 'chromium',
     launchOptions: {
       // CI machines have no GPU, so WebGL runs in software there.
-      args: process.env.CI ? ['--enable-unsafe-swiftshader'] : ['--ignore-gpu-blocklist', '--enable-gpu'],
+      args: process.env.CI ? ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] : ['--ignore-gpu-blocklist', '--enable-gpu'],
     },
   },
   projects: [
@@ -27,5 +27,10 @@ export default defineConfig({
   ],
   ...(deployed || process.env.REFERENCE_ONLY
     ? {}
-    : { webServer: { command: 'npm run build && npm run preview -- --port 4173 --strictPort', url: local, reuseExistingServer: !process.env.CI } }),
+    : {
+        webServer: [
+          { command: 'npm run build && npm run preview -- --port 4173 --strictPort', url: local, reuseExistingServer: false },
+          { command: 'npm run dev -- --port 5174 --strictPort', url: 'http://localhost:5174/', reuseExistingServer: false },
+        ],
+      }),
 })
