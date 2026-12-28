@@ -1,0 +1,155 @@
+{
+ "tulsi": [
+  "flower",
+  "leaf",
+  "stem"
+ ],
+ "neem": [
+  "bark",
+  "leaf"
+ ],
+ "ashwagandha": [
+  "bark",
+  "fruit",
+  "leaf",
+  "root"
+ ],
+ "aloe-vera": [
+  "leaf"
+ ],
+ "turmeric": [
+  "flower",
+  "leaf",
+  "root"
+ ],
+ "ginger": [
+  "leaf",
+  "root",
+  "stem"
+ ],
+ "brahmi": [
+  "flower",
+  "leaf",
+  "stem"
+ ],
+ "amla": [
+  "bark",
+  "fruit",
+  "leaf"
+ ],
+ "giloy": [
+  "leaf",
+  "stem"
+ ],
+ "shatavari": [
+  "flower",
+  "leaf",
+  "root",
+  "stem"
+ ],
+ "pudina": [
+  "leaf",
+  "stem"
+ ],
+ "lemongrass": [
+  "leaf"
+ ],
+ "methi": [
+  "flower",
+  "fruit",
+  "leaf",
+  "stem"
+ ],
+ "sarpagandha": [
+  "flower",
+  "leaf",
+  "root",
+  "stem"
+ ],
+ "arjuna": [
+  "bark",
+  "fruit",
+  "leaf"
+ ],
+ "vasaka": [
+  "bark",
+  "flower",
+  "leaf"
+ ],
+ "kalmegh": [
+  "flower",
+  "leaf",
+  "stem"
+ ],
+ "bael": [
+  "bark",
+  "fruit",
+  "leaf",
+  "stem"
+ ],
+ "mulethi": [
+  "flower",
+  "leaf",
+  "root",
+  "stem"
+ ],
+ "sandalwood": [
+  "bark",
+  "flower",
+  "leaf"
+ ],
+ "mehndi": [
+  "bark",
+  "flower",
+  "leaf"
+ ],
+ "bhringraj": [
+  "flower",
+  "leaf",
+  "stem"
+ ],
+ "mandukaparni": [
+  "leaf",
+  "stem"
+ ],
+ "guggulu": [
+  "bark",
+  "leaf",
+  "resin",
+  "stem"
+ ],
+ "punarnava": [
+  "flower",
+  "leaf",
+  "stem"
+ ],
+ "lotus": [
+  "flower",
+  "fruit",
+  "leaf",
+  "stem"
+ ],
+ "sadaphuli": [
+  "flower",
+  "leaf",
+  "stem"
+ ],
+ "pomegranate": [
+  "bark",
+  "flower",
+  "fruit",
+  "leaf"
+ ],
+ "babul": [
+  "bark",
+  "flower",
+  "fruit",
+  "leaf",
+  "stem"
+ ],
+ "hibiscus": [
+  "bark",
+  "flower",
+  "leaf"
+ ]
+}

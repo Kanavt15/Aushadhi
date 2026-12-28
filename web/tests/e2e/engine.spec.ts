@@ -1,8 +1,11 @@
+import { readFileSync, writeFileSync } from 'node:fs'
+import { join } from 'node:path'
 import { expect, test } from '@playwright/test'
 import { changedPixels, steppedClock } from './harness'
 
 // These use the engine without the app, from the development server.
 const DEV = 'http://localhost:5174'
+const PARTS_FILE = join(import.meta.dirname, '../../../data/plant_parts.json')
 test.skip(!!process.env.PAGE_URL, 'needs the source code, not a deployed site')
 
 test('dispose() frees the canvas, the frame loop and all GPU memory, every time', async ({ page }) => {
@@ -21,17 +24,20 @@ test('dispose() frees the canvas, the frame loop and all GPU memory, every time'
       garden.setQuality('light')
       for (const { id } of PLANTS) garden.partsOf(id) // builds a plant at once instead of waiting for its turn
       window.__advance(2, 50)
+      const parts = Object.fromEntries(PLANTS.map(({ id }) => [id, [...garden.partsOf(id)].sort()]))
       const during = garden.memory()
       garden.dispose()
       const canvases = host.querySelectorAll('canvas').length
       let stats = 0
       garden.on('stats', () => stats++)
       window.__advance(30, 50) // stats arrive twice a second while the loop runs
-      results.push({ during, after: garden.memory(), canvases, stats })
+      results.push({ parts, during, after: garden.memory(), canvases, stats })
     }
     return results
   })
-  console.log(JSON.stringify(rounds))
+  if (process.env.WRITE_PARTS) writeFileSync(PARTS_FILE, JSON.stringify(rounds[0]!.parts, null, 1) + '\n')
+  // The API reads this file, so that an answer never asks for a part that the garden cannot show.
+  expect(rounds[0]!.parts).toEqual(JSON.parse(readFileSync(PARTS_FILE, 'utf8')))
   expect(problems).toEqual([])
   for (const { during, after, canvases, stats } of rounds) {
     expect(during.geometries).toBeGreaterThan(120)
