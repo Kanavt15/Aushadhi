@@ -2,9 +2,9 @@ import { ConeGeometry, DoubleSide, MeshLambertMaterial, MeshPhongMaterial, Quate
 import type { RosetteModel } from '../../plants/schema'
 import { geometry } from '../core/geometry'
 import { color, place, spinTilt, vec } from '../core/math'
-import { random } from '../core/rng'
-import type { Instance, Stage } from '../core/stage'
+import type { Instance } from '../core/stage'
 import { ground } from '../world/ground'
+import type { Plot } from './plot'
 
 const LENGTH = 0.85
 const halfWidth = (t: number) => 0.085 * Math.pow(1 - t, 0.7)
@@ -28,10 +28,10 @@ function fleshyLeaf() {
   return geometry(P, I, null, uv)
 }
 
-export function buildRosette(stage: Stage, model: RosetteModel) {
-  const rng = random(model.seed), shape = fleshyLeaf(), leaves: Instance[] = [], teeth: Instance[] = [], { leaf } = model
+export function buildRosette(plot: Plot, model: RosetteModel) {
+  const { rng, origin } = plot, shape = fleshyLeaf(), leaves: Instance[] = [], teeth: Instance[] = [], { leaf } = model
   for (const { offset: [dx, dz], scale } of model.rosettes) {
-    const x = model.at[0] + dx, z = model.at[1] + dz, y = ground(x, z)
+    const x = origin.x + dx, z = origin.z + dz, y = ground(x, z)
     for (let i = 0; i < leaf.perRosette; i++) {
       // Older leaves lie flatter; the newest stand up in the middle.
       const matrix = place(vec(x, y + 0.06, z), spinTilt(i * 2.399, 1.2 - i * 0.052), scale * (0.72 + 0.28 * Math.sin((i / 20) * 3)))
@@ -44,7 +44,7 @@ export function buildRosette(stage: Stage, model: RosetteModel) {
         }
     }
   }
-  const skin = stage.grow(new MeshPhongMaterial({ side: DoubleSide, shininess: 38, specular: '#445548' }), {
+  const skin = plot.skin('leaf', new MeshPhongMaterial({ side: DoubleSide, shininess: 38, specular: '#445548' }), {
     vertexHead: 'varying vec2 vL;',
     fragmentHead: 'varying vec2 vL;',
     vertex: 'vL=uv;',
@@ -54,6 +54,6 @@ export function buildRosette(stage: Stage, model: RosetteModel) {
       float af=step(.8,h21(floor(ac)))*smoothstep(.5,.2,length(fract(ac)-.5));
       diffuseColor.rgb=mix(diffuseColor.rgb*(.55+.6*vL.y),vec3(.72,.85,.66),af*.5);`,
   })
-  stage.instances(shape, skin, leaves, { cast: true })
-  stage.instances(new ConeGeometry(0.006, 0.026, 4), stage.grow(new MeshLambertMaterial({ color: leaf.toothColor })), teeth)
+  plot.scatter(shape, skin, leaves, 1)
+  plot.scatter(new ConeGeometry(0.006, 0.026, 4), plot.skin('leaf', new MeshLambertMaterial({ color: leaf.toothColor })), teeth, 0, false)
 }

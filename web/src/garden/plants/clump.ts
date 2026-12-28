@@ -2,14 +2,15 @@ import { DoubleSide, MeshLambertMaterial } from 'three'
 import type { ClumpModel } from '../../plants/schema'
 import { blade } from '../core/geometry'
 import { color, place, spinTilt, vec } from '../core/math'
-import { random } from '../core/rng'
-import type { Instance, Stage } from '../core/stage'
+import type { Instance } from '../core/stage'
 import { ground } from '../world/ground'
+import type { Plot } from './plot'
+import { buildRoots } from './roots'
 
-export function buildClump(stage: Stage, model: ClumpModel) {
-  const rng = random(model.seed), leaves: Instance[] = [], bracts: Instance[] = [], { leaf, flower } = model
+export function buildClump(plot: Plot, model: ClumpModel) {
+  const { rng, origin } = plot, leaves: Instance[] = [], bracts: Instance[] = [], { leaf, flower } = model
   for (const [dx, dz] of model.shoots) {
-    const x = model.at[0] + dx, z = model.at[1] + dz, y = ground(x, z)
+    const x = origin.x + dx, z = origin.z + dz, y = ground(x, z)
     for (let i = 0; i < leaf.perShoot; i++)
       leaves.push({
         matrix: place(vec(x, y + 0.1 + i * 0.012, z), spinTilt(i * 2.4 + dx, 0.12 + i * 0.055), rng.in(0.75, 1.12)),
@@ -24,7 +25,7 @@ export function buildClump(stage: Stage, model: ClumpModel) {
       })
     }
   }
-  const leafSkin = stage.grow(new MeshLambertMaterial({ side: DoubleSide }), {
+  const leafSkin = plot.skin('leaf', new MeshLambertMaterial({ side: DoubleSide }), {
     thin: 2.2,
     vertexHead: 'varying vec2 vL;',
     fragmentHead: 'varying vec2 vL;',
@@ -36,7 +37,9 @@ export function buildClump(stage: Stage, model: ClumpModel) {
       diffuseColor.rgb=mix(vec3(.62,.68,.3),diffuseColor.rgb,smoothstep(.012,.04,ax));
       diffuseColor.rgb*=.55+.6*vL.y;`,
   })
-  stage.instances(blade(leaf.length, leaf.width, { droop: leaf.droop, fold: 0.22, rows: 14, cols: 6 }), leafSkin, leaves, { cast: true })
-  stage.instances(blade(0.12, 0.075, { droop: 0.9, rows: 4, cols: 2 }),
-    stage.grow(new MeshLambertMaterial({ side: DoubleSide }), { thin: 1 }), bracts, { cast: true })
+  plot.scatter(blade(leaf.length, leaf.width, { droop: leaf.droop, fold: 0.22, rows: 14, cols: 6 }), leafSkin, leaves, 0.6)
+  plot.scatter(blade(0.12, 0.075, { droop: 0.9, rows: 4, cols: 2 }),
+    plot.skin('flower', new MeshLambertMaterial({ side: DoubleSide }), { thin: 1 }), bracts, 0.5)
+  const { root } = plot.plant.model
+  if (root) buildRoots(plot, root, model.shoots.slice(0, 3).map(([dx, dz]) => vec(origin.x + dx * 0.55, origin.y, origin.z + dz * 0.55)))
 }

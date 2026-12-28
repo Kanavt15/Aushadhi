@@ -1,6 +1,6 @@
 import {
   FogExp2, InstancedMesh, Mesh, Scene,
-  type BufferGeometry, type Color, type Material, type Matrix4,
+  type BufferGeometry, type Color, type IUniform, type Material, type Matrix4,
 } from 'three'
 import { NOISE, type Uniforms } from './shaders'
 
@@ -12,6 +12,7 @@ export interface ShaderHooks {
   fragmentHead?: string
   fragmentNormal?: string
   color?: string
+  emissive?: string
   /** Leaves are thin: how strongly they glow when the sun is behind them. */
   thin?: number
 }
@@ -33,17 +34,20 @@ export const NO_REFLECTION = 1
 export class Stage {
   readonly scene = new Scene()
   readonly fog = new FogExp2('#ffffff', 0.02)
-  private materials = 0
 
   constructor(readonly uniforms: Uniforms) {
     this.scene.fog = this.fog
   }
 
-  /** Extends a built-in material. The hooks remove nothing, so shadows and lights still work. */
-  grow<M extends Material>(material: M, hooks: ShaderHooks = {}): M {
-    const key = `g${this.materials++}`
+  /**
+   * Extends a built-in material. The hooks remove nothing, so shadows and lights still work.
+   * `own` holds values that belong to this material alone, on top of the shared ones.
+   */
+  grow<M extends Material>(material: M, hooks: ShaderHooks = {}, own: Record<string, IUniform> = {}): M {
+    // Materials with the same hooks share one compiled shader, so 30 plants need only a handful.
+    const key = JSON.stringify(hooks)
     material.onBeforeCompile = shader => {
-      Object.assign(shader.uniforms, this.uniforms)
+      Object.assign(shader.uniforms, this.uniforms, own)
       const after = (source: string, chunk: string, code?: string) =>
         code ? source.replace(`#include <${chunk}>`, `#include <${chunk}>\n${code}`) : source
 
@@ -54,6 +58,7 @@ export class Stage {
       let fragment = after(shader.fragmentShader, 'common', hooks.fragmentHead)
       fragment = after(fragment, 'color_fragment', hooks.color)
       fragment = after(fragment, 'normal_fragment_begin', hooks.fragmentNormal)
+      fragment = after(fragment, 'emissivemap_fragment', hooks.emissive)
       // The glow scales direct light, so a leaf in shadow does not glow.
       if (hooks.thin)
         fragment = after(fragment, 'lights_fragment_end',
@@ -62,7 +67,7 @@ export class Stage {
       shader.vertexShader = vertex
       shader.fragmentShader = fragment
     }
-    // Without its own key, three.js would reuse one compiled shader for materials with different hooks.
+    // Without this key, three.js would reuse one compiled shader for materials with different hooks.
     material.customProgramCacheKey = () => key
     return material
   }

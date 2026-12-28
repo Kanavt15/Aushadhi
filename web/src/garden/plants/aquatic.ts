@@ -1,9 +1,10 @@
-import { CylinderGeometry, DoubleSide, Euler, MeshLambertMaterial, Quaternion } from 'three'
+import { CylinderGeometry, DoubleSide, Euler, MeshLambertMaterial, Quaternion, SphereGeometry } from 'three'
 import type { AquaticModel } from '../../plants/schema'
 import { blade, geometry } from '../core/geometry'
 import { color, place, spin, vec } from '../core/math'
-import { random, type Rng } from '../core/rng'
-import type { Instance, Stage } from '../core/stage'
+import type { Rng } from '../core/rng'
+import type { Instance } from '../core/stage'
+import type { Plot } from './plot'
 
 /** A round leaf with a narrow notch and a raised wavy rim. */
 function padShape() {
@@ -34,10 +35,10 @@ function scatterPads(rng: Rng, { count, distance, size }: AquaticModel['pads']) 
   return spots
 }
 
-export function buildAquatic(stage: Stage, model: AquaticModel) {
-  const shape = padShape(), rng = random(model.seed), pads: Instance[] = []
-  const { mainFlower, petal } = model
-  const flowers: [x: number, z: number, scale: number][] = [[...mainFlower.at, mainFlower.scale]]
+export function buildAquatic(plot: Plot, model: AquaticModel) {
+  const { rng, origin } = plot, { petal } = model, shape = padShape(), pads: Instance[] = []
+  // The first flower is the large one the camera flies to.
+  const flowers: [x: number, z: number, scale: number][] = [[origin.x, origin.z, 1.5]]
   scatterPads(rng, model.pads).forEach(([x, z, s], i) => {
     pads.push({
       matrix: place(vec(x, 0.03 + rng() * 0.015, z), spin(rng() * 6), s),
@@ -45,7 +46,7 @@ export function buildAquatic(stage: Stage, model: AquaticModel) {
     })
     if (i % 6 === 0) flowers.push([x + s * 0.5, z, rng.in(0.8, 1.15)])
   })
-  stage.instances(shape, stage.grow(new MeshLambertMaterial({ side: DoubleSide }), {
+  plot.scatter(shape, plot.skin('leaf', new MeshLambertMaterial({ side: DoubleSide }), {
     vertexHead: 'varying vec2 vPd;',
     fragmentHead: 'varying vec2 vPd;',
     vertex: 'vPd=position.xz;transformed.y+=sin(uTime*.9+instanceMatrix[3].x*2.)*.02;',
@@ -56,7 +57,7 @@ export function buildAquatic(stage: Stage, model: AquaticModel) {
       diffuseColor.rgb*=.72+.4*pr;
       diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.42,.55,.2),(1.-smoothstep(.0,.1,abs(sin(pa*8.))*pr))*.45);
       diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.33,.12,.06),smoothstep(.93,1.,pr)*.6);`,
-  }), pads)
+  }), pads, 1, false)
 
   const petals: Instance[] = [], pods: Instance[] = [], stamens: Instance[] = []
   // Three rings of petals: how many, how far open, size and colour
@@ -77,7 +78,7 @@ export function buildAquatic(stage: Stage, model: AquaticModel) {
     droop: -0.75, fold: -0.25, rows: 7, cols: 4,
     profile: t => Math.pow(Math.sin(Math.PI * Math.min(1, 0.12 + t * 0.88)), 0.8),
   })
-  stage.instances(petalShape, stage.grow(new MeshLambertMaterial({ side: DoubleSide, emissive: '#5a1530', emissiveIntensity: 0.25 }), {
+  plot.scatter(petalShape, plot.skin('flower', new MeshLambertMaterial({ side: DoubleSide, emissive: '#5a1530', emissiveIntensity: 0.25 }), {
     thin: 1.6,
     vertexHead: 'varying float vT;',
     fragmentHead: 'varying float vT;',
@@ -86,8 +87,23 @@ export function buildAquatic(stage: Stage, model: AquaticModel) {
     color: /* glsl */ `
       diffuseColor.rgb=mix(vec3(1.,.9,.82),diffuseColor.rgb,smoothstep(.05,.75,vT));
       diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.85,.12,.36),smoothstep(.75,1.,vT)*.55);`,
-  }), petals, { cast: true })
-  stage.instances(new CylinderGeometry(0.075, 0.04, 0.1, 14), stage.grow(new MeshLambertMaterial({ color: '#c9b23a' })), pods)
-  stage.instances(new CylinderGeometry(0.004, 0.004, 0.11, 4),
-    stage.grow(new MeshLambertMaterial({ color: '#ffc21a', emissive: '#7a4a00', emissiveIntensity: 0.5 })), stamens)
+  }), petals, 1)
+  plot.scatter(new CylinderGeometry(0.075, 0.04, 0.1, 14), plot.skin('flower', new MeshLambertMaterial({ color: '#c9b23a' })), pods, 1, false)
+  plot.scatter(new CylinderGeometry(0.004, 0.004, 0.11, 4),
+    plot.skin('flower', new MeshLambertMaterial({ color: '#ffc21a', emissive: '#7a4a00', emissiveIntensity: 0.5 })), stamens, 0, false)
+
+  // Seed pods: a flat-topped cone on a stalk, with seeds set in the top
+  const heads: Instance[] = [], seeds: Instance[] = [], stalks: Instance[] = []
+  for (const [dx, dz] of model.pods) {
+    const x = origin.x + dx, z = origin.z + dz, top = rng.in(0.42, 0.6)
+    heads.push({ matrix: place(vec(x, top, z), new Quaternion(), 1) })
+    stalks.push({ matrix: place(vec(x, 0, z), new Quaternion(), top) })
+    for (let i = 0; i < 15; i++) {
+      const r = 0.092 * Math.sqrt(i / 15), a = i * 2.4
+      seeds.push({ matrix: place(vec(x + Math.cos(a) * r, top + 0.078, z + Math.sin(a) * r), new Quaternion(), 1) })
+    }
+  }
+  plot.scatter(new CylinderGeometry(0.115, 0.028, 0.15, 18), plot.skin('fruit', new MeshLambertMaterial({ color: '#8fa350' })), heads, 1)
+  plot.scatter(new SphereGeometry(0.014, 7, 5), plot.skin('fruit', new MeshLambertMaterial({ color: '#4d5a2a' })), seeds, 0, false)
+  plot.scatter(new CylinderGeometry(0.01, 0.012, 1, 6).translate(0, 0.5, 0), plot.skin('stem', new MeshLambertMaterial({ color: '#6f8a45' })), stalks, 1, false)
 }

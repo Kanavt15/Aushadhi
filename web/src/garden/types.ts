@@ -1,4 +1,5 @@
 import type { PlantId } from '../plants'
+import type { PlantPart } from '../plants/schema'
 
 export const EFFECTS = ['bloom', 'shafts', 'reflections', 'shadows', 'leafGlow', 'mist', 'wind'] as const
 export type Effect = (typeof EFFECTS)[number]
@@ -21,6 +22,11 @@ export interface GardenEvents {
   /** The first frame is on screen. */
   ready: undefined
   plant: PlantId | null
+  /** The lit part of the chosen plant. */
+  part: PlantPart | null
+  roots: boolean
+  /** How much of the garden has grown, from 0 to 1. */
+  growth: number
   time: { value: number; label: string }
   effect: { effect: Effect; on: boolean }
   quality: Quality
@@ -33,6 +39,11 @@ export interface GardenEvents {
 export interface Garden {
   /** Flies to a plant, or home when given null. */
   flyTo(plant: PlantId | null): void
+  /** Lights up one part of a plant and flies there. Ignores parts the plant does not have. */
+  highlightPart(plant: PlantId, part: PlantPart | null): void
+  /** Opens the ground under the chosen plant. Ignored if that plant has no root model. */
+  showRoots(on: boolean): void
+  partsOf(plant: PlantId): readonly PlantPart[]
   /** 0 is dawn, 1 is night. */
   setTime(value: number): void
   setEffect(effect: Effect, on: boolean): void

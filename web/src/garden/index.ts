@@ -1,26 +1,37 @@
-import { ACESFilmicToneMapping, PCFSoftShadowMap, WebGLRenderer, type Material, type Mesh, type Texture } from 'three'
-import { isPlantId, plantById, PLANTS, type PlantId } from '../plants'
+import { ACESFilmicToneMapping, PCFSoftShadowMap, Vector3, WebGLRenderer, type Material, type Mesh, type Texture } from 'three'
+import { isPlantId, PLANTS, type PlantId } from '../plants'
 import { connectInput } from './camera/input'
-import { CameraRig } from './camera/rig'
+import { CameraRig, poseFor } from './camera/rig'
 import { QualityController, TIERS } from './core/quality'
 import { random } from './core/rng'
 import { createUniforms, installMist } from './core/shaders'
 import { Stage } from './core/stage'
 import { buildPlant } from './plants/build'
+import { Plot } from './plants/plot'
 import { createComposer } from './post/composer'
+import type { PlantPart } from '../plants/schema'
 import type { Effect, Garden, GardenEvents } from './types'
 import { buildAltar } from './world/altar'
+import { buildBeds } from './world/beds'
+import { forest } from './world/forest'
 import { buildGrass } from './world/grass'
 import { buildGround } from './world/ground'
 import { buildLamps } from './world/lamps'
 import { buildLights } from './world/lights'
+import { buildOpening } from './world/opening'
 import { buildParticles } from './world/particles'
+import { buildPergola } from './world/pergola'
 import { buildSky } from './world/sky'
 import { applyTime } from './world/timeOfDay'
 import { buildWater } from './world/water'
 import { buildWildflowers } from './world/wildflowers'
 
 export type * from './types'
+
+/** What three.js keeps for a material once its shader has been asked for. */
+interface Compiled {
+  currentProgram: { isReady(): boolean }
+}
 
 export interface GardenOptions {
   time: number
@@ -41,29 +52,73 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
   renderer.shadowMap.enabled = true
   renderer.shadowMap.type = PCFSoftShadowMap
   renderer.shadowMap.autoUpdate = false // redrawn only when the light changes
+  renderer.debug.checkShaderErrors = import.meta.env.DEV // the check waits for the graphics driver, so visitors skip it
   renderer.info.autoReset = false // one frame is several render calls; count them together
   host.append(canvas)
 
-  /* The scene. These share one random sequence, so their order decides where everything stands. */
-  const stage = new Stage(createUniforms(calm)), shared = random(7)
+  /* The scene that is ready at once: ground, water, altar and sky. Plants grow in afterwards. */
+  const stage = new Stage(createUniforms(calm)), scatter = random(7)
   const lights = buildLights(stage)
-  const clearings = PLANTS.flatMap(({ model }) => (model.form === 'clump' || model.form === 'rosette' ? [model.at] : []))
+  const clearings = PLANTS.filter(p => p.footprint > 0).map(({ at, footprint, area }) => ({ at, radius: footprint, bare: area === 'kitchen' }))
   buildGround(stage)
-  const grass = buildGrass(stage, shared, clearings)
-  buildWildflowers(stage, shared, clearings)
-  for (const { model } of PLANTS) if (model.form === 'tree') buildPlant(stage, model, shared)
-  buildAltar(stage, shared)
-  for (const { model } of PLANTS) if (model.form !== 'tree') buildPlant(stage, model, shared)
+  const grass = buildGrass(stage, scatter, clearings)
+  buildWildflowers(stage, scatter, clearings)
+  buildAltar(stage, scatter)
+  buildBeds(stage)
+  buildPergola(stage)
   buildLamps(stage)
   const particles = buildParticles(stage)
+  const opening = buildOpening(stage)
   buildSky(stage)
   const water = buildWater(stage)
+
+  /* Plants, in the order they grow: the ones in the opening view first. */
+  const plots = new Map<PlantId, Plot>(PLANTS.map(p => [p.id, new Plot(stage, p)]))
+  const trees = forest(stage)
+  const grown = new Set<Plot>()
+  const queue = [
+    ...(['tulsi', 'lotus', 'arjuna', 'bael', 'giloy', 'amla', 'sandalwood', 'neem', 'shatavari', 'pomegranate', 'hibiscus', 'turmeric', 'aloe-vera'] as const).map(id => plots.get(id)!),
+    ...trees.map(t => t.plot),
+    ...plots.values(),
+  ].filter((plot, i, all) => all.indexOf(plot) === i)
+  /** Built, but hidden until the graphics driver has compiled the shaders. */
+  const waiting = new Map<Plot, Set<Material>>()
+  function build(plot: Plot) {
+    buildPlant(plot)
+    stage.scene.add(plot.group)
+  }
+  function show(plot: Plot) {
+    if (grown.has(plot)) return
+    if (!waiting.delete(plot)) build(plot)
+    plot.group.visible = true
+    grown.add(plot)
+    renderer.shadowMap.needsUpdate = true
+    emit('growth', grown.size / queue.length)
+    if (grown.size === queue.length) performance.mark('garden-grown') // read by tests/speed.mjs
+  }
+  /** Builds one plant per frame and shows those that are ready, so the page never freezes. */
+  function grow() {
+    // One at a time, so the work in each frame stays small
+    const next = !waiting.size && queue.find(plot => !grown.has(plot))
+    if (next) {
+      build(next)
+      next.group.visible = false
+      // Compiling happens in the background only if the shaders are asked for before they are drawn.
+      // They depend on where the picture goes, so the target must be the one used for drawing.
+      renderer.setRenderTarget(post.target)
+      waiting.set(next, renderer.compile(next.group, rig.camera, stage.scene))
+      renderer.setRenderTarget(null)
+    }
+    for (const [plot, materials] of waiting)
+      if ([...materials].every(m => (renderer.properties.get(m) as Compiled).currentProgram.isReady())) show(plot)
+  }
 
   const rig = new CameraRig(calm)
   const post = createComposer(renderer, stage, rig.camera)
   const quality = new QualityController()
   const uniforms = stage.uniforms
   let shaftsOn = true
+  let chosen: PlantId | null = null, lit: PlantPart | null = null, rootsOpen = false, buried: Plot | null = null
 
   /* Events */
   const listeners: { [K in keyof GardenEvents]?: Set<(value: GardenEvents[K]) => void> } = {}
@@ -108,10 +163,16 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
     const { draw, tierChanged } = quality.frame(now)
     if (!draw) return
     if (tierChanged) fit()
+    if (ready && grown.size < queue.length) grow()
     const dt = Math.min((now - last) / 1000, 0.05) // after a pause, continue instead of jumping ahead
     last = now
     uniforms.uTime.value += dt
     rig.update(dt)
+    for (const plot of grown) plot.updateDetail(rig.camera.position)
+    if (!opening.update(dt, calm) && buried && !rootsOpen) {
+      buried.showRoots(false)
+      buried = null
+    }
     const sun = rig.sunOnScreen(uniforms.uSun.value)
     post.shafts.setSun(sun.x, sun.y, sun.visible, shaftsOn ? 1 - uniforms.uNight.value * 0.7 : 0)
     renderer.info.reset()
@@ -127,6 +188,39 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
     }
   }
 
+  const poseOf = (plot: Plot) => poseFor(plot.origin, plot.plant.view)
+  function setPart(part: PlantPart | null) {
+    if (chosen) plots.get(chosen)!.highlight(part)
+    if (part !== lit) emit('part', (lit = part))
+  }
+  function setRoots(on: boolean) {
+    const plot = chosen && plots.get(chosen)!
+    if (on && !(plot && plot.hasRoots)) return
+    if (on === rootsOpen) return
+    rootsOpen = on
+    if (on && plot) {
+      buried?.showRoots(false)
+      buried = plot
+      plot.showRoots(true)
+      opening.set(plot.origin)
+      rig.flyTo({ at: plot.origin.clone().add(new Vector3(0, -0.3, 0)), yaw: plot.plant.view.yaw, pitch: 0.62, distance: 4.1 })
+    } else {
+      opening.set(null)
+      if (plot) rig.flyTo(poseOf(plot))
+    }
+    emit('roots', on)
+  }
+  function flyTo(plant: PlantId | null) {
+    if (plant !== null && !isPlantId(plant)) return
+    if (plant === chosen && !rootsOpen) return
+    setPart(null)
+    setRoots(false)
+    chosen = plant
+    if (plant) show(plots.get(plant)!) // it may still be waiting
+    rig.flyTo(plant && poseOf(plots.get(plant)!))
+    emit('plant', plant)
+  }
+
   const abort = new AbortController()
   connectInput(canvas, rig, abort.signal)
   applyTime(time, stage, lights, renderer)
@@ -135,10 +229,19 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
   request = requestAnimationFrame(frame)
 
   return {
-    flyTo(plant: PlantId | null) {
-      if (plant !== null && !isPlantId(plant)) return
-      rig.flyTo(plant && plantById(plant).view)
-      emit('plant', plant)
+    flyTo,
+    highlightPart(plant, part) {
+      if (!isPlantId(plant)) return
+      if (plant !== chosen) flyTo(plant)
+      if (part !== null && !plots.get(plant)!.parts.includes(part)) return
+      setPart(part)
+      if (part === 'root') setRoots(true)
+      else if (part) setRoots(false)
+    },
+    showRoots: setRoots,
+    partsOf(plant) {
+      show(plots.get(plant)!)
+      return plots.get(plant)!.parts
     },
     setTime(value) {
       emit('time', { value, label: applyTime(value, stage, lights, renderer) })

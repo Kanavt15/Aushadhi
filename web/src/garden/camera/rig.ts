@@ -4,16 +4,25 @@ import { smooth } from '../core/math'
 import { NO_REFLECTION } from '../core/stage'
 import { ground } from '../world/ground'
 
-export const HOME: CameraView = { at: [0, 1.75, 0], yaw: -0.1, pitch: 0.115, distance: 17.5 }
-const OPENING: CameraView = { at: HOME.at, yaw: -0.5, pitch: 0.3, distance: 27 }
+export interface Pose {
+  at: Vector3
+  yaw: number
+  pitch: number
+  distance: number
+}
+export const HOME: Pose = { at: new Vector3(0, 1.75, 0), yaw: -0.1, pitch: 0.115, distance: 17.5 }
+const OPENING: Pose = { at: HOME.at, yaw: -0.5, pitch: 0.3, distance: 27 }
 
-const pose = (v: CameraView) => ({ at: new Vector3(...v.at), yaw: v.yaw, pitch: v.pitch, distance: v.distance })
+/** The pose for looking at a plant that starts at `origin`. */
+export const poseFor = (origin: Vector3, { lift, yaw, pitch, distance }: CameraView): Pose =>
+  ({ at: origin.clone().setY(origin.y + lift), yaw, pitch, distance })
+const pose = (p: Pose): Pose => ({ ...p, at: p.at.clone() })
 const clamp = (x: number, min: number, max: number) => Math.min(max, Math.max(min, x))
 
 /** An orbit camera that eases toward a goal, so every move glides, whoever asked for it. */
 export class CameraRig {
   readonly camera = new PerspectiveCamera(40, 1, 0.1, 400)
-  private readonly now: ReturnType<typeof pose>
+  private readonly now: Pose
   private readonly goal = pose(HOME)
   private close = false // looking at one plant
   private clock = 0
@@ -28,8 +37,8 @@ export class CameraRig {
   }
 
   /** Glides to a plant, or home when given null. */
-  flyTo(view: CameraView | null) {
-    const { at, yaw, pitch, distance } = pose(view ?? HOME)
+  flyTo(view: Pose | null) {
+    const { at, yaw, pitch, distance } = view ?? HOME
     Object.assign(this.goal, { yaw, pitch, distance })
     this.goal.at.copy(at)
     this.close = view !== null

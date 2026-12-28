@@ -8,11 +8,14 @@ import { createSunShafts } from './sunShafts'
 
 /** Scene -> bloom -> sun shafts -> tone mapping and sRGB. Half-float keeps lights brighter than white. */
 export function createComposer(renderer: WebGLRenderer, stage: Stage, camera: Camera) {
-  const composer = new EffectComposer(renderer, new WebGLRenderTarget(4, 4, { type: HalfFloatType, samples: 4 }))
+  const target = new WebGLRenderTarget(4, 4, { type: HalfFloatType, samples: 4 })
+  const composer = new EffectComposer(renderer, target)
   const bloom = new UnrealBloomPass(new Vector2(4, 4), 0.32, 0.7, 1.05)
   const shafts = createSunShafts(stage.uniforms)
   for (const pass of [new RenderPass(stage.scene, camera), bloom, shafts.pass, new OutputPass()]) composer.addPass(pass)
   return {
+    /** Where the scene is drawn before the effects. */
+    target,
     bloom,
     shafts,
     setSize(width: number, height: number, pixelRatio: number) {
