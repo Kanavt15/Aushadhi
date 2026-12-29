@@ -13,7 +13,7 @@ export function GardenView() {
         garden = createGarden(host.current!, {
           time: useStore.getState().time.value,
           calm,
-          label: '3D garden. Drag to look around, scroll or pinch to move closer. Arrow keys turn, plus and minus zoom.',
+          label: '3D garden. Drag or use the arrow keys to look around, scroll or press plus and minus to move closer. Choose a plant to read about it.',
         })
         connect(garden)
       })

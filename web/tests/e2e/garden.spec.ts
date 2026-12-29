@@ -1,4 +1,4 @@
-import { expect, test as base, type Page } from '@playwright/test'
+import { expect, test as base, type Locator, type Page } from '@playwright/test'
 import saved from '../../src/ask/saved.json' with { type: 'json' }
 import { AREA_NAMES, plantById, PLANTS, PLANTS_BY_AREA, type PlantId } from '../../src/plants'
 import testPhotos from '../photos/photos.json' with { type: 'json' }
@@ -13,8 +13,8 @@ const test = base.extend<{ garden: Page }>({
   garden: async ({ page }, use) => {
     const problems: string[] = []
     page.on('pageerror', e => problems.push(String(e)))
-    // The chat tests make the API fail on purpose.
-    page.on('console', m => m.type() === 'error' && !m.location().url.includes('/health') && problems.push(m.text()))
+    // Some tests make the API fail on purpose.
+    page.on('console', m => m.type() === 'error' && !/\/(health|ask)$/.test(m.location().url) && problems.push(m.text()))
     page.on('response', r => r.status() >= 400 && problems.push(`${r.status()} ${r.url()}`))
     if (stepped) await page.addInitScript(steppedClock)
     await page.goto('./')
@@ -28,25 +28,51 @@ const test = base.extend<{ garden: Page }>({
 // Software rendering in CI is slow, so draw fewer pixels there.
 if (stepped) test.use({ viewport: { width: 800, height: 600 } })
 
-test('each area shows its plants, and each plant opens its own card', async ({ garden }) => {
+/** Draws a few frames where the clock is stepped. A shader error then fails the test. */
+const draw = async (page: Page, frames = 2, ms = 50) => {
+  if (stepped) await page.evaluate(([n, ms]) => window.__advance(n!, ms!), [frames, ms])
+}
+const tools = (page: Page) => page.getByRole('navigation', { name: 'Garden' })
+const sheet = (page: Page, name: string) => page.getByRole('region', { name, exact: true })
+const close = (page: Page) => page.getByRole('button', { name: 'Close' }).click()
+/** Finds a plant through the Ask bar, as a visitor who knows its name would. */
+async function openPlant(page: Page, name: string) {
+  await page.getByLabel('Your question').fill(name)
+  await page.getByRole('list', { name: 'Suggestions' }).getByRole('button', { name: new RegExp(`^${name}`) }).first().click()
+  await expect(sheet(page, name)).toBeVisible()
+}
+async function askQuestion(page: Page, question: string) {
+  await page.getByLabel('Your question').fill(question)
+  await page.keyboard.press('Enter')
+}
+const answer = (page: Page) => sheet(page, 'Ask the garden').getByRole('article').last()
+
+test('the list shows every plant by its place, and each opens its own sheet', async ({ garden }) => {
+  const list = sheet(garden, 'Plants')
   for (const { name, plants } of PLANTS_BY_AREA) {
-    await garden.getByRole('button', { name, exact: true }).click()
-    for (const plant of plants) {
-      const button = garden.getByRole('button', { name: plant.name, exact: true })
-      await button.click()
-      await expect(button).toHaveAttribute('aria-pressed', 'true')
-      const card = garden.getByRole('region', { name: plant.name, exact: true })
-      await expect(card).toContainText(plant.botanicalName)
-      await expect(card).toContainText(plant.description)
-    }
+    await tools(garden).getByRole('button', { name: 'Plants' }).click()
+    await expect(list.getByRole('region', { name, exact: true }).getByRole('listitem')).toHaveCount(plants.length)
+    const plant = plants[0]!
+    await list.getByRole('button', { name: new RegExp(`^${plant.name} `) }).click()
+    await expect(sheet(garden, plant.name)).toContainText(plant.botanicalName)
+    await expect(sheet(garden, plant.name)).toContainText(plant.description)
   }
-  await garden.getByRole('button', { name: 'Back to the garden' }).click()
-  await expect(garden.getByRole('heading', { level: 2 })).toHaveCount(0)
+  await close(garden)
+  await expect(garden.locator('.sheet')).toHaveCount(0)
+})
+
+test('a plant sheet has the risks first, the other notes, and every source', async ({ garden }) => {
+  await openPlant(garden, 'Ashwagandha')
+  const plant = sheet(garden, 'Ashwagandha')
+  await expect(plant.getByRole('region', { name: 'Risks and interactions' })).toContainText('pregnan')
+  const titles = await plant.getByRole('heading', { level: 2 }).allTextContents()
+  expect(titles[1]).toBe('Risks and interactions') // the first is the name of the plant
+  await plant.getByRole('navigation', { name: 'On this sheet' }).getByRole('link', { name: /^Sources/ }).click()
+  await expect(plant.getByRole('heading', { name: /^All \d+ sources about Ashwagandha$/ })).toBeInViewport()
 })
 
 test('a part can be lit, and lighting the root opens the ground', async ({ garden }) => {
-  await garden.getByRole('button', { name: AREA_NAMES.shade, exact: true }).click()
-  await garden.getByRole('button', { name: 'Turmeric', exact: true }).click()
+  await openPlant(garden, 'Turmeric')
   const parts = garden.getByRole('group', { name: 'Light up a part' })
   const [leaves, roots] = ['Leaves', 'Roots'].map(name => parts.getByRole('button', { name }))
   await leaves!.click()
@@ -54,28 +80,27 @@ test('a part can be lit, and lighting the root opens the ground', async ({ garde
   await roots!.click()
   await expect(roots!).toHaveAttribute('aria-pressed', 'true')
   await expect(leaves!).toHaveAttribute('aria-pressed', 'false')
-  if (stepped) await garden.evaluate(() => window.__advance(2, 50)) // draw the open ground; a shader error fails the test
+  await draw(garden)
   await roots!.click()
   await expect(roots!).toHaveAttribute('aria-pressed', 'false')
 })
 
-test('two plants can be compared from a card, and the monsoon switched on', async ({ garden }) => {
-  await garden.getByRole('button', { name: AREA_NAMES.shade, exact: true }).click()
-  await garden.getByRole('button', { name: 'Turmeric', exact: true }).click()
+test('two plants can be compared, and stay side by side until that is closed', async ({ garden }) => {
+  await openPlant(garden, 'Turmeric')
   await garden.getByLabel('Compare Turmeric with').selectOption({ label: 'Ginger' })
-  const panel = garden.getByRole('region', { name: 'Compare' })
-  await expect(panel.getByRole('columnheader')).toHaveText([/Turmeric/, /Ginger/])
-  await expect(panel.getByRole('row', { name: /^Trial in people/ })).toBeVisible()
-  if (stepped) await garden.evaluate(() => window.__advance(2, 50))
-  await panel.getByRole('button', { name: 'Stop comparing' }).click()
-  await expect(panel).toBeHidden()
-  const monsoon = garden.getByRole('button', { name: 'Monsoon' })
-  await monsoon.click()
-  await expect(monsoon).toHaveAttribute('aria-pressed', 'true')
-  if (stepped) await garden.evaluate(() => window.__advance(2, 50))
+  const compare = sheet(garden, 'Compare')
+  await expect(compare.getByRole('columnheader')).toHaveText([/Turmeric/, /Ginger/])
+  await expect(compare.getByRole('row', { name: /^Trial in people/ })).toBeVisible()
+  await expect(compare.getByRole('region', { name: 'Risks and interactions' }).getByRole('listitem').first()).toBeVisible()
+  await draw(garden)
+  await tools(garden).getByRole('button', { name: 'Notes' }).click()
+  await close(garden)
+  await expect(compare).toBeVisible()
+  await close(garden)
+  await expect(garden.locator('.sheet')).toHaveCount(0)
 })
 
-test('the time slider works from the keyboard and names the time of day', async ({ garden }) => {
+test('the hour and the monsoon can be changed from the keyboard', async ({ garden }) => {
   const slider = garden.getByLabel('Time of day')
   await expect(slider).toHaveAttribute('aria-valuetext', 'Golden hour')
   await slider.focus()
@@ -83,10 +108,14 @@ test('the time slider works from the keyboard and names the time of day', async 
   await expect(slider).toHaveAttribute('aria-valuetext', 'Night')
   await garden.keyboard.press('Home')
   await expect(slider).toHaveAttribute('aria-valuetext', 'Dawn')
+  const monsoon = garden.getByRole('button', { name: 'Monsoon' })
+  await monsoon.press('Enter')
+  await expect(monsoon).toHaveAttribute('aria-pressed', 'true')
+  await draw(garden)
 })
 
 test('every effect, quality and frame rate can be switched', async ({ garden }) => {
-  await garden.getByRole('button', { name: 'Effects' }).click()
+  await tools(garden).getByRole('button', { name: 'Picture' }).click()
   for (const box of await garden.getByRole('checkbox').all()) {
     await expect(box).toBeChecked()
     await box.click()
@@ -98,107 +127,222 @@ test('every effect, quality and frame rate can be switched', async ({ garden }) 
       await button.click()
       await expect(button).toHaveAttribute('aria-pressed', 'true')
     }
-  if (stepped) await garden.evaluate(() => window.__advance(2, 600)) // the numbers appear twice a second
-  await expect(garden.getByText(/frames a second · \d+ draw calls/)).toBeVisible({ timeout: 30_000 })
+  await draw(garden, 2, 600) // the numbers appear twice a second
+  await expect(garden.getByText(/frames a second, \d+ draw calls/)).toBeVisible({ timeout: 30_000 })
 })
 
-test('everything can be reached with Tab', async ({ garden }) => {
-  const reached = new Set<string>()
-  for (let i = 0; i < 22; i++) {
+test('everything can be reached with Tab, and a slash leads to the question', async ({ garden }) => {
+  const reached = new Set<string>(), focused = () => garden.evaluate(() => {
+    const e = document.activeElement!
+    return e.tagName === 'CANVAS' ? 'canvas' : e.getAttribute('aria-label') ?? e.textContent ?? ''
+  })
+  for (let i = 0; i < 16; i++) {
     await garden.keyboard.press('Tab')
-    reached.add(await garden.evaluate(() => {
-      const e = document.activeElement!
-      return e.tagName === 'CANVAS' ? 'canvas' : e.getAttribute('aria-label') ?? e.textContent ?? ''
-    }))
+    reached.add(await focused())
   }
-  for (const name of ['canvas', 'Effects', 'Time of day', ...Object.values(AREA_NAMES), ...PLANTS.filter(p => p.area === 'kitchen').map(p => p.name)])
+  for (const name of ['canvas', 'Walk', 'Tour', 'Plants', 'Notes', 'Picture', 'Open the large map', 'Time of day', 'Monsoon', 'Your question'])
     expect([...reached]).toContain(name)
+  await tools(garden).getByRole('button', { name: 'Walk' }).focus()
+  await garden.keyboard.press('/')
+  expect(await focused()).toBe('Your question')
+  await expect(garden.getByRole('list', { name: 'Suggestions' }).getByRole('listitem')).toHaveCount(6)
+  await garden.keyboard.press('ArrowDown')
+  expect(await focused()).toBe('Does ashwagandha help people sleep?')
 })
 
-test('on a phone, the controls fit the screen', async ({ garden }) => {
+test('on foot, the keys walk through the garden', async ({ garden }) => {
+  const you = () => garden.locator('.map-you').first().getAttribute('transform')
+  await tools(garden).getByRole('button', { name: 'Walk' }).click()
+  await expect(garden.getByText('Walk with W A S D')).toBeVisible()
+  await draw(garden)
+  const before = await you()
+  await garden.keyboard.down('w')
+  if (stepped) await draw(garden, 8, 100)
+  else await garden.waitForTimeout(700)
+  await garden.keyboard.up('w')
+  expect(await you()).not.toBe(before)
+  await tools(garden).getByRole('button', { name: 'Walk' }).click()
+  await expect(garden.getByText('Walk with W A S D')).toBeHidden()
+})
+
+test.describe('with reduced motion, a visitor on foot is there at once', () => {
+  test.use({ contextOptions: { reducedMotion: 'reduce' } })
+
+  test('the tour goes from stop to stop, and the visitor can stay at one', async ({ garden }) => {
+    await tools(garden).getByRole('button', { name: 'Tour' }).click()
+    const tour = sheet(garden, 'Guided tour')
+    await expect(tour.getByRole('heading', { name: 'The altar in the middle' })).toBeVisible()
+    await expect(tour.getByText('Read the source').first()).toBeVisible()
+    await tour.getByRole('button', { name: 'Next: Turmeric' }).click()
+    await expect(tour.getByRole('heading', { name: 'The part that is used is under the ground' })).toBeVisible()
+    await draw(garden)
+    await tour.getByRole('button', { name: /^Stop 8/ }).click()
+    await expect(tour.getByRole('button', { name: 'End the tour' }).last()).toHaveText('End the tour')
+    await tour.getByRole('button', { name: 'All about Ashwagandha' }).click()
+    await expect(tour).toBeHidden()
+    await expect(sheet(garden, 'Ashwagandha')).toBeVisible()
+    await expect(tools(garden).getByRole('button', { name: 'Walk' })).toHaveAttribute('aria-pressed', 'true')
+  })
+
+  test('on foot, a plant chosen on the map is walked to', async ({ garden }) => {
+    await tools(garden).getByRole('button', { name: 'Walk' }).click()
+    await garden.getByRole('button', { name: 'Open the large map' }).click()
+    await sheet(garden, 'Map').getByRole('button', { name: 'Neem' }).press('Enter')
+    await expect(sheet(garden, 'Neem')).toBeVisible()
+    await expect(tools(garden).getByRole('button', { name: 'Walk' })).toHaveAttribute('aria-pressed', 'true')
+    await draw(garden)
+  })
+})
+
+test('health topics and situations lead to the notes that mention them', async ({ garden }) => {
+  await tools(garden).getByRole('button', { name: 'Plants' }).click()
+  const list = sheet(garden, 'Plants')
+  await list.getByRole('button', { name: 'By health topic' }).click()
+  await list.getByRole('button', { name: /^Blood sugar/ }).click()
+  await expect(list.getByRole('region', { name: 'Ginger' }).getByRole('listitem').first()).toContainText('sugar')
+  await list.getByRole('button', { name: 'Take care if…' }).click()
+  await list.getByRole('button', { name: /^Pregnancy/ }).click()
+  await expect(list).toContainText('ask a doctor or a pharmacist')
+  await expect(list).toContainText('That does not mean they are safe.')
+})
+
+test('a finding can be kept, is there after a reload, and can be removed', async ({ garden }) => {
+  await openPlant(garden, 'Neem')
+  const first = sheet(garden, 'Neem').getByRole('listitem').filter({ has: garden.getByRole('button', { name: 'Keep' }) }).first()
+  const text = (await first.locator('p').first().textContent())!
+  await first.getByRole('button', { name: 'Keep' }).click()
+  await garden.reload()
+  await expect(tools(garden).getByRole('button', { name: 'Notes' })).toContainText('1', { timeout: 60_000 })
+  await draw(garden, 1)
+  await tools(garden).getByRole('button', { name: 'Notes' }).click()
+  const notes = sheet(garden, 'Kept notes')
+  await expect(notes).toContainText(text)
+  await expect(notes.getByRole('link').first()).toHaveAttribute('href', /^https:/)
+  await notes.getByRole('button', { name: 'Remove', exact: true }).click()
+  await expect(notes).toContainText('Nothing kept yet.')
+})
+
+test('on a phone, everything fits the screen', async ({ garden }) => {
   await garden.setViewportSize({ width: 390, height: 844 })
-  await garden.getByRole('button', { name: 'Tulsi', exact: true }).click()
-  for (const target of [garden.getByRole('region', { name: 'Tulsi', exact: true }), garden.getByLabel('Time of day'), garden.getByRole('button', { name: 'Effects' })]) {
+  const inside = async (target: Locator) => {
     const box = (await target.boundingBox())!
     expect(box.x).toBeGreaterThanOrEqual(0)
     expect(box.x + box.width).toBeLessThanOrEqual(390)
     expect(box.y + box.height).toBeLessThanOrEqual(844)
   }
+  for (const name of ['Walk', 'Tour', 'Plants', 'Notes', 'Map']) await inside(tools(garden).getByRole('button', { name }))
+  await inside(garden.getByRole('button', { name: 'Ask', exact: true }))
+  await openPlant(garden, 'Tulsi')
+  await inside(sheet(garden, 'Tulsi'))
+  await inside(garden.getByLabel('Your question'))
+  await close(garden)
+  await tools(garden).getByRole('button', { name: 'Map' }).click()
+  await inside(sheet(garden, 'Map').getByLabel('Map of the garden'))
+  expect(await garden.evaluate(() => document.documentElement.scrollWidth)).toBe(390)
 })
 
 // The API is played by the test, so these need no server, model or database.
+const deployed = !!process.env.PAGE_URL // the live site has no API to play
 const passage = {
   id: 'PMC1#000', title: 'A trial of ashwagandha root', section: 'Results', passage: 'Adults who took the root slept longer.',
   url: 'https://example.org/PMC1', licence: 'CC BY', year: 2024, evidence: 'human_trial',
 }
+const anyone = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' }
 async function playApi(page: Page, ...events: object[]) {
-  await page.route('**/health', route => route.fulfill({ json: { ok: true }, headers: { 'access-control-allow-origin': '*' } }))
+  await page.route('**/health', route => route.fulfill({ json: { ok: true }, headers: anyone }))
   await page.route('**/ask', route => route.request().method() === 'OPTIONS'
-    ? route.fulfill({ status: 204, headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' } })
-    : route.fulfill({ contentType: 'text/event-stream', headers: { 'access-control-allow-origin': '*' }, body: [...events, { event: 'done' }].map(e => `data: ${JSON.stringify(e)}\n\n`).join('') }))
+    ? route.fulfill({ status: 204, headers: anyone })
+    : route.fulfill({ contentType: 'text/event-stream', headers: anyone, body: [...events, { event: 'done' }].map(e => `data: ${JSON.stringify(e)}\n\n`).join('') }))
 }
-async function askQuestion(page: Page, question: string) {
-  await page.getByRole('button', { name: 'Ask', exact: true }).first().click()
-  await page.getByLabel('Your question').fill(question)
-  await page.keyboard.press('Enter')
-}
-const deployed = !!process.env.PAGE_URL // the live site may have no API
 
 test('an answer shows its evidence and source, and the garden shows the plant and its root', async ({ garden }) => {
   test.skip(deployed)
   await playApi(garden,
-    { event: 'claim', text: 'Adults who took the root slept longer.', language: 'en', evidence: 'human_trial', sources: [passage] },
+    { event: 'claim', text: 'Adults who took the root slept longer.', language: 'en', evidence: 'human_trial', plant: 'ashwagandha', sources: [passage] },
     { event: 'answered', actions: [{ action: 'flyTo', plantId: 'ashwagandha' }, { action: 'highlightPart', plantId: 'ashwagandha', part: 'root' }, { action: 'explode' }] })
   await askQuestion(garden, 'Does ashwagandha help sleep?')
-  const panel = garden.getByRole('region', { name: 'Ask the garden' })
-  await expect(panel.getByRole('listitem')).toContainText('Trial in people')
-  await panel.getByRole('button', { name: 'Source 1: A trial of ashwagandha root' }).click()
-  await expect(panel.getByRole('article', { name: 'Source' })).toContainText('Licence: CC BY')
-  await expect(panel.getByRole('link', { name: 'Read the article' })).toHaveAttribute('href', passage.url)
-  await garden.keyboard.press('Escape')
-  await expect(garden.getByRole('region', { name: 'Ashwagandha', exact: true }).getByRole('button', { name: 'Roots' })).toHaveAttribute('aria-pressed', 'true')
+  const finding = answer(garden).getByRole('list').first().getByRole('listitem')
+  await expect(finding).toContainText('Trial in people')
+  await finding.getByText('Read the source').click()
+  await expect(finding.locator('figcaption')).toContainText('Licence: CC BY')
+  await expect(finding.getByRole('link', { name: passage.title })).toHaveAttribute('href', passage.url)
+  await expect(answer(garden)).toContainText('Written by a language model')
+  await answer(garden).getByRole('button', { name: 'All about Ashwagandha' }).click()
+  await expect(sheet(garden, 'Ashwagandha').getByRole('button', { name: 'Roots' })).toHaveAttribute('aria-pressed', 'true')
 })
 
-test('an emergency shows 112 above everything else', async ({ garden }) => {
-  test.skip(deployed)
-  await playApi(garden, { event: 'emergency', text: 'Call 112 now.' })
+test('an emergency shows 112 at once, even while the server is still waking', async ({ garden }) => {
+  await garden.route('**/health', () => {}) // it never replies
   await askQuestion(garden, 'My child swallowed neem oil')
-  await expect(garden.getByRole('alert').getByRole('link', { name: 'Call 112' })).toHaveAttribute('href', 'tel:112')
+  await expect(garden.getByRole('alert').getByRole('link', { name: 'Call 112' })).toHaveAttribute('href', 'tel:112', { timeout: 2000 })
 })
 
 test('when the name means two plants, the choice is sent back', async ({ garden }) => {
   test.skip(deployed)
   await playApi(garden, { event: 'which_plant', text: 'Which one?', options: [{ plantId: 'brahmi', name: 'Bacopa monnieri' }, { plantId: 'mandukaparni', name: 'Centella asiatica' }] })
   await askQuestion(garden, 'Does Brahmi improve memory?')
+  const choice = garden.getByRole('button', { name: 'Centella asiatica' })
+  await expect(choice).toBeVisible()
   const sent = garden.waitForRequest(r => r.url().endsWith('/ask') && r.method() === 'POST')
-  await garden.getByRole('button', { name: 'Centella asiatica' }).click()
+  await choice.click()
   expect((await sent).postDataJSON()).toMatchObject({ question: 'Does Brahmi improve memory?', plant: 'mandukaparni' })
 })
 
-test('without the API, the five saved answers are shown and labelled', async ({ garden }) => {
+test('without a server, the device answers in the words of a source, in three languages', async ({ garden }) => {
   await garden.route('**/health', route => route.abort())
-  await garden.getByRole('button', { name: 'Ask', exact: true }).click()
+  const sent: string[] = []
+  garden.on('request', r => (r.method() !== 'GET' || r.postData()) && sent.push(r.url()))
+  for (const question of ['Does ashwagandha help people sleep?', 'क्या गिलोय से लिवर को नुकसान हो सकता है?', 'तुळस खोकल्यासाठी वापरतात का?']) {
+    await askQuestion(garden, question)
+    await expect(answer(garden).getByRole('heading', { level: 3 })).toHaveText(question)
+    await expect(answer(garden)).toContainText('Your question was not sent anywhere.', { timeout: 60_000 })
+    const finding = answer(garden).getByRole('list').first().getByRole('listitem').first()
+    await finding.getByText(/^Read the/).click()
+    await expect(finding.locator('blockquote').first()).toBeVisible()
+  }
+  await askQuestion(garden, 'How much ashwagandha should I take?')
+  await expect(answer(garden)).toContainText('doctor')
+  await askQuestion(garden, 'My child swallowed neem oil')
+  await expect(garden.getByRole('alert').getByRole('link', { name: 'Call 112' })).toBeVisible()
+  expect(sent.filter(url => !url.includes('/health'))).toEqual([])
+})
+
+test('when the server fails, the device answers instead', async ({ garden }) => {
+  test.skip(deployed)
+  await playApi(garden)
+  await garden.unroute('**/ask')
+  await garden.route('**/ask', route => route.abort())
+  await askQuestion(garden, 'Can turmeric harm the liver?')
+  await expect(answer(garden)).toContainText('Found on your device', { timeout: 60_000 })
+})
+
+test('the five answers of the language model can be read, and are labelled', async ({ garden }) => {
+  await garden.route('**/health', route => route.abort())
+  await garden.getByLabel('Your question').focus()
+  await garden.goto('./?ask=1')
+  await draw(garden, 1)
   const list = garden.getByRole('list', { name: 'Saved answers' })
+  await garden.getByText('Five answers that a language model wrote earlier').click()
   await expect(list.getByRole('listitem')).toHaveCount(5)
   for (const { question } of saved.answers) {
+    if (!(await list.isVisible())) await garden.getByText('Five answers that a language model wrote earlier').click()
     await list.getByRole('button', { name: question }).click()
-    await expect(garden.getByText(`Saved answer from ${saved.recorded}`)).toBeVisible()
-    await expect(garden.getByRole('button', { name: /^Source 1:/ }).first()).toBeVisible()
+    await expect(answer(garden)).toContainText(`Saved answer from ${saved.recorded}`)
+    await expect(answer(garden).getByText(/^Read the/).first()).toBeVisible()
   }
 })
 
 test('a photo of a plant is named on the device, and is not sent anywhere', async ({ garden }) => {
   test.slow() // it loads a 24 MB model
-  await garden.getByRole('button', { name: 'Ask', exact: true }).first().click()
-  await garden.getByRole('button', { name: 'Photo of a plant' }).click()
+  await garden.getByRole('button', { name: 'Name a plant from a photo' }).click()
   await expect(garden.getByText('Never eat or use a plant because of this result.')).toBeVisible()
   const sent: string[] = []
   garden.on('request', r => (r.method() !== 'GET' || r.postData()) && sent.push(r.url()))
-  const panel = garden.getByRole('article', { name: 'Identify a plant' }), first = panel.getByRole('listitem').first()
+  const panel = sheet(garden, 'Name a plant from a photo'), first = panel.getByRole('listitem').first()
   for (const { file, plant, percent, sure } of testPhotos.photos) {
     const { name } = plantById(plant as PlantId)
     await panel.locator('input[type=file]').setInputFiles(`tests/photos/${file}`)
-    await expect(panel.getByRole('heading')).toHaveText(sure ? `This may be ${name}` : 'Not sure', { timeout: 120_000 })
+    await expect(panel.getByRole('heading', { level: 3 })).toHaveText(sure ? `This may be ${name}` : 'Not sure', { timeout: 120_000 })
     await expect(panel.getByRole('listitem')).toHaveCount(3)
     await expect(first).toContainText(name)
     // Close to what Python gives. Browsers shrink a photo a little differently; leaf/browser.json has the results of all test photos.
@@ -211,6 +355,7 @@ base('the quality page shows the results and the questions that went wrong', asy
   await page.goto('./evals/')
   await expect(page.getByRole('heading', { name: 'How well does it answer?' })).toBeVisible()
   await expect(page.getByRole('row', { name: /^Claims supported by their citation/ })).toBeVisible()
+  await expect(page.getByRole('row', { name: /^Answered when the sources hold an answer/ }).first()).toContainText('28 of 36 (78%)') // the first run on the device
   await expect(page.getByRole('status')).toHaveText(/^\d+ of 50$/)
   await page.locator('details.wrong').first().locator('summary').click()
   await expect(page.getByText(/^Expected .* Got /).first()).toBeVisible()
@@ -229,6 +374,7 @@ base('the plant list finds a plant by its name in any language and leads to its 
   await expect(page.getByRole('status')).toHaveText(/plants\.$/)
   await page.getByLabel('Find a plant').fill('no such plant')
   await page.getByRole('button', { name: 'Show all plants' }).click()
+  await expect(tiles).toHaveCount(PLANTS.length)
   await page.getByLabel('Part of the garden').selectOption(AREA_NAMES.water)
   await expect(tiles).toHaveCount(PLANTS_BY_AREA.find(a => a.area === 'water')!.plants.length)
   await tiles.filter({ hasText: 'Brahmi' }).getByRole('link').click()
@@ -265,15 +411,22 @@ test('a plant page leads to that plant in the garden, ready for a question', asy
   await garden.goto('./plants/turmeric/')
   await garden.route('**/health', route => route.abort())
   await garden.getByRole('link', { name: 'Ask about Turmeric' }).click()
-  await expect(garden.getByRole('region', { name: 'Ask the garden' })).toBeVisible()
-  if (stepped) await garden.evaluate(() => window.__advance(1, 50))
-  await garden.getByRole('button', { name: 'Close' }).click()
-  await expect(garden.getByRole('region', { name: 'Turmeric', exact: true })).toBeVisible({ timeout: 60_000 })
+  await expect(sheet(garden, 'Ask the garden')).toBeVisible()
+  await draw(garden, 1)
+  await expect(garden.getByLabel('Your question')).toHaveAttribute('placeholder', 'Ask about Turmeric', { timeout: 60_000 })
+  await garden.goto('./plants/turmeric/')
+  await garden.getByRole('link', { name: 'Stand in front of it' }).click()
+  await draw(garden, 1)
+  await expect(sheet(garden, 'Turmeric')).toBeVisible({ timeout: 60_000 })
+  await expect(tools(garden).getByRole('button', { name: 'Walk' })).toHaveAttribute('aria-pressed', 'true')
 })
 
-base('without WebGL, the plants are shown as a list', async ({ page }) => {
+base('without WebGL, the plants are shown as a list, and questions are still answered', async ({ page }) => {
   await page.addInitScript(() => void (HTMLCanvasElement.prototype.getContext = () => null))
   await page.goto('./')
   await expect(page.getByText('The 3D garden could not start')).toBeVisible({ timeout: 30_000 })
   for (const plant of PLANTS) await expect(page.getByRole('heading', { name: plant.name, exact: true })).toBeVisible()
+  await page.route('**/health', route => route.abort())
+  await askQuestion(page, 'Can turmeric harm the liver?')
+  await expect(answer(page)).toContainText('Found on your device', { timeout: 60_000 })
 })

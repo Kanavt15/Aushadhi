@@ -7,6 +7,6 @@ export const links = {
   plants: at('plants/'),
   results: at('evals/'),
   plant: (id: PlantId) => at(`plants/${id}/`),
-  inGarden: (id: PlantId, ask = false) => at(`?plant=${id}${ask ? '&ask=1' : ''}`),
+  inGarden: (id: PlantId, then?: 'ask' | 'walk') => at(`?plant=${id}${then ? `&${then}=1` : ''}`),
   photo: (id: PlantId, kind: '' | '-root' | '-small' = '') => at(`photos/${id}${kind}.webp`),
 }

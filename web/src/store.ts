@@ -13,6 +13,11 @@ interface State {
   plant: PlantId | null
   part: PlantPart | null
   roots: boolean
+  /** On foot. */
+  walking: boolean
+  /** The plant within reach on foot, and the one under the mouse. */
+  near: PlantId | null
+  hovered: PlantId | null
   /** Plants shown side by side. */
   compared: readonly PlantId[]
   monsoon: boolean
@@ -34,6 +39,9 @@ export const useStore = create<State>(() => ({
   plant: null,
   part: null,
   roots: false,
+  walking: false,
+  near: null,
+  hovered: null,
   compared: [],
   monsoon: false,
   growth: 0,
@@ -49,6 +57,9 @@ export function connect(garden: Garden) {
   garden.on('plant', plant => set({ plant }))
   garden.on('part', part => set({ part }))
   garden.on('roots', roots => set({ roots }))
+  garden.on('walk', walking => set({ walking }))
+  garden.on('near', near => set({ near }))
+  garden.on('hover', hovered => set({ hovered }))
   garden.on('compare', compared => set({ compared }))
   garden.on('monsoon', monsoon => set({ monsoon }))
   garden.on('growth', growth => set({ growth }))

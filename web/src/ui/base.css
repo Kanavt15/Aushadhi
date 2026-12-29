@@ -1,46 +1,100 @@
-/* Shared by the garden and the pages. Surfaces are painted enamel, like signs in an Indian park. Yellow is kept for the name of a
-   plant and for the one button that asks a question. */
+@import './fonts.css';
+/*
+ * Shared by the garden and the pages. The surfaces are those of an Indian garden wall: limewash, and the yellow enamel of a name board.
+ * Yellow means a name, or the place to ask. Geru, the red earth painted along the foot of a wall, means a risk and nothing else.
+ */
 :root {
-  --enamel: #0b3d33;
-  --enamel-deep: #062a23;
+  --wash: #eff4ef;
+  --shade: #dce7df;
+  --ink: #13201a;
+  --soft: #46584d;
+  --line: #13201a2e;
+  --leaf: #0f5a3c;
+  --leaf-deep: #0a3f2b;
+  --chalk: #f7fbf8;
   --board: #ffc61a;
-  --ink: #14201b;
-  --chalk: #f4faf6;
-  --lime: #dbe9e2;
-  --geru: #9c3418;
-  /* What is around a control decides its colours. These are for enamel; pages.css sets them for the light pages. */
-  --text: var(--chalk);
-  --soft: #b5d0c5;
-  --line: #ffffff38;
-  --on: var(--chalk);
-  --on-text: var(--enamel-deep);
-  --focus: var(--board);
+  --geru: #a23517;
+  --focus: var(--leaf);
 }
 * { box-sizing: border-box; min-width: 0; }
-body { margin: 0; color: var(--text); font: 17px/1.55 Mukta, system-ui, sans-serif; }
-h1, h2, h3, h4 { margin: 0; line-height: 1.2; font-weight: 600; }
+body { margin: 0; color: var(--ink); background: var(--shade); font: 400 17px/1.5 'Anek Devanagari', system-ui, sans-serif; }
+h1, h2, h3, h4 { margin: 0; line-height: 1.2; font-weight: 600; text-wrap: balance; }
 button, input, select { font: inherit; color: inherit; }
-button, .button { cursor: pointer; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 5px; background: none; color: inherit; text-decoration: none; }
-button:hover, .button:hover { border-color: currentcolor; }
-button[aria-pressed='true'], button[aria-expanded='true'] { background: var(--on); color: var(--on-text); border-color: var(--on); }
-select { min-height: 44px; padding: 0 10px; border: 1px solid var(--line); border-radius: 5px; background: var(--enamel); }
-a { color: inherit; text-underline-offset: 3px; }
+button, .button, select { min-height: 44px; border: 1px solid var(--line); border-radius: 8px; background: none; }
+button, .button { cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 2px 15px 0; text-decoration: none; color: inherit; }
+button:hover, .button:hover, select:hover { border-color: currentcolor; }
+button:disabled { opacity: 0.45; cursor: default; }
+button[aria-pressed='true'] { background: var(--leaf); color: var(--chalk); border-color: var(--leaf); }
+select { padding: 2px 10px 0; }
+.primary { background: var(--leaf); color: var(--chalk); border-color: var(--leaf); font-weight: 600; }
+.link { min-height: 0; padding: 0; border: 0; display: inline; color: var(--leaf); text-decoration: underline; text-underline-offset: 3px; text-align: left; }
+a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+[tabindex='-1']:focus-visible { outline: 0; }
 [hidden] { display: none !important; }
-.primary, .primary[aria-expanded='true'] { background: var(--board); color: var(--ink); border-color: var(--board); font-weight: 600; }
-.wordmark { font: 400 34px/1 'Yatra One', Mukta, serif; text-decoration: none; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+small { font-size: 15px; }
+.icon { width: 21px; height: 21px; flex: none; fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
 /* The name board of a plant, lettered like a station sign: Marathi, Hindi, English, and the botanical name where a station gives its height. */
-.board { display: inline-grid; justify-items: center; text-align: center; background: var(--board); color: var(--ink); border-radius: 5px; padding: 14px 26px 11px; box-shadow: inset 0 0 0 5px var(--board), inset 0 0 0 7px var(--ink); font: 400 24px/1.25 'Yatra One', Mukta, serif; }
+.board { display: inline-grid; justify-items: center; text-align: center; background: var(--board); color: var(--ink); border-radius: 5px; padding: 14px 26px 11px; box-shadow: inset 0 0 0 5px var(--board), inset 0 0 0 7px var(--ink); font: 400 24px/1.25 'Yatra One', 'Anek Devanagari', serif; }
 .board h1, .board h2, .board h3 { font: inherit; font-size: 1.45em; line-height: 1.1; }
-.board i { font: italic 500 16px/1.3 Mukta, sans-serif; margin-top: 5px; }
+.board i { font: italic 500 16px/1.3 'Anek Devanagari', sans-serif; margin-top: 5px; }
 
 /* Full: tested in people. Half: mixed, or only a few people. Empty: not tested in people. */
 .mark { width: 0.72em; height: 0.72em; flex: none; overflow: visible; }
 .mark circle { fill: none; stroke: currentcolor; stroke-width: 2; }
 .mark path { fill: currentcolor; }
-.evidence { display: inline-flex; align-items: center; gap: 7px; font-size: 15px; }
+.evidence { display: flex; align-items: baseline; gap: 7px; font-size: 16px; line-height: 1.4; color: var(--soft); }
+.evidence .mark, .evidence b { color: var(--leaf); }
 .evidence b { font-weight: 600; }
+
+/* One finding: what it says, how it is known, and the words it comes from. */
+.findings { display: grid; gap: 20px; }
+.finding > p { margin: 0 0 3px; }
+.finding-more { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 12px; }
+.finding-more details { flex: 1 1 200px; }
+.finding-more details[open] { flex-basis: 100%; }
+summary { cursor: pointer; width: fit-content; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; padding: 5px 0; }
+summary::marker { content: ''; }
+summary::-webkit-details-marker { display: none; }
+.keep { min-height: 34px; padding: 2px 8px 0; gap: 4px; border-color: transparent; font-size: 16px; }
+.keep .icon { width: 17px; height: 17px; }
+.keep[aria-pressed='true'] { background: none; color: var(--leaf); border-color: transparent; font-weight: 600; }
+.keep[aria-pressed='true'] .icon { fill: currentcolor; }
+figure { margin: 6px 0 14px; padding: 13px 17px; background: var(--shade); font-size: 16px; line-height: 1.45; }
+blockquote { margin: 0 0 9px; max-height: 15em; overflow: auto; }
+figcaption { color: var(--soft); }
+mark { background: #ffdf80; color: inherit; }
+
+.topic h2 { margin-bottom: 14px; }
+.topic > p { margin: 0 0 14px; }
+.topic.risks { background: #f8e9e1; }
+.topic.risks h2 { background: var(--geru); color: #fff6f0; }
+.topic.risks figure { background: #fffaf7; }
+.caution, .made, .unmentioned { color: var(--soft); font-size: 16px; }
+.names { margin: 0; display: grid; gap: 9px; align-content: start; }
+.names div { display: grid; grid-template-columns: 9.5em 1fr; gap: 0 14px; }
+.names dt { color: var(--soft); }
+.names dd { margin: 0; }
+.articles small { margin-left: 8px; font-size: 16px; font-weight: 400; color: var(--soft); }
+.articles h3 .mark { color: var(--leaf); margin-right: 5px; }
+.articles li { color: var(--soft); font-size: 16px; line-height: 1.4; }
+.articles li a { color: var(--ink); }
+
+.finder input[type='search'] { width: 100%; min-height: 48px; padding: 2px 14px 0; border: 1px solid var(--ink); border-radius: 8px; background: var(--chalk); }
+.tabs { display: flex; gap: 22px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+.tabs button { min-height: 42px; padding: 0; border: 0; border-bottom: 3px solid transparent; border-radius: 0; margin-bottom: -1px; }
+.tabs button[aria-pressed='true'] { background: none; color: var(--leaf); border-color: var(--leaf); font-weight: 600; }
+.topics { display: flex; flex-wrap: wrap; gap: 8px; }
+.topics small { color: var(--soft); }
+.plant-row { display: grid; grid-template-columns: 76px 1fr; justify-content: start; justify-items: start; align-items: baseline; gap: 0 14px; width: 100%; padding: 0; border: 0; border-radius: 0; text-align: left; text-decoration: none; }
+.plant-row img { grid-row: 1 / 4; width: 76px; height: 57px; object-fit: cover; align-self: center; }
+.plant-row b { font: 400 21px/1.2 'Yatra One', 'Anek Devanagari', serif; align-self: end; }
+.plant-row:hover b { text-decoration: underline; text-underline-offset: 4px; }
+.plant-row span { color: var(--soft); line-height: 1.3; }
+.plant-row small { color: var(--soft); line-height: 1.3; }
+.plant-row .mark { color: var(--leaf); }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
