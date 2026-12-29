@@ -1,0 +1,50 @@
+{
+  "A, trained on cut-out leaves": {
+    "plants of the garden it knows": "7 of 30",
+    "right on cut-out leaves it has not seen": "380 of 380 (100%)",
+    "right on outdoor photos of those 7 plants": "54 of 184 (29%)"
+  },
+  "B, trained on outdoor photos": {
+    "plants of the garden it knows": "30 of 30",
+    "photos for training, validation and test": "2746, 665 and 912",
+    "limit below which it says not sure": 0.83,
+    "right on outdoor photos of the same 7 plants": "166 of 184 (90%)",
+    "right first guess on all 30 plants": "693 of 759 (91%)",
+    "right plant among its first three": "731 of 759 (96%)",
+    "named a plant instead of saying not sure": "639 of 759 (84%)",
+    "right when it named a plant of the garden": "621 of 639 (97%)",
+    "said not sure about other plants": "135 of 153 (88%)",
+    "right first guess, by plant": {
+      "aloe-vera": "30 of 30 (100%)",
+      "amla": "21 of 23 (91%)",
+      "arjuna": "19 of 22 (86%)",
+      "ashwagandha": "12 of 13 (92%)",
+      "babul": "26 of 28 (93%)",
+      "bael": "21 of 27 (78%)",
+      "bhringraj": "37 of 40 (92%)",
+      "brahmi": "35 of 35 (100%)",
+      "giloy": "20 of 23 (87%)",
+      "ginger": "9 of 11 (82%)",
+      "guggulu": "0 of 6 (0%)",
+      "hibiscus": "27 of 27 (100%)",
+      "kalmegh": "23 of 24 (96%)",
+      "lemongrass": "36 of 37 (97%)",
+      "lotus": "39 of 40 (98%)",
+      "mandukaparni": "30 of 30 (100%)",
+      "mehndi": "13 of 15 (87%)",
+      "methi": "1 of 4 (25%)",
+      "mulethi": "22 of 25 (88%)",
+      "neem": "34 of 40 (85%)",
+      "pomegranate": "25 of 27 (93%)",
+      "pudina": "32 of 35 (91%)",
+      "punarnava": "30 of 33 (91%)",
+      "sadaphuli": "19 of 19 (100%)",
+      "sandalwood": "14 of 15 (93%)",
+      "sarpagandha": "16 of 19 (84%)",
+      "shatavari": "19 of 23 (83%)",
+      "tulsi": "33 of 36 (92%)",
+      "turmeric": "25 of 25 (100%)",
+      "vasaka": "25 of 27 (93%)"
+    }
+  }
+}

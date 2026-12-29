@@ -1,0 +1,8 @@
+{
+  "same first guess as in Python": "878 of 912 (96%)",
+  "right first guess on all 30 plants": "694 of 759 (91%)",
+  "right plant among its first three": "728 of 759 (96%)",
+  "named a plant instead of saying not sure": "639 of 759 (84%)",
+  "right when it named a plant of the garden": "618 of 639 (97%)",
+  "said not sure about other plants": "135 of 153 (88%)"
+}
