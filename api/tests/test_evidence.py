@@ -26,6 +26,13 @@ RCT, REVIEW, SYSTEMATIC, CASE = {"Randomized Controlled Trial"}, {"Review"}, {"S
     ("The clinical efficacy of tulsi in humans: a systematic review", "Earlier work was in vitro.", REVIEW, set(), "systematic_review"),
     ("Expression analysis of the sucrose synthase gene family in pomegranate", "Genes were found.", SYSTEMATIC, set(), None),
     ("Willingness to pay for a new aloe vera product", "Participants were randomized.", RCT, {"Humans"}, None),
+    # Plans of trials: PubMed files them under trials, but they have no result
+    ("A Randomized Controlled Trial of a Special Extract of Bacopa monnieri in Male Children: Study Protocol", "The primary outcome is hyperactivity.",
+     RCT, {"Humans"}, None),
+    ("Trayodashang Guggul versus Rasona Pinda in sciatica: A randomized controlled trial", "A total of 60 patients will be enrolled in two groups.",
+     RCT, {"Humans"}, None),
+    ("Use of ginger to control nausea caused by chemotherapy", "The results of this study will be published in peer-reviewed journals.", RCT, {"Humans"}, None),
+    ("Efficacy of an aloe vera-based oral care protocol in patients", "Patients were randomized to two groups.", RCT, {"Humans"}, "human_trial"),
     # Nothing says what kind of study this is
     ("Some thoughts on tulsi", "Tulsi is grown widely.", {"Journal Article"}, set(), None),
 ])

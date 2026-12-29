@@ -18,12 +18,16 @@ PRECLINICAL = re.compile(r"\b(in[ -]vitro|in[ -]vivo|pre-?clinical|animal (model
 OFF_TOPIC = re.compile(
     r"\b(willingness to pay|gene family|genome|genetic diversity|transcriptom\w+|transcriptional regulation|biosynthesis|"
     r"in vitro propagation|regeneration system|secondary metabolites|postmortem|horticultur\w+|feed for animals|amino acids in)\b", re.I)
+# A paper that only announces a study has no result yet, whatever PubMed files it under.
+PLAN = re.compile(
+    r"\b(study protocol|protocol (for|of) an?\b|the protocol for|this protocol|(participants|patients|subjects|volunteers|children|adults|women|men) will (be|receive)|"
+    r"(outcomes?( variables?| measures?)?|results?( of this (study|trial))?|data) will (be|include)|will be (randomi[sz]ed|randomly|recruited|enrolled))\b", re.I)
 TRADITIONAL = re.compile(r"\b(ethno\w+|traditional(ly)?( medicinal)? (use[sd]?|medicine|knowledge)|folk(loric)?|ayurved\w+|historical use)\b", re.I)
 
 
 def classify(title: str, abstract: str, publication_types: set[str], mesh: set[str]) -> str | None:
     text = f"{title} {abstract}"
-    if OFF_TOPIC.search(title):
+    if OFF_TOPIC.search(title) or PLAN.search(text):
         return None
     animals_only = "Animals" in mesh and "Humans" not in mesh
     about_animals = animals_only or bool(ANIMAL_OR_LAB.search(title))

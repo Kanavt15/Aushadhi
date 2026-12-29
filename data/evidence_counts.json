@@ -41,7 +41,7 @@
  "brahmi": {
   "animal_or_lab": 5,
   "case_report": 1,
-  "human_trial": 5,
+  "human_trial": 3,
   "review": 5
  },
  "giloy": {
@@ -51,15 +51,14 @@
   "review": 3
  },
  "ginger": {
-  "animal_or_lab": 2,
+  "animal_or_lab": 3,
   "case_report": 3,
-  "human_trial": 8,
+  "human_trial": 7,
   "review": 6,
   "systematic_review": 5
  },
  "guggulu": {
   "animal_or_lab": 7,
-  "human_trial": 1,
   "review": 3
  },
  "hibiscus": {
