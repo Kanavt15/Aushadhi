@@ -2,3 +2,8 @@
 # The reference prototype is frozen: keep its bytes exactly as they were.
 reference/* -text
 *.png binary
+*.onnx binary
+*.bin binary
+*.webp binary
+*.npz binary
+*.jpg binary
