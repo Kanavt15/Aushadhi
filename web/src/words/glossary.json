@@ -1,0 +1,828 @@
+[
+ {
+  "word": "placebo",
+  "finds": "placebos?|placebo-controlled",
+  "says": "An inactive substance or other intervention that looks the same as, and is given the same way as, an active drug or treatment being tested. The effects of the active drug or other intervention are compared to the effects of the placebo.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/placebo"
+ },
+ {
+  "word": "antioxidant",
+  "finds": "antioxidants?",
+  "says": "A substance that protects cells from the damage caused by free radicals (unstable molecules made by the process of oxidation during normal metabolism).",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/antioxidant"
+ },
+ {
+  "word": "oxidative stress",
+  "finds": "oxidative stress",
+  "says": "A condition that may occur when there are too many unstable molecules called free radicals in the body and not enough antioxidants to get rid of them. This can lead to cell and tissue damage.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/oxidative-stress"
+ },
+ {
+  "word": "reactive oxygen species",
+  "finds": "reactive oxygen species",
+  "says": "A type of unstable molecule that contains oxygen and that easily reacts with other molecules in a cell. A build up of reactive oxygen species in cells may cause damage to DNA, RNA, and proteins, and may cause cell death.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/reactive-oxygen-species"
+ },
+ {
+  "word": "free radical",
+  "finds": "free radicals?",
+  "says": "A type of unstable molecule that is made during normal cell metabolism (chemical changes that take place in a cell). Free radicals can build up in cells and cause damage to other molecules, such as DNA, lipids, and proteins.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/free-radical"
+ },
+ {
+  "word": "meta-analysis",
+  "finds": "meta-analys[ie]s",
+  "says": "A process that analyzes data from different studies done about the same subject. The results of a meta-analysis are usually stronger than the results of any study by itself.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/meta-analysis"
+ },
+ {
+  "word": "systematic review",
+  "finds": "systematic reviews?",
+  "says": "Works about a review of primary literature in health and health policy that attempt to identify, appraise, and synthesize all the empirical evidence that meets specified eligibility criteria to answer a given research question.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D000078202"
+ },
+ {
+  "word": "randomized clinical trial",
+  "finds": "randomi[sz]ed(?: controlled| clinical)*(?: trials?)?",
+  "says": "A study in which the participants are divided by chance into separate groups that compare different treatments or other interventions. Using chance to divide people into groups means that the groups will be similar and that the effects of the treatments they receive can be compared more fairly.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/randomized-clinical-trial"
+ },
+ {
+  "word": "double-blind study",
+  "finds": "double-blind(?:ed)?",
+  "says": "A type of clinical trial in which neither the participants nor the researcher knows which treatment or intervention participants are receiving until the clinical trial is over. This makes results of the study less likely to be biased.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/double-blind-study"
+ },
+ {
+  "word": "clinical trial",
+  "finds": "clinical trials?",
+  "says": "A type of research study that tests how well new medical approaches work in people.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/clinical-trial"
+ },
+ {
+  "word": "control group",
+  "finds": "control groups?",
+  "says": "In a clinical trial, the group that does not receive the new treatment being studied. This group is compared to the group that receives the new treatment, to see if the new treatment works.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/control-group"
+ },
+ {
+  "word": "animal model",
+  "finds": "animal models?",
+  "says": "An animal with a disease either the same as or like a disease in humans. Animal models are used to study the development and progression of diseases and to test new treatments before they are given to humans.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/animal-model"
+ },
+ {
+  "word": "case report",
+  "finds": "case reports?",
+  "says": "A detailed report of the diagnosis, treatment, and follow-up of an individual patient.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/case-report"
+ },
+ {
+  "word": "in vitro",
+  "finds": "in vitro",
+  "says": "In the laboratory (outside the body). The opposite of in vivo (in the body).",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/in-vitro"
+ },
+ {
+  "word": "in vivo",
+  "finds": "in vivo",
+  "says": "In the body. The opposite of in vitro (outside the body or in the laboratory).",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/in-vivo"
+ },
+ {
+  "word": "statistically significant",
+  "finds": "statistically significant(?:ly)?|statistical(?:ly)? significance",
+  "says": "Describes a mathematical measure of difference between groups. The difference is said to be statistically significant if it is greater than what might be expected to happen by chance alone.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/statistically-significant"
+ },
+ {
+  "word": "dose-dependent",
+  "finds": "dose-dependent(?:ly)?",
+  "says": "Refers to the effects of treatment with a drug. If the effects change when the dose of the drug is changed, the effects are said to be dose-dependent.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/dose-dependent"
+ },
+ {
+  "word": "cytochrome P450 enzyme system",
+  "finds": "cytochromes? P450(?: enzymes?)?|CYP\\d\\w*",
+  "says": "A group of enzymes involved in drug metabolism and found in high levels in the liver. These enzymes change many drugs, including anticancer drugs, into less toxic forms that are easier for the body to excrete.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/cytochrome-p450-enzyme-system"
+ },
+ {
+  "word": "adverse event",
+  "finds": "adverse (?:events?|effects?|reactions?)",
+  "says": "An undesired effect of a drug or other type of treatment, such as surgery. Adverse events can range from mild to severe and can be life-threatening.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/adverse-event"
+ },
+ {
+  "word": "contraindication",
+  "finds": "contraindicat(?:ed|ions?)",
+  "says": "Anything (including a symptom or medical condition) that is a reason for a person to not receive a particular treatment or procedure because it may be harmful.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/contraindication"
+ },
+ {
+  "word": "drug interaction",
+  "finds": "(?:herb-)?drug interactions?",
+  "says": "A change in the way a drug acts in the body when taken with certain other drugs, herbals, or foods, or when taken with certain medical conditions.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/drug-interaction"
+ },
+ {
+  "word": "liver injury",
+  "finds": "liver injury|hepatotoxic(?:ity)?",
+  "says": "A spectrum of clinical liver diseases ranging from mild biochemical abnormalities to acute liver failure, caused by drugs, drug metabolites, herbal and dietary supplements and chemicals from the environment.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D056486"
+ },
+ {
+  "word": "acute liver failure",
+  "finds": "acute liver failure",
+  "says": "A form of rapid-onset liver failure, also known as fulminant hepatic failure, caused by severe liver injury or massive loss of hepatocytes.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D017114"
+ },
+ {
+  "word": "liver function test",
+  "finds": "liver (?:function )?tests?",
+  "says": "A blood test to measure the blood levels of certain substances released by the liver. A high or low level of certain substances can be a sign of liver disease.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/liver-function-test"
+ },
+ {
+  "word": "alanine transferase",
+  "finds": "(?:alanine )?aminotransferases?|ALT",
+  "says": "An enzyme found in the liver and other tissues. A high level of alanine transferase released into the blood may be a sign of liver damage, cancer, or other diseases.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/alanine-transferase"
+ },
+ {
+  "word": "bilirubin",
+  "finds": "bilirubin",
+  "says": "Substance formed when red blood cells are broken down. Bilirubin is part of the bile, which is made in the liver and is stored in the gallbladder. The abnormal buildup of bilirubin causes jaundice.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/bilirubin"
+ },
+ {
+  "word": "cholestasis",
+  "finds": "cholesta(?:sis|tic)",
+  "says": "Any condition in which the release of bile from the liver is blocked.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/cholestasis"
+ },
+ {
+  "word": "cirrhosis",
+  "finds": "cirrhosis",
+  "says": "A type of chronic, progressive liver disease in which healthy liver tissue is replaced by scar tissue.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/cirrhosis"
+ },
+ {
+  "word": "hepatitis",
+  "finds": "hepatitis",
+  "says": "Disease of the liver causing inflammation.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/hepatitis"
+ },
+ {
+  "word": "hepatic",
+  "finds": "hepatic",
+  "says": "Refers to the liver.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/hepatic"
+ },
+ {
+  "word": "jaundice",
+  "finds": "jaundice",
+  "says": "A condition in which the skin and the whites of the eyes become yellow, urine darkens, and the color of stool becomes lighter than normal. Jaundice occurs when the liver is not working properly or when a bile duct is blocked.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/jaundice"
+ },
+ {
+  "word": "creatinine",
+  "finds": "creatinine",
+  "says": "A compound that is excreted from the body in urine. Creatinine levels are measured to monitor kidney function.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/creatinine"
+ },
+ {
+  "word": "kidney stone",
+  "finds": "kidney stones?|(?:uro|nephro)lithiasis",
+  "says": "Stones in the kidney, usually formed in the urine-collecting area of the kidney (kidney pelvis).",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D007669"
+ },
+ {
+  "word": "diuretic",
+  "finds": "diuretics?",
+  "says": "A type of drug that causes the kidneys to make more urine. Diuretics help the body get rid of extra fluid and salt.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/diuretic"
+ },
+ {
+  "word": "edema",
+  "finds": "o?edema",
+  "says": "Swelling caused by excess fluid in body tissues.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/edema"
+ },
+ {
+  "word": "hypokalemia",
+  "finds": "hypokal(?:a?emia)",
+  "says": "Abnormally low potassium concentration in the blood. It may result from potassium loss by renal secretion or by the gastrointestinal route, as by vomiting or diarrhea.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D007008"
+ },
+ {
+  "word": "aldosterone",
+  "finds": "aldosterone",
+  "says": "A steroid hormone made by the adrenal cortex (the outer layer of the adrenal gland). It helps control the balance of water and salts in the kidney by keeping sodium in and releasing potassium from the body. Too much aldosterone can cause high blood pressure and a build-up of fluid in body tissues.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/aldosterone"
+ },
+ {
+  "word": "hypertension",
+  "finds": "hypertensi(?:on|ve)",
+  "says": "A blood pressure of 140/90 or higher. Hypertension usually has no symptoms. It can harm the arteries and cause an increase in the risk of stroke, heart attack, kidney failure, and blindness.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/hypertension"
+ },
+ {
+  "word": "hypotension",
+  "finds": "hypotensi(?:on|ve)",
+  "says": "Abnormally low blood pressure.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/hypotension"
+ },
+ {
+  "word": "tachycardia",
+  "finds": "tachycardia",
+  "says": "Rapid beating of the heart, usually defined as greater than 100 beats per minute.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/tachycardia"
+ },
+ {
+  "word": "ischemia",
+  "finds": "isch(?:a)?emi(?:a|c)",
+  "says": "Lack of blood supply to a part of the body. Ischemia may cause tissue damage due to the lack of oxygen and nutrients.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/ischemia"
+ },
+ {
+  "word": "atherosclerosis",
+  "finds": "atherosclerosis",
+  "says": "A thickening and loss of elasticity of the walls of arteries that occurs with formation of atherosclerotic plaques within the arterial intima.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D050197"
+ },
+ {
+  "word": "cardiomyopathy",
+  "finds": "cardiomyopath(?:y|ies)",
+  "says": "A group of diseases in which the dominant feature is the involvement of the cardiac muscle itself.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D009202"
+ },
+ {
+  "word": "heart failure",
+  "finds": "heart failure",
+  "says": "A heterogeneous condition in which the heart is unable to pump out sufficient blood to meet the metabolic need of the body.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D006333"
+ },
+ {
+  "word": "endothelial cell",
+  "finds": "endotheli(?:al|um)",
+  "says": "The main type of cell found in the inside lining of blood vessels, lymph vessels, and the heart.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/endothelial-cell"
+ },
+ {
+  "word": "platelet",
+  "finds": "platelets?",
+  "says": "A tiny, disc-shaped piece of cell that is found in the blood and spleen. Platelets are pieces of very large cells in the bone marrow called megakaryocytes. They help form blood clots to slow or stop bleeding and to help wounds heal.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/platelet"
+ },
+ {
+  "word": "anticoagulant",
+  "finds": "anticoagulants?",
+  "says": "A substance that is used to prevent and treat blood clots in blood vessels and the heart. Also called blood thinner.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/anticoagulant"
+ },
+ {
+  "word": "LDL",
+  "finds": "LDL|low-density lipoproteins?",
+  "says": "The main LDL function is to transport cholesterol and cholesterol esters to extrahepatic tissues.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D008077"
+ },
+ {
+  "word": "hyperlipidemia",
+  "finds": "hyperlipid(?:a?emia|a?emic)",
+  "says": "Conditions with excess lipids in the blood.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D006949"
+ },
+ {
+  "word": "lipid",
+  "finds": "lipids?",
+  "says": "Fat.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/lipid"
+ },
+ {
+  "word": "hypoglycemia",
+  "finds": "hypoglyca?emi(?:a|c)",
+  "says": "Abnormally low blood sugar.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/hypoglycemia"
+ },
+ {
+  "word": "hyperglycemia",
+  "finds": "hyperglyca?emi(?:a|c)",
+  "says": "Higher than normal amount of glucose (a type of sugar) in the blood. Hyperglycemia can be a sign of diabetes or other conditions.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/hyperglycemia"
+ },
+ {
+  "word": "HbA1c",
+  "finds": "HbA1c|glycated ha?emoglobin|ha?emoglobin A1c",
+  "says": "Glycated hemoglobin A is used as an index of the average blood sugar level over a lifetime of erythrocytes.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D006442"
+ },
+ {
+  "word": "insulin",
+  "finds": "insulin",
+  "says": "A hormone made by the islet cells of the pancreas. Insulin controls the amount of sugar in the blood by moving it into the cells, where it can be used by the body for energy.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/insulin"
+ },
+ {
+  "word": "amylase",
+  "finds": "amylase",
+  "says": "An enzyme that helps the body digest starches.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/amylase"
+ },
+ {
+  "word": "uric acid",
+  "finds": "uric acid",
+  "says": "A waste product left over from normal chemical processes in the body and found in the urine and blood. Abnormal buildup of uric acid in the body may cause a condition called gout.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/uric-acid"
+ },
+ {
+  "word": "metabolism",
+  "finds": "metabolism",
+  "says": "The chemical changes that take place in a cell or an organism. These changes make energy and the materials cells and organisms need to grow, reproduce, and stay healthy.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/metabolism"
+ },
+ {
+  "word": "enzyme",
+  "finds": "enzymes?",
+  "says": "A protein that speeds up chemical reactions in the body.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/enzyme"
+ },
+ {
+  "word": "inflammation",
+  "finds": "inflammation",
+  "says": "A normal part of the body’s response to injury or infection. Inflammation occurs when the body releases chemicals that trigger an immune response to fight off infection or heal damaged tissue.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/inflammation"
+ },
+ {
+  "word": "dyspnea",
+  "finds": "dyspno?ea",
+  "says": "Difficult, painful breathing or shortness of breath.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/dyspnea"
+ },
+ {
+  "word": "asthma",
+  "finds": "asthma",
+  "says": "A chronic disease in which the bronchial airways in the lungs become narrowed and swollen, making it difficult to breathe. Symptoms include wheezing, coughing, tightness in the chest, shortness of breath, and rapid breathing.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/asthma"
+ },
+ {
+  "word": "bronchitis",
+  "finds": "bronchitis",
+  "says": "Inflammation (swelling and reddening) of the bronchi.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/bronchitis"
+ },
+ {
+  "word": "urticaria",
+  "finds": "urticaria",
+  "says": "Itchy, raised red areas on the skin. Urticaria are caused by a reaction to certain foods, drugs, infections, or emotional stress.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/urticaria"
+ },
+ {
+  "word": "dermatitis",
+  "finds": "dermatitis",
+  "says": "Inflammation of the skin.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/dermatitis"
+ },
+ {
+  "word": "eczema",
+  "finds": "eczemas?",
+  "says": "A group of conditions in which the skin becomes inflamed, forms blisters, and becomes crusty, thick, and scaly. Eczema causes burning and itching, and may occur over a long period of time.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/eczema"
+ },
+ {
+  "word": "psoriasis",
+  "finds": "psoriasis",
+  "says": "A chronic disease of the skin marked by red patches covered with white scales.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/psoriasis"
+ },
+ {
+  "word": "pruritus",
+  "finds": "pruritus",
+  "says": "Itching.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/pruritus"
+ },
+ {
+  "word": "vitiligo",
+  "finds": "vitiligo|leucoderma",
+  "says": "A disorder consisting of areas of macular depigmentation, commonly on extensor aspects of extremities, on the face or neck, and in skin folds.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D014820"
+ },
+ {
+  "word": "topical",
+  "finds": "topical(?:ly)?",
+  "says": "On the surface of the body.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/topical"
+ },
+ {
+  "word": "emollient",
+  "finds": "emollients?",
+  "says": "A substance that helps soothe, soften, and increase moisture levels, especially in the skin. Emollients may be used in a lotion, cream, ointment, or gel to prevent or treat dry, rough, scaly, itchy skin and other skin problems, such as rashes or burns.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/emollient"
+ },
+ {
+  "word": "astringent",
+  "finds": "astringents?",
+  "says": "Agents, usually topical, that cause the contraction of tissues for the control of bleeding or secretions.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D001252"
+ },
+ {
+  "word": "laxative",
+  "finds": "laxatives?",
+  "says": "A substance that promotes bowel movements.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/laxative"
+ },
+ {
+  "word": "dyspepsia",
+  "finds": "dyspepsia",
+  "says": "Upset stomach.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/dyspepsia"
+ },
+ {
+  "word": "dysentery",
+  "finds": "dysentery",
+  "says": "Dysentery is characterized initially by watery feces then by bloody mucoid stools.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D004403"
+ },
+ {
+  "word": "gastrointestinal",
+  "finds": "gastrointestinal",
+  "says": "Having to do with the gastrointestinal (GI) tract or GI system. The GI tract includes the mouth, throat, esophagus, stomach, small intestine, large intestine, rectum, and anus.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/gastrointestinal"
+ },
+ {
+  "word": "ulcer",
+  "finds": "ulcers?",
+  "says": "A break on the skin, in the lining of an organ, or on the surface of a tissue. An ulcer forms when the surface cells become inflamed, die, and are shed.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/ulcer"
+ },
+ {
+  "word": "myalgia",
+  "finds": "myalgia",
+  "says": "Pain in a muscle or group of muscles.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/myalgia"
+ },
+ {
+  "word": "analgesic",
+  "finds": "analgesi(?:a|c|cs)",
+  "says": "A drug that reduces pain.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/analgesic"
+ },
+ {
+  "word": "antipyretic",
+  "finds": "antipyretics?",
+  "says": "Drugs that are used to reduce body temperature in fever.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D058633"
+ },
+ {
+  "word": "sedative",
+  "finds": "sedati(?:ve|ves|on)",
+  "says": "A drug or substance used to calm a person down, relieve anxiety, or help a person sleep.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/sedative"
+ },
+ {
+  "word": "seizure",
+  "finds": "seizures?",
+  "says": "Sudden, uncontrolled body movements and changes in behavior that occur because of abnormal electrical activity in the brain. Symptoms include loss of awareness, changes in emotion, loss of muscle control, and shaking.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/seizure"
+ },
+ {
+  "word": "epilepsy",
+  "finds": "epilepsy",
+  "says": "A group of disorders marked by problems in the normal functioning of the brain. These problems can produce seizures, unusual body movements, a loss of consciousness or changes in consciousness, as well as mental problems or problems with the senses.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/epilepsy"
+ },
+ {
+  "word": "antidepressant",
+  "finds": "antidepressants?",
+  "says": "A drug used to treat depression.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/antidepressant"
+ },
+ {
+  "word": "serotonin",
+  "finds": "serotonin",
+  "says": "A substance that is found mostly in the digestive tract, central nervous system (brain and spinal cord), and platelets. Serotonin acts both as a neurotransmitter (a substance that nerves use to send messages to one another) and a vasoconstrictor (a substance that causes blood vessels to narrow).",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/serotonin"
+ },
+ {
+  "word": "cortisol",
+  "finds": "cortisol",
+  "says": "A hormone made by the adrenal cortex (the outer layer of the adrenal gland). It helps the body use glucose (a sugar), protein, and fats.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/cortisol"
+ },
+ {
+  "word": "acetylcholine",
+  "finds": "acetylcholine",
+  "says": "A chemical made by some types of nerve cells. It is used to send messages to other cells, including other nerve cells, muscle cells, and gland cells.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/acetylcholine"
+ },
+ {
+  "word": "Alzheimer disease",
+  "finds": "alzheimer(?:['’]?s)?(?: disease)?",
+  "says": "A brain disorder that usually starts in late middle age or old age and gets worse over time. Symptoms include loss of memory, confusion, difficulty thinking, and changes in language, behavior, and personality.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/alzheimer-disease"
+ },
+ {
+  "word": "amyloidosis",
+  "finds": "amyloid",
+  "says": "A group of diseases in which protein builds up in certain organs (localized amyloidosis) or throughout the body (systemic amyloidosis).",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/amyloidosis"
+ },
+ {
+  "word": "abortifacient",
+  "finds": "abortifacients?",
+  "says": "Chemical substances that interrupt pregnancy after implantation.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D000019"
+ },
+ {
+  "word": "teratogen",
+  "finds": "teratogen(?:s|ic|icity)?",
+  "says": "An agent that causes the production of physical defects in the developing embryo.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D013723"
+ },
+ {
+  "word": "lactation",
+  "finds": "lactation",
+  "says": "The process of making and secreting milk from the mammary glands in the breasts.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/lactation"
+ },
+ {
+  "word": "miscarriage",
+  "finds": "miscarriages?",
+  "says": "An unexpected loss of pregnancy before the 20th week of pregnancy.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/miscarriage"
+ },
+ {
+  "word": "spontaneous abortion",
+  "finds": "spontaneous abortions?",
+  "says": "An unexpected loss of pregnancy before the 20th week of pregnancy.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/spontaneous-abortion"
+ },
+ {
+  "word": "fetus",
+  "finds": "fet(?:us|uses|al)",
+  "says": "An unborn offspring that develops and grows inside the uterus (womb) of humans and other mammals.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/fetus"
+ },
+ {
+  "word": "hot flash",
+  "finds": "hot flashes",
+  "says": "A sudden, temporary onset of body warmth, flushing, and sweating (often associated with menopause).",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/hot-flash"
+ },
+ {
+  "word": "postmenopausal",
+  "finds": "postmenopausal",
+  "says": "Having to do with the time after menopause. Menopause (“change of life”) is the time in a woman's life when menstrual periods stop permanently.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/postmenopausal"
+ },
+ {
+  "word": "spermatogenesis",
+  "finds": "spermatogenesis",
+  "says": "The process of germ cell development in the male from the primordial germ cells, through spermatogonia; spermatocytes; spermatids; to the mature haploid spermatozoa.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D013091"
+ },
+ {
+  "word": "infertility",
+  "finds": "infertility",
+  "says": "The inability to produce children.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/infertility"
+ },
+ {
+  "word": "antimicrobial",
+  "finds": "antimicrobial",
+  "says": "A substance that kills microorganisms such as bacteria or mold, or stops them from growing and causing disease.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/antimicrobial"
+ },
+ {
+  "word": "antibacterial",
+  "finds": "antibacterial",
+  "says": "A substance that kills bacteria or stops them from growing and causing disease.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/antibacterial"
+ },
+ {
+  "word": "antifungal",
+  "finds": "antifungal",
+  "says": "A drug that treats infections caused by fungi.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/antifungal"
+ },
+ {
+  "word": "Staphylococcus aureus",
+  "finds": "Staphylococcus aureus|S\\. aureus",
+  "says": "Potentially pathogenic bacteria found in nasal membranes, skin, hair follicles, and perineum of warm-blooded animals. They may cause a wide range of infections and intoxications.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D013211"
+ },
+ {
+  "word": "Escherichia coli",
+  "finds": "Escherichia coli|E\\. coli",
+  "says": "A species of gram-negative, facultatively anaerobic, rod-shaped bacteria (gram-negative facultatively anaerobic rods) commonly found in the lower part of the intestine of warm-blooded animals. It is usually nonpathogenic, but some strains are known to produce diarrhea and pyogenic infections.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D004926"
+ },
+ {
+  "word": "Candida albicans",
+  "finds": "Candida albicans",
+  "says": "A unicellular budding fungus which is the principal pathogenic species causing candidiasis (moniliasis).",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D002176"
+ },
+ {
+  "word": "apoptosis",
+  "finds": "apoptosis",
+  "says": "A type of cell death in which a series of molecular steps in a cell lead to its death. This is one method the body uses to get rid of unneeded or abnormal cells.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/apoptosis"
+ },
+ {
+  "word": "necrosis",
+  "finds": "necrosis",
+  "says": "Refers to the death of living tissues.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/necrosis"
+ },
+ {
+  "word": "myelosuppression",
+  "finds": "myelosuppression",
+  "says": "A condition in which bone marrow activity is decreased, resulting in fewer red blood cells, white blood cells, and platelets.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/myelosuppression"
+ },
+ {
+  "word": "fibroblast",
+  "finds": "fibroblasts?",
+  "says": "A connective tissue cell that makes and secretes collagen proteins.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/fibroblast"
+ },
+ {
+  "word": "epithelial",
+  "finds": "epithelial",
+  "says": "Refers to the cells that line the internal and external surfaces of the body.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/epithelial"
+ },
+ {
+  "word": "phosphorylation",
+  "finds": "phosphorylation",
+  "says": "A process in which a phosphate group is added to a molecule, such as a sugar or a protein.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/phosphorylation"
+ },
+ {
+  "word": "anemia",
+  "finds": "ana?emi(?:a|c)",
+  "says": "A condition in which the number of red blood cells is below normal.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/anemia"
+ },
+ {
+  "word": "flavonoid",
+  "finds": "flavonoids?",
+  "says": "A member of a group of substances found in many plants and plant-based foods.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/flavonoid"
+ },
+ {
+  "word": "alkaloid",
+  "finds": "alkaloids?",
+  "says": "A member of a large group of substances found in plants and in some fungi. Alkaloids contain nitrogen and can be made in the laboratory.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/alkaloid"
+ },
+ {
+  "word": "polyphenol",
+  "finds": "polyphenols?|polyphenolic",
+  "says": "A substance that is found in many plants and gives some flowers, fruits, and vegetables their color.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/polyphenol"
+ },
+ {
+  "word": "tannin",
+  "finds": "tannins?",
+  "says": "A type of chemical found in plants and in certain foods, such as fruits, vegetables, nuts, wine, and tea.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/tannin"
+ },
+ {
+  "word": "extract",
+  "finds": "extracts?",
+  "says": "In medicine, a preparation of a substance obtained from plants, animals, or bacteria and used as a drug or in drugs.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/extract"
+ },
+ {
+  "word": "Ayurveda",
+  "finds": "ayurved(?:a|ic)",
+  "says": "A medical system from India that has been used for thousands of years. The goal is to cleanse the body and to restore balance to the body, mind, and spirit. It uses diet, herbal medicines, exercise, meditation, breathing, physical therapy, and other methods.",
+  "from": "NCI",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/ayurveda"
+ },
+ {
+  "word": "Stevens-Johnson syndrome",
+  "finds": "Stevens[ -]Johnson syndrome",
+  "says": "Rare cutaneous eruption characterized by extensive keratinocyte apoptosis resulting in skin detachment with mucosal involvement. It is often provoked by the use of drugs (e.g., antibiotics and anticonvulsants) or associated with pneumonia, mycoplasma.",
+  "from": "MeSH",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D013262"
+ }
+]
