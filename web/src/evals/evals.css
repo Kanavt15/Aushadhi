@@ -1,0 +1,20 @@
+/* The garden page does not scroll; this one does. */
+body { overflow: auto; background: #2b2a24; }
+main { max-width: 96ch; margin: 0 auto; padding: 32px 24px 80px; }
+main h1 { margin-top: 20px; }
+main h2 { margin: 44px 0 10px; font-size: 28px; }
+main a { color: var(--marigold); }
+main p { max-width: 72ch; }
+.scroll { overflow-x: auto; margin-bottom: 22px; }
+main table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+main caption { text-align: left; padding-bottom: 6px; color: var(--soft); }
+main th, main td { text-align: left; vertical-align: top; padding: 8px 16px 8px 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+main thead th { font-weight: 600; }
+.filters { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; margin-bottom: 16px; }
+.filters > div { display: flex; gap: 8px; }
+.filters input { width: 18px; height: 18px; accent-color: var(--marigold); vertical-align: -3px; }
+main details { border-top: 1px solid var(--line); padding: 10px 0; }
+main summary { cursor: pointer; min-height: 32px; }
+main summary small { display: block; margin-left: 18px; color: #ffb59a; font-size: 14px; }
+main details ul { display: grid; gap: 10px; }
+main details li a { display: block; font-size: 14px; }

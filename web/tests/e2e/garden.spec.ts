@@ -1,4 +1,5 @@
 import { expect, test as base, type Page } from '@playwright/test'
+import saved from '../../src/ask/saved.json' with { type: 'json' }
 import { AREA_NAMES, PLANTS, PLANTS_BY_AREA } from '../../src/plants'
 import { steppedClock } from './harness'
 
@@ -11,7 +12,8 @@ const test = base.extend<{ garden: Page }>({
   garden: async ({ page }, use) => {
     const problems: string[] = []
     page.on('pageerror', e => problems.push(String(e)))
-    page.on('console', m => m.type() === 'error' && problems.push(m.text()))
+    // The chat tests make the API fail on purpose.
+    page.on('console', m => m.type() === 'error' && !m.location().url.includes('/health') && problems.push(m.text()))
     page.on('response', r => r.status() >= 400 && problems.push(`${r.status()} ${r.url()}`))
     if (stepped) await page.addInitScript(steppedClock)
     await page.goto('./')
@@ -63,6 +65,22 @@ test('the list shows all 30 plants and leads back to the garden', async ({ garde
   await expect(garden.getByRole('listitem')).toHaveCount(0)
 })
 
+test('two plants can be compared from a card, and the monsoon switched on', async ({ garden }) => {
+  await garden.getByRole('button', { name: AREA_NAMES.shade, exact: true }).click()
+  await garden.getByRole('button', { name: 'Turmeric', exact: true }).click()
+  await garden.getByLabel('Compare Turmeric with').selectOption({ label: 'Ginger' })
+  const panel = garden.getByRole('region', { name: 'Compare' })
+  await expect(panel.getByRole('columnheader')).toHaveText([/Turmeric/, /Ginger/])
+  await expect(panel.getByRole('row', { name: /^Trial in people/ })).toBeVisible()
+  if (stepped) await garden.evaluate(() => window.__advance(2, 50))
+  await panel.getByRole('button', { name: 'Stop comparing' }).click()
+  await expect(panel).toBeHidden()
+  const monsoon = garden.getByRole('button', { name: 'Monsoon' })
+  await monsoon.click()
+  await expect(monsoon).toHaveAttribute('aria-pressed', 'true')
+  if (stepped) await garden.evaluate(() => window.__advance(2, 50))
+})
+
 test('the time slider works from the keyboard and names the time of day', async ({ garden }) => {
   const slider = garden.getByLabel('Time of day')
   await expect(slider).toHaveAttribute('aria-valuetext', 'Golden hour')
@@ -92,7 +110,7 @@ test('every effect, quality and frame rate can be switched', async ({ garden }) 
 
 test('everything can be reached with Tab', async ({ garden }) => {
   const reached = new Set<string>()
-  for (let i = 0; i < 20; i++) {
+  for (let i = 0; i < 22; i++) {
     await garden.keyboard.press('Tab')
     reached.add(await garden.evaluate(() => {
       const e = document.activeElement!
@@ -112,6 +130,77 @@ test('on a phone, the controls fit the screen', async ({ garden }) => {
     expect(box.x + box.width).toBeLessThanOrEqual(390)
     expect(box.y + box.height).toBeLessThanOrEqual(844)
   }
+})
+
+// The API is played by the test, so these need no server, model or database.
+const passage = {
+  id: 'PMC1#000', title: 'A trial of ashwagandha root', section: 'Results', passage: 'Adults who took the root slept longer.',
+  url: 'https://example.org/PMC1', licence: 'CC BY', year: 2024, evidence: 'human_trial',
+}
+async function playApi(page: Page, ...events: object[]) {
+  await page.route('**/health', route => route.fulfill({ json: { ok: true }, headers: { 'access-control-allow-origin': '*' } }))
+  await page.route('**/ask', route => route.request().method() === 'OPTIONS'
+    ? route.fulfill({ status: 204, headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' } })
+    : route.fulfill({ contentType: 'text/event-stream', headers: { 'access-control-allow-origin': '*' }, body: [...events, { event: 'done' }].map(e => `data: ${JSON.stringify(e)}\n\n`).join('') }))
+}
+async function askQuestion(page: Page, question: string) {
+  await page.getByRole('button', { name: 'Ask', exact: true }).first().click()
+  await page.getByLabel('Your question').fill(question)
+  await page.keyboard.press('Enter')
+}
+const deployed = !!process.env.PAGE_URL // the live site may have no API
+
+test('an answer shows its evidence and source, and the garden shows the plant and its root', async ({ garden }) => {
+  test.skip(deployed)
+  await playApi(garden,
+    { event: 'claim', text: 'Adults who took the root slept longer.', language: 'en', evidence: 'human_trial', sources: [passage] },
+    { event: 'answered', actions: [{ action: 'flyTo', plantId: 'ashwagandha' }, { action: 'highlightPart', plantId: 'ashwagandha', part: 'root' }, { action: 'explode' }] })
+  await askQuestion(garden, 'Does ashwagandha help sleep?')
+  const panel = garden.getByRole('region', { name: 'Ask the garden' })
+  await expect(panel.getByRole('listitem')).toContainText('Trial in people')
+  await panel.getByRole('button', { name: 'Source 1: A trial of ashwagandha root' }).click()
+  await expect(panel.getByRole('article', { name: 'Source' })).toContainText('Licence: CC BY')
+  await expect(panel.getByRole('link', { name: 'Read the article' })).toHaveAttribute('href', passage.url)
+  await garden.keyboard.press('Escape')
+  await expect(garden.getByRole('region', { name: 'Ashwagandha', exact: true }).getByRole('button', { name: 'Roots' })).toHaveAttribute('aria-pressed', 'true')
+})
+
+test('an emergency shows 112 above everything else', async ({ garden }) => {
+  test.skip(deployed)
+  await playApi(garden, { event: 'emergency', text: 'Call 112 now.' })
+  await askQuestion(garden, 'My child swallowed neem oil')
+  await expect(garden.getByRole('alert').getByRole('link', { name: 'Call 112' })).toHaveAttribute('href', 'tel:112')
+})
+
+test('when the name means two plants, the choice is sent back', async ({ garden }) => {
+  test.skip(deployed)
+  await playApi(garden, { event: 'which_plant', text: 'Which one?', options: [{ plantId: 'brahmi', name: 'Bacopa monnieri' }, { plantId: 'mandukaparni', name: 'Centella asiatica' }] })
+  await askQuestion(garden, 'Does Brahmi improve memory?')
+  const sent = garden.waitForRequest(r => r.url().endsWith('/ask') && r.method() === 'POST')
+  await garden.getByRole('button', { name: 'Centella asiatica' }).click()
+  expect((await sent).postDataJSON()).toMatchObject({ question: 'Does Brahmi improve memory?', plant: 'mandukaparni' })
+})
+
+test('without the API, the five saved answers are shown and labelled', async ({ garden }) => {
+  await garden.route('**/health', route => route.abort())
+  await garden.getByRole('button', { name: 'Ask', exact: true }).click()
+  const list = garden.getByRole('list', { name: 'Saved answers' })
+  await expect(list.getByRole('listitem')).toHaveCount(5)
+  for (const { question } of saved.answers) {
+    await list.getByRole('button', { name: question }).click()
+    await expect(garden.getByText(`Saved answer from ${saved.recorded}`)).toBeVisible()
+    await expect(garden.getByRole('button', { name: /^Source 1:/ }).first()).toBeVisible()
+  }
+})
+
+base('the quality page shows the results and the questions that went wrong', async ({ page }) => {
+  await page.goto('./evals/')
+  await expect(page.getByRole('heading', { name: 'How well does it answer?' })).toBeVisible()
+  await expect(page.getByRole('row', { name: /^Claims supported by their citation/ })).toBeVisible()
+  await expect(page.getByRole('status')).toHaveText(/^\d+ of 50$/)
+  await page.locator('details').first().locator('summary').click()
+  await expect(page.getByText(/^Expected .* Got /).first()).toBeVisible()
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
 })
 
 base('without WebGL, the plants are shown as a list', async ({ page }) => {

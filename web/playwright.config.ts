@@ -25,7 +25,7 @@ export default defineConfig({
     ? {}
     : {
         webServer: [
-          { command: 'npm run build && npm run preview -- --port 4173 --strictPort', url: local, reuseExistingServer: false },
+          { command: 'npm run build && npm run preview -- --port 4173 --strictPort', url: local, reuseExistingServer: false, env: { VITE_API_URL: 'http://api.test' } },
           { command: 'npm run dev -- --port 5174 --strictPort', url: 'http://localhost:5174/', reuseExistingServer: false },
         ],
       }),
