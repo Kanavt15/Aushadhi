@@ -1,4 +1,4 @@
-import type { InferenceSession } from 'onnxruntime-web/wasm'
+import { openModel } from '../model'
 import { isPlantId, type PlantId } from '../plants'
 
 export interface Guess {
@@ -64,25 +64,11 @@ async function pixelsOf(photo: Blob): Promise<Uint8ClampedArray> {
   return g.getImageData(0, 0, SIZE, SIZE).data
 }
 
-/** Keeps the 24 MB model on the device, so that only the first use downloads it. */
-async function download(name: string): Promise<Response> {
-  const url = FILES + name, cache = await globalThis.caches?.open('leaf-1').catch(() => undefined)
-  const kept = await cache?.match(url)
-  if (kept) return kept
-  const reply = await fetch(url)
-  if (!reply.ok) throw new Error(`${name}: ${reply.status}`)
-  await cache?.put(url, reply.clone()).catch(() => undefined) // a full disk is no reason to fail
-  return reply
-}
-
-let loading: Promise<{ session: InferenceSession; head: Head; ort: typeof import('onnxruntime-web/wasm') }> | null = null
+let loading: Promise<Awaited<ReturnType<typeof openModel>> & { head: Head }> | null = null
 function load() {
   loading ??= (async () => {
-    const ort = await import('onnxruntime-web/wasm')
-    ort.env.wasm.numThreads = 1 // more need special headers, which GitHub Pages does not send
-    const [model, weights, about] = await Promise.all([download('model.onnx'), fetch(`${FILES}weights.bin`), fetch(`${FILES}classes.json`)])
-    const session = await ort.InferenceSession.create(await model.arrayBuffer())
-    return { ort, session, head: { ...((await about.json()) as Pick<Head, 'classes' | 'limit'>), weights: new Float32Array(await weights.arrayBuffer()) } }
+    const [model, weights, about] = await Promise.all([openModel(`${FILES}model.onnx`, 'leaf-1'), fetch(`${FILES}weights.bin`), fetch(`${FILES}classes.json`)])
+    return { ...model, head: { ...((await about.json()) as Pick<Head, 'classes' | 'limit'>), weights: new Float32Array(await weights.arrayBuffer()) } }
   })()
   loading.catch(() => (loading = null)) // so that the next try starts again
   return loading
