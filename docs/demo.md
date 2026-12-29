@@ -12,6 +12,12 @@ enough: it answers without a server. Say so, because it is one of the interestin
 | 55–72 | Press Walk, hold W, then click a plant | "You can walk through it. The way is an A* search that prefers the paths, and the tour uses the same walker." |
 | 72–90 | Open "How well does it answer?" | "150 test questions, 50 of them held out. On the device, the honest number is 28 of 36, from the first time I asked them. After fixes it is 36 of 36, but by then I had seen the failures. Next I would have a person grade the answers." |
 
+**With 30 more seconds**, choose one:
+
+- *Plants*, then *Check my plants*: choose turmeric and ginger, and "A blood thinner". "This is not a model. It is an index of checked notes, and it also says where the sources are silent. The choice never leaves
+  this page."
+- *Sources*, then the quiz. "This sentence sounds certain. Nobody tested it in people. That is why every note has a circle."
+
 **If someone asks what went wrong:** three good stories.
 
 - A browser test asked about a child who swallowed neem oil, and 112 did not appear. The rule wanted a word such as "accidentally". Now a child who has swallowed something is enough,

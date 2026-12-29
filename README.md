@@ -17,9 +17,15 @@ writes the answers instead.
   opens the exact passage, with its licence and link.
 - **Say no.** If the sources hold no answer, it says so. It does not diagnose, prescribe or give doses. A message that suggests poisoning shows
   India's emergency number, 112, before anything else.
-- **Read about a plant.** [30 pages](https://kanavt15.github.io/Aushadhi/plants/), one for each plant: names in Marathi, Hindi and English, risks first, what studies
-  found in people and in animals, traditional use, and every source.
-- **Find plants by health topic, or by your situation**: pregnancy, surgery, diabetes medicine and more, with the notes that mention it.
+- **Read about a plant.** [30 pages](https://kanavt15.github.io/Aushadhi/plants/), one for each plant: names in Marathi, Hindi and English, where it comes from and how it
+  grows, risks first, what studies found in people and in animals, traditional use, photographs of the living plant, and every source.
+- **Check your plants together.** Choose the plants you use and what applies to you, such as pregnancy or a blood thinner. You see the notes that mention it, the
+  risks that your plants share, and where the sources say nothing. Your choice is never stored or sent.
+- **Tap a medical word** to read what it means, in the words of two official dictionaries.
+- **Look behind the answers.** The [sources page](https://kanavt15.github.io/Aushadhi/sources/) explains the six kinds of evidence, lists all 370 sources by year, plant
+  and kind, and has a quiz: can you tell which sentence rests on a study in people?
+- **Find plants by health topic**, with the notes that mention it.
+- **Share a question** as a link. The question stands after the `#`, which browsers do not send to the server.
 - **Keep** findings and print them with their sources, for a doctor or a pharmacist. They stay in your browser.
 - **Compare** two plants side by side, or let the **monsoon** in.
 - **Name a plant from a photo.** The model runs in the browser, so the photo never leaves the device.
@@ -137,6 +143,9 @@ Without `DATABASE_URL`, a private Postgres starts by itself. To use Docker inste
 | `uv run python ../evals/save_notes.py` in `api/` | Not a test: writes the notes on the plant pages again. Needs Ollama |
 | `uv run python -m app.ingest.publish` in `api/` | Not a test: writes the passages that the browser searches, from the database |
 | `WRITE_TOPICS=1 npx vitest run tests/unit/find.test.ts` in `web/` | Not a test: writes the list of health topics again, after the notes have changed |
+| `uv run python -m app.ingest.glossary` in `api/` | Not a test: fetches the explanations of the medical words again |
+| `uv run python -m app.ingest.kew path/to/wcvp.zip` in `api/` | Not a test: writes the origin and growth of the plants again, from Kew's download |
+| `uv run python ../leaf/pictures.py` in `api/` | Not a test: makes the photographs on the plant pages from the list in `leaf/pictures.json` |
 | `node tests/portraits.mjs` in `web/` | Not a test: takes the pictures on the plant pages from the garden. Needs `npm run dev` |
 
 CI runs the first four on every push, builds the Docker image, publishes the site and tests the live address.
@@ -147,10 +156,11 @@ CI runs the first four on every push, builds the Docker image, publishes the sit
 |---|---|
 | `web/src/garden/` | The 3D engine: plain TypeScript behind one small interface, `types.ts` |
 | `web/src/garden/walk/` | Walking: where a visitor can stand, the way by the paths, and the walker |
-| `web/src/ui/`, `web/src/tour/`, `web/src/find/`, `web/src/leaf/` | React panels over the garden, the tour, finding plants by name or topic, photo model |
+| `web/src/ui/`, `web/src/tour/`, `web/src/find/`, `web/src/leaf/` | React panels over the garden, the tour, finding plants by name or topic and checking their risks, photo model |
 | `web/src/ask/` | Questions, answers and voice. `device/` finds answers without a server |
 | `web/src/pages/` | The plant list and the plant pages, with their notes |
-| `web/src/plants/` | One data file for each plant |
+| `web/src/sources/`, `web/src/words/` | The sources page, and the medical words |
+| `web/src/plants/` | One data file for each plant, its origin and its photographs |
 | `api/app/` | FastAPI, safety rules, search in SQL, answer flow, ingestion |
 | `evals/`, `leaf/` | Test questions, scripts and recorded results |
 | `data/sources.csv` | Every source: title, link, licence, year, kind of evidence |
@@ -176,9 +186,13 @@ Nvidia RTX 5060 Ti, 60 Hz display, Chromium, 1920x1080, 29 December 2026, with `
   NCBI's official services. 10 are chapters of [LiverTox](https://www.ncbi.nlm.nih.gov/books/NBK547852/), in the public domain. Retracted
   articles are skipped, and so are plans of trials, which have no result yet.
   Courtesy of the U.S. National Library of Medicine, which does not endorse this project.
-- **Plant names:** World Checklist of Vascular Plants, version 16, Royal Botanic Gardens, Kew,
-  [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), checked on 29 December 2026. 29 names match exactly. Hibiscus is accepted as the hybrid
+- **Plant names, origin and growth:** World Checklist of Vascular Plants, version 16, Royal Botanic Gardens, Kew,
+  [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), checked on 29 December 2026. Kew's short forms are written out in words. 29 names match exactly. Hibiscus is accepted as the hybrid
   *Hibiscus × rosa-sinensis*.
+- **Photographs of the living plants:** 88 photos from [iNaturalist](https://www.inaturalist.org/), 68 under CC BY and 20 under CC0, cropped and made smaller. The page
+  names the photographer and links to the original under each one.
+- **Medical words:** 96 explanations from the [NCI Dictionary of Cancer Terms](https://www.cancer.gov/publications/dictionaries/cancer-terms) of the National Cancer Institute and 22 from
+  [MeSH](https://www.nlm.nih.gov/mesh/meshhome.html) of the National Library of Medicine. They are quoted; of some, only the sentences that fit are kept. Neither endorses this project.
 - **Reading model for answers on the device:** [ms-marco-TinyBERT-L2-v2](https://huggingface.co/cross-encoder/ms-marco-TinyBERT-L2-v2) by the Sentence Transformers authors
   (Apache 2.0), unchanged.
 - **Photo model:** features from [DINOv2-small](https://huggingface.co/Xenova/dinov2-small) by Meta (Apache 2.0), unchanged. Trained on 4,323 photos from

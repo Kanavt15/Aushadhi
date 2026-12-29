@@ -10,6 +10,7 @@ flowchart LR
     Device["Answers on the device<br/>word search, a 4.5 MB reading model,<br/>quotations"]
     Leaf["Plant photo model<br/>runs on the device"]
     Pages["Plant pages<br/>30, one for each plant"]
+    Behind["Sources page<br/>kinds of evidence, quiz, all sources"]
   end
   subgraph Server
     API["FastAPI<br/>limits, cache, log without questions"]
@@ -32,6 +33,7 @@ flowchart LR
   Flow --> DB
   Flow --> Models
   Flow -. "notes, made once and read against their sources" .-> Pages
+  Sources -. "data/sources.csv" .-> Behind
   Sources -- "ingestion: licence check, sections, evidence type" --> DB
 ```
 
@@ -84,6 +86,16 @@ It cannot summarise or join sources, because nothing on the device writes text. 
 | One camera | The orbit camera and the eyes of the walker are blended for 1.5 seconds, so that starting a walk is a movement and not a cut |
 | Reduced motion | There is no walk to watch: the visitor is there at once |
 
+## Checking several plants at once
+
+`web/src/find/check.ts` uses no model. A unit test reads all notes ahead of time and writes `topics.json`: which note about risks mentions pregnancy, bleeding, blood sugar and so on. It uses
+the word lists of the search on the device, and a few words that matter only for risks, such as "teratogenic". The check looks up the chosen plants and situations in that list and shows the notes themselves, with their sources.
+
+- It says when no note about a plant mentions a situation, and that this does not mean it is safe.
+- "No note mentions it" must be true. So a second test searches the notes with wider patterns, and fails if a note was missed. It found ten when it was written.
+- It never says "you can take these together". It has no data on combinations, only on each plant.
+- What a visitor chooses says something about their health. It stays in memory, and a browser test checks that nothing of it is stored or sent.
+
 ## Decisions worth knowing
 
 | Decision | Why |
@@ -101,4 +113,8 @@ It cannot summarise or join sources, because nothing on the device writes text. 
 | The tour takes its facts from the checked notes | A guide who tells more than the sources would undo the point of the app |
 | Notes on the plant pages are made ahead of time by the same answer flow | They pass the same checks as a live answer, can be read before they are published, and need no server |
 | Each section of a plant page searches only its own kinds of evidence | "What studies in people found" cannot be answered from a mouse study |
+| Explanations of medical words are quoted from official dictionaries | An explanation written by a model would be one more thing to check, and could not be cited |
+| A shared question stands after the `#` of the address | Browsers do not send that part to a server, so a question about someone's health is in no server log |
+| The sources page reads `data/sources.csv` itself | The list, the chart and the counts cannot differ from what the app answers from. A unit test compares them with the counts on the plant pages |
+| Photographs come after the notes, not before | Risks stay the first thing a visitor reads about a plant. A test failed when the photographs were put first |
 | The plant photo model runs in the browser | The photo never leaves the device, and it works without a server |
