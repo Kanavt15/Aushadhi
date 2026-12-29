@@ -10,8 +10,8 @@
 .results .filters { align-items: center; margin-bottom: 16px; }
 .results .filters > div { display: flex; gap: 8px; }
 .results details { border-top: 1px solid var(--line); padding: 10px 0; max-width: 1100px; }
-.results summary { cursor: pointer; min-height: 32px; }
-.results summary small { display: block; margin-left: 18px; color: var(--geru); font-size: 15px; }
+.results summary { cursor: pointer; min-height: 32px; text-decoration: none; }
+.results summary small { display: block; margin-left: 18px; color: var(--geru); font-size: 16px; text-decoration: none; }
 .results details ul { display: grid; gap: 10px; margin: 8px 0; }
 .results details li a { display: block; font-size: 15px; }
 .results .by-plant { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 4px 20px; }

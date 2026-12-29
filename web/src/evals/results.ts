@@ -2,6 +2,9 @@ import developmentAnswers from '../../../evals/results/answers-development.json'
 import heldOutAnswers from '../../../evals/results/answers-held_out.json'
 import firstHeldOut from '../../../evals/results/answers-held_out-first.json'
 import notes from '../../../evals/results/notes.json'
+import deviceDevelopment from '../../../evals/results/device-development.json'
+import deviceHeldOut from '../../../evals/results/device-held_out.json'
+import deviceFirst from '../../../evals/results/device-held_out-first.json'
 import developmentSearch from '../../../evals/results/search-development.json'
 import heldOutSearch from '../../../evals/results/search-held_out.json'
 import inBrowser from '../../../leaf/browser.json'
@@ -52,6 +55,9 @@ export const words = (outcome: string) =>
 
 /** The first time the held-out questions were asked, before a bug fix that came from the plant pages. */
 export const FIRST: Record<string, string | number> = firstHeldOut.summary
+/** The answers that a visitor's own device finds. web/tests/measureAsk.mjs writes these. */
+export const DEVICE: Record<'first' | 'held_out' | 'development', Record<string, string | number>> =
+  { first: deviceFirst.summary, held_out: deviceHeldOut.summary, development: deviceDevelopment.summary }
 /** What the reading of the notes on the plant pages found. evals/save_notes.py counts them. */
 export const NOTES = notes
 

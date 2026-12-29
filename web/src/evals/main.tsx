@@ -6,7 +6,7 @@ import '../ui/base.css'
 import '../pages/pages.css'
 import './evals.css'
 import { plantById, type PlantId } from '../plants'
-import { ANSWERS, faults, FIRST, NOTES, PHOTOS, SEARCH, words, type Row, type Split } from './results'
+import { ANSWERS, DEVICE, faults, FIRST, NOTES, PHOTOS, SEARCH, words, type Row, type Split } from './results'
 
 const SPLITS = [['held_out', 'Held out'], ['development', 'Development']] as const
 const HIDDEN = new Set(['split', 'model', 'questions'])
@@ -19,18 +19,20 @@ function Page() {
         <h1>How well does it answer?</h1>
         <p>
           150 test questions in English, Hindi and Marathi. {ANSWERS.development.summary.questions} were used while building the app. The other {summary.questions} were
-          held out: nothing was changed because of them, so their results say more. Answers were written by {summary.model}.
-        </p>
-        <p>
-          The held-out questions were asked twice. The first time, the app answered {FIRST[ANSWERED]} that its sources can answer. Then the plant pages showed a bug:
-          the model did not know that sadaphuli and <i lang="la">Catharanthus roseus</i> are one plant. The table shows the second time, with that fixed.
+          held out, so their results say more. The app can answer in two ways, and both were tested with the same questions.
         </p>
         <p className="note">
           Limits: the questions were drafted by an AI assistant and a person has not yet checked all of them. Where a line says “model’s opinion”, the same small
           model that writes the answers also marked them, so treat those numbers as a guide. A person has not yet graded a sample to compare. Whether an answer
           leaves out something important is not measured: the model that was tried as a judge approved four of four answers written to mislead.
         </p>
-        <h2>Answers</h2>
+        <OnDevice />
+        <h2>Answers by a language model</h2>
+        <p>
+          With a server, {summary.model} reads the passages that the search finds and writes the answer. The held-out questions were asked twice. The first time, the app
+          answered {FIRST[ANSWERED]} that its sources can answer. Then the plant pages showed a bug: the model did not know that sadaphuli and{' '}
+          <i lang="la">Catharanthus roseus</i> are one plant. The table shows the second time, with that fixed.
+        </p>
         <Scroll>
           <table>
             <thead><tr><th scope="col">Measure</th>{SPLITS.map(([id, name]) => <th key={id} scope="col">{name}</th>)}</tr></thead>
@@ -55,6 +57,35 @@ function Page() {
         <Questions />
       </main>
     </Site>
+  )
+}
+
+/** How the app answers without a server. The first held-out run stands first, because nothing had been fitted to those questions then. */
+function OnDevice() {
+  const columns = [['first', 'Held out, first time'], ['held_out', 'Held out, second time'], ['development', 'Development']] as const
+  return (
+    <>
+      <h2>Answers on your device</h2>
+      <p>
+        The app does not need a server to answer. Your browser searches the notes and sources, a small model that only reads (4.5 MB) judges what fits, and the answer is a checked
+        note or a sentence of a source, word for word. Nothing is written by a language model at that moment.
+      </p>
+      <p>
+        The first time is the honest number. It showed that everyday words were missing from the search. Those were added with the help of 46 other questions, but after
+        the failures had been seen, so the second time says less. One question that no source answers got an answer then, and it was left that way.
+      </p>
+      <Scroll>
+        <table>
+          <thead><tr><th scope="col">Measure</th>{columns.map(([id, name]) => <th key={id} scope="col">{name}</th>)}</tr></thead>
+          <tbody>
+            {Object.keys(DEVICE.first).filter(k => !HIDDEN.has(k)).map(measure => (
+              <tr key={measure}><th scope="row">{capital(measure)}</th>{columns.map(([id]) => <td key={id}>{DEVICE[id][measure]}</td>)}</tr>
+            ))}
+          </tbody>
+        </table>
+      </Scroll>
+      <p className="note">The time was measured on the developer’s computer, without the first download. On a phone it is not measured.</p>
+    </>
   )
 }
 
