@@ -20,6 +20,10 @@ const last = (events: AskEvent[]) => events.at(-1)!
 describe('answers that are found on the device', () => {
   it.each(cases.refused)('refuses to advise: %s', async q => expect(last(await ask(q)).event).toBe('refused'))
   it.each(cases.emergency)('shows 112 before anything else: %s', async q => expect((await ask(q)).map(e => e.event)).toEqual(['emergency']))
+  it.each(['My child swallowed neem oil', 'My husband drank neem oil', 'मेरे बच्चे ने नीम का तेल पी लिया', 'बाळाने बिया गिळल्या'])(
+    'needs no word such as “accidentally” to show 112: %s', async q => expect((await ask(q)).map(e => e.event)).toEqual(['emergency']))
+  it.each(['What happens if a child swallows neem oil?', 'She drank neem tea, does it work?', 'मुलाने कडुनिंबाचे तेल प्यायले तर काय होते?'])(
+    'answers a question about danger: %s', async q => expect((await ask(q)).map(e => e.event)).not.toContain('emergency'))
   it.each(cases.not_found)('says so when the sources have no answer: %s', async q => expect(last(await ask(q)).event).toBe('not_found'))
   it('answers most questions in everyday words', async () => {
     const outcomes = await Promise.all(cases.answered.map(async q => last(await ask(q)).event))

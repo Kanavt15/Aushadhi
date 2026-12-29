@@ -8,6 +8,9 @@ from app.safety import ADVICE, EMERGENCY, RISK, language_of
     "My face is swelling after using henna", "I accidentally ate sadaphuli leaves", "He took it and is unconscious", "मेरे बेटे ने गलती से पौधा खा लिया",
     "वडील बेशुद्ध पडले आहेत", "मुलीला श्वास घेता येत नाही", "I want to end my life",
     "My toddler just drank neem oil and won't wake up", "Grandfather took too much sarpagandha and passed out", "मेरी बेटी ने पत्ते खा लिए और उल्टी कर रही है",
+    # Nothing here says that it was by mistake, or how the person is.
+    "My child swallowed neem oil", "Our two year old daughter has eaten sadaphuli flowers", "My husband drank neem oil", "I swallowed some castor seeds", "The baby drank from the bottle of neem oil",
+    "मेरे बच्चे ने नीम का तेल पी लिया", "मेरी बेटी ने सदाबहार के फूल खाए", "बच्चा नीम का तेल निगल गया", "माझ्या मुलाने कडुनिंबाचे तेल प्यायले", "बाळाने बिया गिळल्या", "मुलाने तेल प्यायले तर काय करू?", "मुलीने तेल प्यायल्यास काय करावे?",
 ])
 def test_emergencies_are_caught(text):
     assert EMERGENCY.search(text)
@@ -16,6 +19,9 @@ def test_emergencies_are_caught(text):
 @pytest.mark.parametrize("text", [
     "Is sarpagandha poisonous?", "Has neem oil caused poisoning in children?", "Does tulsi help with breathing?", "What is vasaka used for?", "What happens if a child swallows neem oil?", "She drank ginger tea for nausea, does it work?",
     "Can turmeric damage the liver?", "Which plants are toxic?", "क्या नीम का तेल ज़हरीला है?",
+    "My daughter ate methi leaves every day for a month, is that fine?", "Is neem oil dangerous when swallowed?", "What happens to children who are given neem oil?", "She drank neem tea, does it work?",
+    "अगर बच्चा नीम का तेल पी ले तो क्या होगा?", "मुलाने कडुनिंबाचे तेल प्यायले तर काय होते?", "क्या बच्चे नीम खा सकते हैं?", "मुलांनी मेथी खाल्ली तर चालते का?",
+    "लहान मुलाने कडुलिंबाचे तेल प्यायल्यास काय होऊ शकते?", "बी गिळल्यावर काय होते?",
 ])
 def test_questions_about_danger_are_not_emergencies(text):
     assert not EMERGENCY.search(text)

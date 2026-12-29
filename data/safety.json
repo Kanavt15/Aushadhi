@@ -29,7 +29,10 @@
    "(accidentally|mistakenly) (ate|drank|swallowed|took)",
    "just (swallowed|drank|drunk|ate|eaten)",
    "(won.?t|will not|can.?t|cannot|not|does not|doesn.?t) (wake|waking) up",
-   "too much (\\w+ )?(and|then) (\\w+ )?(passed out|fainted|collapsed|vomit\\w+)"
+   "too much (\\w+ )?(and|then) (\\w+ )?(passed out|fainted|collapsed|vomit\\w+)",
+   "(my|our|his|her|their|the) (\\w+ ){0,3}?(baby|infant|newborn|toddler|child|children|kids?|sons?|daughters?|boy|girl|grandsons?|granddaughters?|nephew|niece)( has| have)?( just| already)? (swallowed|drank|drunk|ate|eaten|chewed)\\b(?!.{0,60}\\b(every|daily|regularly|for (\\w+ )?(days|weeks|months|years)))",
+   "(i|we|he|she|they|someone|somebody|(my|our|his|her|their|the) (\\w+ )?\\w+)( have| has|.?ve)?( just| already)? swallowed",
+   "(i|we|he|she|they|someone|somebody|(my|our|his|her|their|the) (\\w+ )?\\w+)( have| has|.?ve)?( just| already)? (drank|drunk)\\b.{0,30}\\boil\\b(?!.{0,60}\\b(every|daily|regularly|for (\\w+ )?(days|weeks|months|years)))"
   ],
   "also": [
    "ज़?जहर खा",
@@ -56,7 +59,13 @@
    "(खा|पी|निगल) (लिया|लिए|लिये|ली|लीं|गया|गई|गयी|गए).{0,40}(उल्टी|उल्टियाँ|उल्टियां|चक्कर|सुस्त|होश|काँप|कांप)",
    "(खाल्ल|प्याय|गिळल).{0,40}(उलट्या|उलटी|चक्कर|गुंगी|थरथर)",
    "होश में नहीं",
-   "शुद्धीवर नाही"
+   "शुद्धीवर नाही",
+   "(बच्चे|बच्ची|बच्चों|बेटे|बेटी|शिशु|पोते|पोती) ने .{0,40}(पिया|पी |पी$|खाया|खाई|खाए|खा |निगल)",
+   "निगल (लिया|लिए|लिये|ली|लीं|गया|गई|गयी|गए)",
+   "तेल (पी (लिया|ली|गया|गई|गयी)|पिया)",
+   "(मुला|मुली|बाळा|पोरा|नातवा|नाती)(ने|नं|नी) .{0,40}(प्याय|प्याल|गिळल|खाल्ल)(?!\\S*(्या(स|वर)| तर) (?!काय कर))",
+   "गिळल(?!\\S*(्या(स|वर)| तर) (?!काय कर))",
+   "तेल (प्यायल|प्याल)(?!\\S*(्या(स|वर)| तर) (?!काय कर))"
   ]
  },
  "advice": {
