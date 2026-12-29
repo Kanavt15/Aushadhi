@@ -1,10 +1,10 @@
 import type { ReactNode } from 'react'
 import { links } from '../ui/links'
 
-const PAGES = [['Garden', links.garden], ['Plants', links.plants], ['Test results', links.results]] as const
+const PAGES = [['Garden', links.garden], ['Plants', links.plants], ['Sources', links.sources], ['Test results', links.results]] as const
 
 /** What every page outside the garden shares. */
-export function Site({ here, children }: { here: 'Plants' | 'Test results'; children: ReactNode }) {
+export function Site({ here, children }: { here: 'Plants' | 'Sources' | 'Test results'; children: ReactNode }) {
   return (
     <>
       <header className="site-head">

@@ -8,7 +8,7 @@ export default defineConfig({
   plugins: [react(), plantPages()],
   build: {
     chunkSizeWarningLimit: 700, // three.js, loaded after the page has painted
-    rollupOptions: { input: { garden: 'index.html', evals: 'evals/index.html', plants: 'plants/index.html' } },
+    rollupOptions: { input: { garden: 'index.html', evals: 'evals/index.html', plants: 'plants/index.html', sources: 'sources/index.html' } },
   },
   server: { fs: { allow: ['..'] } }, // the pages read results from ../evals and counts from ../data
   test: { include: ['tests/unit/**/*.test.ts'] },

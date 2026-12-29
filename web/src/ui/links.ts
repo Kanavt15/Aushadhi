@@ -5,6 +5,7 @@ const at = (path: string) => import.meta.env.BASE_URL + path
 export const links = {
   garden: at(''),
   plants: at('plants/'),
+  sources: at('sources/'),
   results: at('evals/'),
   plant: (id: PlantId) => at(`plants/${id}/`),
   inGarden: (id: PlantId, then?: 'ask' | 'walk') => at(`?plant=${id}${then ? `&${then}=1` : ''}`),

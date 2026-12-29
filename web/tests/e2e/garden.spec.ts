@@ -456,6 +456,41 @@ base('a plant page shows risks first, the passage behind each note, and the root
   expect(problems).toEqual([])
 })
 
+base('the sources page explains the evidence, asks, and lists every source', async ({ page }) => {
+  const problems: string[] = []
+  page.on('pageerror', e => problems.push(String(e)))
+  page.on('response', r => r.status() >= 400 && problems.push(`${r.status()} ${r.url()}`))
+  await page.goto('./plants/')
+  await page.getByRole('link', { name: 'Sources', exact: true }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Where the answers come from')
+  const quiz = page.locator('.quiz')
+  for (let i = 0; i < 9; i++) {
+    await quiz.getByRole('button', { name: 'Not tested in people' }).click()
+    await expect(quiz.getByRole('status')).toContainText(/^(Right|No)\./)
+    await quiz.getByRole('button', { name: i < 8 ? 'Next note' : 'See how many you got' }).click()
+  }
+  await expect(quiz).toContainText('You got 3 of 9')
+  const list = page.locator('.source-list > li'), all = page.getByRole('region', { name: /^All \d+ sources$/ })
+  await expect(list).toHaveCount(25)
+  await all.getByRole('button', { name: /^Show the other/ }).click()
+  const total = await list.count()
+  await expect(all.getByRole('heading')).toHaveText(`All ${total} sources`)
+  const year = all.getByRole('button', { name: /^2013: 8 sources/ })
+  await year.click()
+  await expect(list).toHaveCount(8)
+  await year.click()
+  await all.getByLabel('Plant').selectOption('lotus')
+  await all.getByLabel('Kind of evidence').selectOption('animal_or_lab')
+  for (const line of await list.all()) await expect(line).toContainText('Animal or lab study')
+  await all.getByLabel('Find a source').fill('no such words')
+  await expect(all.getByRole('status')).toHaveText('0 sources')
+  await all.getByRole('button', { name: 'Show all' }).click()
+  await expect(list).toHaveCount(25)
+  await page.setViewportSize({ width: 390, height: 844 })
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  expect(problems).toEqual([])
+})
+
 base('every plant has a page of its own, with its picture', async ({ request }) => {
   for (const { id, name, botanicalName } of PLANTS) {
     expect(await (await request.get(`./plants/${id}/`)).text()).toContain(`<title>${name} (${botanicalName}), Aushadhi</title>`)

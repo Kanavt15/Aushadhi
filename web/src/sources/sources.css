@@ -1,0 +1,79 @@
+/* One green from dark to light: the more certain the evidence, the darker. Checked for contrast and for colour blindness. */
+:root { --people: #0f5a3c; --mixed: #4a8f6b; --none: #86b49a; }
+.sources h1 { padding: 44px 0 14px; }
+.sources > section { margin-top: 56px; }
+.sources h2 { margin-bottom: 8px; }
+.sources p { max-width: 76ch; margin: 0 0 14px; }
+.sources .lead { font-size: 21px; line-height: 1.45; max-width: 66ch; }
+
+.kinds { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px 44px; margin: 24px 0 26px; }
+.kinds h3 { font-size: 19px; margin-bottom: 3px; }
+.kinds .mark { color: var(--leaf); margin-right: 4px; }
+.kinds p { margin: 0 0 6px; }
+.quoted, .quoted a { font-size: 16px; line-height: 1.45; color: var(--soft); }
+
+.quiz { max-width: 780px; min-height: 236px; padding: 20px 24px 22px; background: var(--shade); }
+.quiz p { margin: 0 0 12px; }
+.quiz .step { color: var(--soft); font-size: 16px; }
+.quiz .says { font-size: 22px; line-height: 1.4; }
+.quiz .row { margin-top: 20px; }
+.quiz .findings { margin: 14px 0 18px; padding: 14px 18px 8px; background: var(--wash); }
+.quiz .row button { background: var(--wash); }
+.quiz .row .mark { color: var(--leaf); }
+
+.chart-key { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 18px 0 30px; font-size: 16px; }
+.chart-key li { display: flex; align-items: center; gap: 8px; }
+.chart-key i { width: 14px; height: 14px; border-radius: 3px; }
+.people { background: var(--people); }
+.mixed { background: var(--mixed); }
+.none { background: var(--none); }
+.chart { position: relative; max-width: 980px; height: 260px; margin-bottom: 44px; padding-left: 34px; }
+.chart .line { position: absolute; left: 34px; right: 0; border-top: 1px solid var(--line); }
+.chart .line small { position: absolute; right: 100%; bottom: -9px; padding-right: 9px; line-height: 1; font-size: 15px; color: var(--soft); font-variant-numeric: tabular-nums; }
+.columns { position: relative; display: flex; height: 100%; }
+/* The whole height of a year can be pointed at, not only its column. */
+.columns button { position: relative; flex: 1; min-height: 0; height: 100%; padding: 0; border: 0; border-radius: 0; background: none; align-items: flex-end; opacity: 1; color: inherit; font-weight: 400; }
+.columns button:not(:disabled):is(:hover, :focus-visible) { background: #13201a12; }
+.columns button[aria-pressed='true'] { background: #ffc61a66; color: inherit; }
+.column { position: relative; width: min(24px, 72%); display: flex; flex-direction: column-reverse; gap: 2px; }
+.column i { min-height: 1px; }
+.column i:last-child { border-radius: 4px 4px 0 0; }
+.column > b { position: absolute; bottom: 100%; left: 50%; translate: -50%; font-weight: 600; font-size: 16px; }
+.columns button > small { position: absolute; top: calc(100% + 6px); left: 50%; translate: -50%; font-size: 15px; color: var(--soft); }
+.columns .odd { display: none; }
+.columns button[aria-pressed='true'] > small { display: block; color: var(--ink); font-weight: 600; background: var(--wash); padding: 0 4px; z-index: 1; }
+/* The label of the chosen year needs the room of its neighbours. */
+.columns button[aria-pressed='true'] + button > small, .columns button[aria-pressed='true'] + button + button > small,
+.columns button:has(+ [aria-pressed='true'], + button + [aria-pressed='true']) > small { visibility: hidden; }
+.tip { position: absolute; z-index: 2; left: 100%; bottom: 46%; display: grid; gap: 1px; padding: 9px 14px 7px; width: max-content; text-align: left; font-size: 15px; line-height: 1.4; background: var(--ink); color: #dbe7df; border-radius: 6px; pointer-events: none; }
+.tip.left { left: auto; right: 100%; }
+.tip b { color: #fff; font-weight: 600; }
+.tip span { display: grid; grid-template-columns: 14px 1.6em 1fr; align-items: center; }
+.tip i { width: 4px; height: 14px; border-radius: 2px; box-shadow: 0 0 0 1px #ffffff55; }
+.tip span b { text-align: right; padding-right: 6px; font-variant-numeric: tabular-nums; }
+
+.table { margin: 0 0 30px; }
+.table table { border-collapse: collapse; margin-top: 8px; font-variant-numeric: tabular-nums; }
+.table th, .table td { padding: 5px 26px 3px 0; border-bottom: 1px solid var(--line); text-align: left; font-weight: 400; }
+.table thead th { font-weight: 600; vertical-align: bottom; }
+.sources .filters { margin-bottom: 18px; }
+.source-list { display: grid; gap: 14px; max-width: 980px; margin-bottom: 20px; }
+.source-list li > p { margin: 2px 0 0; color: var(--soft); font-size: 16px; }
+.source-list .mark { color: var(--leaf); }
+
+.glossary dl { columns: 3 300px; column-gap: 44px; margin: 14px 0 0; }
+.glossary div { break-inside: avoid; margin-bottom: 14px; }
+.glossary dt { font-weight: 600; }
+.glossary dt::first-letter { text-transform: uppercase; }
+.glossary dd { margin: 0; font-size: 16px; line-height: 1.45; }
+.glossary a { color: var(--soft); }
+
+@media (max-width: 900px) {
+  .kinds { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .kinds { grid-template-columns: minmax(0, 1fr); }
+  .quiz { margin-inline: calc(-1 * var(--edge)); padding-inline: var(--edge); }
+  .quiz .row button { width: 100%; justify-content: flex-start; }
+  .table th, .table td { padding-right: 12px; font-size: 16px; }
+}
