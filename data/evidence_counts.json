@@ -1,0 +1,164 @@
+{
+ "aloe-vera": {
+  "animal_or_lab": 6,
+  "case_report": 1,
+  "human_trial": 6,
+  "review": 4,
+  "systematic_review": 3
+ },
+ "amla": {
+  "animal_or_lab": 6,
+  "human_trial": 6,
+  "review": 1,
+  "systematic_review": 1,
+  "traditional_use": 1
+ },
+ "arjuna": {
+  "animal_or_lab": 4,
+  "review": 1,
+  "systematic_review": 1
+ },
+ "ashwagandha": {
+  "animal_or_lab": 4,
+  "case_report": 3,
+  "human_trial": 8,
+  "review": 5,
+  "systematic_review": 4
+ },
+ "babul": {
+  "animal_or_lab": 5,
+  "review": 1
+ },
+ "bael": {
+  "animal_or_lab": 7,
+  "review": 2
+ },
+ "bhringraj": {
+  "animal_or_lab": 3,
+  "review": 2,
+  "traditional_use": 1
+ },
+ "brahmi": {
+  "animal_or_lab": 5,
+  "case_report": 1,
+  "human_trial": 5,
+  "review": 5
+ },
+ "giloy": {
+  "animal_or_lab": 6,
+  "case_report": 1,
+  "human_trial": 2,
+  "review": 3
+ },
+ "ginger": {
+  "animal_or_lab": 2,
+  "case_report": 3,
+  "human_trial": 8,
+  "review": 6,
+  "systematic_review": 5
+ },
+ "guggulu": {
+  "animal_or_lab": 7,
+  "human_trial": 1,
+  "review": 3
+ },
+ "hibiscus": {
+  "animal_or_lab": 3,
+  "review": 2
+ },
+ "kalmegh": {
+  "animal_or_lab": 9,
+  "human_trial": 4,
+  "review": 3,
+  "systematic_review": 2
+ },
+ "lemongrass": {
+  "animal_or_lab": 6,
+  "review": 3
+ },
+ "lotus": {
+  "animal_or_lab": 5,
+  "review": 3
+ },
+ "mandukaparni": {
+  "animal_or_lab": 4,
+  "human_trial": 6,
+  "review": 4,
+  "systematic_review": 2
+ },
+ "mehndi": {
+  "animal_or_lab": 4,
+  "case_report": 3,
+  "review": 3
+ },
+ "methi": {
+  "animal_or_lab": 6,
+  "case_report": 1,
+  "human_trial": 5,
+  "review": 5,
+  "systematic_review": 5
+ },
+ "mulethi": {
+  "animal_or_lab": 6,
+  "case_report": 3,
+  "human_trial": 6,
+  "review": 4,
+  "systematic_review": 3
+ },
+ "neem": {
+  "animal_or_lab": 8,
+  "case_report": 2,
+  "human_trial": 1,
+  "review": 5
+ },
+ "pomegranate": {
+  "animal_or_lab": 6,
+  "case_report": 2,
+  "human_trial": 6,
+  "review": 5,
+  "systematic_review": 3
+ },
+ "pudina": {
+  "animal_or_lab": 4,
+  "human_trial": 1,
+  "review": 1
+ },
+ "punarnava": {
+  "animal_or_lab": 4,
+  "review": 2
+ },
+ "sadaphuli": {
+  "animal_or_lab": 4,
+  "case_report": 1,
+  "review": 3
+ },
+ "sandalwood": {
+  "animal_or_lab": 3,
+  "review": 1
+ },
+ "sarpagandha": {
+  "animal_or_lab": 3
+ },
+ "shatavari": {
+  "animal_or_lab": 3,
+  "human_trial": 7,
+  "review": 1
+ },
+ "tulsi": {
+  "animal_or_lab": 5,
+  "human_trial": 1,
+  "review": 3,
+  "systematic_review": 1
+ },
+ "turmeric": {
+  "animal_or_lab": 4,
+  "case_report": 3,
+  "human_trial": 6,
+  "review": 5,
+  "systematic_review": 6
+ },
+ "vasaka": {
+  "animal_or_lab": 4,
+  "human_trial": 1
+ }
+}

@@ -134,7 +134,16 @@ def store(sources: list[Source]) -> dict[str, int]:
         connection.execute("DELETE FROM sources WHERE NOT id = ANY(%s)", ([s.id for s in sources],))
         connection.execute("DELETE FROM answers")  # they may cite passages that changed
         write_csv(connection)
+        write_counts(connection)
     return {"sources": len(sources), "chunks": len(rows), "embedded now": len(changed)}
+
+
+def write_counts(connection) -> None:
+    """How many sources of each kind the app has for a plant. The compare panel shows it."""
+    counts: dict[str, dict[str, int]] = {}
+    for r in connection.execute("SELECT unnest(plant_ids) AS plant, evidence_type, count(*) AS n FROM sources GROUP BY 1, 2 ORDER BY 1, 2"):
+        counts.setdefault(r["plant"], {})[r["evidence_type"]] = r["n"]
+    (config.DATA / "evidence_counts.json").write_text(json.dumps(counts, indent=1) + "\n", encoding="utf-8", newline="\n")
 
 
 def write_csv(connection) -> None:
