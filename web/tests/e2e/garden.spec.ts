@@ -361,8 +361,11 @@ base('the quality page shows the results and the questions that went wrong', asy
   await expect(page.getByRole('row', { name: /^Claims supported by their citation/ })).toBeVisible()
   await expect(page.getByRole('row', { name: /^Answered when the sources hold an answer/ }).first()).toContainText('28 of 36 (78%)') // the first run on the device
   await expect(page.getByRole('status')).toHaveText(/^\d+ of 50$/)
-  await page.locator('details.wrong').first().locator('summary').click()
-  await expect(page.getByText(/^Expected .* Got /).first()).toBeVisible()
+  for (const run of ['On the device, held out, first time', 'Language model, held out']) {
+    await page.getByLabel('Which answers').selectOption(run)
+    await page.locator('details.wrong').first().locator('summary').click()
+    await expect(page.getByText(/^Expected .* Got /).first()).toBeVisible()
+  }
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
 })
 

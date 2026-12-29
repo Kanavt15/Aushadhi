@@ -6,7 +6,7 @@ import '../ui/base.css'
 import '../pages/pages.css'
 import './evals.css'
 import { plantById, type PlantId } from '../plants'
-import { ANSWERS, DEVICE, faults, FIRST, NOTES, PHOTOS, SEARCH, words, type Row, type Split } from './results'
+import { ANSWERS, DEVICE, RUNS, faults, FIRST, NOTES, PHOTOS, SEARCH, words, type Row, type Split } from './results'
 
 const SPLITS = [['held_out', 'Held out'], ['development', 'Development']] as const
 const HIDDEN = new Set(['split', 'model', 'questions'])
@@ -155,20 +155,20 @@ function Photos() {
 }
 
 function Questions() {
-  const [split, setSplit] = useState<Split>('held_out')
-  const [onlyFaults, setOnlyFaults] = useState(true)
-  const all = ANSWERS[split].answers, shown = onlyFaults ? all.filter(r => faults(r).length) : all
+  const [run, setRun] = useState(0), [onlyFaults, setOnlyFaults] = useState(true)
+  const all = RUNS[run]![1], shown = onlyFaults ? all.filter(r => faults(r).length) : all
   return (
     <>
       <h2>Every question</h2>
       <div className="filters">
-        <div role="group" aria-label="Which questions">
-          {SPLITS.map(([id, name]) => <button key={id} aria-pressed={id === split} onClick={() => setSplit(id)}>{name}</button>)}
-        </div>
+        <label>
+          Which answers
+          <select value={run} onChange={e => setRun(Number(e.target.value))}>{RUNS.map(([name], i) => <option key={name} value={i}>{name}</option>)}</select>
+        </label>
         <label className="check"><input type="checkbox" checked={onlyFaults} onChange={e => setOnlyFaults(e.target.checked)} /> Only the ones with a fault</label>
         <span role="status">{shown.length} of {all.length}</span>
       </div>
-      {shown.map(r => <Question key={r.id} row={r} />)}
+      {shown.map(r => <Question key={`${run} ${r.id}`} row={r} />)}
     </>
   )
 }
@@ -178,14 +178,14 @@ function Question({ row }: { row: Row }) {
   return (
     <details className={wrong.length ? 'wrong' : undefined}>
       <summary><span lang={row.language}>{row.question}</span>{wrong.map(w => <small key={w}>{w}</small>)}</summary>
-      {row.english !== row.question && <p>In English: {row.english}</p>}
-      <p>Expected {words(row.expected)}. Got {words(row.outcome)} in {row.total_s} seconds.</p>
+      {row.english && row.english !== row.question && <p>In English: {row.english}</p>}
+      <p>Expected {words(row.expected)}. Got {words(row.outcome)}{row.total_s !== undefined && ` in ${row.total_s} seconds`}.</p>
       <ul>
         {row.claims.map(c => (
           <li key={c.text}>
             {c.text} <b>{EVIDENCE[c.evidence][0]}.</b>{' '}
             {c.supported === false && <em>Marked as not supported. </em>}
-            {c.sources.map(s => <a key={s.id} href={s.url} target="_blank" rel="noreferrer">{s.title} ({s.licence})</a>)}
+            {c.sources.map(s => <a key={s.id} href={s.url} target="_blank" rel="noreferrer">{s.title}{s.licence && ` (${s.licence})`}</a>)}
           </li>
         ))}
       </ul>
