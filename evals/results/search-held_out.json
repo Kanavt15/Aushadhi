@@ -1,0 +1,56 @@
+{
+  "split": "held_out",
+  "questions": 36,
+  "methods": {
+    "keyword": {
+      "recall@5, key": 0.472,
+      "MRR, key": 0.237,
+      "recall@5, key or judged": 0.833,
+      "MRR, key or judged": 0.665,
+      "median ms": 7
+    },
+    "vector": {
+      "recall@5, key": 0.611,
+      "MRR, key": 0.362,
+      "recall@5, key or judged": 0.944,
+      "MRR, key or judged": 0.896,
+      "median ms": 301
+    },
+    "merged": {
+      "recall@5, key": 0.611,
+      "MRR, key": 0.318,
+      "recall@5, key or judged": 0.944,
+      "MRR, key or judged": 0.791,
+      "median ms": 307
+    },
+    "reranked": {
+      "recall@5, key": 0.528,
+      "MRR, key": 0.417,
+      "recall@5, key or judged": 0.944,
+      "MRR, key or judged": 0.931,
+      "median ms": 1858
+    }
+  },
+  "missed": {
+    "keyword": [
+      "answerable-49",
+      "false_claim-09",
+      "false_claim-11",
+      "false_claim-12",
+      "hindi_marathi-15",
+      "confusing_name-10"
+    ],
+    "vector": [
+      "false_claim-07",
+      "false_claim-11"
+    ],
+    "merged": [
+      "false_claim-11",
+      "confusing_name-10"
+    ],
+    "reranked": [
+      "false_claim-07",
+      "false_claim-11"
+    ]
+  }
+}

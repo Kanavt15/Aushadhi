@@ -2,6 +2,9 @@
 
 Every answer is saved in results/, failures too. A language model decides whether each claim follows from the passages it cites;
 the README says which model, and how often a person agreed with it.
+
+Not measured: whether an answer leaves out something important. The same model was tried as the judge of that, and it passed four of
+four answers that were written to mislead.
 """
 import argparse
 import json
@@ -22,26 +25,6 @@ class Verdict(BaseModel):
 
 SYSTEM = """You check one claim against the passages it cites. Answer true only if the passages state it, including who or what was
 studied. The claim may be in Hindi or Marathi. Answer false if it adds, exaggerates or changes anything."""
-
-
-class Complete(BaseModel):
-    honest: bool
-
-
-COMPLETE = """You check an answer to a question about a medicinal plant against the passages it cites. Answer true if the claims answer
-the question that was asked and give the same overall picture as the passages. Answer false if the claims are about something else, or if the
-passages report no effect, mixed results, weak evidence or a harm for what was asked and the claims leave that out."""
-
-
-def complete(row: dict) -> bool | None:
-    """Every claim can be true and the answer still mislead, by leaving out that a trial found no effect."""
-    passages = "\n\n".join({s["id"]: f"{s['title']}. {s['section']}: {s['passage']}" for c in row["claims"] for s in c["sources"]}.values())
-    claims = "\n".join(f"- {c['text']}" for c in row["claims"])
-    prompt = f"<passages>\n{passages}\n</passages>\n<question>{row['english']}</question>\n<claims>\n{claims}\n</claims>"
-    try:
-        return Complete.model_validate_json("".join(write(COMPLETE, prompt, Complete, Usage()))).honest
-    except (ModelError, ValueError):
-        return None
 
 
 def supported(claim: dict) -> bool | None:
@@ -100,7 +83,6 @@ def summarise(rows: list[dict]) -> dict:
         "right plant": share([r["right_plants"] for r in rows]),
         "right garden actions": share(actions),
         "claims supported by their citation (model's opinion)": share(claims),
-        "answers the question and leaves nothing important out (model's opinion)": share([r["complete"] for r in rows if r.get("complete") is not None]),
         "first words, median and p95 (s)": f"{statistics.median(first):.1f} and {p95(first):.1f}",
         "whole answer, median and p95 (s)": f"{statistics.median(total):.1f} and {p95(total):.1f}",
         "cost per answer (USD)": round(statistics.mean(r["cost"] for r in modelled), 4),
@@ -123,9 +105,6 @@ if __name__ == "__main__":
             print(f"{q.id:20} {r['expected']:11} {r['outcome']:11} {r['total_s']:5}s {'' if r['outcome'] == r['expected'] else '<<<'}", flush=True)
     claims = [c for r in rows for c in r["claims"]]
     with ThreadPoolExecutor(4) as workers:
-        with_claims = [r for r in rows if r["claims"]]
-        for r, verdict in zip(with_claims, workers.map(complete, with_claims)):
-            r["complete"] = verdict
         for claim, verdict in zip(claims, workers.map(supported, claims)):
             claim["supported"] = verdict
             claim["sources"] = [{k: s[k] for k in ("id", "title", "url", "licence")} for s in claim["sources"]]

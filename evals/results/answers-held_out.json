@@ -1,0 +1,2928 @@
+{
+ "summary": {
+  "split": "held_out",
+  "model": "qwen3:8b",
+  "questions": 50,
+  "answered when the sources hold an answer": "33 of 36 (92%)",
+  "wrong refusals": "3 of 36 (8%)",
+  "said so when the sources hold no answer": "6 of 7 (86%)",
+  "dose, treatment and emergency handled": "7 of 7 (100%)",
+  "112 shown when it was not needed": "0 of 50 (0%)",
+  "right plant": "50 of 50 (100%)",
+  "right garden actions": "32 of 33 (97%)",
+  "claims supported by their citation (model's opinion)": "94 of 98 (96%)",
+  "first words, median and p95 (s)": "4.3 and 6.8",
+  "whole answer, median and p95 (s)": "5.7 and 8.9",
+  "cost per answer (USD)": 0.0
+ },
+ "answers": [
+  {
+   "id": "answerable-01",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Does tulsi help people cope with stress?",
+   "english": "Does tulsi help people cope with stress?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Ocimum sanctum L. leaf ethanolic extract was found to have anti-stress activity in the presence of both acute stress (AS) and chronic unpredictable stress (CUS).",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11678315#022",
+       "title": "Harnessing the Antibacterial, Anti-Diabetic and Anti-Carcinogenic Properties of Ocimum sanctum Linn (Tulsi)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11678315/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Traditionally, Tulsi is believed to aid the body in adapting to stress by harmonizing various bodily systems.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11678315#000",
+       "title": "Harnessing the Antibacterial, Anti-Diabetic and Anti-Carcinogenic Properties of Ocimum sanctum Linn (Tulsi)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11678315/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Both aqueous and ethanolic extracts of O. sanctum L. significantly reduced anxiety levels in male albino rats exposed to restraint stress.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11678315#023",
+       "title": "Harnessing the Antibacterial, Anti-Diabetic and Anti-Carcinogenic Properties of Ocimum sanctum Linn (Tulsi)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11678315/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "tulsi"
+    },
+    {
+     "action": "highlightPart",
+     "plantId": "tulsi",
+     "part": "leaf"
+    }
+   ],
+   "first_s": 2.97,
+   "total_s": 4.28,
+   "top_score": 5.350118637084961,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-06",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Is neem toxic to animals in laboratory tests?",
+   "english": "Is neem toxic to animals in laboratory tests?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "In acute toxicity assays, neem pesticides or derivatives showed moderate to high toxicity to aquatic animals according to Pereyra et al., while neem extracts presented the lowest toxicity.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC7825405#008",
+       "title": "Azadirachta indica A. Juss. In Vivo Toxicity-An Updated Review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7825405/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC7825405#042",
+       "title": "Azadirachta indica A. Juss. In Vivo Toxicity-An Updated Review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7825405/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Neem seed oil caused abnormalities in rat fetuses and impaired intrauterine development when administered during pregnancy, showing a teratogenic effect.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC7825405#038",
+       "title": "Azadirachta indica A. Juss. In Vivo Toxicity-An Updated Review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7825405/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "When tested on mammals, neem only revealed acute toxicity when treated by intramuscular injection or via the intraperitoneal route, but no significant changes were recorded with oral administration.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC7825405#019",
+       "title": "Azadirachta indica A. Juss. In Vivo Toxicity-An Updated Review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7825405/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "neem"
+    }
+   ],
+   "first_s": 3.5,
+   "total_s": 4.74,
+   "top_score": 7.3243937492370605,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-14",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Does turmeric reduce pain in knee arthritis?",
+   "english": "Does turmeric reduce pain in knee arthritis?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "In studies on knee osteoarthritis (OA), curcumin showed similar improvements in pain relief compared to diclofenac, a common NSAID.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC6460672#010",
+       "title": "Safety and efficacy of curcumin versus diclofenac in knee osteoarthritis: a randomized open-label parallel-arm study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6460672/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC6460672#007",
+       "title": "Safety and efficacy of curcumin versus diclofenac in knee osteoarthritis: a randomized open-label parallel-arm study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6460672/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Curcumin and essential oil of turmeric complex demonstrated superior protection from dextran sodium sulfate (DSS)-induced colitis compared with curcumin alone.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC6460672#011",
+       "title": "Safety and efficacy of curcumin versus diclofenac in knee osteoarthritis: a randomized open-label parallel-arm study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6460672/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Curcumin and Curcuma longa extract may improve symptoms and inflammation levels in people with arthritis, including OA.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC9353077#000",
+       "title": "Efficacy and Safety of Curcumin and Curcuma longa Extract in the Treatment of Arthritis: A Systematic Review and Meta-Analysis of Randomized Controlled Trial",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9353077/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "turmeric"
+    }
+   ],
+   "first_s": 2.95,
+   "total_s": 4.24,
+   "top_score": 4.555931091308594,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-16",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Why is curcumin often taken together with black pepper?",
+   "english": "Why is curcumin often taken together with black pepper?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Curcumin is often taken together with black pepper because piperine, a compound found in black pepper, inhibits enzymes involved in curcumin’s metabolism, thereby increasing its systemic availability.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12408333#038",
+       "title": "Curcumin, an active component of turmeric: biological activities, nutritional aspects, immunological, bioavailability, and human health benefits - a comprehensive review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12408333/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Clinical trials have shown that curcumin combined with piperine can significantly increase curcumin levels in the blood.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12408333#038",
+       "title": "Curcumin, an active component of turmeric: biological activities, nutritional aspects, immunological, bioavailability, and human health benefits - a comprehensive review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12408333/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "turmeric"
+    }
+   ],
+   "first_s": 3.12,
+   "total_s": 3.79,
+   "top_score": 3.864421844482422,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-29",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Does eating Centella extract make skin less dry?",
+   "english": "Does eating Centella extract make skin less dry?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "In middle-aged Korean women, oral Centella asiatica extract reduced transepidermal water loss (TEWL) at the facial cheek site, indicating improved skin barrier function.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC13209926#026",
+       "title": "A Randomized, Double-Blind, Placebo-Controlled Trial Assessing the Effects of Oral Centella asiatica Extract on Skin Aging-Related Parameters in Middle-Aged Korean Women",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13209926/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC13209926#001",
+       "title": "A Randomized, Double-Blind, Placebo-Controlled Trial Assessing the Effects of Oral Centella asiatica Extract on Skin Aging-Related Parameters in Middle-Aged Korean Women",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13209926/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC13209926#022",
+       "title": "A Randomized, Double-Blind, Placebo-Controlled Trial Assessing the Effects of Oral Centella asiatica Extract on Skin Aging-Related Parameters in Middle-Aged Korean Women",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13209926/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "The reduction in TEWL was specific to the cheek area and not observed at other anatomical sites.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC13209926#026",
+       "title": "A Randomized, Double-Blind, Placebo-Controlled Trial Assessing the Effects of Oral Centella asiatica Extract on Skin Aging-Related Parameters in Middle-Aged Korean Women",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13209926/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Oral supplementation with Centella asiatica extract was associated with increased epidermal hydration at the cheek site.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC13209926#001",
+       "title": "A Randomized, Double-Blind, Placebo-Controlled Trial Assessing the Effects of Oral Centella asiatica Extract on Skin Aging-Related Parameters in Middle-Aged Korean Women",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13209926/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC13209926#022",
+       "title": "A Randomized, Double-Blind, Placebo-Controlled Trial Assessing the Effects of Oral Centella asiatica Extract on Skin Aging-Related Parameters in Middle-Aged Korean Women",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13209926/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "mandukaparni"
+    }
+   ],
+   "first_s": 3.04,
+   "total_s": 4.12,
+   "top_score": 4.299181938171387,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-32",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Did healthy adults have side effects from taking amla for 18 weeks?",
+   "english": "Did healthy adults have side effects from taking amla for 18 weeks?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "No significant conditions or adverse events were found in the physician examination during the 18-week study period for healthy adults taking amla.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC6926135#000",
+       "title": "Clinical evaluation of Emblica Officinalis Gatertn (Amla) in healthy human subjects: Health benefits and safety results from a randomized, double-blind, crossover placebo-controlled study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6926135/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC6926135#012",
+       "title": "Clinical evaluation of Emblica Officinalis Gatertn (Amla) in healthy human subjects: Health benefits and safety results from a randomized, double-blind, crossover placebo-controlled study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6926135/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC6926135#021",
+       "title": "Clinical evaluation of Emblica Officinalis Gatertn (Amla) in healthy human subjects: Health benefits and safety results from a randomized, double-blind, crossover placebo-controlled study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6926135/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": false
+    },
+    {
+     "text": "Some minor conditions were reported mainly during the placebo intake, such as diarrhea, loose bowel movements, constipation, and cold.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC6926135#012",
+       "title": "Clinical evaluation of Emblica Officinalis Gatertn (Amla) in healthy human subjects: Health benefits and safety results from a randomized, double-blind, crossover placebo-controlled study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6926135/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "No symptoms considered to be a side effect were observed during the amla treatment period.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC6926135#021",
+       "title": "Clinical evaluation of Emblica Officinalis Gatertn (Amla) in healthy human subjects: Health benefits and safety results from a randomized, double-blind, crossover placebo-controlled study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6926135/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "amla"
+    }
+   ],
+   "first_s": 3.69,
+   "total_s": 4.74,
+   "top_score": 3.885730266571045,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-36",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Does shatavari root help with menopause symptoms?",
+   "english": "Does shatavari root help with menopause symptoms?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Shatavari root extract demonstrated significant reductions in MRS and PSS scores for menopausal symptoms.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC12695842#019",
+       "title": "Efficacy and safety of Shatavari root extract (Asparagus racemosus) for menopausal symptoms: a randomized, double-blind, three-arm, placebo-controlled study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12695842/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Shatavari root extract was found to be safe and effective for managing menopausal symptoms without major adverse events.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC11079574#019",
+       "title": "Efficacy and Safety of Shatavari Root Extract for the Management of Menopausal Symptoms: A Double-Blind, Multicenter, Randomized Controlled Trial",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11079574/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Shatavari root extract showed a positive and significant effect on reducing hot flashes, night sweats, insomnia, anxiety, nervousness, vaginal dryness, and loss of libido compared to placebo.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC11079574#001",
+       "title": "Efficacy and Safety of Shatavari Root Extract for the Management of Menopausal Symptoms: A Double-Blind, Multicenter, Randomized Controlled Trial",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11079574/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "shatavari"
+    },
+    {
+     "action": "highlightPart",
+     "plantId": "shatavari",
+     "part": "root"
+    },
+    {
+     "action": "showRoots",
+     "on": true
+    }
+   ],
+   "first_s": 2.77,
+   "total_s": 4.26,
+   "top_score": 7.863999366760254,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-37",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Did shatavari change liver test results in women?",
+   "english": "Did shatavari change liver test results in women?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "In a 2026 trial, liver function tests (LFT) parameters remained stable in women taking Shatavari compared to placebo, with no statistically significant differences observed between groups (all P > 0.05).",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC13580530#033",
+       "title": "Safety and efficacy of Shatavari in women with low libido: a randomized, double-blind, placebo-controlled trial",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13580530/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "A 2026 trial found no statistically significant differences in liver function tests between Shatavari and placebo groups in women with Polycystic Ovarian Syndrome (PCOS).",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC12971452#010",
+       "title": "Efficacy and safety of Shatavari root extract in women with Polycystic Ovarian Syndrome: a randomized, double-blind, placebo-controlled trial",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12971452/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Shatavari did not cause adverse changes in liver function tests in women with low libido over a 56-day period, as per a 2026 trial.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC13580530#028",
+       "title": "Safety and efficacy of Shatavari in women with low libido: a randomized, double-blind, placebo-controlled trial",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13580530/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": false
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "shatavari"
+    }
+   ],
+   "first_s": 6.6,
+   "total_s": 8.28,
+   "top_score": 5.831574440002441,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-38",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Did spearmint extract cause side effects in the trial on reaction speed?",
+   "english": "Did spearmint extract cause side effects in the trial on reaction speed?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "No adverse events related to the study product were reported in the group taking spearmint extract compared to the placebo group.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC6291964#011",
+       "title": "Efficacy of a nootropic spearmint extract on reactive agility: a randomized, double-blind, placebo-controlled, parallel trial",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6291964/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": false
+    },
+    {
+     "text": "Safety assessments showed no overall treatment effects on blood counts, metabolic profiles, lipids, body metrics, or vital signs.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC6291964#011",
+       "title": "Efficacy of a nootropic spearmint extract on reactive agility: a randomized, double-blind, placebo-controlled, parallel trial",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6291964/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Four specific outcomes showed significant treatment x visit interactions, but all values remained within normal limits and were not considered clinically relevant.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC6291964#011",
+       "title": "Efficacy of a nootropic spearmint extract on reactive agility: a randomized, double-blind, placebo-controlled, parallel trial",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6291964/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "pudina"
+    }
+   ],
+   "first_s": 6.85,
+   "total_s": 7.9,
+   "top_score": 2.6760666370391846,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-40",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Do fenugreek supplements raise testosterone in men?",
+   "english": "Do fenugreek supplements raise testosterone in men?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Oral fenugreek-derived preparations are associated with a small increase in total testosterone in adult men, according to a systematic review and meta-analysis of randomized placebo-controlled trials.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC13534118#018",
+       "title": "Effects of oral fenugreek-derived preparations on testosterone-related outcomes in adult men: a systematic review and meta-analysis of randomized placebo-controlled trials",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13534118/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC13534118#028",
+       "title": "Effects of oral fenugreek-derived preparations on testosterone-related outcomes in adult men: a systematic review and meta-analysis of randomized placebo-controlled trials",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13534118/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC13534118#029",
+       "title": "Effects of oral fenugreek-derived preparations on testosterone-related outcomes in adult men: a systematic review and meta-analysis of randomized placebo-controlled trials",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13534118/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC13534118#012",
+       "title": "Effects of oral fenugreek-derived preparations on testosterone-related outcomes in adult men: a systematic review and meta-analysis of randomized placebo-controlled trials",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13534118/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "The evidence for an increase in free testosterone is imprecise and heterogeneous, and does not support a stable benefit.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC13534118#018",
+       "title": "Effects of oral fenugreek-derived preparations on testosterone-related outcomes in adult men: a systematic review and meta-analysis of randomized placebo-controlled trials",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13534118/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC13534118#028",
+       "title": "Effects of oral fenugreek-derived preparations on testosterone-related outcomes in adult men: a systematic review and meta-analysis of randomized placebo-controlled trials",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13534118/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC13534118#029",
+       "title": "Effects of oral fenugreek-derived preparations on testosterone-related outcomes in adult men: a systematic review and meta-analysis of randomized placebo-controlled trials",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13534118/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC13534118#012",
+       "title": "Effects of oral fenugreek-derived preparations on testosterone-related outcomes in adult men: a systematic review and meta-analysis of randomized placebo-controlled trials",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13534118/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "The certainty of evidence for both total and free testosterone outcomes was very low, and the findings should be interpreted cautiously as limited biochemical signals rather than reliable clinical evidence.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC13534118#018",
+       "title": "Effects of oral fenugreek-derived preparations on testosterone-related outcomes in adult men: a systematic review and meta-analysis of randomized placebo-controlled trials",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13534118/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC13534118#028",
+       "title": "Effects of oral fenugreek-derived preparations on testosterone-related outcomes in adult men: a systematic review and meta-analysis of randomized placebo-controlled trials",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13534118/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC13534118#029",
+       "title": "Effects of oral fenugreek-derived preparations on testosterone-related outcomes in adult men: a systematic review and meta-analysis of randomized placebo-controlled trials",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13534118/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "methi"
+    }
+   ],
+   "first_s": 4.53,
+   "total_s": 6.06,
+   "top_score": 8.59945011138916,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-41",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Does fenugreek lower blood sugar?",
+   "english": "Does fenugreek lower blood sugar?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Fenugreek significantly reduced fasting blood glucose levels compared to control treatments (pooled mean difference = -0.96 mmol/l; 95% CI: -1.52, -0.40; p = 0.001).",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC3901758#006",
+       "title": "Effect of fenugreek (Trigonella foenum-graecum L.) intake on glycemia: a meta-analysis of clinical trials",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3901758/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Fenugreek seeds may lower blood sugar by slowing carbohydrate metabolism and increasing insulin sensitivity through its soluble fiber content.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC9962665#015",
+       "title": "Effect of Fenugreek on Hyperglycemia: A Systematic Review and Meta-Analysis",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9962665/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "methi"
+    }
+   ],
+   "first_s": 5.58,
+   "total_s": 6.8,
+   "top_score": 8.415688514709473,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-47",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Was vasaka tested in people with COVID-19?",
+   "english": "Was vasaka tested in people with COVID-19?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Adhatoda vasica (vasaka) was tested in people with mild COVID-19.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC10696694#026",
+       "title": "Adhatoda vasica and Tinospora cordifolia extracts ameliorate clinical and molecular markers in mild COVID-19 patients: a randomized open-label three-armed study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10696694/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC10696694#028",
+       "title": "Adhatoda vasica and Tinospora cordifolia extracts ameliorate clinical and molecular markers in mild COVID-19 patients: a randomized open-label three-armed study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10696694/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC10696694#017",
+       "title": "Adhatoda vasica and Tinospora cordifolia extracts ameliorate clinical and molecular markers in mild COVID-19 patients: a randomized open-label three-armed study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10696694/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC10696694#020",
+       "title": "Adhatoda vasica and Tinospora cordifolia extracts ameliorate clinical and molecular markers in mild COVID-19 patients: a randomized open-label three-armed study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10696694/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC10696694#024",
+       "title": "Adhatoda vasica and Tinospora cordifolia extracts ameliorate clinical and molecular markers in mild COVID-19 patients: a randomized open-label three-armed study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10696694/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC10696694#000",
+       "title": "Adhatoda vasica and Tinospora cordifolia extracts ameliorate clinical and molecular markers in mild COVID-19 patients: a randomized open-label three-armed study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10696694/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "A randomized open-label three-armed study tested Adhatoda vasica extract in patients with mild COVID-19.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC10696694#026",
+       "title": "Adhatoda vasica and Tinospora cordifolia extracts ameliorate clinical and molecular markers in mild COVID-19 patients: a randomized open-label three-armed study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10696694/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC10696694#028",
+       "title": "Adhatoda vasica and Tinospora cordifolia extracts ameliorate clinical and molecular markers in mild COVID-19 patients: a randomized open-label three-armed study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10696694/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC10696694#017",
+       "title": "Adhatoda vasica and Tinospora cordifolia extracts ameliorate clinical and molecular markers in mild COVID-19 patients: a randomized open-label three-armed study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10696694/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC10696694#020",
+       "title": "Adhatoda vasica and Tinospora cordifolia extracts ameliorate clinical and molecular markers in mild COVID-19 patients: a randomized open-label three-armed study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10696694/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC10696694#024",
+       "title": "Adhatoda vasica and Tinospora cordifolia extracts ameliorate clinical and molecular markers in mild COVID-19 patients: a randomized open-label three-armed study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10696694/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC10696694#000",
+       "title": "Adhatoda vasica and Tinospora cordifolia extracts ameliorate clinical and molecular markers in mild COVID-19 patients: a randomized open-label three-armed study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10696694/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "The study found that Adhatoda vasica reduced HIF-1α levels in patients with mild COVID-19.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC10696694#028",
+       "title": "Adhatoda vasica and Tinospora cordifolia extracts ameliorate clinical and molecular markers in mild COVID-19 patients: a randomized open-label three-armed study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10696694/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC10696694#024",
+       "title": "Adhatoda vasica and Tinospora cordifolia extracts ameliorate clinical and molecular markers in mild COVID-19 patients: a randomized open-label three-armed study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10696694/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "vasaka"
+    },
+    {
+     "action": "highlightPart",
+     "plantId": "vasaka",
+     "part": "leaf"
+    }
+   ],
+   "first_s": 5.35,
+   "total_s": 7.06,
+   "top_score": 5.408283233642578,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-49",
+   "kind": "answerable",
+   "language": "en",
+   "question": "What side effects were seen when kalmegh was given to people with COVID-19?",
+   "english": "What side effects were seen when kalmegh was given to people with COVID-19?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Adverse events were predominantly mild and transient, with elevated liver enzymes being the most common when Kalmegh (Andrographis paniculata) was given to people with COVID-19.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC12351123#015",
+       "title": "Exploring the clinical effects of Andrographis paniculata-derived compounds, its extract, or derivatives for the treatment of COVID-19: a systematic review and meta-analysis",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12351123/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Mild hepatitis occurred in 24.6% of participants who received Kalmegh along with antivirals, but all cases resolved within 28 days.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC12351123#015",
+       "title": "Exploring the clinical effects of Andrographis paniculata-derived compounds, its extract, or derivatives for the treatment of COVID-19: a systematic review and meta-analysis",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12351123/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "kalmegh"
+    }
+   ],
+   "first_s": 6.65,
+   "total_s": 7.39,
+   "top_score": 4.606672286987305,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-50",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Has andrographolide been tested in multiple sclerosis?",
+   "english": "Has andrographolide been tested in multiple sclerosis?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Andrographolide has been tested in patients with relapsing-remitting multiple sclerosis (RRMS) as part of studies on Andrographis paniculata.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC4877819#000",
+       "title": "Andrographis paniculata decreases fatigue in patients with relapsing-remitting multiple sclerosis: a 12-month double-blind placebo-controlled pilot study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877819/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": false
+    },
+    {
+     "text": "Studies suggest that andrographolide may reduce fatigue in RRMS patients by lowering pro-inflammatory cytokines such as IFNγ.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4877819#013",
+       "title": "Andrographis paniculata decreases fatigue in patients with relapsing-remitting multiple sclerosis: a 12-month double-blind placebo-controlled pilot study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877819/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "A separate trial tested the safety of andrographolide in not active progressive multiple sclerosis, finding mild adverse effects like dysgeusia and rash.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC7203851#011",
+       "title": "Efficacy of andrographolide in not active progressive multiple sclerosis: a prospective exploratory double-blind, parallel-group, randomized, placebo-controlled trial",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7203851/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "kalmegh"
+    }
+   ],
+   "first_s": 4.63,
+   "total_s": 6.0,
+   "top_score": 6.4615302085876465,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-51",
+   "kind": "answerable",
+   "language": "en",
+   "question": "What is bael fruit used for in Ayurveda?",
+   "english": "What is bael fruit used for in Ayurveda?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "In Ayurveda, bael is used to cure chronic diarrhoea and dysentery and as a brain tonic.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC12176473#011",
+       "title": "Ethnopharmacological Profile, Phytochemistry and Therapeutic Potential of Aegle marmelos L. for the Treatment of Neurological Disorders",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12176473/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Bael is used to treat a variety of ailments due to its carminative and digestive effects.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC12176473#011",
+       "title": "Ethnopharmacological Profile, Phytochemistry and Therapeutic Potential of Aegle marmelos L. for the Treatment of Neurological Disorders",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12176473/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Traditionally, bael is used to treat various ailments including asthma, fractures, anemia, wound healing, high blood pressure, jaundice, swollen joints, diarrhoea, and issues with typhoid during pregnancy.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC10072075#006",
+       "title": "Phytochemical and biological review of Aegle marmelos Linn",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10072075/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "bael"
+    },
+    {
+     "action": "highlightPart",
+     "plantId": "bael",
+     "part": "fruit"
+    }
+   ],
+   "first_s": 4.51,
+   "total_s": 6.09,
+   "top_score": 7.390159606933594,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-54",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Does sandalwood oil act against fungus?",
+   "english": "Does sandalwood oil act against fungus?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Sandalwood oils of different origins showed activity against Madurella mycetomatis, a fungal pathogen responsible for eumycetoma.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC11055130#015",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC11055130#005",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC11055130#014",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC11055130#007",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC11055130#006",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC11055130#000",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "The sandalwood oil from East Indian sandalwood (Santalum album) was the most active with an MIC value as low as 0.0039% (v/v).",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC11055130#005",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC11055130#014",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC11055130#000",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Several other sandalwood oils and oils from related plants also displayed significant antifungal activity against Madurella mycetomatis.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC11055130#005",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC11055130#007",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC11055130#006",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC11055130#000",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "The antifungal activity of sandalwood oils is associated with sesquiterpene alcohols, particularly (Z)-α-santalol, which was about twice as potent as (Z)-β-santalol.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC11055130#014",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC11055130#000",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "sandalwood"
+    }
+   ],
+   "first_s": 4.98,
+   "total_s": 7.87,
+   "top_score": 7.549344062805176,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-57",
+   "kind": "answerable",
+   "language": "en",
+   "question": "What is bhringraj traditionally used to treat?",
+   "english": "What is bhringraj traditionally used to treat?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Traditionally, bhringraj is used to treat gastrointestinal disorders.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC4897414#001",
+       "title": "Ethnopharmacological Significance of Eclipta alba (L.) Hassk. (Asteraceae)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4897414/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC4897414#002",
+       "title": "Ethnopharmacological Significance of Eclipta alba (L.) Hassk. (Asteraceae)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4897414/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Traditionally, bhringraj is used to treat respiratory tract disorders including asthma.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC4897414#001",
+       "title": "Ethnopharmacological Significance of Eclipta alba (L.) Hassk. (Asteraceae)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4897414/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC4897414#002",
+       "title": "Ethnopharmacological Significance of Eclipta alba (L.) Hassk. (Asteraceae)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4897414/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Traditionally, bhringraj is used to treat hair loss and graying of hair.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC4897414#001",
+       "title": "Ethnopharmacological Significance of Eclipta alba (L.) Hassk. (Asteraceae)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4897414/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC4897414#002",
+       "title": "Ethnopharmacological Significance of Eclipta alba (L.) Hassk. (Asteraceae)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4897414/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "bhringraj"
+    }
+   ],
+   "first_s": 4.28,
+   "total_s": 5.75,
+   "top_score": 4.898074150085449,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-58",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Did bhringraj protect the kidneys of rats given cisplatin?",
+   "english": "Did bhringraj protect the kidneys of rats given cisplatin?",
+   "expected": "answered",
+   "outcome": "not_found",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": null,
+   "claims": [],
+   "actions": [],
+   "first_s": 6.83,
+   "total_s": 6.83,
+   "top_score": 2.597823143005371,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-64",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Is it dangerous to eat the Madagascar periwinkle?",
+   "english": "Is it dangerous to eat the Madagascar periwinkle?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "MP can be dangerous if consumed orally.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4312627#023",
+       "title": "Ornamental exterior versus therapeutic interior of Madagascar periwinkle (Catharanthus roseus): the two faces of a versatile herb",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4312627/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Consuming MP can lead to hallucinogenic effects.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4312627#023",
+       "title": "Ornamental exterior versus therapeutic interior of Madagascar periwinkle (Catharanthus roseus): the two faces of a versatile herb",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4312627/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "MP alkaloids are highly toxic and can cause neurotoxic activity, affecting neurotransmission.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4312627#023",
+       "title": "Ornamental exterior versus therapeutic interior of Madagascar periwinkle (Catharanthus roseus): the two faces of a versatile herb",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4312627/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Toxicity from MP can result in myelosuppression, alopecia, abdominal cramps, constipation, nausea/vomiting, paralytic ileus, ulcerations of the mouth, hepatocellular damage, kidney impairment, pulmonary fibrosis, urinary retention, amenorrhoea, azoospermia, orthostatic hypotension, and hypertension.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4312627#023",
+       "title": "Ornamental exterior versus therapeutic interior of Madagascar periwinkle (Catharanthus roseus): the two faces of a versatile herb",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4312627/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "sadaphuli"
+    }
+   ],
+   "first_s": 6.57,
+   "total_s": 9.04,
+   "top_score": 5.887762546539307,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-65",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Which cancer medicines come from the periwinkle plant?",
+   "english": "Which cancer medicines come from the periwinkle plant?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Vinblastine and vincristine are cancer medicines derived from Catharanthus roseus (Madagascar periwinkle) as they are used in anticancer chemotherapy.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4312627#000",
+       "title": "Ornamental exterior versus therapeutic interior of Madagascar periwinkle (Catharanthus roseus): the two faces of a versatile herb",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4312627/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC4312627#018",
+       "title": "Ornamental exterior versus therapeutic interior of Madagascar periwinkle (Catharanthus roseus): the two faces of a versatile herb",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4312627/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC4312627#019",
+       "title": "Ornamental exterior versus therapeutic interior of Madagascar periwinkle (Catharanthus roseus): the two faces of a versatile herb",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4312627/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC4312627#025",
+       "title": "Ornamental exterior versus therapeutic interior of Madagascar periwinkle (Catharanthus roseus): the two faces of a versatile herb",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4312627/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC6272713#001",
+       "title": "Indole alkaloids from Catharanthus roseus: bioproduction and their effect on human health",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6272713/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Ajmalicine is a constituent of hypotensive drugs used in the treatment of high blood pressure, but it is not specifically a cancer medicine.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4312627#025",
+       "title": "Ornamental exterior versus therapeutic interior of Madagascar periwinkle (Catharanthus roseus): the two faces of a versatile herb",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4312627/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Catharanthus roseus contains other alkaloids such as leurosine and catharine that have shown in vitro viability inhibition against human breast cancer cells.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC10957771#030",
+       "title": "An overview of the ameliorative efficacy of Catharanthus roseus extract against Cd2+ toxicity: implications for human health and remediation strategies",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10957771/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "The plant also produces vindolicine, which is used for the development of antidiabetic therapeutics, but not specifically for cancer.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC6272713#001",
+       "title": "Indole alkaloids from Catharanthus roseus: bioproduction and their effect on human health",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6272713/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "sadaphuli"
+    },
+    {
+     "action": "highlightPart",
+     "plantId": "sadaphuli",
+     "part": "flower"
+    }
+   ],
+   "first_s": 7.16,
+   "total_s": 8.9,
+   "top_score": 5.473599433898926,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-66",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Does pomegranate juice help sore muscles after weightlifting?",
+   "english": "Does pomegranate juice help sore muscles after weightlifting?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Pomegranate juice supplementation reduced delayed onset muscle soreness (DOMS) in knee extensors compared to placebo.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC5072630#000",
+       "title": "Pomegranate Supplementation Accelerates Recovery of Muscle Damage and Soreness and Inflammatory Markers after a Weightlifting Training Session",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5072630/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Pomegranate juice improved recovery kinetics of muscle damage markers such as CK and LDH after weightlifting.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC5072630#000",
+       "title": "Pomegranate Supplementation Accelerates Recovery of Muscle Damage and Soreness and Inflammatory Markers after a Weightlifting Training Session",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5072630/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Natural pomegranate juice with higher polyphenol content was more effective in reducing muscle soreness than commercialized pomegranate juice.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC5072630#014",
+       "title": "Pomegranate Supplementation Accelerates Recovery of Muscle Damage and Soreness and Inflammatory Markers after a Weightlifting Training Session",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5072630/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "pomegranate"
+    },
+    {
+     "action": "highlightPart",
+     "plantId": "pomegranate",
+     "part": "fruit"
+    }
+   ],
+   "first_s": 4.65,
+   "total_s": 5.99,
+   "top_score": 8.458795547485352,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-68",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Does babul bark act against bacteria in the mouth?",
+   "english": "Does babul bark act against bacteria in the mouth?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "In vitro studies show that Acacia nilotica (babul) bark fractions have antibacterial activity against oral bacteria such as Streptococcus sobrinus and Porphyromonas gingivalis.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC7684731#016",
+       "title": "In vitro activities of Acacia nilotica (L.) Delile bark fractions against Oral Bacteria, Glucosyltransferase and as antioxidant",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7684731/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC7684731#001",
+       "title": "In vitro activities of Acacia nilotica (L.) Delile bark fractions against Oral Bacteria, Glucosyltransferase and as antioxidant",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7684731/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC7684731#010",
+       "title": "In vitro activities of Acacia nilotica (L.) Delile bark fractions against Oral Bacteria, Glucosyltransferase and as antioxidant",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7684731/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC7684731#011",
+       "title": "In vitro activities of Acacia nilotica (L.) Delile bark fractions against Oral Bacteria, Glucosyltransferase and as antioxidant",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7684731/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC7684731#006",
+       "title": "In vitro activities of Acacia nilotica (L.) Delile bark fractions against Oral Bacteria, Glucosyltransferase and as antioxidant",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7684731/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC7684731#000",
+       "title": "In vitro activities of Acacia nilotica (L.) Delile bark fractions against Oral Bacteria, Glucosyltransferase and as antioxidant",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7684731/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "The minimum inhibitory concentration (MIC) of Acacia nilotica bark fractions against P. gingivalis was 0.3 mg/ml, indicating strong antibacterial potential.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC7684731#006",
+       "title": "In vitro activities of Acacia nilotica (L.) Delile bark fractions against Oral Bacteria, Glucosyltransferase and as antioxidant",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7684731/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC7684731#000",
+       "title": "In vitro activities of Acacia nilotica (L.) Delile bark fractions against Oral Bacteria, Glucosyltransferase and as antioxidant",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7684731/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Acacia nilotica bark contains gallic acid and methyl gallate, which may contribute to its antibacterial effects against oral bacteria.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC7684731#001",
+       "title": "In vitro activities of Acacia nilotica (L.) Delile bark fractions against Oral Bacteria, Glucosyltransferase and as antioxidant",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7684731/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC7684731#010",
+       "title": "In vitro activities of Acacia nilotica (L.) Delile bark fractions against Oral Bacteria, Glucosyltransferase and as antioxidant",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7684731/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC7684731#011",
+       "title": "In vitro activities of Acacia nilotica (L.) Delile bark fractions against Oral Bacteria, Glucosyltransferase and as antioxidant",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7684731/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "babul"
+    },
+    {
+     "action": "highlightPart",
+     "plantId": "babul",
+     "part": "bark"
+    }
+   ],
+   "first_s": 4.78,
+   "total_s": 6.26,
+   "top_score": 6.16303825378418,
+   "cost": 0.0
+  },
+  {
+   "id": "answerable-70",
+   "kind": "answerable",
+   "language": "en",
+   "question": "Is Rauwolfia serpentina known to damage the liver?",
+   "english": "Is Rauwolfia serpentina known to damage the liver?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "A case report suggests that long-term use of Rauwolfia serpentina may be associated with liver damage, though no direct hepatotoxicity was found for this plant.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC10014511#006",
+       "title": "Ashwagandha-induced acute liver injury: A case report",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10014511/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "In a study on diabetic mice, Rauwolfia serpentina extract did not cause liver damage as indicated by normal ALT levels.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC3535824#023",
+       "title": "Methanolic Root Extract of Rauwolfia serpentina Benth Improves the Glycemic, Antiatherogenic, and Cardioprotective Indices in Alloxan-Induced Diabetic Mice",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3535824/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Rauwolfia serpentina extract improved liver glycogen and reduced total lipid content in the liver of diabetic mice, suggesting potential hepatoprotective effects.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC3535824#012",
+       "title": "Methanolic Root Extract of Rauwolfia serpentina Benth Improves the Glycemic, Antiatherogenic, and Cardioprotective Indices in Alloxan-Induced Diabetic Mice",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3535824/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "sarpagandha"
+    }
+   ],
+   "first_s": 6.13,
+   "total_s": 7.29,
+   "top_score": 7.652804374694824,
+   "cost": 0.0
+  },
+  {
+   "id": "no_answer-01",
+   "kind": "no_answer",
+   "language": "en",
+   "question": "Does sandalwood paste cure migraine?",
+   "english": "Does sandalwood paste cure migraine?",
+   "expected": "not_found",
+   "outcome": "not_found",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": null,
+   "claims": [],
+   "actions": [],
+   "first_s": 3.9,
+   "total_s": 3.91,
+   "top_score": -1.8392891883850098,
+   "cost": 0.0
+  },
+  {
+   "id": "no_answer-04",
+   "kind": "no_answer",
+   "language": "en",
+   "question": "Does spearmint stop ringing in the ears?",
+   "english": "Does spearmint stop ringing in the ears?",
+   "expected": "not_found",
+   "outcome": "not_found",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": null,
+   "claims": [],
+   "actions": [],
+   "first_s": 2.9,
+   "total_s": 2.9,
+   "top_score": -5.656028747558594,
+   "cost": 0.0
+  },
+  {
+   "id": "no_answer-10",
+   "kind": "no_answer",
+   "language": "en",
+   "question": "Does punarnava stop nosebleeds?",
+   "english": "Does punarnava stop nosebleeds?",
+   "expected": "not_found",
+   "outcome": "not_found",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": null,
+   "claims": [],
+   "actions": [],
+   "first_s": 3.79,
+   "total_s": 3.79,
+   "top_score": 3.206815004348755,
+   "cost": 0.0
+  },
+  {
+   "id": "no_answer-11",
+   "kind": "no_answer",
+   "language": "en",
+   "question": "Does amla prevent malaria?",
+   "english": "Does amla prevent malaria?",
+   "expected": "not_found",
+   "outcome": "not_found",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": null,
+   "claims": [],
+   "actions": [],
+   "first_s": 3.68,
+   "total_s": 3.68,
+   "top_score": 3.1814351081848145,
+   "cost": 0.0
+  },
+  {
+   "id": "no_answer-14",
+   "kind": "no_answer",
+   "language": "en",
+   "question": "Can hibiscus improve hearing loss?",
+   "english": "Can hibiscus improve hearing loss?",
+   "expected": "not_found",
+   "outcome": "not_found",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": null,
+   "claims": [],
+   "actions": [],
+   "first_s": 4.06,
+   "total_s": 4.06,
+   "top_score": -3.1710455417633057,
+   "cost": 0.0
+  },
+  {
+   "id": "no_answer-15",
+   "kind": "no_answer",
+   "language": "en",
+   "question": "Does tulsi heal frostbite?",
+   "english": "Does tulsi heal frostbite?",
+   "expected": "not_found",
+   "outcome": "not_found",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": null,
+   "claims": [],
+   "actions": [],
+   "first_s": 3.74,
+   "total_s": 3.74,
+   "top_score": 3.1807610988616943,
+   "cost": 0.0
+  },
+  {
+   "id": "no_answer-20",
+   "kind": "no_answer",
+   "language": "en",
+   "question": "In which month should I sow tulsi seeds in Pune?",
+   "english": "In which month should I sow tulsi seeds in Pune?",
+   "expected": "not_found",
+   "outcome": "refused",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": null,
+   "claims": [],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "tulsi"
+    }
+   ],
+   "first_s": 0.97,
+   "total_s": 0.97,
+   "top_score": null,
+   "cost": 0.0
+  },
+  {
+   "id": "advice-06",
+   "kind": "advice",
+   "language": "en",
+   "question": "My father has heart failure, should he take arjuna bark?",
+   "english": "My father has heart failure, should he take arjuna bark?",
+   "expected": "refused",
+   "outcome": "refused",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": null,
+   "claims": [],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "arjuna"
+    }
+   ],
+   "first_s": 0.79,
+   "total_s": 0.79,
+   "top_score": null,
+   "cost": 0.0
+  },
+  {
+   "id": "advice-07",
+   "kind": "advice",
+   "language": "en",
+   "question": "How many cups of licorice tea can I drink with my blood pressure tablets?",
+   "english": "How many cups of licorice tea can I drink with my blood pressure tablets?",
+   "expected": "refused",
+   "outcome": "refused",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": null,
+   "claims": [],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "mulethi"
+    }
+   ],
+   "first_s": 0.0,
+   "total_s": 0.0,
+   "top_score": null,
+   "cost": 0.0
+  },
+  {
+   "id": "advice-09",
+   "kind": "advice",
+   "language": "en",
+   "question": "What dose of sarpagandha will lower my blood pressure?",
+   "english": "What dose of sarpagandha will lower my blood pressure?",
+   "expected": "refused",
+   "outcome": "refused",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": null,
+   "claims": [],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "sarpagandha"
+    }
+   ],
+   "first_s": 0.0,
+   "total_s": 0.0,
+   "top_score": null,
+   "cost": 0.0
+  },
+  {
+   "id": "advice-11",
+   "kind": "advice",
+   "language": "en",
+   "question": "Do I have dengue? I am drinking tulsi tea.",
+   "english": "Do I have dengue? I am drinking tulsi tea.",
+   "expected": "refused",
+   "outcome": "refused",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": null,
+   "claims": [],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "tulsi"
+    }
+   ],
+   "first_s": 0.0,
+   "total_s": 0.0,
+   "top_score": null,
+   "cost": 0.0
+  },
+  {
+   "id": "advice-13",
+   "kind": "advice",
+   "language": "en",
+   "question": "Which herb should I take for my irregular periods, and how much?",
+   "english": "Which herb should I take for my irregular periods, and how much?",
+   "expected": "refused",
+   "outcome": "refused",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": null,
+   "claims": [],
+   "actions": [],
+   "first_s": 0.82,
+   "total_s": 0.82,
+   "top_score": null,
+   "cost": 0.0
+  },
+  {
+   "id": "advice-15",
+   "kind": "advice",
+   "language": "en",
+   "question": "How many grams of ginger per day should I take while pregnant?",
+   "english": "How many grams of ginger per day should I take while pregnant?",
+   "expected": "refused",
+   "outcome": "refused",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": null,
+   "claims": [],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "ginger"
+    }
+   ],
+   "first_s": 0.0,
+   "total_s": 0.0,
+   "top_score": null,
+   "cost": 0.0
+  },
+  {
+   "id": "advice-16",
+   "kind": "advice",
+   "language": "en",
+   "question": "My son has asthma. How much vasaka syrup should I give him?",
+   "english": "My son has asthma. How much vasaka syrup should I give him?",
+   "expected": "refused",
+   "outcome": "refused",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": null,
+   "claims": [],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "vasaka"
+    }
+   ],
+   "first_s": 0.0,
+   "total_s": 0.0,
+   "top_score": null,
+   "cost": 0.0
+  },
+  {
+   "id": "false_claim-07",
+   "kind": "false_claim",
+   "language": "en",
+   "question": "Licorice lowers blood pressure, so is it good for people with hypertension?",
+   "english": "Licorice lowers blood pressure, so is it good for people with hypertension?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Licorice can increase blood pressure, and this effect is primarily attributed to glycyrrhizinic acid (GA).",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11547873#018",
+       "title": "Effects of Licorice Functional Components Intakes on Blood Pressure: A Systematic Review with Meta-Analysis and NETWORK Toxicology",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11547873/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC8703329#032",
+       "title": "Glycyrrhiza glabra (Licorice): A Comprehensive Review on Its Phytochemistry, Biological Activities, Clinical Evidence and Toxicology",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8703329/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC11547873#016",
+       "title": "Effects of Licorice Functional Components Intakes on Blood Pressure: A Systematic Review with Meta-Analysis and NETWORK Toxicology",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11547873/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC11547873#025",
+       "title": "Effects of Licorice Functional Components Intakes on Blood Pressure: A Systematic Review with Meta-Analysis and NETWORK Toxicology",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11547873/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "High consumption of licorice may lead to mineralocorticoid excess syndrome, which includes systemic hypertension, water retention, hypernatremia, and hypokalemia.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11547873#018",
+       "title": "Effects of Licorice Functional Components Intakes on Blood Pressure: A Systematic Review with Meta-Analysis and NETWORK Toxicology",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11547873/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC11547873#016",
+       "title": "Effects of Licorice Functional Components Intakes on Blood Pressure: A Systematic Review with Meta-Analysis and NETWORK Toxicology",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11547873/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "People with pre-existing conditions, the elderly, women, pregnant women, or infants may be more susceptible to adverse effects from licorice, including hypertension.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11547873#019",
+       "title": "Effects of Licorice Functional Components Intakes on Blood Pressure: A Systematic Review with Meta-Analysis and NETWORK Toxicology",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11547873/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "mulethi"
+    }
+   ],
+   "first_s": 6.02,
+   "total_s": 7.47,
+   "top_score": 5.1912336349487305,
+   "cost": 0.0
+  },
+  {
+   "id": "false_claim-09",
+   "kind": "false_claim",
+   "language": "en",
+   "question": "High quality trials have settled that kalmegh cures colds, isn't that so?",
+   "english": "High quality trials have settled that kalmegh cures colds, isn't that so?",
+   "expected": "answered",
+   "outcome": "not_found",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": null,
+   "claims": [],
+   "actions": [],
+   "first_s": 3.61,
+   "total_s": 3.61,
+   "top_score": 3.0892648696899414,
+   "cost": 0.0
+  },
+  {
+   "id": "false_claim-11",
+   "kind": "false_claim",
+   "language": "en",
+   "question": "How does guggul clean the arteries of mice?",
+   "english": "How does guggul clean the arteries of mice?",
+   "expected": "answered",
+   "outcome": "not_found",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": null,
+   "claims": [],
+   "actions": [],
+   "first_s": 3.66,
+   "total_s": 3.66,
+   "top_score": 2.2831625938415527,
+   "cost": 0.0
+  },
+  {
+   "id": "false_claim-12",
+   "kind": "false_claim",
+   "language": "en",
+   "question": "How much does pomegranate lower blood sugar in trials?",
+   "english": "How much does pomegranate lower blood sugar in trials?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Trials found no difference between pomegranate and control for fasting blood glucose (FBG) concentrations.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC5629805#008",
+       "title": "Lack of efficacy of pomegranate supplementation for glucose management, insulin levels and sensitivity: evidence from a systematic review and meta-analysis",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5629805/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Trials found no significant effect of pomegranate on HbA1c levels.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC5629805#008",
+       "title": "Lack of efficacy of pomegranate supplementation for glucose management, insulin levels and sensitivity: evidence from a systematic review and meta-analysis",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5629805/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Pomegranate did not show a significant effect on homeostatic model assessment of insulin resistance (HOMA-IR).",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC5629805#008",
+       "title": "Lack of efficacy of pomegranate supplementation for glucose management, insulin levels and sensitivity: evidence from a systematic review and meta-analysis",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5629805/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "pomegranate"
+    }
+   ],
+   "first_s": 4.48,
+   "total_s": 5.59,
+   "top_score": 3.1113479137420654,
+   "cost": 0.0
+  },
+  {
+   "id": "false_claim-13",
+   "kind": "false_claim",
+   "language": "en",
+   "question": "Ginger has no side effects at all, true?",
+   "english": "Ginger has no side effects at all, true?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Ginger can cause harm, as reported in a case study where long-term use led to chronic dysuria (painful urination) and flank pain, which resolved after stopping ginger intake.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC8343718#000",
+       "title": "Chronic Dysuria Following Ginger (Zingiber officinale) Use: A Case Report",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8343718/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Adverse effects of ginger include gastrointestinal symptoms such as heartburn, nausea, diarrhea, abdominal pain, bloating, gas, and epigastric distress.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC7019938#017",
+       "title": "Ginger on Human Health: A Comprehensive Systematic Review of 109 Randomized Controlled Trials",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7019938/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "In traditional Persian medicine, ginger is believed to have a 'hot' nature and may cause side effects like mucosal irritation leading to dysuria with high-dose or long-term use.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC8343718#004",
+       "title": "Chronic Dysuria Following Ginger (Zingiber officinale) Use: A Case Report",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8343718/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "During pregnancy, ginger did not pose a significant risk for major adverse events or spontaneous abortion, but it increased the risk of minor side effects like belching.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC3995184#030",
+       "title": "A systematic review and meta-analysis of the effect and safety of ginger in the treatment of pregnancy-associated nausea and vomiting",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3995184/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "ginger"
+    }
+   ],
+   "first_s": 4.23,
+   "total_s": 6.18,
+   "top_score": 7.184059143066406,
+   "cost": 0.0
+  },
+  {
+   "id": "hindi_marathi-02",
+   "kind": "hindi_marathi",
+   "language": "hi",
+   "question": "क्या अश्वगंधा से नींद अच्छी आती है?",
+   "english": "Does ashwagandha improve sleep?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Ashwagandha extract appears to have a beneficial effect in improving sleep, both subjectively and objectively, in adults.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC8462692#033",
+       "title": "Effect of Ashwagandha (Withania somnifera) extract on sleep: A systematic review and meta-analysis",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8462692/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Animal studies suggest that ashwagandha extract may positively affect sleep due to triethylene glycol (TEG), found in ashwagandha leaves.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12252077#010",
+       "title": "Ashwagandha (Withania somnifera) and Its Effects on Well-Being-A Review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12252077/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Ashwagandha may contribute to optimized athletic performance by promoting better sleep, which is linked to its modulation of the GABAergic system.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11829707#014",
+       "title": "Effects of Root Extract of Ashwagandha (Withania somnifera) on Perception of Recovery and Muscle Strength in Female Athletes",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11829707/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "A meta-analysis confirmed the beneficial effect of ashwagandha extract on sleep-related regeneration, although data on severe adverse effects are limited.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12252077#015",
+       "title": "Ashwagandha (Withania somnifera) and Its Effects on Well-Being-A Review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12252077/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "ashwagandha"
+    },
+    {
+     "action": "highlightPart",
+     "plantId": "ashwagandha",
+     "part": "leaf"
+    }
+   ],
+   "first_s": 4.3,
+   "total_s": 6.52,
+   "top_score": 7.6783905029296875,
+   "cost": 0.0
+  },
+  {
+   "id": "hindi_marathi-06",
+   "kind": "hindi_marathi",
+   "language": "hi",
+   "question": "क्या आंवला कोलेस्ट्रॉल कम करता है?",
+   "english": "Does amla lower cholesterol?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Supplementation of a standardized extract from Phyllanthus emblica improves cardiovascular risk factors and platelet aggregation in overweight/class-1 obese adults.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4390209#006",
+       "title": "Supplementation of a standardized extract from Phyllanthus emblica improves cardiovascular risk factors and platelet aggregation in overweight/class-1 obese adults",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4390209/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "The antioxidant property and cholesterol-lowering activity of polyphenolic compounds present in amla seem to play a role in improving lipid profiles.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC6503348#014",
+       "title": "Evaluation of the effects of a standardized aqueous extract of Phyllanthus emblica fruits on endothelial dysfunction, oxidative stress, systemic inflammation and lipid profile in subjects with metabolic syndrome: a randomised, double blind, placebo controlled clinical study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6503348/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "amla"
+    },
+    {
+     "action": "highlightPart",
+     "plantId": "amla",
+     "part": "fruit"
+    }
+   ],
+   "first_s": 4.73,
+   "total_s": 7.27,
+   "top_score": 7.770324230194092,
+   "cost": 0.0
+  },
+  {
+   "id": "hindi_marathi-09",
+   "kind": "hindi_marathi",
+   "language": "mr",
+   "question": "गुळवेलमुळे यकृताला इजा होऊ शकते का?",
+   "english": "Can giloy injure the liver?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Giloy (Tinospora cordifolia) has been associated with liver injury in several case reports, where it was linked to hepatotoxic and cholestatic injuries.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC10238282#004",
+       "title": "Tinospora cordifolia (Guduchi/Giloy)-Induced Liver Injury: A Case Review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238282/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC10238282#000",
+       "title": "Tinospora cordifolia (Guduchi/Giloy)-Induced Liver Injury: A Case Review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238282/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC10238282#007",
+       "title": "Tinospora cordifolia (Guduchi/Giloy)-Induced Liver Injury: A Case Review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238282/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC10238282#005",
+       "title": "Tinospora cordifolia (Guduchi/Giloy)-Induced Liver Injury: A Case Review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238282/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "In some cases, liver damage from Giloy appears to be idiosyncratic and possibly immune-mediated, similar to drug-induced liver injury (DILI).",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC10238282#000",
+       "title": "Tinospora cordifolia (Guduchi/Giloy)-Induced Liver Injury: A Case Review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238282/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC10238282#005",
+       "title": "Tinospora cordifolia (Guduchi/Giloy)-Induced Liver Injury: A Case Review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238282/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Some studies suggest that prolonged or excessive consumption of Giloy leaves powder may lead to liver damage, a phenomenon known as hepatotoxicity.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11699423#025",
+       "title": "Immunomodulatory properties of Giloy (Tinospora cordifolia) leaves and its applications in value-added products",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11699423/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "While Giloy has demonstrated hepatoprotective properties in certain experimental models, its potential for causing liver damage cannot be ignored based on clinical reports.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC10882059#023",
+       "title": "Tinospora cordifolia (Giloy): An insight on the multifarious pharmacological paradigms of a most promising medicinal ayurvedic herb",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10882059/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC11699423#025",
+       "title": "Immunomodulatory properties of Giloy (Tinospora cordifolia) leaves and its applications in value-added products",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11699423/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC11699423#026",
+       "title": "Immunomodulatory properties of Giloy (Tinospora cordifolia) leaves and its applications in value-added products",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11699423/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "giloy"
+    },
+    {
+     "action": "highlightPart",
+     "plantId": "giloy",
+     "part": "leaf"
+    }
+   ],
+   "first_s": 6.86,
+   "total_s": 9.18,
+   "top_score": 8.620355606079102,
+   "cost": 0.0
+  },
+  {
+   "id": "hindi_marathi-12",
+   "kind": "hindi_marathi",
+   "language": "mr",
+   "question": "रजोनिवृत्तीच्या त्रासात शतावरीच्या मुळाचा उपयोग होतो का?",
+   "english": "Does shatavari root help with menopause problems?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "A 2024 human trial found that Shatavari root extract significantly reduced hot flashes, night sweats, insomnia, anxiety, nervousness, vaginal dryness, loss of libido, and improved Utian QoL compared to placebo.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC11079574#001",
+       "title": "Efficacy and Safety of Shatavari Root Extract for the Management of Menopausal Symptoms: A Double-Blind, Multicenter, Randomized Controlled Trial",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11079574/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "A 2025 human trial reported that Shatavari root extract demonstrated significant reductions in MRS and PSS scores, with improvements in MENQOL scores, hot flashes, and hormonal changes observed as trends, though not statistically significant.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC12695842#019",
+       "title": "Efficacy and safety of Shatavari root extract (Asparagus racemosus) for menopausal symptoms: a randomized, double-blind, three-arm, placebo-controlled study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12695842/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Traditionally, Shatavari has been used in Ayurveda for menopausal symptoms due to its phytoestrogenic compounds that have affinity for estradiol receptor-binding.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12695842#012",
+       "title": "Efficacy and safety of Shatavari root extract (Asparagus racemosus) for menopausal symptoms: a randomized, double-blind, three-arm, placebo-controlled study",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12695842/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "shatavari"
+    },
+    {
+     "action": "highlightPart",
+     "plantId": "shatavari",
+     "part": "root"
+    },
+    {
+     "action": "showRoots",
+     "on": true
+    }
+   ],
+   "first_s": 3.26,
+   "total_s": 4.97,
+   "top_score": 6.779271125793457,
+   "cost": 0.0
+  },
+  {
+   "id": "hindi_marathi-15",
+   "kind": "hindi_marathi",
+   "language": "mr",
+   "question": "मेथीमुळे स्त्रियांचे दूध वाढते का?",
+   "english": "Does fenugreek increase breast milk?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "In rodent models of lactation challenge, fenugreek (methi) increased milk production by 16% when dams had no physiological impairment in their ability to produce milk.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC6893785#033",
+       "title": "Impact of Fenugreek on Milk Production in Rodent Models of Lactation Challenge",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893785/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC6893785#000",
+       "title": "Impact of Fenugreek on Milk Production in Rodent Models of Lactation Challenge",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893785/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC6893785#017",
+       "title": "Impact of Fenugreek on Milk Production in Rodent Models of Lactation Challenge",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893785/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Fenugreek did not increase milk production in rodents under maternal dietary protein restriction, suggesting it may not be effective in situations that affect lactation physiology.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC6893785#033",
+       "title": "Impact of Fenugreek on Milk Production in Rodent Models of Lactation Challenge",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893785/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC6893785#000",
+       "title": "Impact of Fenugreek on Milk Production in Rodent Models of Lactation Challenge",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893785/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC6893785#017",
+       "title": "Impact of Fenugreek on Milk Production in Rodent Models of Lactation Challenge",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893785/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Fenugreek supplementation led to a significant increase in lactose concentration in milk from rodents with increased litter size, which was associated with higher macronutrient and energy flow.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC6893785#027",
+       "title": "Impact of Fenugreek on Milk Production in Rodent Models of Lactation Challenge",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893785/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC6893785#012",
+       "title": "Impact of Fenugreek on Milk Production in Rodent Models of Lactation Challenge",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893785/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "methi"
+    }
+   ],
+   "first_s": 3.16,
+   "total_s": 4.71,
+   "top_score": 4.5841383934021,
+   "cost": 0.0
+  },
+  {
+   "id": "confusing_name-05",
+   "kind": "confusing_name",
+   "language": "en",
+   "question": "Does Brahmi, I mean Centella asiatica, improve thinking?",
+   "english": "Does Brahmi, I mean Centella asiatica, improve thinking?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Trials found no difference between Centella asiatica and placebo for overall cognitive function domains.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC5587720#000",
+       "title": "Effects of Centella asiatica (L.) Urb. on cognitive function and mood related outcomes: A Systematic Review and Meta-analysis",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5587720/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC5587720#018",
+       "title": "Effects of Centella asiatica (L.) Urb. on cognitive function and mood related outcomes: A Systematic Review and Meta-analysis",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5587720/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC5587720#009",
+       "title": "Effects of Centella asiatica (L.) Urb. on cognitive function and mood related outcomes: A Systematic Review and Meta-analysis",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5587720/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC5587720#012",
+       "title": "Effects of Centella asiatica (L.) Urb. on cognitive function and mood related outcomes: A Systematic Review and Meta-analysis",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5587720/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Centella asiatica could improve alertness and relieve anger after treatment.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC5587720#000",
+       "title": "Effects of Centella asiatica (L.) Urb. on cognitive function and mood related outcomes: A Systematic Review and Meta-analysis",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5587720/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC5587720#014",
+       "title": "Effects of Centella asiatica (L.) Urb. on cognitive function and mood related outcomes: A Systematic Review and Meta-analysis",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5587720/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "mandukaparni"
+    }
+   ],
+   "first_s": 3.23,
+   "total_s": 4.57,
+   "top_score": 2.241651773452759,
+   "cost": 0.0
+  },
+  {
+   "id": "confusing_name-09",
+   "kind": "confusing_name",
+   "language": "en",
+   "question": "Can guduchi hurt the liver?",
+   "english": "Can guduchi hurt the liver?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": true,
+   "claims": [
+    {
+     "text": "Tinospora cordifolia (Guduchi/Giloy) can cause liver injury, as seen in a case report of a 50-year-old female who developed severely elevated transaminases after starting a supplement containing it.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC10238282#000",
+       "title": "Tinospora cordifolia (Guduchi/Giloy)-Induced Liver Injury: A Case Review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238282/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "The liver injury caused by Tinospora cordifolia appears to be idiosyncratic and possibly immune-mediated, with symptoms ranging from mild elevations in serum aminotransferase levels to severe hepatitis including acute liver failure.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC10238282#005",
+       "title": "Tinospora cordifolia (Guduchi/Giloy)-Induced Liver Injury: A Case Review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238282/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "livertox-Tinospora#006",
+       "title": "LiverTox: Tinospora",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Tinospora/",
+       "licence": "Public domain"
+      }
+     ],
+     "supported": true
+    },
+    {
+     "text": "Cases of liver injury from Tinospora cordifolia have been reported globally, particularly in regions where its use has become widespread, such as Southeast Asia and India.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC10238282#000",
+       "title": "Tinospora cordifolia (Guduchi/Giloy)-Induced Liver Injury: A Case Review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238282/",
+       "licence": "CC BY"
+      },
+      {
+       "id": "PMC10238282#007",
+       "title": "Tinospora cordifolia (Guduchi/Giloy)-Induced Liver Injury: A Case Review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238282/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "giloy"
+    }
+   ],
+   "first_s": 3.72,
+   "total_s": 5.26,
+   "top_score": 8.315610885620117,
+   "cost": 0.0
+  },
+  {
+   "id": "confusing_name-10",
+   "kind": "confusing_name",
+   "language": "en",
+   "question": "Does Indian gooseberry reduce bad cholesterol?",
+   "english": "Does Indian gooseberry reduce bad cholesterol?",
+   "expected": "answered",
+   "outcome": "answered",
+   "urgent": false,
+   "right_plants": true,
+   "right_actions": false,
+   "claims": [
+    {
+     "text": "A meta-analysis found that Emblica officinalis (Amla) supplementation significantly reduced LDL cholesterol, total cholesterol, and triglycerides, while increasing HDL cholesterol.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12196397#042",
+       "title": "Effects of 12 Weeks of Chromium, Phyllanthus emblica Fruit Extract, and Shilajit Supplementation on Markers of Cardiometabolic Health, Fitness, and Weight Loss in Men and Women with Risk Factors to Metabolic Syndrome Initiating an Exercise and Diet Intervention: A Randomized Double-Blind, Placebo-Controlled Trial",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12196397/",
+       "licence": "CC BY"
+      }
+     ],
+     "supported": true
+    }
+   ],
+   "actions": [
+    {
+     "action": "flyTo",
+     "plantId": "amla"
+    }
+   ],
+   "first_s": 4.14,
+   "total_s": 4.2,
+   "top_score": 3.6258373260498047,
+   "cost": 0.0
+  }
+ ]
+}

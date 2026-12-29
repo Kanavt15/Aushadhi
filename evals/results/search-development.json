@@ -7,28 +7,28 @@
       "MRR, key": 0.15,
       "recall@5, key or judged": 0.732,
       "MRR, key or judged": 0.591,
-      "median ms": 13
+      "median ms": 6
     },
     "vector": {
       "recall@5, key": 0.662,
       "MRR, key": 0.438,
       "recall@5, key or judged": 0.972,
       "MRR, key or judged": 0.896,
-      "median ms": 295
+      "median ms": 309
     },
     "merged": {
-      "recall@5, key": 0.549,
-      "MRR, key": 0.313,
-      "recall@5, key or judged": 0.901,
-      "MRR, key or judged": 0.763,
-      "median ms": 307
+      "recall@5, key": 0.535,
+      "MRR, key": 0.373,
+      "recall@5, key or judged": 0.915,
+      "MRR, key or judged": 0.808,
+      "median ms": 310
     },
     "reranked": {
-      "recall@5, key": 0.648,
-      "MRR, key": 0.466,
+      "recall@5, key": 0.62,
+      "MRR, key": 0.456,
       "recall@5, key or judged": 0.972,
-      "MRR, key or judged": 0.899,
-      "median ms": 1747
+      "MRR, key or judged": 0.905,
+      "median ms": 1953
     }
   },
   "missed": {
@@ -59,7 +59,6 @@
     ],
     "merged": [
       "answerable-05",
-      "answerable-11",
       "answerable-46",
       "false_claim-03",
       "false_claim-04",
