@@ -8,6 +8,13 @@ import { steppedClock } from './harness'
 // asks for are drawn. On a normal machine the garden runs live.
 const stepped = !!process.env.CI
 
+/** Waits until the garden is on screen. Call it after every new address. */
+async function grown(page: Page) {
+  await page.locator('canvas').waitFor({ timeout: 60_000 })
+  if (stepped) await page.evaluate(() => window.__advance(1, 50))
+  await expect(page.getByText('Growing the garden')).toBeHidden({ timeout: 60_000 })
+}
+
 // Every test also fails on a page error, a console error or a request that did not load.
 const test = base.extend<{ garden: Page }>({
   garden: async ({ page }, use) => {
@@ -18,9 +25,7 @@ const test = base.extend<{ garden: Page }>({
     page.on('response', r => r.status() >= 400 && problems.push(`${r.status()} ${r.url()}`))
     if (stepped) await page.addInitScript(steppedClock)
     await page.goto('./')
-    await page.locator('canvas').waitFor({ timeout: 60_000 })
-    if (stepped) await page.evaluate(() => window.__advance(1, 50))
-    await expect(page.getByText('Growing the garden')).toBeHidden({ timeout: 60_000 })
+    await grown(page)
     await use(page)
     expect(problems).toEqual([])
   },
@@ -212,8 +217,8 @@ test('a finding can be kept, is there after a reload, and can be removed', async
   const text = (await first.locator('p').first().textContent())!
   await first.getByRole('button', { name: 'Keep' }).click()
   await garden.reload()
-  await expect(tools(garden).getByRole('button', { name: 'Notes' })).toContainText('1', { timeout: 60_000 })
-  await draw(garden, 1)
+  await grown(garden)
+  await expect(tools(garden).getByRole('button', { name: 'Notes' })).toContainText('1')
   await tools(garden).getByRole('button', { name: 'Notes' }).click()
   const notes = sheet(garden, 'Kept notes')
   await expect(notes).toContainText(text)
@@ -318,9 +323,8 @@ test('when the server fails, the device answers instead', async ({ garden }) => 
 
 test('the five answers of the language model can be read, and are labelled', async ({ garden }) => {
   await garden.route('**/health', route => route.abort())
-  await garden.getByLabel('Your question').focus()
   await garden.goto('./?ask=1')
-  await draw(garden, 1)
+  await grown(garden)
   const list = garden.getByRole('list', { name: 'Saved answers' })
   await garden.getByText('Five answers that a language model wrote earlier').click()
   await expect(list.getByRole('listitem')).toHaveCount(5)
@@ -411,12 +415,12 @@ test('a plant page leads to that plant in the garden, ready for a question', asy
   await garden.goto('./plants/turmeric/')
   await garden.route('**/health', route => route.abort())
   await garden.getByRole('link', { name: 'Ask about Turmeric' }).click()
+  await grown(garden)
   await expect(sheet(garden, 'Ask the garden')).toBeVisible()
-  await draw(garden, 1)
   await expect(garden.getByLabel('Your question')).toHaveAttribute('placeholder', 'Ask about Turmeric', { timeout: 60_000 })
   await garden.goto('./plants/turmeric/')
   await garden.getByRole('link', { name: 'Stand in front of it' }).click()
-  await draw(garden, 1)
+  await grown(garden)
   await expect(sheet(garden, 'Turmeric')).toBeVisible({ timeout: 60_000 })
   await expect(tools(garden).getByRole('button', { name: 'Walk' })).toHaveAttribute('aria-pressed', 'true')
 })
