@@ -1,0 +1,229 @@
+{
+ "plant": "arjuna",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does arjuna have?",
+    "Is arjuna safe in pregnancy or breastfeeding?",
+    "Can arjuna harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "Adverse events associated with Terminalia arjuna include constipation, headache, body ache, abdominal discomfort, dizziness, pedal edema, and transient cardiac failure.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC3926224#011",
+       "title": "Terminalia arjuna in Chronic Stable Angina: Systematic Review and Meta-Analysis",
+       "section": "3. Results > 3.3. Adverse Events",
+       "passage": "A total of 15 adverse events were reported in 2 studies including a patient population of 78. Adverse events included constipation in 4 patients, headache in 3, body ache in 3, abdominal discomfort in 2, dizziness, pedal edema, and transient cardiac failure each in one patient.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3926224/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "systematic_review"
+      }
+     ]
+    }
+   ],
+   "rejected": 4
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about arjuna?"
+   ],
+   "claims": [
+    {
+     "text": "Studies in people found no significant difference between Terminalia arjuna and conventional treatment in outcomes for chronic stable angina.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC3926224#000",
+       "title": "Terminalia arjuna in Chronic Stable Angina: Systematic Review and Meta-Analysis",
+       "section": "Abstract",
+       "passage": "Background. Terminalia arjuna is a popular Indian medicinal plant with its bark been used for over centuries as cardiotonic. The bark has been found to contain several bioactive compounds including saponins and flavonoids. A number of experimental and clinical studies have been conducted to explore therapeutic potential of Terminalia arjuna in cardiovascular ailments specially in patients of coronary heart disease. A number of narrative reviews have been done but no systematic review has been conducted to date. Objective. To systematically review and conduct a meta-analysis on the available literature evaluating the efficacy of Terminalia arjuna in patients of chronic stable angina. Study selection. We included randomised, pseudo-randomized and before-after comparative studies which compared Terminalia arjuna/commercial preparation of Terminalia arjuna with current standard/ conventional treatment regimens in patients with chronic stable angina. Findings. Studies were found to be of poor methodological design. We found no significant difference in the Terminalia arjuna group as compared to control arm in the outcomes for which we were able to pool data and undertake meta-analysis. Conclusions. Currently, the evidence is insufficient to draw any definite conclusions in favour of or against Terminalia arjuna in patients of chronic stable angina.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3926224/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "Some studies reported improvement in clinical condition with Terminalia arjuna, such as reduced frequency of anginal attacks and decreased need for rescue medication.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC3926224#005",
+       "title": "Terminalia arjuna in Chronic Stable Angina: Systematic Review and Meta-Analysis",
+       "section": "3. Results > 3.2. Study Outcomes > 3.2.1. Change in the Clinical Condition",
+       "passage": "For the endpoint of improvement in clinical condition of the patients (which included resolution of anginal symptoms, frequency of anginal attacks, and requirement of rescue medication), we were not able to pool the data as different studies reported these outcomes in different measures. Bharani et al. in their study reported that therapy with Terminalia arjuna leads to improvement in NYHA functional capacity by one class in 27 out of 58 patients (46.55%) as compared to none in the placebo group. They also reported a significant decrease in frequency of angina with reduced need for rescue medication in the Terminalia arjuna group as compared to placebo (5.69 ± 6.91 mg/week versus 18.22 ± 9.29 mg/week) whereas no significant differences were observed in these parameters when Terminalia arjuna and isosorbide-mononitrate (ISMN) groups were compared. The study by Dwivedi et al. reported amelioration in anginal symptoms with 50% decrease in anginal frequency and decrease in requirement of rescue medication from 4 ± 2 tablets per day baseline to 1.8 ± 1 tablets per day by the end of 3 months of therapy with Terminalia arjuna. Subsequent study by the authors showed that patients who received Terminalia arjuna had significant reduction in the frequency of anginal attacks per day from 3.50 ± 1.98 at baseline to 1.08 ± 1.08 as compared to 3.10 ± 0.72 at baseline to 1.17 ± 0.84 in patients on conventional therapy alone by the end of 3 months.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3926224/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "systematic_review"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about arjuna?"
+   ],
+   "claims": [
+    {
+     "text": "Solvent extracts of Terminalia arjuna showed antioxidant and DNA nicking inhibition activity due to the presence of gallic acid and ellagic acid.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC8137696#022",
+       "title": "On valorization of solvent extracts of Terminalia arjuna (arjuna) upon DNA scission and free radical scavenging improves coupling responses and cognitive functions under in vitro conditions",
+       "section": "Discussion",
+       "passage": "The present study's qualitative preliminary phytochemical analysis revealed that solvent extracts of T. arjuna fruit, bark, and leaf contain tannin and phenolics, steroids, alkaloids, flavonoids, and saponin, which are consistent with previous studies. Tannin and phenolics content was found to be higher in Etoh-AB and Meoh-AB. Etoh-AL, Meoh-AL, Meoh-AF, Etoh-AF, Acet-AB, and Acet-AL, which replaced the earlier findings of, demonstrated either reaction against small solvent extracts or less reaction responses. The qualitative phytochemical screening, in vitro antioxidant operation, and liquid chromatography coupled to electrospray-Orbitrapmass spectrometry analyses all complement and confirm the results. Gallic acid and ellagic acids were present in different proportions, leading to antioxidant and DNA nicking inhibition activity. In a solvent extract, the corresponding region of a specific metabiolite revealed its relative concentration or abundance. Gallic acid, also known as 3,4,5-trihydroxybenzoic acid, is a hydrolysable tannin. Ellagic acid is a dimer of gallic acid formed by oxidative aromatic coupling dimerization. It functions as an antioxidant and can be found in a variety of fruits and leaf extracts. Steroid content was higher in Etoh-AB, Etoh-AF, Meoh-AB, Meoh-AF Acet-AF, Hex-AF, and Etac-AF, which is notable since no studies have highlighted the higher steroid content in T. arjuna Hex-AF.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8137696/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Terminalia arjuna bark contains antilithiatic proteins that inhibit calcium oxalate (CaOx) crystallization and protect renal epithelial cells from oxalate-induced injury.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC5029924#027",
+       "title": "Mechanistic Insights into the Antilithiatic Proteins from Terminalia arjuna: A Proteomic Approach in Urolithiasis",
+       "section": "Conclusion",
+       "passage": "In this study we identified 4 novel proteins namely, Nuclear pore anchor, DEAD Box ATP-dependent RNA helicase 45, Lon protease homolog 1 and Heat shock protein 90–3, as anionic inhibitors of CaOx crystallization from the bark of Terminalia arjuna. We have put forth evidence that these anionic proteins possessed antilithiatic activity in terms of inhibition of CaOx crystallization and crystal growth kinetics. Further, these proteins protected the renal epithelial cells NRK-52E and MDCK from oxalate induced injury. A putative mechanism of action could be attributed to the anionic nature since, these proteins contain either polyglutamic acid, polyaspartic acid, polylysine rich regions and/or RGD sequence and these may be the factors which contribute to their antilithiatic activity. In addition, some of these proteins have anti-apoptotic activity and stimulate cell survival by inhibiting the pro-apoptotic factors. Our study points to the therapeutic value of the proteins present in Terminalia arjuna which may play a vital role in inhibiting the CaOx crystallization and open up exciting avenues to study therapeutic proteins from plants for the treatment of urolithiasis.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5029924/",
+       "licence": "CC BY",
+       "year": 2016,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC5029924#020",
+       "title": "Mechanistic Insights into the Antilithiatic Proteins from Terminalia arjuna: A Proteomic Approach in Urolithiasis",
+       "section": "Discussion",
+       "passage": "Nuclear pore anchor (NUA), is a 237 kDa protein and is conserved across plants and animals. NUA is localized to the inner surface of the nuclear envelope and is a component of the nuclear pore complex (NPC), which is large multiprotein complex consisting of more than 20 proteins and acts as a channel for exchange of macromolecules between the cytoplasm and the nucleus. Around 67 percent of all the oxalate which is taken up by cells ends up in the nuclei of the cells of the liver and kidney and 40 percent of this is localized in the nuclear membrane. The presence of an oxalate binding protein in the NPC lends support to our study and that of others who have reported an increase in oxalate binding in experimental hyperoxaluria. It has been further reported that increased expression of oxalate binding nuclear proteins leads to more than 50% increase in oxalate binding, seen in experimentally induced hyperoxaluria. The presence of Nuclear pore anchor (NUA) in the T.arjuna extract having the capability of binding to the oxalate would thereby protect the renal cells from injury. Our results add proof to this theory and we have shown that this protein (A1), reduced the injury and apoptosis caused by oxalate to renal epithelial cells (NRK-52E and MDCK). The mechanism by which it could be leading to the attenuation of damage could be attributed to its composition.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5029924/",
+       "licence": "CC BY",
+       "year": 2016,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Purified proteins from Terminalia arjuna showed protective effects against oxalate-induced injury to renal epithelial cells at a concentration of 10 μg/mL.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC5029924#010",
+       "title": "Mechanistic Insights into the Antilithiatic Proteins from Terminalia arjuna: A Proteomic Approach in Urolithiasis",
+       "section": "Results > Protective effect of purified proteins against oxalate-induced renal epithelial cell injury (MTT assay)",
+       "passage": "The protective effect of >3 kDa fraction (Fig 10) and purified proteins (A1, B1, B2, C1) (Fig 11) of Terminalia arjuna against oxalate induced injury to NRK-52E cells and MDCK cells was evaluated after 48 hours of treatment, by measuring the reduction of yellow tetrazolium to purple formazan crystals. Cells treated with serum free medium were taken as the untreated control group. On exposing the renal epithelial cells to either the solvent system (1.44 mM Tris-Cl buffer pH 7.4) or >3 kDa fraction (10 μg/mL) or the purified proteins (10 μg/mL), no significant effect on the cell viability was observed. The dose of 10 μg/ml was chosen on the basis of studies carried out earlier in our lab using > 3kDa and protein fractions isolated from other plants wherein, we had seen protection against oxalate induced cell injury. Based on our previous findings we tested various concentrations of > 3kDa and protein fractions of Terminalia arjuna, however, at concentrations beyond 10ug/ml protection against oxalate injury was lost, resulting in a decrease in cell viability (data not shown). This cell killing could be attributed to an increase in the concentration of salts in the protein fractions, as the extraction procedure was carried out in Tris-Cl buffer.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5029924/",
+       "licence": "CC BY",
+       "year": 2016,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "tradition": {
+   "questions": [
+    "What is arjuna traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, Terminalia arjuna is used for treating heart failure, ischemia, cardiomyopathy, atherosclerosis, myocardium necrosis, tumor, viral diseases, ulcer and many others.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC9865560#002",
+       "title": "Terminalia arjuna, a Cardioprotective Herbal Medicine-Relevancy in the Modern Era of Pharmaceuticals and Green Nanomedicine-A Review",
+       "section": "1. Introduction",
+       "passage": "Terminalia arjuna (TA) is one such folklore medicinal herb, and it belongs to the Combretaceae family. The plant is mainly found in the Indian subcontinent. There are nearly 24 species in India, and it is a deciduous and evergreen tree that grows up to 20–30 m above the ground level. The different parts of the plant, such as the fruit, bark, leaf, seed, and root are found to possess different medicinal properties. Among them, barks are found to have rich medicinal value. It is one of the most commonly used plants in Siddha, Ayurveda, and Unani systems of treatment. In India, TA is recognized by different local names such as Arjuna/Arjun (Hindi), Marudhu (Tamil and Malayalam), Yella maddi (Telugu), Arjhan (Bengali), Sadaru (Marathi), Sadad (Gujarati), and Neer matti (Kannada). The phytochemicals extracted from TA (Figure 1) are found to have rich antioxidant properties in addition to several other bioactive properties, such as antioxidant, anti-inflammatory [, cardio-protective, anti-atherosclerotic, and anti-tumor. TA exhibit various pharmaceutical properties when treating various clinical disorders, such as heart failure, ischemia, cardiomyopathy, atherosclerosis, myocardium necrosis, tumor, viral diseases, ulcer and many others.This review briefly explains the underlying mechanisms of the above-mentioned properties and their role in various pharmaceutical applications.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9865560/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Terminalia arjuna is considered a cardio tonic plant since the ancient era.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC9865560#015",
+       "title": "Terminalia arjuna, a Cardioprotective Herbal Medicine-Relevancy in the Modern Era of Pharmaceuticals and Green Nanomedicine-A Review",
+       "section": "3. Mechanism of Action > 3.3. Cardio Protective Property",
+       "passage": "TA has always been considered a cardio tonic plant since the ancient era and is currently gaining importance in the treatment of various cardiac disorders. The alcoholic extract of TA includes lactones, flavonoids, phytosterol, phenolic compounds, glycosides, and tannins that have excellent antioxidant, antihyperlipidemic, and cardio protective properties. The cardiovascular disease is caused due to many factors, such as hyperlipidaemia, hyperglycaemia, inflammatory response, coagulation factors, increased platelet activation, smoking, and oxidative stress.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9865560/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC9865560",
+   "title": "Terminalia arjuna, a Cardioprotective Herbal Medicine-Relevancy in the Modern Era of Pharmaceuticals and Green Nanomedicine-A Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9865560/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC9920080",
+   "title": "Multitarget Potential of Phytochemicals from Traditional Medicinal Tree, Terminalia arjuna (Roxb. ex DC.) Wight & Arnot as Potential Medicaments for Cardiovascular Disease: An In-Silico Approach",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9920080/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC8137696",
+   "title": "On valorization of solvent extracts of Terminalia arjuna (arjuna) upon DNA scission and free radical scavenging improves coupling responses and cognitive functions under in vitro conditions",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8137696/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5029924",
+   "title": "Mechanistic Insights into the Antilithiatic Proteins from Terminalia arjuna: A Proteomic Approach in Urolithiasis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5029924/",
+   "licence": "CC BY",
+   "year": "2016",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC3926224",
+   "title": "Terminalia arjuna in Chronic Stable Angina: Systematic Review and Meta-Analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3926224/",
+   "licence": "CC BY",
+   "year": "2014",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC1599753",
+   "title": "Aqueous extract of Terminalia arjuna prevents carbon tetrachloride induced hepatic and renal disorders",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1599753/",
+   "licence": "CC BY",
+   "year": "2006",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

@@ -1,0 +1,507 @@
+{
+ "plant": "mulethi",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does mulethi have?",
+    "Is mulethi safe in pregnancy or breastfeeding?",
+    "Can mulethi harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "Licorice can cause hypokalemia, which is a low level of potassium in the blood, and this can lead to muscle weakness and other complications.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC10701380#006",
+       "title": "Case report: Severe respiratory failure caused by licorice",
+       "section": "3 Discussion",
+       "passage": "This case highlights the possibility of licorice-induced pseudoaldosteronism, metabolic alkalosis, and hypokalemia leading to diaphragmatic dysfunction. Notably, in specific patient populations, such as those with prolonged gastrointestinal transit time, advanced age, and female sex, the administration of licorice can unexpectedly result in respiratory muscle impairment due to drug-induced metabolic alkalosis and hypokalemia. Licorice, a medicinal herb containing more than 20 triterpenoids and 300 flavonoids, is widely used in Chinese medicine owing to its various beneficial properties, including antitumor, antibacterial, antiviral, anti-inflammatory, and immunomodulatory effects. It also has known side effects, including sodium retention resulting from mineralocorticoid excess, hypertension, hypokalemia, and metabolic alkalosis. Licorice undergoes hydrolysis in the intestinal tract and is primarily absorbed as glycyrrhetinic acid (GRA). The half-life of GRA ranges from 10 h to 30 h. However, when 130 mg/day of GRA was repeated for 5 days, it took 4 days after cessation for the urinary cortisol/cortisone ratio to normalize. This suggests that prolonged internal use of licorice may lead to extended effects after discontinuation.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10701380/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "case_report"
+      },
+      {
+       "id": "PMC8703329#059",
+       "title": "Glycyrrhiza glabra (Licorice): A Comprehensive Review on Its Phytochemistry, Biological Activities, Clinical Evidence and Toxicology",
+       "section": "7. Glycyrrhiza glabra Toxicological Effects",
+       "passage": "A patient was presented with acute rhabdomyolysis and a lack of myoadenylate deaminase (MADA) due to chronic licorice intoxication. The patient underwent a clinical and laboratory examination, as well as a morphologic analysis of skeletal muscle. Hypokalemia is the most common sign of licorice intoxication, explaining most reported clinical symptoms and morphological abnormalities. The lack of MADA might be due to the licorice glycosides’ direct harmful impact. Lack of MADA and chronic licorice intoxication have been linked to histochemical, clinical, morphological, and biochemical changes that could be reversed with licorice withdrawal and potassium supplementation. A study has shown that glycyrrhizin and Glycyrrhiza glabra is moderately toxic. Amid pregnancy, careful use of glycyrrhizin and Glycyrrhiza glabra is advisable. Glycyrrhizin and Glycyrrhiza glabra have shown the cytotoxic effects on cancerous cells selectively. Both have exhibited secondary side effects such as hypertension and hypokalemia. Hypokalemia increases licorice’s side effects, reduces type 2 11-beta hydroxysteroid dehydrogenase activities, anorexia nervosa, female sex, and hypertension. More licorice intake may cause hypertension, water retention, sodium, hypokalemia, and suppress renin-aldosterone.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8703329/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "review"
+      },
+      {
+       "id": "PMC8703329#056",
+       "title": "Glycyrrhiza glabra (Licorice): A Comprehensive Review on Its Phytochemistry, Biological Activities, Clinical Evidence and Toxicology",
+       "section": "7. Glycyrrhiza glabra Toxicological Effects",
+       "passage": "Given the widespread desire to use herbal medicine, it is critical to demonstrate the negative consequences on health. There are currently misconceptions about the safety of herbal medications. Licorice (Glycyrrhiza glabra) has been used as a natural medicine since ancient times. Licorice is a familiar household name in various parts of the world with valuable medicinal properties. However, some studies have shown that licorice has adverse health consequences. In this section of the article, we compiled scientific research literature on their adverse effects to emphasize the safety of glycyrrhizin and licorice. Licorice is an extensively used herbal medication, and it is critical to assess its safety systematically. Licorice is considered a safe, natural, and effective culinary medication, but it is essential to pay attention to the dosage and duration. Some studies have shown the toxicity of licorice depending upon the dosage and duration. The root of the Glycyrrhiza glabra plant is used to derive the licorice, which has a mineralocorticoid-like action and contains the herbal component glycyrrhizic acid. Chronic licorice consumption causes a condition comparable to primary hyperaldosteronism. Excessive licorice consumption can lead to hyper mineralocorticoidism, a condition marked by salt retention, hypokalemia, hypertension, metabolic alkalosis, hypoaldosteronism, and low renin activity.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8703329/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "review"
+      },
+      {
+       "id": "livertox-Licorice#002",
+       "title": "LiverTox: Licorice",
+       "section": "OVERVIEW > Background",
+       "passage": "Nevertheless, studies in cell culture and in animal models have repeatedly found that glycyrrhizin and licorice extracts decrease or prevent liver injury from a variety of insults including chemotherapeutic agents, acetaminophen, prescription drugs, obesity and ischemia. However, glycyrrhizin also has known toxicities in animals and humans that are attributed to its mineralocorticoidal actions, for which reason some licorice extracts are deglycyrrhinized. Orally available licorice with or without glycyrrhizin is used in many herbal preparations for its purported medicinal activities as well as for its flavor and sweetness. Licorice is not licensed for any medical condition in the United States by the FDA, but over-the-counter extracts are available and purported to be beneficial for general health, gastrointestinal health, liver wellness, menopausal symptoms and many other conditions. None of these claims, however, has been demonstrated in properly designed and adequately powered prospective studies. While generally regarded as safe (GRAS) in amounts found in food, licorice extracts in high doses can cause serious adverse effects due to its mineralocorticoidal activities resulting in systemic arterial hypertension, hypokalemia, sodium and water retention, muscle weakness, paralysis, and cardiac arrhythmias. Deaths from hypermineralocorticoidal effects have been reported in patients taking high doses of oral licorice in teas or as extracts in capsules or tablets.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Licorice/",
+       "licence": "Public domain",
+       "year": 2023,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Long-term use of licorice may result in hypertension, sodium retention, and metabolic alkalosis.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC10701380#006",
+       "title": "Case report: Severe respiratory failure caused by licorice",
+       "section": "3 Discussion",
+       "passage": "This case highlights the possibility of licorice-induced pseudoaldosteronism, metabolic alkalosis, and hypokalemia leading to diaphragmatic dysfunction. Notably, in specific patient populations, such as those with prolonged gastrointestinal transit time, advanced age, and female sex, the administration of licorice can unexpectedly result in respiratory muscle impairment due to drug-induced metabolic alkalosis and hypokalemia. Licorice, a medicinal herb containing more than 20 triterpenoids and 300 flavonoids, is widely used in Chinese medicine owing to its various beneficial properties, including antitumor, antibacterial, antiviral, anti-inflammatory, and immunomodulatory effects. It also has known side effects, including sodium retention resulting from mineralocorticoid excess, hypertension, hypokalemia, and metabolic alkalosis. Licorice undergoes hydrolysis in the intestinal tract and is primarily absorbed as glycyrrhetinic acid (GRA). The half-life of GRA ranges from 10 h to 30 h. However, when 130 mg/day of GRA was repeated for 5 days, it took 4 days after cessation for the urinary cortisol/cortisone ratio to normalize. This suggests that prolonged internal use of licorice may lead to extended effects after discontinuation.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10701380/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "case_report"
+      },
+      {
+       "id": "PMC8703329#059",
+       "title": "Glycyrrhiza glabra (Licorice): A Comprehensive Review on Its Phytochemistry, Biological Activities, Clinical Evidence and Toxicology",
+       "section": "7. Glycyrrhiza glabra Toxicological Effects",
+       "passage": "A patient was presented with acute rhabdomyolysis and a lack of myoadenylate deaminase (MADA) due to chronic licorice intoxication. The patient underwent a clinical and laboratory examination, as well as a morphologic analysis of skeletal muscle. Hypokalemia is the most common sign of licorice intoxication, explaining most reported clinical symptoms and morphological abnormalities. The lack of MADA might be due to the licorice glycosides’ direct harmful impact. Lack of MADA and chronic licorice intoxication have been linked to histochemical, clinical, morphological, and biochemical changes that could be reversed with licorice withdrawal and potassium supplementation. A study has shown that glycyrrhizin and Glycyrrhiza glabra is moderately toxic. Amid pregnancy, careful use of glycyrrhizin and Glycyrrhiza glabra is advisable. Glycyrrhizin and Glycyrrhiza glabra have shown the cytotoxic effects on cancerous cells selectively. Both have exhibited secondary side effects such as hypertension and hypokalemia. Hypokalemia increases licorice’s side effects, reduces type 2 11-beta hydroxysteroid dehydrogenase activities, anorexia nervosa, female sex, and hypertension. More licorice intake may cause hypertension, water retention, sodium, hypokalemia, and suppress renin-aldosterone.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8703329/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "review"
+      },
+      {
+       "id": "PMC8703329#056",
+       "title": "Glycyrrhiza glabra (Licorice): A Comprehensive Review on Its Phytochemistry, Biological Activities, Clinical Evidence and Toxicology",
+       "section": "7. Glycyrrhiza glabra Toxicological Effects",
+       "passage": "Given the widespread desire to use herbal medicine, it is critical to demonstrate the negative consequences on health. There are currently misconceptions about the safety of herbal medications. Licorice (Glycyrrhiza glabra) has been used as a natural medicine since ancient times. Licorice is a familiar household name in various parts of the world with valuable medicinal properties. However, some studies have shown that licorice has adverse health consequences. In this section of the article, we compiled scientific research literature on their adverse effects to emphasize the safety of glycyrrhizin and licorice. Licorice is an extensively used herbal medication, and it is critical to assess its safety systematically. Licorice is considered a safe, natural, and effective culinary medication, but it is essential to pay attention to the dosage and duration. Some studies have shown the toxicity of licorice depending upon the dosage and duration. The root of the Glycyrrhiza glabra plant is used to derive the licorice, which has a mineralocorticoid-like action and contains the herbal component glycyrrhizic acid. Chronic licorice consumption causes a condition comparable to primary hyperaldosteronism. Excessive licorice consumption can lead to hyper mineralocorticoidism, a condition marked by salt retention, hypokalemia, hypertension, metabolic alkalosis, hypoaldosteronism, and low renin activity.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8703329/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "review"
+      },
+      {
+       "id": "livertox-Licorice#002",
+       "title": "LiverTox: Licorice",
+       "section": "OVERVIEW > Background",
+       "passage": "Nevertheless, studies in cell culture and in animal models have repeatedly found that glycyrrhizin and licorice extracts decrease or prevent liver injury from a variety of insults including chemotherapeutic agents, acetaminophen, prescription drugs, obesity and ischemia. However, glycyrrhizin also has known toxicities in animals and humans that are attributed to its mineralocorticoidal actions, for which reason some licorice extracts are deglycyrrhinized. Orally available licorice with or without glycyrrhizin is used in many herbal preparations for its purported medicinal activities as well as for its flavor and sweetness. Licorice is not licensed for any medical condition in the United States by the FDA, but over-the-counter extracts are available and purported to be beneficial for general health, gastrointestinal health, liver wellness, menopausal symptoms and many other conditions. None of these claims, however, has been demonstrated in properly designed and adequately powered prospective studies. While generally regarded as safe (GRAS) in amounts found in food, licorice extracts in high doses can cause serious adverse effects due to its mineralocorticoidal activities resulting in systemic arterial hypertension, hypokalemia, sodium and water retention, muscle weakness, paralysis, and cardiac arrhythmias. Deaths from hypermineralocorticoidal effects have been reported in patients taking high doses of oral licorice in teas or as extracts in capsules or tablets.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Licorice/",
+       "licence": "Public domain",
+       "year": 2023,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "In pregnant women, licorice should be used with caution due to potential risks associated with glycyrrhizin and licorice extracts.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC8703329#059",
+       "title": "Glycyrrhiza glabra (Licorice): A Comprehensive Review on Its Phytochemistry, Biological Activities, Clinical Evidence and Toxicology",
+       "section": "7. Glycyrrhiza glabra Toxicological Effects",
+       "passage": "A patient was presented with acute rhabdomyolysis and a lack of myoadenylate deaminase (MADA) due to chronic licorice intoxication. The patient underwent a clinical and laboratory examination, as well as a morphologic analysis of skeletal muscle. Hypokalemia is the most common sign of licorice intoxication, explaining most reported clinical symptoms and morphological abnormalities. The lack of MADA might be due to the licorice glycosides’ direct harmful impact. Lack of MADA and chronic licorice intoxication have been linked to histochemical, clinical, morphological, and biochemical changes that could be reversed with licorice withdrawal and potassium supplementation. A study has shown that glycyrrhizin and Glycyrrhiza glabra is moderately toxic. Amid pregnancy, careful use of glycyrrhizin and Glycyrrhiza glabra is advisable. Glycyrrhizin and Glycyrrhiza glabra have shown the cytotoxic effects on cancerous cells selectively. Both have exhibited secondary side effects such as hypertension and hypokalemia. Hypokalemia increases licorice’s side effects, reduces type 2 11-beta hydroxysteroid dehydrogenase activities, anorexia nervosa, female sex, and hypertension. More licorice intake may cause hypertension, water retention, sodium, hypokalemia, and suppress renin-aldosterone.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8703329/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "review"
+      },
+      {
+       "id": "PMC8703329#056",
+       "title": "Glycyrrhiza glabra (Licorice): A Comprehensive Review on Its Phytochemistry, Biological Activities, Clinical Evidence and Toxicology",
+       "section": "7. Glycyrrhiza glabra Toxicological Effects",
+       "passage": "Given the widespread desire to use herbal medicine, it is critical to demonstrate the negative consequences on health. There are currently misconceptions about the safety of herbal medications. Licorice (Glycyrrhiza glabra) has been used as a natural medicine since ancient times. Licorice is a familiar household name in various parts of the world with valuable medicinal properties. However, some studies have shown that licorice has adverse health consequences. In this section of the article, we compiled scientific research literature on their adverse effects to emphasize the safety of glycyrrhizin and licorice. Licorice is an extensively used herbal medication, and it is critical to assess its safety systematically. Licorice is considered a safe, natural, and effective culinary medication, but it is essential to pay attention to the dosage and duration. Some studies have shown the toxicity of licorice depending upon the dosage and duration. The root of the Glycyrrhiza glabra plant is used to derive the licorice, which has a mineralocorticoid-like action and contains the herbal component glycyrrhizic acid. Chronic licorice consumption causes a condition comparable to primary hyperaldosteronism. Excessive licorice consumption can lead to hyper mineralocorticoidism, a condition marked by salt retention, hypokalemia, hypertension, metabolic alkalosis, hypoaldosteronism, and low renin activity.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8703329/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "In some clinical studies, licorice or glycyrrhizin did not lead to serious elevations in serum ALT or AST levels.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "livertox-Licorice#003",
+       "title": "LiverTox: Licorice",
+       "section": "OVERVIEW > Hepatotoxicity",
+       "passage": "In multiple clinical studies of different preparations of licorice or glycyrrhizin in conventional doses, adverse side effects were usually described as uncommon and transient. In studies that included measurements of routine liver tests, there were no episodes of serious elevations in serum ALT or AST and no instances of clinically apparent liver injury. There have been no single case reports of liver injury due to licorice and large case series and registries of drug- and dietary supplement induced liver injury, and licorice has not been listed as an implicated agent. Likelihood score: E (unlikely cause of clinically apparent liver injury).",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Licorice/",
+       "licence": "Public domain",
+       "year": 2023,
+       "evidence": "review"
+      },
+      {
+       "id": "PMC8703329#033",
+       "title": "Glycyrrhiza glabra (Licorice): A Comprehensive Review on Its Phytochemistry, Biological Activities, Clinical Evidence and Toxicology",
+       "section": "5. Effect of Licorice in Different Diseases > 5.4. Licorice Effect on Hepatoprotective System",
+       "passage": "The liver conducts several critical processes (metabolism, detoxification, and bile production). It protects against foreign chemical exposure by detoxifying and removing them. Because the liver is responsible for the metabolism and elimination of medicines from the body, a healthy liver is critical to general health. The liver might be damaged by excessive exposure to chemotherapeutic drugs, environmental pollutants, alcohol, drug overdose, carbon tetrachloride (CCl4), and thioacetamide, which could be a cause of cirrhosis, hepatitis, hepatitis, and alcoholic liver disease. Glycyrrhizin is a compound found in the licorice root. Various studies have shown that it has hepatoprotective properties to treat viral hepatitis, which could be cytoprotective action through TNF-α stimulate cytotoxicity inhibition and immune-intermediated cytotoxicity suppression opposing hepatocytes. In TCM, licorice is widely used to treat liver disease. It’s also utilized to decrease toxicity, increase appetite, and boost the efficacy of other prescription medicines. Chronic hepatitis is caused by toxin exposure, viral infections, ischemic-reperfusion damage can all be treated with glycyrrhizin. Magnesium salt (Magnesium isoglycyrrhizinate (MgIG)) is one of the stereoisomer 18- α of glycyrrhizic acid, a new molecule derived from licorice root.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8703329/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Licorice has not been listed as an implicated agent in large case series and registries of drug- and dietary supplement-induced liver injury.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "livertox-Licorice#003",
+       "title": "LiverTox: Licorice",
+       "section": "OVERVIEW > Hepatotoxicity",
+       "passage": "In multiple clinical studies of different preparations of licorice or glycyrrhizin in conventional doses, adverse side effects were usually described as uncommon and transient. In studies that included measurements of routine liver tests, there were no episodes of serious elevations in serum ALT or AST and no instances of clinically apparent liver injury. There have been no single case reports of liver injury due to licorice and large case series and registries of drug- and dietary supplement induced liver injury, and licorice has not been listed as an implicated agent. Likelihood score: E (unlikely cause of clinically apparent liver injury).",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Licorice/",
+       "licence": "Public domain",
+       "year": 2023,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 5
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about mulethi?"
+   ],
+   "claims": [
+    {
+     "text": "In a human trial from 2024, licorice extract combined with a low-calorie diet significantly improved obesity indices, glycemic indices, and lipid profiles in overweight/obese women with polycystic ovary syndrome (PCOS).",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC11287987#000",
+       "title": "Effects of licorice extract in combination with a low-calorie diet on obesity indices, glycemic indices, and lipid profiles in overweight/obese women with polycystic ovary syndrome (PCOS): a randomized, double-blind, placebo-controlled trial",
+       "section": "Abstract",
+       "passage": "Polycystic ovary syndrome (PCOS) is the most common ovarian dysfunction. Recent studies showed the effectiveness of licorice on metabolic profiles with inconsistent findings. So, we investigated the effect of licorice on obesity indices, glycemic indices, and lipid profiles in women with PCOS. This randomized, double-blind, placebo-controlled trial was performed on 66 overweight/obese women with PCOS. The participants were randomly assigned to receive either 1.5 gr/day licorice extract plus a low-calorie diet (n = 33) or placebo plus a low-calorie diet (n = 33) for 8 weeks. Participants’ anthropometric indices and body composition were assessed using standard protocols. Fasting blood sugar (FBS), insulin levels, low-density lipoprotein-cholesterol (LDL-C), total cholesterol (TC), triglyceride (TG), and high-density lipoprotein-cholesterol (HDL-C) were measured using enzymatic kits. The homeostasis model assessment-insulin resistance (HOMA-IR) and HOMA of β-cell function (HOMA-B) were calculated using valid formulas. Between-group comparisons demonstrated significant differences between the groups in terms of obesity indices (body weight, BMI, and body fat), lipid profiles (TG, TC, LDL-C, and HDL-C), FBS and insulin levels, HOMA-IR, and HOMA-B at the end of the study (P < 0.05).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11287987/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "human_trial"
+      }
+     ]
+    },
+    {
+     "text": "A 2011 human trial found no statistically significant differences between licorice flavonoid oil and placebo for any measured variable in studies on anthropometric and biochemical markers of health and adiposity.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC3042962#000",
+       "title": "A dual investigation of the effect of dietary supplementation with licorice flavonoid oil on anthropometric and biochemical markers of health and adiposity",
+       "section": "Abstract",
+       "passage": "Licorice flavonoid oil (LFO) has been reported to minimize visceral adipose tissue gain in obese mice and to result in a decrease in body weight and body fat in humans; the effects of which may be more pronounced when administered in an overfed state. We investigated the effects of LFO in two separate studies. Study 1 included a sample of overweight or grade I-II obese men and women (N = 22) who followed their usual dietary and physical activity programs. Study 2 included a sample of athletic men who followed their usual dietary and physical activity programs but consumed a daily supplemental meal (25% above daily energy requirements) in an attempt to induce a state of overfeeding. In both studies, subjects were randomly assigned (double-blind) to either LFO or a placebo for eight weeks, and anthropometric and multiple biochemical outcomes (e.g., markers of oxidative stress, markers of insulin sensitivity, blood lipids, etc.) were obtained before and following the intervention. No differences of statistical significance were noted between LFO and placebo for any measured variable in Study 1 or Study 2. When investigating the percent change from baseline for data in Study 2, although not of statistical significance, subjects in the LFO condition experienced less overall fat gain, as well as attenuation in the elevation in selected blood lipids (e.g., cholesterol, LDL-C, and triglycerides).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3042962/",
+       "licence": "CC BY",
+       "year": 2011,
+       "evidence": "human_trial"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about mulethi?"
+   ],
+   "claims": [
+    {
+     "text": "Ethanolic extract of licorice leaves showed antimicrobial potential against Candida albicans and gram-positive bacteria.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC8703329#037",
+       "title": "Glycyrrhiza glabra (Licorice): A Comprehensive Review on Its Phytochemistry, Biological Activities, Clinical Evidence and Toxicology",
+       "section": "5. Effect of Licorice in Different Diseases > 5.5. Antimicrobial Activity",
+       "passage": "Microorganisms build side effects and resistance against antibiotics. Therefore, biologically active compounds isolated from plant species and extracts have been got much attention to overcome. Medicinal plants provide a natural source in place of antibacterial agents. The antimicrobial activeness of the herb extracts and oils has been identified for several years and recorded that it may be associated with saponins, alkaloids, flavonoids, glycosides, phenols, and tannin. Previous studies have described the antimicrobial activities of roots and rhizomes, but only a few reports have shown the effect of licorice leaves against microorganisms. Ethanolic and aqueous extracts of the leaves of licorice were examined to evaluate the antimicrobial potency. Serial dilution method and paper disc evaluation method was applied to measure the minimum inhibitory concentration (MIC) and minimum bacterial concentration (MBC) to test the antimicrobial activeness of Klebsiella pneumoniae, Candida albicans, Escherichia coli, Pseudomonas aeruginosa, and Enterococcus faecalis. The results have confirmed that licorice’ ethanolic extract has antimicrobial potential against Candida albicans and gram-positive bacterial depending upon dose. Licorice’s ethanolic extract of leaves is potent against gram-positive bacteria; therefore, it can be the probable alternative medication against diverse strains.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8703329/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Licorice root extracts demonstrated antibacterial properties against Bacillus cereus, Escherichia coli, Pseudomonas aeruginosa, and Staphylococcus aureus.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC8703329#039",
+       "title": "Glycyrrhiza glabra (Licorice): A Comprehensive Review on Its Phytochemistry, Biological Activities, Clinical Evidence and Toxicology",
+       "section": "5. Effect of Licorice in Different Diseases > 5.5. Antimicrobial Activity",
+       "passage": "Antibacterial properties of Glycyrrhiza glabra were examined against Bacillus ceeruis, Escherichia coli, Pseudomonas aeuruginosa, and staphylococcus aureus. It was investigated by using agar well diffusion and dilution test methods. The outcomes of this study show that the highest effect was on S. aureus and the lowest impact on P. aeruginosa. Thus, the results of this study approve that G. glabra extract can be a potential treatment against bacterial infections. The study results established that G. glabra could be an alternative medication against bacterial agents. Various studies concerning the antibacterial effect of licorice have been summarized in Table 2.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8703329/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Methanolic root extracts of licorice were less effective against Gram-negative bacteria than Gram-positive bacteria but showed effectiveness against Candida species.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC8703329#038",
+       "title": "Glycyrrhiza glabra (Licorice): A Comprehensive Review on Its Phytochemistry, Biological Activities, Clinical Evidence and Toxicology",
+       "section": "5. Effect of Licorice in Different Diseases > 5.5. Antimicrobial Activity",
+       "passage": "Karahan F et al. investigated the antioxidant and antimicrobial properties of methanolic root extracts of Glycyrrhiza glabra var. glandulifera. Samples of the plants were collected from Turkey’s east Mediterranean part. MIC and disc-diffusion methods were employed to examine the antimicrobial effectiveness. The antimicrobial assays concluded that methanolic roots extracts were less effective against the Gram-negative bacteria than the Gram-positive bacteria. Furthermore, root methanolic extracts have shown more effective against Candida species than other bacteria. Results of the study have shown that environmental factors affect the content of chemical constituents and biological properties for the usual licorice in each habitat. In addition outcome of the study backed the traditional practices of licorice and advocated that it could be valuable to treat other infections. Gupta VK et al. researched to examine the antimicrobial effect of Glycyrrhiza glabra roots, and they found the antimicrobial potential at the concentration of 500 µg/mL. Phytochemical analysis has exhibited that glabridin potentially inhibited H (37) Rv strains and Mycobacterium tuberculosis (H37) Ra at concentration 29.16 µg/mL. Thus, it has the antimicrobial potential to inhibit both Gram-positive and Gram-negative bacteria.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8703329/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "tradition": {
+   "questions": [
+    "What is mulethi traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, licorice is used to treat bronchitis, colds, cough, and upper respiratory infections.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC8703329#007",
+       "title": "Glycyrrhiza glabra (Licorice): A Comprehensive Review on Its Phytochemistry, Biological Activities, Clinical Evidence and Toxicology",
+       "section": "4. Ethnobotany of Licorice > Licorice Traditional and Modern Preparations",
+       "passage": "Many traditional licorice formulations are now patented in China, such as oral licorice solution is prescribed to treat bronchitis, colds, cough, and upper respiratory infections. Fuzi lizhong tablet treats epigastric crymodynia, spleen and stomach problems, vomiting, diarrhea, and cold hands and feet. Also, Colds, fevers, headaches, dry mouth, cough, and sore throat are treated with Yinqiao Powder. Spleen and stomach qi insufficiency, loose feces, and lack of appetite treated with Sijunzi Granule. In Indian Traditional Medicine Systems (Ayurveda and Siddha), Glycyrrhiza glabra is used as a purgative, ulcer-protecting, anti-tussive, and expectorant medication. Glycyrrhiza root extract is utilised as an eye drop to treat conjunctivitis in India. An example of some Indian pharmaceutical formulations containing Glycyrrhiza glabra is GutGard® has more than 10% flavonoid content used as an antioxidant and supports a normal and healthy gastrointestinal tract. Health Aid Licorice is used for dry cough and promotes clear and comfortable breathing. Chewable DGL Licorice tablets are utilised as health supplements. Himalaya company clear complexion whitening face wash contains pomegranate, saffron, licorice, and white dammer, removing dark spots, cleaning, and clarifying impurities. Furthermore, Solaray Licorice 450 mg-100 capsules are used as a nutraceutical product.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8703329/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "traditional_use"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, licorice is used as a purgative, ulcer-protecting, anti-tussive, and expectorant medication in Indian Traditional Medicine Systems (Ayurveda and Siddha).",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC8703329#007",
+       "title": "Glycyrrhiza glabra (Licorice): A Comprehensive Review on Its Phytochemistry, Biological Activities, Clinical Evidence and Toxicology",
+       "section": "4. Ethnobotany of Licorice > Licorice Traditional and Modern Preparations",
+       "passage": "Many traditional licorice formulations are now patented in China, such as oral licorice solution is prescribed to treat bronchitis, colds, cough, and upper respiratory infections. Fuzi lizhong tablet treats epigastric crymodynia, spleen and stomach problems, vomiting, diarrhea, and cold hands and feet. Also, Colds, fevers, headaches, dry mouth, cough, and sore throat are treated with Yinqiao Powder. Spleen and stomach qi insufficiency, loose feces, and lack of appetite treated with Sijunzi Granule. In Indian Traditional Medicine Systems (Ayurveda and Siddha), Glycyrrhiza glabra is used as a purgative, ulcer-protecting, anti-tussive, and expectorant medication. Glycyrrhiza root extract is utilised as an eye drop to treat conjunctivitis in India. An example of some Indian pharmaceutical formulations containing Glycyrrhiza glabra is GutGard® has more than 10% flavonoid content used as an antioxidant and supports a normal and healthy gastrointestinal tract. Health Aid Licorice is used for dry cough and promotes clear and comfortable breathing. Chewable DGL Licorice tablets are utilised as health supplements. Himalaya company clear complexion whitening face wash contains pomegranate, saffron, licorice, and white dammer, removing dark spots, cleaning, and clarifying impurities. Furthermore, Solaray Licorice 450 mg-100 capsules are used as a nutraceutical product.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8703329/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "traditional_use"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, licorice is used to relieve pain, phlegm, spasms, cough, and dyspnea in Chinese herbal medicine.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC8703329#006",
+       "title": "Glycyrrhiza glabra (Licorice): A Comprehensive Review on Its Phytochemistry, Biological Activities, Clinical Evidence and Toxicology",
+       "section": "4. Ethnobotany of Licorice",
+       "passage": "Licorice is grown extensively throughout the Middle East, Asia, and Europe. Glycyrrhizin, the main ingredient in licorice, is also known as glycyrrhizinic acid, and it is roughly 50 times sweeter than sucrose. It is commonly used as a natural sweetener and herbal medicine. Licorice is mainly utilized in non-medicinal forms in Western nations, including herbal teas, soft drinks, and tobacco products. It has been used in Chinese herbal medicine for 1000 years. In China, licorice is considered a “vital natural medication.” The Chinese have utilized licorice to tonify the heart and spleen’s qi (life force) since 25 A.D. It is also helpful to relieve pain, phlegm, spasms, cough, and dyspnea. Several pieces of research on licorice have been done since the 1960s. Glycyrrhizin, glycyrrhizinic acid, isoliquiritin, and glycyrrhizic acid are chemicals found in this plant with anti-atherogenic, anti-cancer, anti-diabetic, anti-microbial, antispasmodic, anti-inflammatory, and anti-asthmatic properties. This herb can be used to treat dementia, cognitive impairment, and Alzheimer’s disease. Licorice roots, extracts, and active ingredients like isoflavonoids, flavonoids, and glycyrrhizic acid have demonstrated efficacy in regulating respiratory functions, immunoregulation, antineoplastic action, antiinflammation, gastroenteric protection, and hepatoprotection, making it the most crucial herb and the focus of herbal medicine research.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8703329/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "traditional_use"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC11287987",
+   "title": "Effects of licorice extract in combination with a low-calorie diet on obesity indices, glycemic indices, and lipid profiles in overweight/obese women with polycystic ovary syndrome (PCOS): a randomized, double-blind, placebo-controlled trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11287987/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC11547873",
+   "title": "Effects of Licorice Functional Components Intakes on Blood Pressure: A Systematic Review with Meta-Analysis and NETWORK Toxicology",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11547873/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC11644507",
+   "title": "Phytochemical, Antioxidant, Antimicrobial and Safety Profile of Glycyrrhiza glabra L. Extract Obtained from Romania",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11644507/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "livertox-Licorice",
+   "title": "LiverTox: Licorice",
+   "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Licorice/",
+   "licence": "Public domain",
+   "year": "2023",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC10701380",
+   "title": "Case report: Severe respiratory failure caused by licorice",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10701380/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC10811189",
+   "title": "Nebulized glycyrrhizin/enoxolone drug modulates IL-17A in COVID-19 patients: a randomized clinical trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10811189/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC8287643",
+   "title": "Liquorice for pain?",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8287643/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC8451672",
+   "title": "Efficiency and safety of desloratadine in combination with compound glycyrrhizin in the treatment of chronic urticaria: a meta-analysis and systematic review of randomised controlled trials",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8451672/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC8601963",
+   "title": "Data on dose-dependent cytotoxicity of rotenone and neuroprotection conferred by Yashtimadhu (Glycyrrhiza glabra L.) in an in vitro Parkinson's disease model",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8601963/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC8703329",
+   "title": "Glycyrrhiza glabra (Licorice): A Comprehensive Review on Its Phytochemistry, Biological Activities, Clinical Evidence and Toxicology",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8703329/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC11654592",
+   "title": "Efficacy of Licorice Lollipops in Reducing Dental Caries in a Paediatric Population: A Systematic Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11654592/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC6933400",
+   "title": "Glycyrrhizin mitigates radiation-induced acute lung injury by inhibiting the HMGB1/TLR4 signalling pathway",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6933400/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC7215212",
+   "title": "Acute and subchronic toxicity study of nonpolar extract of licorice roots in mice",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7215212/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC7527885",
+   "title": "Liquorice Intoxication Can Lead to Cardiac Arrest!",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7527885/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC7769495",
+   "title": "Trick or Treat? Licorice-Induced Hypokalemia: A Case Report",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7769495/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC6657287",
+   "title": "Licorice: From Pseudohyperaldosteronism to Therapeutic Uses",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657287/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC6058668",
+   "title": "Licorice root extract and magnesium isoglycyrrhizinate protect against triptolide-induced hepatotoxicity via up-regulation of the Nrf2 pathway",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6058668/",
+   "licence": "CC BY",
+   "year": "2018",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6232675",
+   "title": "Glycyrrhizin Attenuates Salmonella enterica Serovar Typhimurium Infection: New Insights Into Its Protective Mechanism",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6232675/",
+   "licence": "CC BY",
+   "year": "2018",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5591274",
+   "title": "Voluntary liquorice ingestion increases blood pressure via increased volume load, elevated peripheral arterial resistance, and decreased aortic compliance",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5591274/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC4964896",
+   "title": "Combination therapy of orally administered glycyrrhizin and UVB improved active-stage generalized vitiligo",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4964896/",
+   "licence": "CC BY",
+   "year": "2016",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC4143270",
+   "title": "Daily liquorice consumption for two weeks increases augmentation index and central systolic and diastolic blood pressure",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4143270/",
+   "licence": "CC BY",
+   "year": "2014",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC3042962",
+   "title": "A dual investigation of the effect of dietary supplementation with licorice flavonoid oil on anthropometric and biochemical markers of health and adiposity",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3042962/",
+   "licence": "CC BY",
+   "year": "2011",
+   "evidence": "human_trial"
+  }
+ ]
+}

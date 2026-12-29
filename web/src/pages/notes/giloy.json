@@ -1,0 +1,447 @@
+{
+ "plant": "giloy",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does giloy have?",
+    "Is giloy safe in pregnancy or breastfeeding?",
+    "Can giloy harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "Exceeding the recommended dosage of Giloy can lead to gastrointestinal issues such as nausea, upset stomach, and constipation.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11699423#009",
+       "title": "Immunomodulatory properties of Giloy (Tinospora cordifolia) leaves and its applications in value-added products",
+       "section": "Immunomodulatory activity of giloy leaves > Inflammation and immunity boosting",
+       "passage": "Inflammation is an immune system response that is necessary for healing, but it can be harmful if it is severe or chronic. Herbal medicines such as giloy leaves have long been utilized to treat inflammation, however, worries about potential side effects have been highlighted. It's important to note that while giloy (Tinospora cordifolia) has been used in Ayurvedic medicine for a long time, it should be used with caution due to potential negative effects, especially when taken in large amounts. Research indicates that exceeding the recommended dosage can lead to gastrointestinal issues such as nausea, upset stomach, and constipation. Some studies conducted by researchers exhibits potential hepatotoxic effects due to Giloy's influence on liver enzymes and metabolism. While the blood-sugar-lowering properties of giloy can be beneficial for diabetics, excessive use or concurrent use with blood-sugar-lowering medications can increase the risk of hypoglycemia (low blood sugar). Finally, allergic reactions are a possibility, particularly for individuals sensitive to plants of the Menispermaceae family. These reactions may include skin rashes and swelling. Giloy leaf extract intake has been associated with the activation of phagocytic cells that aid in wound healing, as well as the acceleration of skin regeneration when applied topically to wounds and bruises.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11699423/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Giloy may cause hepatotoxic effects due to its influence on liver enzymes and metabolism.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11699423#009",
+       "title": "Immunomodulatory properties of Giloy (Tinospora cordifolia) leaves and its applications in value-added products",
+       "section": "Immunomodulatory activity of giloy leaves > Inflammation and immunity boosting",
+       "passage": "Inflammation is an immune system response that is necessary for healing, but it can be harmful if it is severe or chronic. Herbal medicines such as giloy leaves have long been utilized to treat inflammation, however, worries about potential side effects have been highlighted. It's important to note that while giloy (Tinospora cordifolia) has been used in Ayurvedic medicine for a long time, it should be used with caution due to potential negative effects, especially when taken in large amounts. Research indicates that exceeding the recommended dosage can lead to gastrointestinal issues such as nausea, upset stomach, and constipation. Some studies conducted by researchers exhibits potential hepatotoxic effects due to Giloy's influence on liver enzymes and metabolism. While the blood-sugar-lowering properties of giloy can be beneficial for diabetics, excessive use or concurrent use with blood-sugar-lowering medications can increase the risk of hypoglycemia (low blood sugar). Finally, allergic reactions are a possibility, particularly for individuals sensitive to plants of the Menispermaceae family. These reactions may include skin rashes and swelling. Giloy leaf extract intake has been associated with the activation of phagocytic cells that aid in wound healing, as well as the acceleration of skin regeneration when applied topically to wounds and bruises.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11699423/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      },
+      {
+       "id": "PMC11699423#025",
+       "title": "Immunomodulatory properties of Giloy (Tinospora cordifolia) leaves and its applications in value-added products",
+       "section": "Safety and toxicity",
+       "passage": "Tinospora cordifolia, also known as Giloy, is a revered medicinal plant in the Indian Ayurvedic tradition, renowned for its diverse therapeutic applications. However, recent studies have raised concerns about the potential hepatotoxic effects associated with the consumption of giloy leaves powder. The traditional use of giloy in Ayurveda has been well-established, with the plant being recognized for its anti-pyretic, anti-inflammatory, and hepatoprotective properties. However, a growing body of evidence suggests that prolonged or excessive consumption of Giloy leaves powder may lead to liver damage, a phenomenon known as hepatotoxicity.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11699423/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      },
+      {
+       "id": "PMC11699423#026",
+       "title": "Immunomodulatory properties of Giloy (Tinospora cordifolia) leaves and its applications in value-added products",
+       "section": "Safety and toxicity",
+       "passage": "Several in vitro and animal studies have investigated the potential hepatotoxic effects of giloy. Researchers have observed that exposure to giloy extracts can result in increased lipid peroxidation, lactate dehydrogenase release, and a decline in glutathione-S-transferase activity, all of which are indicative of cellular stress and potential liver injury. Alkaloids (berberine, palmatine, and jatrorrhizine) and sinapic acid are believed to contribute to its hepatoprotective effects. Berberine, for instance, has been shown to reduce inflammation by inhibiting TNF-α-mediated proinflammatory pathways and nitrosative stress by suppressing iNOS activity. Beyond its hepatoprotective properties, Tinospora cordifolia exhibits a broad spectrum of biological activities, including anticancer, anti-inflammatory, antimicrobial, and antioxidant effects. It is generally considered safe at doses up to 2000 mg/kg. The pharmacological actions of Tinospora cordifolia are attributed to a diverse array of phytochemicals, including polyphenols, alkaloids, steroids, terpenoids, and glycosides. Hepatotoxicity, or liver damage, can be caused by a variety of factors, including the ingestion of toxic substances, overdose of medications, and even certain herbal preparations.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11699423/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Concurrent use of Giloy with blood-sugar-lowering medications can increase the risk of hypoglycemia (low blood sugar).",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11699423#009",
+       "title": "Immunomodulatory properties of Giloy (Tinospora cordifolia) leaves and its applications in value-added products",
+       "section": "Immunomodulatory activity of giloy leaves > Inflammation and immunity boosting",
+       "passage": "Inflammation is an immune system response that is necessary for healing, but it can be harmful if it is severe or chronic. Herbal medicines such as giloy leaves have long been utilized to treat inflammation, however, worries about potential side effects have been highlighted. It's important to note that while giloy (Tinospora cordifolia) has been used in Ayurvedic medicine for a long time, it should be used with caution due to potential negative effects, especially when taken in large amounts. Research indicates that exceeding the recommended dosage can lead to gastrointestinal issues such as nausea, upset stomach, and constipation. Some studies conducted by researchers exhibits potential hepatotoxic effects due to Giloy's influence on liver enzymes and metabolism. While the blood-sugar-lowering properties of giloy can be beneficial for diabetics, excessive use or concurrent use with blood-sugar-lowering medications can increase the risk of hypoglycemia (low blood sugar). Finally, allergic reactions are a possibility, particularly for individuals sensitive to plants of the Menispermaceae family. These reactions may include skin rashes and swelling. Giloy leaf extract intake has been associated with the activation of phagocytic cells that aid in wound healing, as well as the acceleration of skin regeneration when applied topically to wounds and bruises.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11699423/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Allergic reactions are a possibility, particularly for individuals sensitive to plants of the Menispermaceae family, which may include skin rashes and swelling.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11699423#009",
+       "title": "Immunomodulatory properties of Giloy (Tinospora cordifolia) leaves and its applications in value-added products",
+       "section": "Immunomodulatory activity of giloy leaves > Inflammation and immunity boosting",
+       "passage": "Inflammation is an immune system response that is necessary for healing, but it can be harmful if it is severe or chronic. Herbal medicines such as giloy leaves have long been utilized to treat inflammation, however, worries about potential side effects have been highlighted. It's important to note that while giloy (Tinospora cordifolia) has been used in Ayurvedic medicine for a long time, it should be used with caution due to potential negative effects, especially when taken in large amounts. Research indicates that exceeding the recommended dosage can lead to gastrointestinal issues such as nausea, upset stomach, and constipation. Some studies conducted by researchers exhibits potential hepatotoxic effects due to Giloy's influence on liver enzymes and metabolism. While the blood-sugar-lowering properties of giloy can be beneficial for diabetics, excessive use or concurrent use with blood-sugar-lowering medications can increase the risk of hypoglycemia (low blood sugar). Finally, allergic reactions are a possibility, particularly for individuals sensitive to plants of the Menispermaceae family. These reactions may include skin rashes and swelling. Giloy leaf extract intake has been associated with the activation of phagocytic cells that aid in wound healing, as well as the acceleration of skin regeneration when applied topically to wounds and bruises.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11699423/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "A case report found that Tinospora cordifolia (Giloy) can cause liver injury, which was suspected to be due to the herb itself rather than other ingredients in the supplement.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC10238282#004",
+       "title": "Tinospora cordifolia (Guduchi/Giloy)-Induced Liver Injury: A Case Review",
+       "section": "Discussion",
+       "passage": "Herbal supplements, although used quite frequently for improving health, have been associated with damage to the body, especially the liver. However, many patients do not fully volunteer this information as they feel it is harmless and can be misdiagnosed as acute viral hepatitis, autoimmune hepatitis, or alcoholic liver disease. Its effect and extent of liver damage can be accessed with blood tests, liver biopsy, and histologic analysis and can be further classified into hepatotoxic and cholestatic injuries. Drug-induced liver injury may occur in a predictable or idiosyncratic pattern, which could be metabolic or immune-mediated. HistaEzeTM contains quercetin 600 mg, stinging nettle (Urtica dioica) 600 mg, and sodium bicarbonate in addition to Tinospora cordifolia extract (stem). There are no case reports of liver injury from quercetin or Urtica dioica which have both been widely used all over the world for many years. Hence, we suspect that the liver injury is from Tinospora cordifolia extract.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238282/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "case_report"
+      }
+     ]
+    },
+    {
+     "text": "The same case report suggests that Tinospora cordifolia-induced liver injury may be idiosyncratic and possibly immune-mediated.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC10238282#000",
+       "title": "Tinospora cordifolia (Guduchi/Giloy)-Induced Liver Injury: A Case Review",
+       "section": "Abstract",
+       "passage": "Tinospora cordifolia (Guduchi/Giloy) is a relatively common herbal supplement whose use has recently become prominent in Southeast Asia. It was promoted to the public in India as an immunity booster, especially against the novel COVID-19. There have been reports, mostly from India, of an association between Guduchi/Giloy and liver injury. We present a 50-year-old female with a history of Hashimoto thyroiditis, who presented with abdominal discomfort and nausea of two weeks duration, which coincided with starting HistaEzeTM supplement containing Tinospora cordifolia. The vital signs upon presentation showed no significant abnormalities. Labs were significant for severely elevated transaminases; however, viral panels, autoimmune serologies, and imaging studies were unremarkable. Roussel Uclaf causality assessment method (RUCAM) score was at 6, which was indicative of probable drug/herb-induced liver injury. HistaEzeTM was discontinued, and the patient took a three-day course of oral steroids with significant interval improvement in clinical status, as evidenced by progressive normalization of the transaminases level. The transaminases decreased by greater than 50% within two weeks of discontinuation and trended back to baseline within three months. This case highlights the worldwide availability and use of Tinospora cordifolia, which can cause liver injury that appears to be idiosyncratic and possibly immune-mediated.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238282/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "case_report"
+      }
+     ]
+    },
+    {
+     "text": "A review notes that prolonged or excessive consumption of Giloy leaves powder may lead to hepatotoxicity, indicating potential liver damage.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11699423#025",
+       "title": "Immunomodulatory properties of Giloy (Tinospora cordifolia) leaves and its applications in value-added products",
+       "section": "Safety and toxicity",
+       "passage": "Tinospora cordifolia, also known as Giloy, is a revered medicinal plant in the Indian Ayurvedic tradition, renowned for its diverse therapeutic applications. However, recent studies have raised concerns about the potential hepatotoxic effects associated with the consumption of giloy leaves powder. The traditional use of giloy in Ayurveda has been well-established, with the plant being recognized for its anti-pyretic, anti-inflammatory, and hepatoprotective properties. However, a growing body of evidence suggests that prolonged or excessive consumption of Giloy leaves powder may lead to liver damage, a phenomenon known as hepatotoxicity.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11699423/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about giloy?"
+   ],
+   "claims": [
+    {
+     "text": "In a human trial (2024), Guduchi Ghana Vati was associated with a significantly lower severity of COVID-19 compared to the control group.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC11112623#000",
+       "title": "Safety and Efficacy of the Ayurvedic Formulation Guduchi Ghana Vati as a Preventive Remedy in COVID-19",
+       "section": "Abstract",
+       "passage": "Background and objectives Guduchi (Tinospora cordifolia) is a well-known Ayurvedic herb used as a preventive and curative remedy for various infections and immunity-related conditions. This study aimed to evaluate Guduchi Ghana Vati as a preventive remedy for COVID-19 and non-COVID-19 infections in a healthy population. Materials and methods An open-labeled, multi-centric, randomized, comparative, interventional, prospective community-based clinical study was conducted on healthy individuals at the community level in five different districts of Rajasthan by the National Institute of Ayurveda (NIA), Jaipur, India. Participants were divided into two groups. One group received Guduchi Ghana Vati as an intervention for 45 days, and the control group did not receive any intervention. Incidences of COVID-19 infection, non-COVID-19 infections, their severity, and hospitalization requirements were assessed. Safety was evaluated through monitoring of adverse reactions. Results Among the 10,022 participants who completed the study, the incidence of COVID-19 infection was found to be lower in those taking Guduchi Ghana Vati compared to the control group; however, the difference was statistically non-significant. The severity of COVID-19 based on the WHO ordinal scale was found to be significantly lower in the Guduchi Ghana Vati group compared to the control group.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11112623/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "human_trial"
+      }
+     ]
+    },
+    {
+     "text": "In a human trial (2023), Tinospora cordifolia alone did not show significant changes in most cytokine levels, except for an increase in TNF-α.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC10696694#015",
+       "title": "Adhatoda vasica and Tinospora cordifolia extracts ameliorate clinical and molecular markers in mild COVID-19 patients: a randomized open-label three-armed study",
+       "section": "Results > Secondary clinical outcome > Pro-inflammatory and anti-inflammatory cytokines",
+       "passage": "A total of 15 pro-inflammatory and anti-inflammatory cytokines levels were examined using their serum samples. The cytokine levels in Group A (n = 28) (treated with Vasa) did not change significantly except for VEGFA levels, which decreased significantly during the treatment (Table 2). On the other hand, in Group B (n = 19) (treated with Guduchi) the level of TNF-α were observed significantly increased during the trial period (Table 2). Changes in all other cytokines were not statistically significant. In Group C (n = 20) (combination of Vasa + Guduchi), decreased MCP-3 while increased IL-1β levels were observed. IL-8 levels decreased from baseline, but after treatment, it restored to the baseline level. The values of some cytokine were below the detectable range in many samples such as IL-4 and IFN-γ (Table 2).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10696694/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "human_trial"
+      }
+     ]
+    }
+   ],
+   "rejected": 2
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about giloy?"
+   ],
+   "claims": [
+    {
+     "text": "Animal and lab studies found that Tinospora cordifolia (Giloy) has antioxidant properties, as it increased GSH levels and gamma-glutamylcysteine ligase gene expression, and showed free radical-scavenging effects.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC10882059#026",
+       "title": "Tinospora cordifolia (Giloy): An insight on the multifarious pharmacological paradigms of a most promising medicinal ayurvedic herb",
+       "section": "Pharmacological activities of T. cordifolia > Antioxidant activity",
+       "passage": "Antioxidant plays a major role in normal physiological functions by protecting against cell damage by ROS and reducing the adverse effects of free radicals. Total flavonol and phenolic phytocompounds isolated from the formulation of the T. cordifolia plant showed potent antioxidant activity measured by using 1-diphenyl-2-picrylhydrazyl (DPPH). T. cordifolia has been reported to increase GSH levels and gamma-glutamylcysteine ligase gene expression. It also exhibited strong free radical-scavenging properties. This happened because it improved the enzymatic system by controlling ROS production and normalizing the oxidative load. Ethanolic extract of T. cordifolia showed promising antioxidant action in alloxan-induced diabetic rats that resulted in ameliorating antioxidant markers, i.e., lipid peroxidation, catalase, SOD, and GSH levels. Few research studies found that T. cordifolia has been emphatic in iron-mediated lipid damage, enzyme induction of carcinogen and lipid peroxide inhibition in mice, free radical generation and lipid peroxidation during oxygen-glucose deprivation, and NO scavenging effects.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10882059/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Tinospora cordifolia has antimicrobial activity, as phytoconstituents like berberine and tinosporon have been reported to show potential against microbial infections.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC10882059#036",
+       "title": "Tinospora cordifolia (Giloy): An insight on the multifarious pharmacological paradigms of a most promising medicinal ayurvedic herb",
+       "section": "Pharmacological activities of T. cordifolia > Antimicrobial activity",
+       "passage": "Phytoconstituents isolated from T. cordifolia berberine, furanolactone, palmatine, tinosporon, jatorrhizin, and columbin-have been reported to have potential against microbial infections. T. cordifolia extract has been reported to function in bacterial clearance and improve the phagocytic and intracellular bactericidal capacities of neutrophils in mice models. A novel polysaccharide named G1-4A isolated from T. cordifolia showed inhibition against the intracellular growth of Mycobacterium tuberculosis through toll-like receptor 4 (TLR4)-dependent signaling.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10882059/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Some histopathological changes were observed in rats treated with high doses of Tinospora cordifolia, but these were considered spontaneous or incidental and not related to the treatment.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC10233126#017",
+       "title": "OECD-407 Driven 28-day-repeated-dose non-clinical safety evaluation of Tinospora cordifolia (Giloy) stem aqueous extract in Sprague-Dawley rats under GLP compliance",
+       "section": "3 Results > 3.5 Effect of TCWE on the hematological, coagulation and biochemical parameters of the study animals > 3.5.4 Necropsy and histopathology to evaluate the effects of TCWE on different organs > 3.5.4.3 Histopathology",
+       "passage": "Some random histopathological aberrations, such as, alveolar osseous metaplasia, MNC infiltration in liver, kidney, interstitial of prostrate and epididymis, lymphocytolysis in the cortex of the thymus and mesenteric lymph node, presence of basophilic and mineralized tubules in the kidney cortex, excess cortical tissue in adrenals, and keratinized cyst in the non-glandular squamous tissue of the stomach, were observed in some of the study animals of either sex in the control and TCWE high dose groups. These histopathological findings did not exhibit any dose dependent co-relation and therefore, considered as spontaneous/incidental and/or congenital in nature unrelated to TCWE administration. Moreover, such histopathological peculiarities have been widely reported as background pathology of laboratory rats in literature. Thus, gross and histopathological evaluations of organs/tissues from the study animals did not reveal any histopathological findings indicative of treatment-related effect. Therefore, under the conditions of the study, it is concluded that No-Observed-Adverse-Effect-Level (NOAEL) for the test item TCWE, administered to the study animals, Sprague-Dawley rats through oral gavage route for 28 consecutive days could be more than the high dose (1000 mg/kg/day) used in the present study.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10233126/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "tradition": {
+   "questions": [
+    "What is giloy traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, Tinospora cordifolia is used to manage various types of fever, including viral and bacterial infections.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC10882059#009",
+       "title": "Tinospora cordifolia (Giloy): An insight on the multifarious pharmacological paradigms of a most promising medicinal ayurvedic herb",
+       "section": "Ethnopharmacological importance of T. cordifolia",
+       "passage": "Several studies published on T. cordifolia revealed that it has numerous uses in Ayurvedic medicinal systems. T. cordifolia is renowned for its immunomodulatory properties. It is used to enhance the body's natural defense mechanisms and is often recommended to boost the immune system. It has been traditionally used to manage various types of fever, including viral and bacterial infections. It is believed to help reduce fever symptoms and support the body's fight against pathogens. The plant is known for its antioxidant and anti-inflammatory effects. It is used to alleviate inflammation-related conditions such as arthritis and to counter oxidative stress in the body. T. cordifolia is used to improve digestion, reduce acidity and promote overall digestive wellness. It also supports liver health and protect the liver from damage. T. cordifolia is used to manage diabetes too. It is believed to help regulate blood sugar levels and improve insulin sensitivity. The plant's anti-inflammatory and anti-microbial properties make it useful for managing skin conditions like eczema, psoriasis, and various skin infections. It also alleviates respiratory problems such as asthma, bronchitis, and coughs. It is thought to have bronchodilator and anti-asthmatic effects. In Ayurveda, T. cordifolia is classified as an adaptogen, or Rasayana, which means it is believed to enhance vitality, reduce stress, and promote overall well-being. There is growing interest in its anticancer properties.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10882059/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "traditional_use"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Tinospora cordifolia is used to alleviate inflammation-related conditions such as arthritis and counter oxidative stress in the body.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC10882059#009",
+       "title": "Tinospora cordifolia (Giloy): An insight on the multifarious pharmacological paradigms of a most promising medicinal ayurvedic herb",
+       "section": "Ethnopharmacological importance of T. cordifolia",
+       "passage": "Several studies published on T. cordifolia revealed that it has numerous uses in Ayurvedic medicinal systems. T. cordifolia is renowned for its immunomodulatory properties. It is used to enhance the body's natural defense mechanisms and is often recommended to boost the immune system. It has been traditionally used to manage various types of fever, including viral and bacterial infections. It is believed to help reduce fever symptoms and support the body's fight against pathogens. The plant is known for its antioxidant and anti-inflammatory effects. It is used to alleviate inflammation-related conditions such as arthritis and to counter oxidative stress in the body. T. cordifolia is used to improve digestion, reduce acidity and promote overall digestive wellness. It also supports liver health and protect the liver from damage. T. cordifolia is used to manage diabetes too. It is believed to help regulate blood sugar levels and improve insulin sensitivity. The plant's anti-inflammatory and anti-microbial properties make it useful for managing skin conditions like eczema, psoriasis, and various skin infections. It also alleviates respiratory problems such as asthma, bronchitis, and coughs. It is thought to have bronchodilator and anti-asthmatic effects. In Ayurveda, T. cordifolia is classified as an adaptogen, or Rasayana, which means it is believed to enhance vitality, reduce stress, and promote overall well-being. There is growing interest in its anticancer properties.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10882059/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "traditional_use"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Tinospora cordifolia is used to improve digestion, reduce acidity, and promote overall digestive wellness.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC10882059#009",
+       "title": "Tinospora cordifolia (Giloy): An insight on the multifarious pharmacological paradigms of a most promising medicinal ayurvedic herb",
+       "section": "Ethnopharmacological importance of T. cordifolia",
+       "passage": "Several studies published on T. cordifolia revealed that it has numerous uses in Ayurvedic medicinal systems. T. cordifolia is renowned for its immunomodulatory properties. It is used to enhance the body's natural defense mechanisms and is often recommended to boost the immune system. It has been traditionally used to manage various types of fever, including viral and bacterial infections. It is believed to help reduce fever symptoms and support the body's fight against pathogens. The plant is known for its antioxidant and anti-inflammatory effects. It is used to alleviate inflammation-related conditions such as arthritis and to counter oxidative stress in the body. T. cordifolia is used to improve digestion, reduce acidity and promote overall digestive wellness. It also supports liver health and protect the liver from damage. T. cordifolia is used to manage diabetes too. It is believed to help regulate blood sugar levels and improve insulin sensitivity. The plant's anti-inflammatory and anti-microbial properties make it useful for managing skin conditions like eczema, psoriasis, and various skin infections. It also alleviates respiratory problems such as asthma, bronchitis, and coughs. It is thought to have bronchodilator and anti-asthmatic effects. In Ayurveda, T. cordifolia is classified as an adaptogen, or Rasayana, which means it is believed to enhance vitality, reduce stress, and promote overall well-being. There is growing interest in its anticancer properties.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10882059/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "traditional_use"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Tinospora cordifolia is used to manage skin conditions like eczema, psoriasis, and various skin infections.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC10882059#009",
+       "title": "Tinospora cordifolia (Giloy): An insight on the multifarious pharmacological paradigms of a most promising medicinal ayurvedic herb",
+       "section": "Ethnopharmacological importance of T. cordifolia",
+       "passage": "Several studies published on T. cordifolia revealed that it has numerous uses in Ayurvedic medicinal systems. T. cordifolia is renowned for its immunomodulatory properties. It is used to enhance the body's natural defense mechanisms and is often recommended to boost the immune system. It has been traditionally used to manage various types of fever, including viral and bacterial infections. It is believed to help reduce fever symptoms and support the body's fight against pathogens. The plant is known for its antioxidant and anti-inflammatory effects. It is used to alleviate inflammation-related conditions such as arthritis and to counter oxidative stress in the body. T. cordifolia is used to improve digestion, reduce acidity and promote overall digestive wellness. It also supports liver health and protect the liver from damage. T. cordifolia is used to manage diabetes too. It is believed to help regulate blood sugar levels and improve insulin sensitivity. The plant's anti-inflammatory and anti-microbial properties make it useful for managing skin conditions like eczema, psoriasis, and various skin infections. It also alleviates respiratory problems such as asthma, bronchitis, and coughs. It is thought to have bronchodilator and anti-asthmatic effects. In Ayurveda, T. cordifolia is classified as an adaptogen, or Rasayana, which means it is believed to enhance vitality, reduce stress, and promote overall well-being. There is growing interest in its anticancer properties.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10882059/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "traditional_use"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Tinospora cordifolia is used to alleviate respiratory problems such as asthma, bronchitis, and coughs.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC10882059#009",
+       "title": "Tinospora cordifolia (Giloy): An insight on the multifarious pharmacological paradigms of a most promising medicinal ayurvedic herb",
+       "section": "Ethnopharmacological importance of T. cordifolia",
+       "passage": "Several studies published on T. cordifolia revealed that it has numerous uses in Ayurvedic medicinal systems. T. cordifolia is renowned for its immunomodulatory properties. It is used to enhance the body's natural defense mechanisms and is often recommended to boost the immune system. It has been traditionally used to manage various types of fever, including viral and bacterial infections. It is believed to help reduce fever symptoms and support the body's fight against pathogens. The plant is known for its antioxidant and anti-inflammatory effects. It is used to alleviate inflammation-related conditions such as arthritis and to counter oxidative stress in the body. T. cordifolia is used to improve digestion, reduce acidity and promote overall digestive wellness. It also supports liver health and protect the liver from damage. T. cordifolia is used to manage diabetes too. It is believed to help regulate blood sugar levels and improve insulin sensitivity. The plant's anti-inflammatory and anti-microbial properties make it useful for managing skin conditions like eczema, psoriasis, and various skin infections. It also alleviates respiratory problems such as asthma, bronchitis, and coughs. It is thought to have bronchodilator and anti-asthmatic effects. In Ayurveda, T. cordifolia is classified as an adaptogen, or Rasayana, which means it is believed to enhance vitality, reduce stress, and promote overall well-being. There is growing interest in its anticancer properties.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10882059/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "traditional_use"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Tinospora cordifolia is classified as an adaptogen or Rasayana in Ayurveda, believed to enhance vitality, reduce stress, and promote overall well-being.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC10882059#009",
+       "title": "Tinospora cordifolia (Giloy): An insight on the multifarious pharmacological paradigms of a most promising medicinal ayurvedic herb",
+       "section": "Ethnopharmacological importance of T. cordifolia",
+       "passage": "Several studies published on T. cordifolia revealed that it has numerous uses in Ayurvedic medicinal systems. T. cordifolia is renowned for its immunomodulatory properties. It is used to enhance the body's natural defense mechanisms and is often recommended to boost the immune system. It has been traditionally used to manage various types of fever, including viral and bacterial infections. It is believed to help reduce fever symptoms and support the body's fight against pathogens. The plant is known for its antioxidant and anti-inflammatory effects. It is used to alleviate inflammation-related conditions such as arthritis and to counter oxidative stress in the body. T. cordifolia is used to improve digestion, reduce acidity and promote overall digestive wellness. It also supports liver health and protect the liver from damage. T. cordifolia is used to manage diabetes too. It is believed to help regulate blood sugar levels and improve insulin sensitivity. The plant's anti-inflammatory and anti-microbial properties make it useful for managing skin conditions like eczema, psoriasis, and various skin infections. It also alleviates respiratory problems such as asthma, bronchitis, and coughs. It is thought to have bronchodilator and anti-asthmatic effects. In Ayurveda, T. cordifolia is classified as an adaptogen, or Rasayana, which means it is believed to enhance vitality, reduce stress, and promote overall well-being. There is growing interest in its anticancer properties.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10882059/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "traditional_use"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  }
+ },
+ "articles": [
+  {
+   "id": "livertox-Tinospora",
+   "title": "LiverTox: Tinospora",
+   "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Tinospora/",
+   "licence": "Public domain",
+   "year": "2025",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC11699423",
+   "title": "Immunomodulatory properties of Giloy (Tinospora cordifolia) leaves and its applications in value-added products",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11699423/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC10882059",
+   "title": "Tinospora cordifolia (Giloy): An insight on the multifarious pharmacological paradigms of a most promising medicinal ayurvedic herb",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10882059/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC11112623",
+   "title": "Safety and Efficacy of the Ayurvedic Formulation Guduchi Ghana Vati as a Preventive Remedy in COVID-19",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11112623/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC10233126",
+   "title": "OECD-407 Driven 28-day-repeated-dose non-clinical safety evaluation of Tinospora cordifolia (Giloy) stem aqueous extract in Sprague-Dawley rats under GLP compliance",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10233126/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC10238282",
+   "title": "Tinospora cordifolia (Guduchi/Giloy)-Induced Liver Injury: A Case Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238282/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC10696694",
+   "title": "Adhatoda vasica and Tinospora cordifolia extracts ameliorate clinical and molecular markers in mild COVID-19 patients: a randomized open-label three-armed study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10696694/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC8141809",
+   "title": "In-Vitro α-amylase, α-glucosidase Inhibitory Activities and In-Vivo Anti-Hyperglycemic Potential of Different Dosage Forms of Guduchi (Tinospora Cordifolia [Willd.] Miers) Prepared With Ayurvedic Bhavana Process",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8141809/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6057328",
+   "title": "Antimycobacterial Activity and Safety Profile Assessment of Alpinia galanga and Tinospora cordifolia",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6057328/",
+   "licence": "CC BY",
+   "year": "2018",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6167833",
+   "title": "Tinospora cordifolia as a potential neuroregenerative candidate against glutamate induced excitotoxicity: an in vitro perspective",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6167833/",
+   "licence": "CC BY",
+   "year": "2018",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5727750",
+   "title": "Immune-Stimulatory and Therapeutic Activity of Tinospora cordifolia: Double-Edged Sword against Salmonellosis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5727750/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC4857086",
+   "title": "Tinospora cordifolia ameliorates anxiety-like behavior and improves cognitive functions in acute sleep deprived rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4857086/",
+   "licence": "CC BY",
+   "year": "2016",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

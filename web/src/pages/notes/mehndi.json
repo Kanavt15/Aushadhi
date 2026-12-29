@@ -1,0 +1,328 @@
+{
+ "plant": "mehndi",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does mehndi have?",
+    "Is mehndi safe in pregnancy or breastfeeding?",
+    "Can mehndi harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "Black henna tattoos can cause contact dermatitis due to synthetic additives like para-phenylenediamine (PPD).",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC7429649#000",
+       "title": "Mixed Bullous-Eczematous Contact Dermatitis From a Black Henna Tattoo in an African American Female With Sickle Cell Disease With Post-Dermatitis Pain",
+       "section": "Abstract",
+       "passage": "Traditionally practiced in East Asian and Southeast Asian countries, Henna tattooing has gained western popularity in creating temporary decorative patterns on the skin. Derived from the Lawsonia inermis shrub prevalent in Asia/Southeast Asia, the leaves of this plant are ground to create a paste with a brown pigment commonly called Mehndi or Henna which have deep-rooted cultural values/practices. The pure organic form of these compounds has few reported side effects. However, with gaining western popularity, synthetic additives to the natural paste to create color variation, shorten application times, and increase shelf-life have led to an increase in the incidence of adverse reactions. Namely attributed to synthetic compounds like para-phenylenediamine (PPD) or para-toluylenediamine, this synthetic type of mixture is called black henna. Although multiple types of adverse reactions with black henna have been documented as an eczematous type of reaction, few if any cases of adverse reactions of black henna affecting patients with sickle cell disease (SCD) have been documented. In this case, we aim to present an atypical mixed bullous-eczematous contact dermatitis reaction secondary to a PPD containing black henna dye applied to the skin of a patient with homozygous SCD.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7429649/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "case_report"
+      },
+      {
+       "id": "PMC7429649#007",
+       "title": "Mixed Bullous-Eczematous Contact Dermatitis From a Black Henna Tattoo in an African American Female With Sickle Cell Disease With Post-Dermatitis Pain",
+       "section": "Discussion",
+       "passage": "Although aesthetically appealing, Henna tattooing can be an unknown problem for many patients depending on (co)-morbidities like SCD and G6PD. Synthetic chemicals, such as PPD and para-toluylenediamine amongst other similar types of toxins, are known to cause a skin sensitizing effect. Prior exposure to PPD can lead to an immediate type I hypersensitivity reaction that can cause fatal asthmatic attacks, bronchospasms, as well as hives and rhinitis. In addition, populations with G6PD and SCD present with severe hemolytic episodes that begin 24-72 hours after black henna application, with prolonged anemic episodes. However, the most commonly reported reaction that follows a black henna tattoo that is not limited to patients with G6PD is a type IV hypersensitivity reaction, contact dermatitis as seen in Figure 1. PPD has proven to be problematic in patients without hemoglobinopathies, and a growing incidence of adverse reactions has been published. Some of these complications include dermatitis, pruritic eczema, ulcerations, angioedema with topical applications as compared to rhabdomyolysis, anemia, and renal failure if ingested. One of the challenges to minimize the incidence of these dermatological reactions include regulation and monitoring of cosmetic product ingredients. Some monitoring agencies like the European Commission have listed PPD as a dangerous cosmetic product.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7429649/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "case_report"
+      }
+     ]
+    },
+    {
+     "text": "PPD in black henna may lead to severe reactions such as anaphylaxis, bronchospasms, and hemolytic episodes in patients with sickle cell disease or G6PD deficiency.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC7429649#000",
+       "title": "Mixed Bullous-Eczematous Contact Dermatitis From a Black Henna Tattoo in an African American Female With Sickle Cell Disease With Post-Dermatitis Pain",
+       "section": "Abstract",
+       "passage": "Traditionally practiced in East Asian and Southeast Asian countries, Henna tattooing has gained western popularity in creating temporary decorative patterns on the skin. Derived from the Lawsonia inermis shrub prevalent in Asia/Southeast Asia, the leaves of this plant are ground to create a paste with a brown pigment commonly called Mehndi or Henna which have deep-rooted cultural values/practices. The pure organic form of these compounds has few reported side effects. However, with gaining western popularity, synthetic additives to the natural paste to create color variation, shorten application times, and increase shelf-life have led to an increase in the incidence of adverse reactions. Namely attributed to synthetic compounds like para-phenylenediamine (PPD) or para-toluylenediamine, this synthetic type of mixture is called black henna. Although multiple types of adverse reactions with black henna have been documented as an eczematous type of reaction, few if any cases of adverse reactions of black henna affecting patients with sickle cell disease (SCD) have been documented. In this case, we aim to present an atypical mixed bullous-eczematous contact dermatitis reaction secondary to a PPD containing black henna dye applied to the skin of a patient with homozygous SCD.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7429649/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "case_report"
+      },
+      {
+       "id": "PMC7429649#007",
+       "title": "Mixed Bullous-Eczematous Contact Dermatitis From a Black Henna Tattoo in an African American Female With Sickle Cell Disease With Post-Dermatitis Pain",
+       "section": "Discussion",
+       "passage": "Although aesthetically appealing, Henna tattooing can be an unknown problem for many patients depending on (co)-morbidities like SCD and G6PD. Synthetic chemicals, such as PPD and para-toluylenediamine amongst other similar types of toxins, are known to cause a skin sensitizing effect. Prior exposure to PPD can lead to an immediate type I hypersensitivity reaction that can cause fatal asthmatic attacks, bronchospasms, as well as hives and rhinitis. In addition, populations with G6PD and SCD present with severe hemolytic episodes that begin 24-72 hours after black henna application, with prolonged anemic episodes. However, the most commonly reported reaction that follows a black henna tattoo that is not limited to patients with G6PD is a type IV hypersensitivity reaction, contact dermatitis as seen in Figure 1. PPD has proven to be problematic in patients without hemoglobinopathies, and a growing incidence of adverse reactions has been published. Some of these complications include dermatitis, pruritic eczema, ulcerations, angioedema with topical applications as compared to rhabdomyolysis, anemia, and renal failure if ingested. One of the challenges to minimize the incidence of these dermatological reactions include regulation and monitoring of cosmetic product ingredients. Some monitoring agencies like the European Commission have listed PPD as a dangerous cosmetic product.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7429649/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "case_report"
+      }
+     ]
+    },
+    {
+     "text": "In rats, aqueous extract of Lawsonia inermis caused light-headedness, momentary forgetfulness, and unexpected miscarriage in pregnant females.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11111528#046",
+       "title": "Therapeutic potential of Lawsonia inermis Linn: a comprehensive overview",
+       "section": "Toxicity and pharmacological side effect",
+       "passage": "The aqueous extract of L. inermis was found to be safe in mice up to 2 g/kg bw. There were no fatalities or poisoning signs after 24 h (Darvin et al.). L. inermis aqueous root extract toxicity was examined in rats at dosages variation. Light-headedness, momentary forgetfulness, and unexpected miscarriage in pregnant females’ rats were observed. Rats receiving daily doses average dose remained active and healthy. No mortality was recorded across all dosages. The results after administering the extract intraperitoneally at various concentrations revealed delayed toxicity (Mudi et al.). Agabna et al. investigated the safety of L. inermis ethanolic seed extracts at doses of 500 and 1000 g/kg in mice. After 24 h, neither the acute dose of 500 mg nor the acute dose of 1000 mg/kg resulted in animal death, nor were there any indications of altered feeding, behavior, diarrhea, or fur loss. The number of WBC, RBC, and platelets was barely impacted. The levels of serum Na, K, creatinine, and urea did not differ from the norm. The continuous administration of henna extract had no effect on the liver enzymes, proteins, blood sugar, or lipid profile. However, the high-dose group experienced a minor but significant increase in AST. An autopsy revealed no evidence of poisoning.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11111528/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "A minor but significant increase in AST was observed in the high-dose group of mice receiving ethanolic seed extracts of L. inermis.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11111528#046",
+       "title": "Therapeutic potential of Lawsonia inermis Linn: a comprehensive overview",
+       "section": "Toxicity and pharmacological side effect",
+       "passage": "The aqueous extract of L. inermis was found to be safe in mice up to 2 g/kg bw. There were no fatalities or poisoning signs after 24 h (Darvin et al.). L. inermis aqueous root extract toxicity was examined in rats at dosages variation. Light-headedness, momentary forgetfulness, and unexpected miscarriage in pregnant females’ rats were observed. Rats receiving daily doses average dose remained active and healthy. No mortality was recorded across all dosages. The results after administering the extract intraperitoneally at various concentrations revealed delayed toxicity (Mudi et al.). Agabna et al. investigated the safety of L. inermis ethanolic seed extracts at doses of 500 and 1000 g/kg in mice. After 24 h, neither the acute dose of 500 mg nor the acute dose of 1000 mg/kg resulted in animal death, nor were there any indications of altered feeding, behavior, diarrhea, or fur loss. The number of WBC, RBC, and platelets was barely impacted. The levels of serum Na, K, creatinine, and urea did not differ from the norm. The continuous administration of henna extract had no effect on the liver enzymes, proteins, blood sugar, or lipid profile. However, the high-dose group experienced a minor but significant increase in AST. An autopsy revealed no evidence of poisoning.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11111528/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 3
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about mehndi?"
+   ],
+   "claims": [],
+   "rejected": 0
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about mehndi?"
+   ],
+   "claims": [
+    {
+     "text": "In vivo studies on henna showed that henna paste was most effective against ringworm compared to other treatments, with lesions disappearing and hair regrowing after 30 days.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC11111528#049",
+       "title": "Therapeutic potential of Lawsonia inermis Linn: a comprehensive overview",
+       "section": "In vivo studies on L. inermis",
+       "passage": "Also, Wagini et al. showed that with the aid of 15 naturally infected goats, an in vivo study was conducted. Animals in the first, second, and third groups were given henna paste, aqueous extract, and ethanolic extract, respectively; the fourth group received clotrimazole as a positive control, and the fifth group, the negative control, received neither henna nor clotrimazole. Henna paste exhibited the highest efficacy against all the forms of ringworm evaluated when compared to the other therapies, according to the comparison of the treatments. At 30 days following therapy, the lesion vanished and the hair fully recovered. The group of rats treated with aqueous extract, ethanol extract, and clotrimazole showed remarkably identical results across all criteria. Significant variations were only seen between those that received treatment.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11111528/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Antibacterial activity of henna extracts was found to be ineffective against certain bacterial strains in some studies, but effective against others in different studies.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC11111528#018",
+       "title": "Therapeutic potential of Lawsonia inermis Linn: a comprehensive overview",
+       "section": "Antimicrobial activity",
+       "passage": "In a 2013 study, Fatimah Abdul Rahiman et al. examined the antibacterial activities of henna cultivated in vitro and in vivo. Different bacterial strains were used in this study. They discovered that L. inermis extracts have antibacterial qualities that are effective against the pathogenic microbes that were being examined. However, they came to the conclusion that there were no appreciable variations in the antibacterial activity of henna leaf in vivo or in vitro. Additionally, the callus created during in vitro development was ineffective against bacteria. Yusuf evaluated the antibiotic activity of several L. inermis leaf extracts on different bacterial strains using the disc diffusion assay method (P. mirabilis, P. aeruginosa, Staphylococcus epidermidis, and Enterococcus faecalis). All of the extracts’ antibacterial qualities were ineffective against the investigated microorganisms.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11111528/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC11111528#016",
+       "title": "Therapeutic potential of Lawsonia inermis Linn: a comprehensive overview",
+       "section": "Antimicrobial activity",
+       "passage": "L. inermis was obtained from diverse locations in Oman, and Habbal et al. tested its antibacterial effectiveness against a range of microbes. The NCTC 10662 laboratory strain of Pseudomonas aeruginosa and eleven brand-new clinical isolates of P. aeruginosa were examined for the extracts’ antibacterial activity at varied doses. They discovered that henna samples from the Al Sharqiya Region had antibacterial activity against all isolates and had the highest susceptibility to P. aeruginosa. They concluded that Omani henna from the Al Sharqiya Region had the highest activity against P. aeruginosa after comparing multiple henna samples from different parts of Oman. Gull et al. assessed the antibacterial activity of L. inermis using seven clinical isolates of bacteria, including gram-negative. However, they came to the conclusion that using L. inermis extract as a substitute for antimicrobial medications is crucial.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11111528/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Sudanese henna showed antifungal activity against various yeast strains, except for Pichia fabianii, and could potentially be used as an antifungal agent in medical settings.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC11111528#020",
+       "title": "Therapeutic potential of Lawsonia inermis Linn: a comprehensive overview",
+       "section": "Antimicrobial activity",
+       "passage": "Suleiman and Mohamed examined the L. inermis from Sudan’s antifungal characteristics. Using the maceration (cold procedure), extracts of ethanol and petroleum ether were made from leaf samples. Using an in vitro bioassay, the extracts’ bioactivity to inhibit the growth of the test fungi was identified. They found that both extracts showed antifungal activity against all yeast strains, with the exception of Pichia fabianii, which was found to be resistant to both ethanol and ether extracts. Additionally, the results demonstrated the examined fungus’ resistance to antifungal agents. The minimal inhibitory concentrations (MIC) of different concentrations were found to suppress the growth of the tested dermatophytes. They came to the conclusion that Sudanese henna might be employed as an antifungal agent in medical settings.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11111528/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "tradition": {
+   "questions": [
+    "What is mehndi traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, henna has been used as a bitter tea for stomach or intestinal problems, for fever and headache.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC5385600#009",
+       "title": "Hypersensitivity reactions due to black henna tattoos and their components: are the clinical pictures related to the immune pathomechanism?",
+       "section": "Discussion and conclusions",
+       "passage": "Henna has been used traditionally for medicinal purposes and as a cosmetic. For medicinal purposes, it has been used as a bitter tea for stomach or intestinal problems, for fever and headache, as a paste to cure ringworm or nail fungus, to reduce chafing and prevent blisters and to soothe irritated, dry or chapped skin. As a cosmetic, henna has been used as a hair thickener, as a nail colorant and conditioner and as a decorative stain for the body. Also, henna has been used as a brown dye for wool, cotton, and silk. Moreover, henna has great significance in all Eastern wedding traditions, and no wedding is complete without drawing floral motifs or geometric decorations on the bride’s hands and feet. The increasing use of henna in the 2000s to make temporary tattoos raised the issue of allergic reactions.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5385600/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, henna has been used as a paste to cure ringworm or nail fungus.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC5385600#009",
+       "title": "Hypersensitivity reactions due to black henna tattoos and their components: are the clinical pictures related to the immune pathomechanism?",
+       "section": "Discussion and conclusions",
+       "passage": "Henna has been used traditionally for medicinal purposes and as a cosmetic. For medicinal purposes, it has been used as a bitter tea for stomach or intestinal problems, for fever and headache, as a paste to cure ringworm or nail fungus, to reduce chafing and prevent blisters and to soothe irritated, dry or chapped skin. As a cosmetic, henna has been used as a hair thickener, as a nail colorant and conditioner and as a decorative stain for the body. Also, henna has been used as a brown dye for wool, cotton, and silk. Moreover, henna has great significance in all Eastern wedding traditions, and no wedding is complete without drawing floral motifs or geometric decorations on the bride’s hands and feet. The increasing use of henna in the 2000s to make temporary tattoos raised the issue of allergic reactions.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5385600/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, henna has been used to reduce chafing and prevent blisters and to soothe irritated, dry or chapped skin.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC5385600#009",
+       "title": "Hypersensitivity reactions due to black henna tattoos and their components: are the clinical pictures related to the immune pathomechanism?",
+       "section": "Discussion and conclusions",
+       "passage": "Henna has been used traditionally for medicinal purposes and as a cosmetic. For medicinal purposes, it has been used as a bitter tea for stomach or intestinal problems, for fever and headache, as a paste to cure ringworm or nail fungus, to reduce chafing and prevent blisters and to soothe irritated, dry or chapped skin. As a cosmetic, henna has been used as a hair thickener, as a nail colorant and conditioner and as a decorative stain for the body. Also, henna has been used as a brown dye for wool, cotton, and silk. Moreover, henna has great significance in all Eastern wedding traditions, and no wedding is complete without drawing floral motifs or geometric decorations on the bride’s hands and feet. The increasing use of henna in the 2000s to make temporary tattoos raised the issue of allergic reactions.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5385600/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, henna has been used as a hair thickener, as a nail colorant and conditioner and as a decorative stain for the body.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC5385600#009",
+       "title": "Hypersensitivity reactions due to black henna tattoos and their components: are the clinical pictures related to the immune pathomechanism?",
+       "section": "Discussion and conclusions",
+       "passage": "Henna has been used traditionally for medicinal purposes and as a cosmetic. For medicinal purposes, it has been used as a bitter tea for stomach or intestinal problems, for fever and headache, as a paste to cure ringworm or nail fungus, to reduce chafing and prevent blisters and to soothe irritated, dry or chapped skin. As a cosmetic, henna has been used as a hair thickener, as a nail colorant and conditioner and as a decorative stain for the body. Also, henna has been used as a brown dye for wool, cotton, and silk. Moreover, henna has great significance in all Eastern wedding traditions, and no wedding is complete without drawing floral motifs or geometric decorations on the bride’s hands and feet. The increasing use of henna in the 2000s to make temporary tattoos raised the issue of allergic reactions.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5385600/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC11111528",
+   "title": "Therapeutic potential of Lawsonia inermis Linn: a comprehensive overview",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11111528/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC10777720",
+   "title": "Back to nature: henna extracts from nanotech to environmental biotechnology - a review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10777720/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC8065047",
+   "title": "Zinc oxide nanoparticles using plant Lawsonia inermis and their mosquitocidal, antimicrobial, anticancer applications showing moderate side effects",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8065047/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC7429649",
+   "title": "Mixed Bullous-Eczematous Contact Dermatitis From a Black Henna Tattoo in an African American Female With Sickle Cell Disease With Post-Dermatitis Pain",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7429649/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC6364274",
+   "title": "Histomorphometric evaluation of seminiferous tubules and stereological assessment of germ cells in testes following administration of aqueous leaf-extract of Lawsonia inermis on aluminium-induced oxidative stress in adult Wistar rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6364274/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6571555",
+   "title": "Lawsonia Inermis Markedly Improves Cognitive Functions in Animal Models and Modulate Oxidative Stress Markers in the Brain",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6571555/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5385600",
+   "title": "Hypersensitivity reactions due to black henna tattoos and their components: are the clinical pictures related to the immune pathomechanism?",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5385600/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC5409622",
+   "title": "Temporary Black Henna Tattoos and Sensitization to para-Phenylenediamine (PPD): Two Paediatric Case Reports and a Review of the Literature",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5409622/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC4856623",
+   "title": "An Allergic Reaction to Henna Used in a Traditional Painting Ceremony",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4856623/",
+   "licence": "CC BY",
+   "year": "2016",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC3136683",
+   "title": "Antioxidant Activity of Lawsonia inermis Extracts Inhibits Chromium(VI)-Induced Cellular and DNA Toxicity",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3136683/",
+   "licence": "CC BY",
+   "year": "2011",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

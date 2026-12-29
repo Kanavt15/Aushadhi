@@ -1,0 +1,23 @@
+import type { ReactNode } from 'react'
+import { links } from '../ui/links'
+
+const PAGES = [['Garden', links.garden], ['Plants', links.plants], ['Test results', links.results]] as const
+
+/** What every page outside the garden shares. */
+export function Site({ here, children }: { here: 'Plants' | 'Test results'; children: ReactNode }) {
+  return (
+    <>
+      <header className="site-head">
+        <a className="wordmark" href={links.garden}>Aushadhi</a>
+        <nav aria-label="Pages">
+          {PAGES.map(([name, href]) => <a key={name} href={href} aria-current={name === here ? 'page' : undefined}>{name}</a>)}
+        </nav>
+      </header>
+      {children}
+      <footer className="site-foot">
+        <p>For education only. Aushadhi does not diagnose, prescribe or give doses. In an emergency, call <a href="tel:112">112</a>.</p>
+        <p>The pictures are made by the garden itself. They are models, not photographs, so do not use them to identify a wild plant.</p>
+      </footer>
+    </>
+  )
+}

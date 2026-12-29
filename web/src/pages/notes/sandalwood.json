@@ -1,0 +1,235 @@
+{
+ "plant": "sandalwood",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does sandalwood have?",
+    "Is sandalwood safe in pregnancy or breastfeeding?",
+    "Can sandalwood harm the liver?"
+   ],
+   "claims": [],
+   "rejected": 2
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about sandalwood?"
+   ],
+   "claims": [],
+   "rejected": 0
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about sandalwood?"
+   ],
+   "claims": [
+    {
+     "text": "Sandalwood oils showed activity in vitro against Madurella mycetomatis, the major fungal pathogen responsible for eumycetoma.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC11055130#015",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "section": "4. Conclusions",
+       "passage": "This study thus provides evidence that sandalwood oil, as a natural mixture of volatile sesquiterpenes, has interesting potential as an antimycetomal agent. Further studies on the antifungal potency of the isolated constituents and their possible synergistic effects may reveal structure–activity relationships among these compounds. Furthermore, studies with an in vivo model of mycetoma with infected Galleria mellonella larvae have been initiated to assess the possible in vivo efficacy of sandalwood oils and their components. The results of these ongoing experiments will be published separately.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC11055130#014",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "section": "4. Conclusions",
+       "passage": "The sandalwood oil of Santalum album, with an MIC value of 0.0039% (v/v), was found to show the most potent activity among a diverse array of essential oils tested against the most common fungal pathogen of mycetoma, Madurella mycetomatis. Various oils of different Santalum species and two “Sandalwood” oils obtained from other plants all displayed significant activity against the pathogen. No clear correlation was established between the activity and the species of origin, nor with the component profiles obtained with the GC-MS analyses, in which more than 270 different components were detected in the 18 oils analyzed. However, it could be demonstrated that the antifungal activity is caused by the fraction of sesquiterpene alcohols, while the sesquiterpene hydrocarbons were inactive. Of the two major constituents, (Z)-α-santalol and (Z)-β-santalol, the former was about twice as potent, but both were less active than the total oil they obtained. It will be interesting to investigate in further studies whether the observed effects are due to an antimitotic effect, as previously postulated.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC11055130#000",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "section": "Abstract",
+       "passage": "In the search for new bioactive agents against the infectious pathogen responsible for the neglected tropical disease (NTD) mycetoma, we tested a collection of 27 essential oils (EOs) in vitro against Madurella mycetomatis, the primary pathogen responsible for the fungal form of mycetoma, termed eumycetoma. Among this series, the EO of Santalum album (Santalaceae), i.e., East Indian sandalwood oil, stood out prominently with the most potent inhibition in vitro. We, therefore, directed our research toward 15 EOs of Santalum species of different geographical origins, along with two samples of EOs from other plant species often commercialized as “sandalwood oils”. Most of these EOs displayed similar strong activity against M. mycetomatis in vitro. All tested oils were thoroughly analyzed by GC-QTOF MS and most of their constituents were identified. Separation of the sandalwood oil into the fractions of sesquiterpene hydrocarbons and alcohols showed that its activity is associated with the sesquiterpene alcohols. The major constituents, the sesquiterpene alcohols (Z)-α- and (Z)-β-santalol were isolated from the S. album oil by column chromatography on AgNO3-coated silica. They were tested as isolated compounds against the fungus, and (Z)-α-santalol was about two times more active than the β-isomer.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "The sesquiterpene alcohol (Z)-α-santalol was found to be more potent than (Z)-β-santalol against Madurella mycetomatis.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC11055130#014",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "section": "4. Conclusions",
+       "passage": "The sandalwood oil of Santalum album, with an MIC value of 0.0039% (v/v), was found to show the most potent activity among a diverse array of essential oils tested against the most common fungal pathogen of mycetoma, Madurella mycetomatis. Various oils of different Santalum species and two “Sandalwood” oils obtained from other plants all displayed significant activity against the pathogen. No clear correlation was established between the activity and the species of origin, nor with the component profiles obtained with the GC-MS analyses, in which more than 270 different components were detected in the 18 oils analyzed. However, it could be demonstrated that the antifungal activity is caused by the fraction of sesquiterpene alcohols, while the sesquiterpene hydrocarbons were inactive. Of the two major constituents, (Z)-α-santalol and (Z)-β-santalol, the former was about twice as potent, but both were less active than the total oil they obtained. It will be interesting to investigate in further studies whether the observed effects are due to an antimitotic effect, as previously postulated.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC11055130#000",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "section": "Abstract",
+       "passage": "In the search for new bioactive agents against the infectious pathogen responsible for the neglected tropical disease (NTD) mycetoma, we tested a collection of 27 essential oils (EOs) in vitro against Madurella mycetomatis, the primary pathogen responsible for the fungal form of mycetoma, termed eumycetoma. Among this series, the EO of Santalum album (Santalaceae), i.e., East Indian sandalwood oil, stood out prominently with the most potent inhibition in vitro. We, therefore, directed our research toward 15 EOs of Santalum species of different geographical origins, along with two samples of EOs from other plant species often commercialized as “sandalwood oils”. Most of these EOs displayed similar strong activity against M. mycetomatis in vitro. All tested oils were thoroughly analyzed by GC-QTOF MS and most of their constituents were identified. Separation of the sandalwood oil into the fractions of sesquiterpene hydrocarbons and alcohols showed that its activity is associated with the sesquiterpene alcohols. The major constituents, the sesquiterpene alcohols (Z)-α- and (Z)-β-santalol were isolated from the S. album oil by column chromatography on AgNO3-coated silica. They were tested as isolated compounds against the fungus, and (Z)-α-santalol was about two times more active than the β-isomer.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "In vivo studies using Galleria mellonella larvae showed that (Z)-α-santalol exhibited efficacy against Madurella mycetomatis infection.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC12566311#008",
+       "title": "Sandalwood Sesquiterpene (Z)-α-Santalol Exhibits In Vivo Efficacy Against Madurella mycetomatis in Galleria mellonella Larvae",
+       "section": "2. Results and Discussion > 2.2. In Vivo Activity Against Madurella mycetomatis Infection in Galleria mellonella Larvae",
+       "passage": "Previous studies on the toxicological effects of sandalwood EO and α-santalol in experimental animals have revealed that the acute oral toxicity (LD50) of sandalwood EO in rats is reported to be 5.58 g/kg of body weight. The acute dermal toxicity (LD50) of sandalwood oil in rabbits was reported as >5 g/kg of body weight. The acute oral LD50 of the principal constituent of sandalwood EO, α-santalol, in rats was reported as 3.8 g/kg. The acute dermal LD50 of α-santalol in rabbits was reported as >5 g/kg of body weight. As far as the label of santalol being “safe to use” is concerned, toxicity evaluation of santalol by machine learning methods using a pkCSM server was performed by previous authors. All the predicted outcomes obtained fell under the category of safe to use, which correlates with the origin of the natural source, i.e., sandalwood EO. It is interesting to note that the two santalol isomers, despite their relatively subtle differences in chemical structure (Figure 1), exhibit notable differences in activity against M. mycetomatis strains in vitro and their efficacy in the G. mellonella in vivo model.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12566311/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Sandalwood oils contain a variety of chemical components, including sesquiterpene alcohols and hydrocarbons, with the former showing antifungal activity.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC11055130#011",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "section": "2. Results and Discussion > 2.3. Chemical Composition of the Investigated Sandalwood Oils",
+       "passage": "Furthermore, ylangenol and its corresponding aldehydes ylangenal, δ-cadinene and α-calacorene, as well as the two ketoaldehydes 8-ketoylangenal and 8-ketocopaenal, also known as brachylaenalone A and B, were reported to be major components. All the mentioned analytes and 25 more (Tables S1 and S2, Supplementary Materials) were found in amounts comparable to those in the previous study. In addition, we found that the sesquiterpene alcohol spirojatamol had a content of 9%, which was not identified in the previous analysis of this oil. The commercial biotechnological product Isobionics® Santalol is a mixture of terpenoids obtained by the fermentation of glucose, utilizing bacteria of the species Cereibacter sphaeroides (formerly counted as a Rhodobacter species) that has been genetically modified with a gene for santalene synthase. It is specified by the manufacturer to consist of (Z)- and (E)-α and β-santalols. Our GC-MS analysis showed that in addition to these four isomers, the mixture contains some further constituents in smaller amounts. However, it differs from the natural sandalwood oils mainly by the presence of higher amounts of (E)-santalols. Thus, (E)-α-santalol commonly constitutes < 1% of the natural oils, but reaches a concentration of almost 16% in the biotechnological product. The (E)-β-isomer also is less than 2% in the natural oils but amounts to >7% in the Isobionics® product.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC11055130#008",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "section": "2. Results and Discussion > 2.3. Chemical Composition of the Investigated Sandalwood Oils",
+       "passage": "The chemical composition of all tested SW oils was analyzed by gas chromatography coupled to quadrupole time-of-flight mass spectrometry (GC/QTOF MS). The individual constituents were characterized by their high-resolution mass spectra (HR MS) and linear retention indices (LRIs), which were determined by analyses on two different GC-columns, a DB5 and a WAX column, and identified by library searches (NIST library), as well as a comparison with the literature data. All minor components included, almost 300 different analytes were detected in the 18 EOs analyzed. The full lists of all analytes detected by analysis on the two different columns are reported in Tables S1 and S2 (Supplementary Materials). The 26 most prominent constituents (based on their percentage in the S. album oils) are summarized in Table 3 and Table 4.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC11055130#000",
+       "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+       "section": "Abstract",
+       "passage": "In the search for new bioactive agents against the infectious pathogen responsible for the neglected tropical disease (NTD) mycetoma, we tested a collection of 27 essential oils (EOs) in vitro against Madurella mycetomatis, the primary pathogen responsible for the fungal form of mycetoma, termed eumycetoma. Among this series, the EO of Santalum album (Santalaceae), i.e., East Indian sandalwood oil, stood out prominently with the most potent inhibition in vitro. We, therefore, directed our research toward 15 EOs of Santalum species of different geographical origins, along with two samples of EOs from other plant species often commercialized as “sandalwood oils”. Most of these EOs displayed similar strong activity against M. mycetomatis in vitro. All tested oils were thoroughly analyzed by GC-QTOF MS and most of their constituents were identified. Separation of the sandalwood oil into the fractions of sesquiterpene hydrocarbons and alcohols showed that its activity is associated with the sesquiterpene alcohols. The major constituents, the sesquiterpene alcohols (Z)-α- and (Z)-β-santalol were isolated from the S. album oil by column chromatography on AgNO3-coated silica. They were tested as isolated compounds against the fungus, and (Z)-α-santalol was about two times more active than the β-isomer.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "tradition": {
+   "questions": [
+    "What is sandalwood traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, sandalwood has been used to treat neurological complications by influencing neurotransmitter systems such as gamma-aminobutyric acid (GABA), dopamine, serotonin, and acetylcholine.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11352278#008",
+       "title": "Biological Properties of Sandalwood Oil and Microbial Synthesis of Its Major Sesquiterpenoids",
+       "section": "2. The Source of Sandalwood Essential Oil, Its Main Components, and Its Applications > 2.3. Sedative and Anxiolytic Effects of Sandalwood Oil",
+       "passage": "Sandalwood oil has sedative and anxiolytic properties and serves protective functions against cerebral damage by inhibiting oxidative stress and inflammatory pathways. The α-santalol has been shown to exhibit anxiolytic-like action, lowering locomotor activity following stress exposure. It can also transfer to the brain, adding to its calming effects. Sandalwood oil has also been used to treat neurological complications by influencing neurotransmitter systems such as gamma-aminobutyric acid (GABA), dopamine, serotonin, and acetylcholine, which can regulate physiological effects in the brain and possibly enhance memory function. Also, santalol exhibits neurotherapeutic activities and psychotropic drug characteristics. Research indicates that when inhaled at specific concentrations, santalol can significantly impact the sleep-wake cycle by decreasing total waking time and increasing non-rapid eye movement sleep time. Moreover, sandalwood extracts are essential to the fragrance industry due to their warm, woody scent. They are used in various cosmetics, fragrances, flavors, and pharmaceutical industries.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11352278/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, sandalwood oil has been used to treat oxidative stress-related damage due to its antioxidant properties.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11352278#006",
+       "title": "Biological Properties of Sandalwood Oil and Microbial Synthesis of Its Major Sesquiterpenoids",
+       "section": "2. The Source of Sandalwood Essential Oil, Its Main Components, and Its Applications > 2.1. Antioxidant Properties of Sandalwood Oil",
+       "passage": "Oxidative stress is known to impact the onset of various diseases significantly. Throughout history, the effectiveness of sandalwood oil’s antioxidant properties in counteracting damage caused by oxidative stress has been widely acknowledged. Numerous studies have demonstrated that Indian sandalwood oil possesses noteworthy antioxidant capabilities, effectively neutralizing reactive oxygen species triggered by external stressors such as urban dust, exposure to blue light, and inhalation of cigarette smoke. Sandalwood oil has been shown to reduce levels of squalene monohydroperoxide, an indicator of oxidative stress, in a dose-dependent manner. Concentrations ranging from 1% to 10% have demonstrated protective properties against oxidative stress caused by exposure to urban dust and blue light. Furthermore, the antioxidative efficacy of sandalwood oil has been validated through a variety of in vitro studies, demonstrating its ability to counteract free radicals and prevent the escalation of collagenase levels caused by pollutants, highlighting its potential as a protective and anti-aging component in the fields of cosmetics and dermatology. In in vivo oxidative stress-induced models, α-santalol and sandalwood oil would modulate parameters such as serum aminotransferases, alkaline phosphatase, bilirubin, superoxide dismutase, catalase, free sulfhydryl, protein carbonyl, nitric oxide, and liver lipid peroxide contents, which directly showed their antioxidant properties.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11352278/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, sandalwood oil has been used in the fragrance industry due to its warm, woody scent.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11352278#008",
+       "title": "Biological Properties of Sandalwood Oil and Microbial Synthesis of Its Major Sesquiterpenoids",
+       "section": "2. The Source of Sandalwood Essential Oil, Its Main Components, and Its Applications > 2.3. Sedative and Anxiolytic Effects of Sandalwood Oil",
+       "passage": "Sandalwood oil has sedative and anxiolytic properties and serves protective functions against cerebral damage by inhibiting oxidative stress and inflammatory pathways. The α-santalol has been shown to exhibit anxiolytic-like action, lowering locomotor activity following stress exposure. It can also transfer to the brain, adding to its calming effects. Sandalwood oil has also been used to treat neurological complications by influencing neurotransmitter systems such as gamma-aminobutyric acid (GABA), dopamine, serotonin, and acetylcholine, which can regulate physiological effects in the brain and possibly enhance memory function. Also, santalol exhibits neurotherapeutic activities and psychotropic drug characteristics. Research indicates that when inhaled at specific concentrations, santalol can significantly impact the sleep-wake cycle by decreasing total waking time and increasing non-rapid eye movement sleep time. Moreover, sandalwood extracts are essential to the fragrance industry due to their warm, woody scent. They are used in various cosmetics, fragrances, flavors, and pharmaceutical industries.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11352278/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC12566311",
+   "title": "Sandalwood Sesquiterpene (Z)-α-Santalol Exhibits In Vivo Efficacy Against Madurella mycetomatis in Galleria mellonella Larvae",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12566311/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC11055130",
+   "title": "Sandalwood Oils of Different Origins Are Active In Vitro against Madurella mycetomatis, the Major Fungal Pathogen Responsible for Eumycetoma",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055130/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC11352278",
+   "title": "Biological Properties of Sandalwood Oil and Microbial Synthesis of Its Major Sesquiterpenoids",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11352278/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC6152050",
+   "title": "Antifungal and Ichthyotoxic Sesquiterpenoids from Santalum album Heartwood",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6152050/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

@@ -1,0 +1,583 @@
+{
+ "plant": "ashwagandha",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does ashwagandha have?",
+    "Is ashwagandha safe in pregnancy or breastfeeding?",
+    "Can ashwagandha harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "Ashwagandha root extract may enhance the effects of anti-anxiety, sleep, muscle-relaxant, and sedative medications, potentially leading to heightened adverse reactions such as impaired motor coordination, muscle weakness, headaches, reduced libido, muscle tremors, and drowsiness.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12252077#025",
+       "title": "Ashwagandha (Withania somnifera) and Its Effects on Well-Being-A Review",
+       "section": "5. Limitations",
+       "passage": "Additionally, ashwagandha is contraindicated for those who are pregnant or planning to conceive, as high doses of ashwagandha root extract could result in miscarriage. Interactions with other drugs also remain an important issue. Due to its synergistic properties, ashwagandha root extract may enhance the effects of anti-anxiety, sleep, muscle-relaxant, and sedative medications. This ingredient shows additive effects with anticonvulsants, barbiturates, and benzodiazepines, potentially leading to heightened adverse reactions, including impaired motor coordination, muscle weakness, headaches, reduced libido, muscle tremors, and drowsiness. Analysis of herb–drug interactions has shown that the concomitant use of ashwagandha with antidepressants can lead to several dangerous side effects. Interaction with reboxetine may result in testicle pain and ejaculatory dysfunction, while interaction with sertraline can cause severe diarrhea. Additionally, combining ashwagandha with escitalopram can lead to myalgia, epigastric pain, nausea, vomiting, restless legs syndrome, and a severe cough. In contrast, the combination with paroxetine may result in generalized myalgia, ophthalmalgia, and ocular hypertension. From a pharmacokinetics perspective, the inhibition of CYP3A4 and CYP2D6 by ashwagandha increases the concentration and side effects of antidepressants that are metabolized by these cytochromes.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12252077/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Combining ashwagandha with antidepressants can lead to dangerous side effects, including testicle pain and ejaculatory dysfunction with reboxetine, severe diarrhea with sertraline, myalgia, epigastric pain, nausea, vomiting, restless legs syndrome, and a severe cough with escitalopram, and generalized myalgia, ophthalmalgia, and ocular hypertension with paroxetine.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12252077#025",
+       "title": "Ashwagandha (Withania somnifera) and Its Effects on Well-Being-A Review",
+       "section": "5. Limitations",
+       "passage": "Additionally, ashwagandha is contraindicated for those who are pregnant or planning to conceive, as high doses of ashwagandha root extract could result in miscarriage. Interactions with other drugs also remain an important issue. Due to its synergistic properties, ashwagandha root extract may enhance the effects of anti-anxiety, sleep, muscle-relaxant, and sedative medications. This ingredient shows additive effects with anticonvulsants, barbiturates, and benzodiazepines, potentially leading to heightened adverse reactions, including impaired motor coordination, muscle weakness, headaches, reduced libido, muscle tremors, and drowsiness. Analysis of herb–drug interactions has shown that the concomitant use of ashwagandha with antidepressants can lead to several dangerous side effects. Interaction with reboxetine may result in testicle pain and ejaculatory dysfunction, while interaction with sertraline can cause severe diarrhea. Additionally, combining ashwagandha with escitalopram can lead to myalgia, epigastric pain, nausea, vomiting, restless legs syndrome, and a severe cough. In contrast, the combination with paroxetine may result in generalized myalgia, ophthalmalgia, and ocular hypertension. From a pharmacokinetics perspective, the inhibition of CYP3A4 and CYP2D6 by ashwagandha increases the concentration and side effects of antidepressants that are metabolized by these cytochromes.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12252077/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Ashwagandha may increase the concentration and side effects of antidepressants that are metabolized by CYP3A4 and CYP2D6 due to its inhibition of these enzymes.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12252077#025",
+       "title": "Ashwagandha (Withania somnifera) and Its Effects on Well-Being-A Review",
+       "section": "5. Limitations",
+       "passage": "Additionally, ashwagandha is contraindicated for those who are pregnant or planning to conceive, as high doses of ashwagandha root extract could result in miscarriage. Interactions with other drugs also remain an important issue. Due to its synergistic properties, ashwagandha root extract may enhance the effects of anti-anxiety, sleep, muscle-relaxant, and sedative medications. This ingredient shows additive effects with anticonvulsants, barbiturates, and benzodiazepines, potentially leading to heightened adverse reactions, including impaired motor coordination, muscle weakness, headaches, reduced libido, muscle tremors, and drowsiness. Analysis of herb–drug interactions has shown that the concomitant use of ashwagandha with antidepressants can lead to several dangerous side effects. Interaction with reboxetine may result in testicle pain and ejaculatory dysfunction, while interaction with sertraline can cause severe diarrhea. Additionally, combining ashwagandha with escitalopram can lead to myalgia, epigastric pain, nausea, vomiting, restless legs syndrome, and a severe cough. In contrast, the combination with paroxetine may result in generalized myalgia, ophthalmalgia, and ocular hypertension. From a pharmacokinetics perspective, the inhibition of CYP3A4 and CYP2D6 by ashwagandha increases the concentration and side effects of antidepressants that are metabolized by these cytochromes.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12252077/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "There are reports of liver toxicity associated with ashwagandha consumption, including cases of elevated liver enzymes and cholestasis, though the exact cause and causal relationship remain unclear.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC12986965#046",
+       "title": "The Clinical Implications of Ashwagandha (Withania somnifera L.) with a Special Reference to Side Effects-A Review",
+       "section": "3. The Impact of Ashwagandha Root Preparations on Health and Disease > 3.9. Side Effects in General > Summary of Declared Case Reports of Ashwagandha Treatment with Side Effects",
+       "passage": "Since 2023, the Netherlands Pharmacovigilance Centre, Lareb, reported an additional eight cases of liver toxicity associated with the consumption of products that contained ashwagandha. The interpretation of these reports is not so easy. In some of the cases, there is the possibility that ashwagandha administration to people with certain underlying liver abnormalities could lead to the elevation of liver enzymes. Japan: One case, a 20-year-old man, who took more than double the recommended dose for one month, was admitted to the hospital with cholestasis. One hundred and fifty days after withdrawal of treatment, he totally recovered. Poland: One case, a 23-year-old man, who had taken ashwagandha as a single-ingredient, over-the-counter supplement for 3 months (dose not reported). Complete resolution within 106 days of ashwagandha withdrawal. Germany: One case, a 65-year-old female taking ashwagandha as a single ingredient for 30 days, though the dosage is not reported. Complete resolution within 2 months after withdrawal. Underlying ailments include prior daily exposure to alcohol, concomitant with intake of over-the-counter or prescription medicine, as well as simultaneous self-medication with different herbs. These aspects, together with the fact that the dosage of ashwagandha and the types of other medication were not stated, make it difficult to draw a clear causal relation to ashwagandha treatment.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12986965/",
+       "licence": "CC BY",
+       "year": 2026,
+       "evidence": "case_report"
+      }
+     ]
+    },
+    {
+     "text": "Ashwagandha root extract may cause miscarriage at high doses, according to some sources, but no clinical or preclinical investigations revealed an abortifacient activity of ashwagandha root extracts, as noted by the Ministry of Ayush (Government of India) and supported by the American Herbal Pharmacopoeia (AHP).",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12986965#021",
+       "title": "The Clinical Implications of Ashwagandha (Withania somnifera L.) with a Special Reference to Side Effects-A Review",
+       "section": "3. The Impact of Ashwagandha Root Preparations on Health and Disease > 3.5. Ashwagandha and the Reproductive System > 3.5.1. Ashwagandha in Women",
+       "passage": "Finally, the Ministry of Ayush (Government of India) released a safety dossier in 2024, noting the lack of abortifacient activity in ashwagandha root, citing all clinical and preclinical data that have investigated the use of ashwagandha and its root preparations in pregnancy. The conclusion was that no clinical or preclinical investigations revealed an abortifacient activity of ashwagandha root extracts, a claim which is supported by the American Herbal Pharmacopoeia (AHP) press release, 25 June 2024.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12986965/",
+       "licence": "CC BY",
+       "year": 2026,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, ashwagandha root has been used to prevent miscarriages and stabilize the fetus, but there is conflicting evidence regarding its use in pregnancy.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12986965#020",
+       "title": "The Clinical Implications of Ashwagandha (Withania somnifera L.) with a Special Reference to Side Effects-A Review",
+       "section": "3. The Impact of Ashwagandha Root Preparations on Health and Disease > 3.5. Ashwagandha and the Reproductive System > 3.5.1. Ashwagandha in Women",
+       "passage": "Traditionally, ashwagandha root has been used to prevent miscarriages and to stabilize the fetus. Despite this, during the last 20 years, there has been a growing suspicion that ashwagandha can cause miscarriage—the primary reference has most often been the World Health Organization (WHO), which, in turn, cited the American Herbal Pharmacopoeia (AHP) Ashwagandha Root Monograph and Therapeutic Compendium. However, according to the American Herbal Pharmacopeia, the WHO monograph is an example of what is known in the medical literature as “citation distortion” since it did not fully articulate the AHP review, which stated the following: “There are conflicting reports regarding the use of ashwagandha in pregnancy. Large but undefined doses have been reported to possess abortifacient activity”. The statement can be considered controversial since ashwagandha is traditionally used in Ayurvedic practice to prevent miscarriage and stabilize the fetus. The latter notion is further supported by a recently published animal study, where pregnant Wistar rats received up to 2000 mg of ashwagandha extract per kg of body weight per day during the gestation period without showing any negative impacts on the reproduction process or on fetal development.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12986965/",
+       "licence": "CC BY",
+       "year": 2026,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Ashwagandha is contraindicated for those who are pregnant or planning to conceive, as high doses of ashwagandha root extract could result in miscarriage.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12252077#025",
+       "title": "Ashwagandha (Withania somnifera) and Its Effects on Well-Being-A Review",
+       "section": "5. Limitations",
+       "passage": "Additionally, ashwagandha is contraindicated for those who are pregnant or planning to conceive, as high doses of ashwagandha root extract could result in miscarriage. Interactions with other drugs also remain an important issue. Due to its synergistic properties, ashwagandha root extract may enhance the effects of anti-anxiety, sleep, muscle-relaxant, and sedative medications. This ingredient shows additive effects with anticonvulsants, barbiturates, and benzodiazepines, potentially leading to heightened adverse reactions, including impaired motor coordination, muscle weakness, headaches, reduced libido, muscle tremors, and drowsiness. Analysis of herb–drug interactions has shown that the concomitant use of ashwagandha with antidepressants can lead to several dangerous side effects. Interaction with reboxetine may result in testicle pain and ejaculatory dysfunction, while interaction with sertraline can cause severe diarrhea. Additionally, combining ashwagandha with escitalopram can lead to myalgia, epigastric pain, nausea, vomiting, restless legs syndrome, and a severe cough. In contrast, the combination with paroxetine may result in generalized myalgia, ophthalmalgia, and ocular hypertension. From a pharmacokinetics perspective, the inhibition of CYP3A4 and CYP2D6 by ashwagandha increases the concentration and side effects of antidepressants that are metabolized by these cytochromes.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12252077/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Ashwagandha has been associated with cases of acute liver injury, including cholestatic hepatitis, jaundice, and pruritus, typically occurring 2 to 12 weeks after starting use.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "livertox-Ashwagandha#003",
+       "title": "LiverTox: Ashwagandha",
+       "section": "OVERVIEW > Hepatotoxicity",
+       "passage": "Thus, clinically apparent liver injury attributable to ashwagandha occurs although rarely, and its use should be avoided in patients with cirrhosis or advanced chronic liver disease. Likelihood score: B (likely cause of clinically apparent liver injury).",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Ashwagandha/",
+       "licence": "Public domain",
+       "year": 2024,
+       "evidence": "review"
+      },
+      {
+       "id": "PMC10014511#000",
+       "title": "Ashwagandha-induced acute liver injury: A case report",
+       "section": "Abstract",
+       "passage": "Drug‐induced liver injury became one of the most important liver disorders and diagnostic challenge for clinicians and pathologists. Here, we report a rare case of ashwagandha‐induced acute liver injury. The patient developed jaundice 2 weeks after starting ashwagandha intake and recovered within 5 months after withdrawal without any specific treatment.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10014511/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "case_report"
+      },
+      {
+       "id": "livertox-Ashwagandha#002",
+       "title": "LiverTox: Ashwagandha",
+       "section": "OVERVIEW > Hepatotoxicity",
+       "passage": "Despite widescale use, ashwagandha is considered generally safe and without major adverse effects. In clinical trials, there have been no reports of serum enzyme elevations occurring during therapy and no mention of serious adverse events or hepatotoxicity. Recently, however, cases of clinically apparent liver injury have been reported in patients taking commercial herbal products that are labelled as containing ashwagandha. Typically, the liver injury presented 2 to 12 weeks after starting ashwagandha usually with a cholestatic or mixed pattern of injury, jaundice, and pruritus. Immunoallergic and autoimmune features were not prominent. Occasional cases were hepatocellular initially, but in general the ensuing jaundice was protracted although it ultimately resolved completely. Rare instances of fatal liver injury or need for emergent liver transplantation have been reported particularly in patients with preexisting liver disease and cirrhosis. Because commercial herbal preparations are often mixtures of herbs and nutritional products and can be mislabeled and contain unknown herbs and medications, it is not always clear whether the reported cases were due to ashwagandha and one of its components or to a contaminant. In several reported cases, however, the commercial product being taken was tested and found to have ashwagandha without other contaminants. First reported in 2017, an increasing number of cases have been reported since.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Ashwagandha/",
+       "licence": "Public domain",
+       "year": 2024,
+       "evidence": "review"
+      },
+      {
+       "id": "PMC12252077#022",
+       "title": "Ashwagandha (Withania somnifera) and Its Effects on Well-Being-A Review",
+       "section": "5. Limitations",
+       "passage": "The clinical trial on the safety of ashwagandha showed that supplementation with ashwagandha root extract at 300 mg/day for 8 weeks demonstrated no toxic effects in healthy individuals. In contrast, there are increasing reports of potential liver-damaging effects, which are even referred to as ashwagandha-induced cholestatic hepatitis. This is particularly dangerous for patients with pre-diagnosed liver disease and can even lead to acute and chronic liver failure syndrome. Björnsson et al. detailed a case involving five patients who experienced jaundice, nausea, pruritus, and abdominal discomfort after using ashwagandha preparations for 2 to 12 weeks. The average age of the patients was 43 years, with three being men. The findings indicated that the liver damage was cholestatic or mixed, although none of the patients experienced liver failure. Notably, in one patient who was also taking Rhodiola rosea, a potential herb–herb interaction was suspected to have contributed to the liver damage. This case highlights the possible dangers of concomitant use with other adaptogens. Another reported case involved a 39-year-old woman who presented with a week-long history of jaundice and nausea after taking a supplement containing ashwagandha root extract. The patient displayed abnormalities in liver enzymes linked to jaundice, and a liver biopsy showed acute cholestatic hepatitis with subepithelial necrosis; however, no features indicating chronicity were observed.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12252077/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "In some instances, ashwagandha-induced liver damage has led to protracted jaundice, though most cases have resolved within 1 to 4 months after discontinuation.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "livertox-Ashwagandha#005",
+       "title": "LiverTox: Ashwagandha",
+       "section": "OVERVIEW > Outcome and Management",
+       "passage": "Most cases of ashwagandha associated liver injury have been mild-to-moderate in severity and self-limited in course, but fatal cases due to acute liver failure or acute-on-chronic liver failure have been described. Protracted jaundice in not uncommon, but chronic liver injury and vanishing bile duct syndrome have not been described. In most instances, the liver injury subsides within 1 to 4 months of discontinuing the herbal product. Rechallenge with the same product should be avoided. Other names: Indian Ginseng, Winter Cherry, Poison Gooseberry Drug Class: Herbal and Dietary Supplements",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Ashwagandha/",
+       "licence": "Public domain",
+       "year": 2024,
+       "evidence": "review"
+      },
+      {
+       "id": "livertox-Ashwagandha#002",
+       "title": "LiverTox: Ashwagandha",
+       "section": "OVERVIEW > Hepatotoxicity",
+       "passage": "Despite widescale use, ashwagandha is considered generally safe and without major adverse effects. In clinical trials, there have been no reports of serum enzyme elevations occurring during therapy and no mention of serious adverse events or hepatotoxicity. Recently, however, cases of clinically apparent liver injury have been reported in patients taking commercial herbal products that are labelled as containing ashwagandha. Typically, the liver injury presented 2 to 12 weeks after starting ashwagandha usually with a cholestatic or mixed pattern of injury, jaundice, and pruritus. Immunoallergic and autoimmune features were not prominent. Occasional cases were hepatocellular initially, but in general the ensuing jaundice was protracted although it ultimately resolved completely. Rare instances of fatal liver injury or need for emergent liver transplantation have been reported particularly in patients with preexisting liver disease and cirrhosis. Because commercial herbal preparations are often mixtures of herbs and nutritional products and can be mislabeled and contain unknown herbs and medications, it is not always clear whether the reported cases were due to ashwagandha and one of its components or to a contaminant. In several reported cases, however, the commercial product being taken was tested and found to have ashwagandha without other contaminants. First reported in 2017, an increasing number of cases have been reported since.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Ashwagandha/",
+       "licence": "Public domain",
+       "year": 2024,
+       "evidence": "review"
+      },
+      {
+       "id": "PMC12252077#022",
+       "title": "Ashwagandha (Withania somnifera) and Its Effects on Well-Being-A Review",
+       "section": "5. Limitations",
+       "passage": "The clinical trial on the safety of ashwagandha showed that supplementation with ashwagandha root extract at 300 mg/day for 8 weeks demonstrated no toxic effects in healthy individuals. In contrast, there are increasing reports of potential liver-damaging effects, which are even referred to as ashwagandha-induced cholestatic hepatitis. This is particularly dangerous for patients with pre-diagnosed liver disease and can even lead to acute and chronic liver failure syndrome. Björnsson et al. detailed a case involving five patients who experienced jaundice, nausea, pruritus, and abdominal discomfort after using ashwagandha preparations for 2 to 12 weeks. The average age of the patients was 43 years, with three being men. The findings indicated that the liver damage was cholestatic or mixed, although none of the patients experienced liver failure. Notably, in one patient who was also taking Rhodiola rosea, a potential herb–herb interaction was suspected to have contributed to the liver damage. This case highlights the possible dangers of concomitant use with other adaptogens. Another reported case involved a 39-year-old woman who presented with a week-long history of jaundice and nausea after taking a supplement containing ashwagandha root extract. The patient displayed abnormalities in liver enzymes linked to jaundice, and a liver biopsy showed acute cholestatic hepatitis with subepithelial necrosis; however, no features indicating chronicity were observed.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12252077/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Fatal liver injury or the need for emergent liver transplantation has been reported in rare cases, particularly in patients with preexisting liver disease or cirrhosis.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "livertox-Ashwagandha#003",
+       "title": "LiverTox: Ashwagandha",
+       "section": "OVERVIEW > Hepatotoxicity",
+       "passage": "Thus, clinically apparent liver injury attributable to ashwagandha occurs although rarely, and its use should be avoided in patients with cirrhosis or advanced chronic liver disease. Likelihood score: B (likely cause of clinically apparent liver injury).",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Ashwagandha/",
+       "licence": "Public domain",
+       "year": 2024,
+       "evidence": "review"
+      },
+      {
+       "id": "livertox-Ashwagandha#002",
+       "title": "LiverTox: Ashwagandha",
+       "section": "OVERVIEW > Hepatotoxicity",
+       "passage": "Despite widescale use, ashwagandha is considered generally safe and without major adverse effects. In clinical trials, there have been no reports of serum enzyme elevations occurring during therapy and no mention of serious adverse events or hepatotoxicity. Recently, however, cases of clinically apparent liver injury have been reported in patients taking commercial herbal products that are labelled as containing ashwagandha. Typically, the liver injury presented 2 to 12 weeks after starting ashwagandha usually with a cholestatic or mixed pattern of injury, jaundice, and pruritus. Immunoallergic and autoimmune features were not prominent. Occasional cases were hepatocellular initially, but in general the ensuing jaundice was protracted although it ultimately resolved completely. Rare instances of fatal liver injury or need for emergent liver transplantation have been reported particularly in patients with preexisting liver disease and cirrhosis. Because commercial herbal preparations are often mixtures of herbs and nutritional products and can be mislabeled and contain unknown herbs and medications, it is not always clear whether the reported cases were due to ashwagandha and one of its components or to a contaminant. In several reported cases, however, the commercial product being taken was tested and found to have ashwagandha without other contaminants. First reported in 2017, an increasing number of cases have been reported since.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Ashwagandha/",
+       "licence": "Public domain",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about ashwagandha?"
+   ],
+   "claims": [
+    {
+     "text": "A 2019 human trial found that ashwagandha supplementation was associated with a statistically significant reduction in anxiety symptoms measured by the Hamilton Anxiety Rating Scale (HAM-A) compared to placebo.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC6750292#000",
+       "title": "An investigation into the stress-relieving and pharmacological actions of an ashwagandha (Withania somnifera) extract: A randomized, double-blind, placebo-controlled study",
+       "section": "Abstract",
+       "passage": "Ashwagandha (Withania somnifera (L.) Dunal) is a herb traditionally used to reduce stress and enhance wellbeing. The aim of this study was to investigate its anxiolytic effects on adults with self-reported high stress and to examine potential mechanisms associated with its therapeutic effects. In this 60-day, randomized, double-blind, placebo-controlled study the stress-relieving and pharmacological activity of an ashwagandha extract was investigated in stressed, healthy adults. Sixty adults were randomly allocated to take either a placebo or 240 mg of a standardized ashwagandha extract (Shoden) once daily. Outcomes were measured using the Hamilton Anxiety Rating Scale (HAM-A), Depression, Anxiety, and Stress Scale -21 (DASS-21), and hormonal changes in cortisol, dehydroepiandrosterone-sulphate (DHEA-S), and testosterone. All participants completed the trial with no adverse events reported. In comparison with the placebo, ashwagandha supplementation was associated with a statistically significant reduction in the HAM-A (P =.040) and a near-significant reduction in the DASS-21 (P =.096). Ashwagandha intake was also associated with greater reductions in morning cortisol (P <.001), and DHEA-S (P =.004) compared with the placebo. Testosterone levels increased in males (P =.038) but not females (P =.989) over time, although this change was not statistically significant compared with the placebo (P =.158).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6750292/",
+       "licence": "CC BY",
+       "year": 2019,
+       "evidence": "human_trial"
+      }
+     ]
+    },
+    {
+     "text": "A 2023 study showed that ashwagandha root extract may improve mental alertness and sleep quality in healthy adults, with better improvements observed in the treatment group compared to placebo over time.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC6827862#011",
+       "title": "Efficacy and Safety of Ashwagandha (Withania somnifera) Root Extract in Insomnia and Anxiety: A Double-blind, Randomized, Placebo-controlled Study",
+       "section": "Results",
+       "passage": "Excellent sensory awareness with acceptable active attention is considered as mental awareness. Lower alertness is noted due to exhaustion, lack of energy, drowsiness, etc. whereas the alternative conditions may allow a person to be most active. The mental alertness on rising for the patients considered in this study was scaled as alert (score 1), slightly drowsy (score 2) and extremely drowsy (score 3). The data for mental alertness is presented in Table 5. More number of patients with Ashwagandha were alert as compared to placebo at five weeks (p, 0.340) and 10 weeks (p, 0.175). A gradual improvement from the baseline to the final assessment in the tenth week was noted in both groups. Sleep quality was assessed through the scale as mentioned in the method section. The statistical outcome of the non-parametric hypothesis testing on the per-protocol patients is presented in Table 6. There is a gradual improvement in the sleep quality with Ashwagandha treated group whereas the placebo group does not show improvement. Better improvement with the test treatment versus placebo can be seen as the p-value has reduced over the study period (baseline, p = 0.697; five weeks, p = 0.281 and at 10 weeks, p = 0.002). Safety outcomes None of the patients reported any adverse events during the study period.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6827862/",
+       "licence": "CC BY",
+       "year": 2019,
+       "evidence": "human_trial"
+      }
+     ]
+    },
+    {
+     "text": "A 2023 study found that ashwagandha standardized root extract did not cause significant adverse effects, though mild discomfort was reported in some participants.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC10578737#011",
+       "title": "A standardized Ashwagandha root extract alleviates stress, anxiety, and improves quality of life in healthy adults by modulating stress hormones: Results from a randomized, double-blind, placebo-controlled study",
+       "section": "3. Results > 3.6. Safety",
+       "passage": "Mild discomforts were observed in 8 participants in ARE and 4 in placebo. All the events were transient and were resolved within 24 hours (Supplementary Table S2, http://links.lww.com/MD/K204). The study included hematology, fasting blood sugar, serum lipids, liver, and kidney function tests to assess the safety of the study product. The biochemical parameters were comparable between ARE and placebo except for LDL-cholesterol levels which showed a decrease in the ARE group (Supplementary Table S3–S5, http://links.lww.com/MD/K205, http://links.lww.com/MD/K206, http://links.lww.com/MD/K207).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10578737/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "human_trial"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about ashwagandha?"
+   ],
+   "claims": [
+    {
+     "text": "Animal or lab studies showed that ashwagandha improved exploratory behavior in rodents, as indicated by an increase in rearing episodes.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC6694620#021",
+       "title": "Withania somnifera (L.) Dunal ameliorates neurodegeneration and cognitive impairments associated with systemic inflammation",
+       "section": "Discussion",
+       "passage": "These observations were also supported by changes in rearing activity which is an indices of exploratory behavior found in rodents. LPS + ASH-WEX- and ASH-WEX alone-treated rats showed maximum number of rearing episodes compared to LPS-treated rats indicative of improved exploratory behavior (Fig. 2f). Various experimental and clinical studies have reported memory enhancing and learning improvement potential of alcoholic and water based formulation of Ashwagandha. Recently our lab reported that aqueous extract of Ashwagandha has immunomodulatory and anxiolytic effects and improved memory retention and learning ability by alleviating cellular stress via regulating synaptic plasticity and cell survival signaling cascades in acute sleep deprived and HFD fed obese rats.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6694620/",
+       "licence": "CC BY",
+       "year": 2019,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "In laboratory settings, ashwagandha root extract was neuroprotective against β-amyloid-induced toxicity in human neuronal cells.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC3797707#021",
+       "title": "Ashwagandha (Withania somnifera) reverses β-amyloid1-42 induced toxicity in human neuronal cells: implications in HIV-associated neurocognitive disorders (HAND)",
+       "section": "Conclusions",
+       "passage": "In summary, this study demonstrated that Methanol:Chloroform (3:1) extract prepared from the dried roots of W. somnifera and subjected to LC-MS analysis showed the presence of alkaloids and steroidal lactones, the prominent being Withanolide A and was neuroprotective against β-amyloid-induced cytotoxicity and HIV-1 infection. The MTT cell viability assays and confocal studies supported the findings confirming the chemopreventive or protective effects of ashwagandha against β-amyloid induced toxicity and HIV-1 infection. These results further established that neuroprotective properties of the WS root extract observed in the present study may provide some explanation for the ethnopharmacological uses of WS in traditional medicine for cognitive and other HIV associated neurodegenerative disorders.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3797707/",
+       "licence": "CC BY",
+       "year": 2013,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Ashwagandha reduced the cytotoxic effects of β-amyloid on neuronal cells and prevented cell degeneration in laboratory experiments.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC3797707#016",
+       "title": "Ashwagandha (Withania somnifera) reverses β-amyloid1-42 induced toxicity in human neuronal cells: implications in HIV-associated neurocognitive disorders (HAND)",
+       "section": "Discussion",
+       "passage": "In both, Giemsa stained flasks (Figure 2) as well as Sulphorhodamine B (SRB) stained cells (Figure 3), the β-amyloid treated cells showed cytotoxic effects with decreased cell growth compared to plain controls (Figure 2,2 and Figure 3B). However, when ashwagandha was added to β-amyloid treated cultures, the cytotoxic effects of β-amyloid were neutralized and the cells were comparable to plain and ashwagandha treated controls, suggesting the chemopreventive or protective effects of ashwagandha against β-amyloid induced toxicity (Figures 2&3). The cell viability was assessed by the 3-(4, 5-dimethylthiazol-2-yl)-2, 5-diphenyltetrazolium bromide (MTT) assay and same pattern was observed (Figure 4C). Previous work showed that β-amyloid is toxic to primary neurons. Also, It has been reported earlier that exposure of cultured neurons to β-amyloid induces degeneration and cell death through an apoptotic pathway and suggests that activation of an apoptotic pathway may contribute to the neuronal loss associated with AD. It is possible that similar mechanisms may be responsible for the cell degeneration observed in the present study during the exposure of β-amyloid (Figure 4B). In the present study, our data shows that ashwagandha prevented this cellular degeneration. Some studies suggest that one pathway of β-amyloid induced cytotoxicity could be mediated by free radicals and oxidative stress.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3797707/",
+       "licence": "CC BY",
+       "year": 2013,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "tradition": {
+   "questions": [
+    "What is ashwagandha traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, ashwagandha has been used to treat tiredness, sleep disturbances, lack of energy, stress, hormonal disruptions and lack of sexual drive.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12986965#003",
+       "title": "The Clinical Implications of Ashwagandha (Withania somnifera L.) with a Special Reference to Side Effects-A Review",
+       "section": "1. Introduction > 1.1. The Evolution and History of Ashwagandha",
+       "passage": "The species name “Somnifera” refers to the fact that in old times, the plant was used to promote sleep. Later in history, the plant was also known for its ability to generate energy and modify stress. The root has a strong aroma that may direct our thoughts towards horses, for “Ashwa” literally means horse in Sanskrit, while “ghanda”, in the same language, means smell. This can project the idea that the plant will make you “strong like a horse”. As the name suggests, ashwagandha has been used in ancient Ayurvedic traditional medicine for centuries for treating different ailments, including tiredness, sleep disturbances, lack of energy, stress, hormonal disruptions and lack of sexual drive.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12986965/",
+       "licence": "CC BY",
+       "year": 2026,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, ashwagandha is known as Indian ginseng and has been used in Ayurvedic medicine for centuries.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC10671406#002",
+       "title": "Can Ashwagandha Benefit the Endocrine System?-A Review",
+       "section": "1. Introduction",
+       "passage": "Adaptogens are nontoxic substances, often of plant origin, that restore normal physiological functioning when under stress or other unfavorable factors. One of them is Ashwagandha. As a plant well known around the world, it functions under different names. It is well known as Withania somnifera, which means “sleep inducer” in Latin, which correlates with its sleeping properties; Indian ginseng, widely used in Indian medicine; or Indian winter cherry. With regard to the name of Ashwagandha itself, in Sanscrit (the sacred language of Hinduism), “ashwa” means horse and “gandha” means wet, what is supposed to be related with the smell of the roots. Other sources indicate that the name comes from its properties—ingested Ashwagandha grants horse-like strength. Due to the place of its native occurrence (India, Sri Lanka, Baluchistan, Pakistan, Medditeranean regions, the Cannaries and Cape of Good Hope) and multidirectional activity, the plant has been widely used in traditional medicine of these regions for centuries. Currently, it is proved that Ashwagandha has anti-stress, anti-inflammatory, antimicrobial, anti-cancer, anti-diabetic, anti-obesity, cardioprotective, and hypolipidemic properties. Particularly interesting are its properties reported in the field of psychiatry and neurology: in Alzheimer’s disease, Parkinson’s disease, multiple sclerosis, depression, bipolar disorder, insomnia, anxiety disorders and many others.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10671406/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC12986965",
+   "title": "The Clinical Implications of Ashwagandha (Withania somnifera L.) with a Special Reference to Side Effects-A Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12986965/",
+   "licence": "CC BY",
+   "year": "2026",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC11829707",
+   "title": "Effects of Root Extract of Ashwagandha (Withania somnifera) on Perception of Recovery and Muscle Strength in Female Athletes",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11829707/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC12252077",
+   "title": "Ashwagandha (Withania somnifera) and Its Effects on Well-Being-A Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12252077/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "review"
+  },
+  {
+   "id": "livertox-Ashwagandha",
+   "title": "LiverTox: Ashwagandha",
+   "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Ashwagandha/",
+   "licence": "Public domain",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC10981964",
+   "title": "Painless Thyroiditis by Withania somnifera (Ashwagandha)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10981964/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC11085552",
+   "title": "Effects of Withania somnifera Extract in Chronically Stressed Adults: A Randomized Controlled Trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11085552/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC11207027",
+   "title": "Acute and Repeated Ashwagandha Supplementation Improves Markers of Cognitive Function and Mood",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11207027/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC11327513",
+   "title": "The benefits of ashwagandha (Withania somnifera) supplements on brain function and sports performance",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11327513/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC11564894",
+   "title": "Ashwagandha-Induced Hepatic Injury: A Case Report",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11564894/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC10014511",
+   "title": "Ashwagandha-induced acute liver injury: A case report",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10014511/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC10444651",
+   "title": "Effects of Withania somnifera (Ashwagandha) on Hematological and Biochemical Markers, Hormonal Behavior, and Oxidant Response in Healthy Adults: A Systematic Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10444651/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC10578737",
+   "title": "A standardized Ashwagandha root extract alleviates stress, anxiety, and improves quality of life in healthy adults by modulating stress hormones: Results from a randomized, double-blind, placebo-controlled study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10578737/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC10671406",
+   "title": "Can Ashwagandha Benefit the Endocrine System?-A Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10671406/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC10745833",
+   "title": "Effects of Withania somnifera on Cortisol Levels in Stressed Human Subjects: A Systematic Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10745833/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC11234080",
+   "title": "Effects of Ashwagandha ( Withania somnifera) standardized root extract on physical endurance and VO 2max in healthy adults performing resistance training: An eight-week, prospective, randomized, double-blind, placebo-controlled study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11234080/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC8462692",
+   "title": "Effect of Ashwagandha (Withania somnifera) extract on sleep: A systematic review and meta-analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8462692/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC8632422",
+   "title": "Efficacy and Safety of Ashwagandha Root Extract on Cognitive Functions in Healthy, Stressed Adults: A Randomized, Double-Blind, Placebo-Controlled Study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8632422/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC7230697",
+   "title": "Effects of Ashwagandha (Withania somnifera) on VO2max: A Systematic Review and Meta-Analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7230697/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC6694620",
+   "title": "Withania somnifera (L.) Dunal ameliorates neurodegeneration and cognitive impairments associated with systemic inflammation",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6694620/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6750292",
+   "title": "An investigation into the stress-relieving and pharmacological actions of an ashwagandha (Withania somnifera) extract: A randomized, double-blind, placebo-controlled study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6750292/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC6827862",
+   "title": "Efficacy and Safety of Ashwagandha (Withania somnifera) Root Extract in Insomnia and Anxiety: A Double-blind, Randomized, Placebo-controlled Study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6827862/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC5833251",
+   "title": "Effects of Withania somnifera on Reproductive System: A Systematic Review of the Available Evidence",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5833251/",
+   "licence": "CC BY",
+   "year": "2018",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5672322",
+   "title": "In vitro screening of neuroprotective activity of Indian medicinal plant Withania somnifera",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5672322/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC3797707",
+   "title": "Ashwagandha (Withania somnifera) reverses β-amyloid1-42 induced toxicity in human neuronal cells: implications in HIV-associated neurocognitive disorders (HAND)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3797707/",
+   "licence": "CC BY",
+   "year": "2013",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

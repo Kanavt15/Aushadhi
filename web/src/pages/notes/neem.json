@@ -1,0 +1,459 @@
+{
+ "plant": "neem",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does neem have?",
+    "Is neem safe in pregnancy or breastfeeding?",
+    "Can neem harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "Neem leaf extract has caused mild to severe changes in the liver, intestine, spleen, kidney, and heart of chicks, and genotoxicity and anti-fertility effects in mice and rats.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC8087850#004",
+       "title": "The protective effect of Azadirachta indica (neem) against metabolic syndrome: A review",
+       "section": "Introduction",
+       "passage": "On the other hand, neem oil has shown vomiting, diarrhea, acidosis, drowsiness, and encephalopathy in human studies. Also, mild to severe changes in the liver, intestine, spleen, kidney, and heart of chick and genotoxicity and anti-fertility in mice and rats by neem leaves and seeds have been reported. Neem leaf extract also decreased sperm count and sperm motility, probably due to androgen deficiency. Nimbolide has induced the kidney, small intestine, liver dysfunction, and blood pressure drop suddenly in animals. This review focuses on the effects of neem in treatment of diabetes, high blood pressure, dyslipidemia, and obesity. Methodology The databases of PubMed, Scopus, and Google Scholar have been involved in this review. Articles have been collected from the date of inception up to January 2020. The search keywords included metabolic syndrome, hypertension, blood pressure, hypotensive, antihypertensive, dyslipidemia, hyperlipidemia, high cholesterol, high triglyceride, hypercholesterolemia, hypertriglyceridemia, atherogenic, atherosclerosis, obesity, overweight, appetite, anti-obesity, weight loss, diabetes, hyperglycemia, insulin, hypoglycemic, antihyperglycemic, antidiabetic, blood glucose, neem, and Azadirachta indica. Effects of neem on metabolic syndrome Effects of neem on high blood pressure",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087850/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Neem oil has been reported to cause vomiting, diarrhea, acidosis, drowsiness, and encephalopathy in human studies.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC8087850#004",
+       "title": "The protective effect of Azadirachta indica (neem) against metabolic syndrome: A review",
+       "section": "Introduction",
+       "passage": "On the other hand, neem oil has shown vomiting, diarrhea, acidosis, drowsiness, and encephalopathy in human studies. Also, mild to severe changes in the liver, intestine, spleen, kidney, and heart of chick and genotoxicity and anti-fertility in mice and rats by neem leaves and seeds have been reported. Neem leaf extract also decreased sperm count and sperm motility, probably due to androgen deficiency. Nimbolide has induced the kidney, small intestine, liver dysfunction, and blood pressure drop suddenly in animals. This review focuses on the effects of neem in treatment of diabetes, high blood pressure, dyslipidemia, and obesity. Methodology The databases of PubMed, Scopus, and Google Scholar have been involved in this review. Articles have been collected from the date of inception up to January 2020. The search keywords included metabolic syndrome, hypertension, blood pressure, hypotensive, antihypertensive, dyslipidemia, hyperlipidemia, high cholesterol, high triglyceride, hypercholesterolemia, hypertriglyceridemia, atherogenic, atherosclerosis, obesity, overweight, appetite, anti-obesity, weight loss, diabetes, hyperglycemia, insulin, hypoglycemic, antihyperglycemic, antidiabetic, blood glucose, neem, and Azadirachta indica. Effects of neem on metabolic syndrome Effects of neem on high blood pressure",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087850/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Neem leaf extract decreased sperm count and motility, possibly due to androgen deficiency.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC8087850#004",
+       "title": "The protective effect of Azadirachta indica (neem) against metabolic syndrome: A review",
+       "section": "Introduction",
+       "passage": "On the other hand, neem oil has shown vomiting, diarrhea, acidosis, drowsiness, and encephalopathy in human studies. Also, mild to severe changes in the liver, intestine, spleen, kidney, and heart of chick and genotoxicity and anti-fertility in mice and rats by neem leaves and seeds have been reported. Neem leaf extract also decreased sperm count and sperm motility, probably due to androgen deficiency. Nimbolide has induced the kidney, small intestine, liver dysfunction, and blood pressure drop suddenly in animals. This review focuses on the effects of neem in treatment of diabetes, high blood pressure, dyslipidemia, and obesity. Methodology The databases of PubMed, Scopus, and Google Scholar have been involved in this review. Articles have been collected from the date of inception up to January 2020. The search keywords included metabolic syndrome, hypertension, blood pressure, hypotensive, antihypertensive, dyslipidemia, hyperlipidemia, high cholesterol, high triglyceride, hypercholesterolemia, hypertriglyceridemia, atherogenic, atherosclerosis, obesity, overweight, appetite, anti-obesity, weight loss, diabetes, hyperglycemia, insulin, hypoglycemic, antihyperglycemic, antidiabetic, blood glucose, neem, and Azadirachta indica. Effects of neem on metabolic syndrome Effects of neem on high blood pressure",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087850/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Neem seed oil administered during pregnancy caused abnormalities in rat fetuses, showing a teratogenic effect.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC7825405#038",
+       "title": "Azadirachta indica A. Juss. In Vivo Toxicity-An Updated Review",
+       "section": "2. Safety Evaluation > 2.2. Mammalian Toxicity > 2.2.4. Reproduction and Teratogenicity",
+       "passage": "Thus, when administered during pregnancy, neem seed oil caused abnormalities in rat fetuses, showing a teratogenic effect, and both neem seed oil and azadirachtin impaired intrauterine development and altered antioxidant/oxidative status. Another study evaluated the toxic and teratogenic, short- and long-term, effects on fetuses and pups of different doses (0.90, 1.80, 3.0, 9.0, and 45.0 mg/kg) of azadirachtin of neemix-4.5 (neem-based insecticide), orally administered on days 7–12 of gestation or during an 80-day period in pregnant mice. No morphological or skeletal changes were produced in fetuses and pups.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7825405/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Neem seed oil and azadirachtin impaired intrauterine development and altered antioxidant/oxidative status in pregnant rats.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC7825405#038",
+       "title": "Azadirachta indica A. Juss. In Vivo Toxicity-An Updated Review",
+       "section": "2. Safety Evaluation > 2.2. Mammalian Toxicity > 2.2.4. Reproduction and Teratogenicity",
+       "passage": "Thus, when administered during pregnancy, neem seed oil caused abnormalities in rat fetuses, showing a teratogenic effect, and both neem seed oil and azadirachtin impaired intrauterine development and altered antioxidant/oxidative status. Another study evaluated the toxic and teratogenic, short- and long-term, effects on fetuses and pups of different doses (0.90, 1.80, 3.0, 9.0, and 45.0 mg/kg) of azadirachtin of neemix-4.5 (neem-based insecticide), orally administered on days 7–12 of gestation or during an 80-day period in pregnant mice. No morphological or skeletal changes were produced in fetuses and pups.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7825405/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "In another study, neem seed oil increased the frequency of malformation/variation in fetuses from pregnant rats.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC7825405#037",
+       "title": "Azadirachta indica A. Juss. In Vivo Toxicity-An Updated Review",
+       "section": "2. Safety Evaluation > 2.2. Mammalian Toxicity > 2.2.4. Reproduction and Teratogenicity",
+       "passage": "Dallaqua et al. performed different studies in order to assess the effects of A. indica on lipid profile, oxidative stress status, and glycemic status in both nondiabetic and mildly diabetic pregnant rats and on the frequency of congenital malformations in fetuses from pregnant rats. In both studies, animals were treated with either neem seed oil (1.2 mL/day) or azadirachtin (1.0 mg/mL/day), orally administered throughout pregnancy for 21 days. In the first study, the treatment with azadirachtin and neem seed oil: (i) did not affect the lipid profile in nondiabetic dams; (ii) increased the proportion of fetuses classified as small for pregnancy age; (iii) had no hypoglycemic and anti-hyperglycemic effects on nondiabetic and diabetic rats, respectively; (iv) interfered with oral glucose test tolerance glycemic levels in diabetic rats; and (v) increased lipoperoxidation, characterized by increased malonaldehyde levels in nondiabetic rats. In the second study, no significant changes in glucose levels or total area under the curve were observed in animals treated with azadirachtin or neem seed oil. Although, an increment on the frequency of malformation/variation, in particular the visceral in fetuses, was shown in animals treated with neem seed oil.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7825405/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Subchronic toxicity studies showed that high doses of neem oil led to varying degrees of liver damage in mice.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC7825405#027",
+       "title": "Azadirachta indica A. Juss. In Vivo Toxicity-An Updated Review",
+       "section": "2. Safety Evaluation > 2.2. Mammalian Toxicity > 2.2.3. Subchronic Toxicity",
+       "passage": "Wang et al. studied the subchronic toxicity of neem oil in mice, in order to determine the NOAEL of exposure and target organs of neem oil. For 90 days, neem oil was daily orally administered to mice in different doses, 177, 533, or 1600 mg/kg b.w. After treatment, no death or effects on body weight were observed, as well as no significant differences, compared to the control, on serum biochemistry parameters of mice (p > 0.05). Also, the organ coefficient of liver, heart, lung, kidney, and spleen in treated mice presented no statistical difference compared to those of the control group (p > 0.05). Although, mice treated with higher doses (1600 mg/kg) showed treatment-related clinical signs, such as loss of appetite and rough fur in the last 2 weeks, with very significant decreased in months two and three (p < 0.01). The histopathological examination revealed that this dose had varying degrees of damage on each organ except heart, uterus, and ovary (consistent treatment-related histopathological changes in both sexes). The damages observed were restored after the discontinuation of treatment for 30 days. Wang et al. considered 177 mg/kg the NOAEL and that the target organs of neem oil toxicity were the kidneys, liver, and testicles.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7825405/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 2
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about neem?"
+   ],
+   "claims": [
+    {
+     "text": "A mixture of neem seed oil and coconut oil was not more effective than potassium permanganate foot bath in killing embedded sand fleas within 7 days.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC6897421#000",
+       "title": "Efficacy of a mixture of neem seed oil (Azadirachta indica) and coconut oil (Cocos nucifera) for topical treatment of tungiasis. A randomized controlled, proof-of-principle study",
+       "section": "Abstract",
+       "passage": "Tungiasis is a neglected tropical skin disease caused by the female sand flea (Tunga penetrans), which burrows into the skin causing intense pain, itching and debilitation. People in endemic countries do not have access to an effective and safe home treatment. The aim of this study was to determine the efficacy of a traditionally used and readily available mixture of neem and coconut oil for treatment of tungiasis in coastal Kenya. Ninety-six children aged 6–14 years with at least one embedded viable flea were randomized to be treated with either a mixture of 20% neem (Azadirachta indica) seed oil in coconut oil (NC), or with a 0.05% potassium permanganate (KMnO4) foot bath. Up to two viable fleas were selected for each participant and monitored for 6 days after first treatment using a digital microscope for signs of viability and abnormal development. Acute pathology was assessed on all areas of the feet using a previously established score. Children reported pain levels and itching on a visual scale. The NC was not more effective in killing embedded sand fleas within 7 days than the current standard with KMnO4, killing on average 40% of the embedded sand fleas six days after the initial treatment. However, the NC was superior with respect to the secondary outcomes of abnormal development and reduced pathology. There was a higher odds that fleas rapidly aged in response to NC compared to KMnO4 (OR 3.4, 95% CI: 1.22–9.49, p = 0.019).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6897421/",
+       "licence": "CC BY",
+       "year": 2019,
+       "evidence": "human_trial"
+      }
+     ]
+    },
+    {
+     "text": "The mixture of neem seed oil and coconut oil showed superior results in reducing abnormal development and pathology compared to potassium permanganate foot bath.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC6897421#000",
+       "title": "Efficacy of a mixture of neem seed oil (Azadirachta indica) and coconut oil (Cocos nucifera) for topical treatment of tungiasis. A randomized controlled, proof-of-principle study",
+       "section": "Abstract",
+       "passage": "Tungiasis is a neglected tropical skin disease caused by the female sand flea (Tunga penetrans), which burrows into the skin causing intense pain, itching and debilitation. People in endemic countries do not have access to an effective and safe home treatment. The aim of this study was to determine the efficacy of a traditionally used and readily available mixture of neem and coconut oil for treatment of tungiasis in coastal Kenya. Ninety-six children aged 6–14 years with at least one embedded viable flea were randomized to be treated with either a mixture of 20% neem (Azadirachta indica) seed oil in coconut oil (NC), or with a 0.05% potassium permanganate (KMnO4) foot bath. Up to two viable fleas were selected for each participant and monitored for 6 days after first treatment using a digital microscope for signs of viability and abnormal development. Acute pathology was assessed on all areas of the feet using a previously established score. Children reported pain levels and itching on a visual scale. The NC was not more effective in killing embedded sand fleas within 7 days than the current standard with KMnO4, killing on average 40% of the embedded sand fleas six days after the initial treatment. However, the NC was superior with respect to the secondary outcomes of abnormal development and reduced pathology. There was a higher odds that fleas rapidly aged in response to NC compared to KMnO4 (OR 3.4, 95% CI: 1.22–9.49, p = 0.019).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6897421/",
+       "licence": "CC BY",
+       "year": 2019,
+       "evidence": "human_trial"
+      }
+     ]
+    },
+    {
+     "text": "In the NC treatment group, there was a higher odds of finding non-reproductive fleas compared to the KMnO4 group, although this did not reach statistical significance.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC6897421#012",
+       "title": "Efficacy of a mixture of neem seed oil (Azadirachta indica) and coconut oil (Cocos nucifera) for topical treatment of tungiasis. A randomized controlled, proof-of-principle study",
+       "section": "Results > Abnormal flea development",
+       "passage": "Dead and rapidly aged fleas are no longer reproductive. The odds were 2 times higher (95% CI 0.83–4.67)) to find a non-reproductive flea (as opposed to a reproductive flea) in the NC treatment group than it was in the KMnO4 group when the data for dead and rapidly-aged fleas were pooled. However, this did not reach statistical significance (p = 0.120) at the current sample size.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6897421/",
+       "licence": "CC BY",
+       "year": 2019,
+       "evidence": "human_trial"
+      }
+     ]
+    },
+    {
+     "text": "The use of neem seed oil mixed with coconut oil led to a significant increase in pain-free patients at 7-day follow-up compared to baseline.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC6897421#015",
+       "title": "Efficacy of a mixture of neem seed oil (Azadirachta indica) and coconut oil (Cocos nucifera) for topical treatment of tungiasis. A randomized controlled, proof-of-principle study",
+       "section": "Results > Pain and itching",
+       "passage": "Looking more closely at the individual experiences of pain and itching, we analysed the chance of being completely pain-free and itch-free after treatment (Fig 7). We used a binary logistic regression to test for an association between being pain-free and test treatment at baseline and 7-day follow up. A significant interaction existed between test treatment and follow up. At baseline, 44% (31–59%) of the patients in the KMnO4 group and 33% (22–48%) in the NC group did not have any tungiasis-associated pain. These baseline percentages for the two treatments were not significantly different. The percentage of patients that was pain-free increased slightly but insignificantly (p = 0.344) from 44% at baseline to 53% (39–67%) at day 7 follow up in the KMnO4 group. However, in the NC group the percentage of pain-free patients doubled from 33% at baseline to 65% (50–77%) at 7-day follow up. The odds of finding a pain-free patient (as opposed to a patient with pain) in the NC group was over 3 times higher at follow-up than at baseline (OR 3.52 (95% CI 1.70–7.28); p = 0.001). Both treatments were associated with a similar increase in itch-free patients at follow-up compared to baseline (OR 2.15 (95% CI 1.23–3.75); p = 0.007); there was no significant interaction between treatment and follow-up.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6897421/",
+       "licence": "CC BY",
+       "year": 2019,
+       "evidence": "human_trial"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about neem?"
+   ],
+   "claims": [
+    {
+     "text": "In laboratory studies, different parts of the neem plant, such as seeds, flowers, leaves, and fruits, have shown protective effects against squamous cell carcinoma.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC6321405#015",
+       "title": "An Overview on the Anticancer Activity of Azadirachta indica (Neem) in Gynecological Cancers",
+       "section": "3. Neem plant (A. indica)—Botanical Characteristics and Beneficial Role in Health and Disease Prevention",
+       "passage": "Regarding the effects on tumorigenesis, the antitumorigenic properties, including immunomodulatory and apoptotic activities, have been exploited since ancient times in prevention and suppression of various types of cancer. Nowadays, there are several laboratory research findings that sustain the potent anticancer effect possessed by neem’s components. All the studies included in our review include different parts of the neem plant, such as seeds, flowers, leaves, and fruits, in order to understand the underlying mechanisms of their anticancer effect. Different extracts of neem have been demonstrated to have protective effects against squamous cell carcinoma. In a study by Sarkar et al. on mice, an aqueous preparation from neem leaves generated an immune response that reacted with carcinoembryonic antigen (CEA), and they concluded that it can be used in the immunotherapy of CEA-positive tumors.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6321405/",
+       "licence": "CC BY",
+       "year": 2018,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "In vitro studies on human ovarian tumor cell lines showed that gedunin treatment reduced cell proliferation by up to 80% (p < 0.01).",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC6321405#030",
+       "title": "An Overview on the Anticancer Activity of Azadirachta indica (Neem) in Gynecological Cancers",
+       "section": "5. Studies of Neem as Anticancer Agents in Gynecological Cancers > 5.2. Ovarian Cancer",
+       "passage": "Ovarian cancer is the fifth leading cause of death among women worldwide. The discovery of phytochemicals (neem extracts or neem compounds) as therapeutic agents in ovarian cancer prevention and management is essential because the outcome for patients with this type of cancer needs to be improved. A very limited number of studies based on the effectiveness of neem plant compounds on the carcinogenesis process in ovarian cancer have been published in the literature. Also, the existing studies have been performed only in vitro on human ovarian tumor cell lines. The effect of gedunin on the ovarian cell line (SKOV3, OVCAR4, and OVCAR8) proliferation was evaluated by Siddharth et al.. Their results showed a marked cell proliferation decrease after gedunin treatment, up to 80% (p < 0.01). They also discovered 52 associated genes, sensitive to gedunin, with major implications for molecular functions associated with the carcinogenesis process, lipid metabolism, and cell cycle control.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6321405/",
+       "licence": "CC BY",
+       "year": 2018,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Nimbolide, found in the flowers and leaves of neem, inhibited BeWo cell growth in a dose- and time-dependent manner and induced apoptosis through mitochondrial pathways.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC6321405#032",
+       "title": "An Overview on the Anticancer Activity of Azadirachta indica (Neem) in Gynecological Cancers",
+       "section": "5. Studies of Neem as Anticancer Agents in Gynecological Cancers > 5.2. Ovarian Cancer",
+       "passage": "Nimbolide is found in the flowers and leaves of neem and has a potential cytotoxic effect on human choriocarcinoma. Kumar et al. investigated in vitro this effect of nimbolide using human choriocarcinoma (BeWo) cells. After the cell line treatment with this limonoid, the results showed the inhibition of BeWo cell growth, which was also dose and time dependent. The examination of nuclear morphology also revealed modifications indicating apoptosis. A decreased Bcl-2/Bax ratio associated with increased expression of Apaf-1 and caspase-3 sustain the hypothesis that mitochondrial pathways mediate nimbolide-induced apoptosis. A secondary effect of aqueous neem leaf extract on ovarian tissue is the induction of oocyte apoptosis. Increased granulosa cell apoptosis was proved by Tripathi et al. in a study on rat oocytes. This effect was also accompanied by enhanced expressions of p53 and Bax, decreased expression of Bcl2 protein, increased cytochrome c concentration, and induced DNA fragmentation. The same result was obtained Chaube et al. in their study. They investigated the effect of neem leaf extract on granulosa cells and oocytes in mammals, and based on this study, they proposed that neem leaf extract is able to induce the production of reactive oxygen species and mitochondria-mediated apoptosis, both in granulosa cells and in follicular oocytes.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6321405/",
+       "licence": "CC BY",
+       "year": 2018,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "In vivo studies on rats demonstrated that ethanolic neem leaf extract significantly reduced mammary tumor volume and suppressed progression by enhancing proapoptotic genes and downregulating angiogenesis-related factors.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC6321405#035",
+       "title": "An Overview on the Anticancer Activity of Azadirachta indica (Neem) in Gynecological Cancers",
+       "section": "5. Studies of Neem as Anticancer Agents in Gynecological Cancers > 5.3. Breast Cancer",
+       "passage": "A study by Arumugan et al. was conducted in vivo in order to determine whether the administration of an ethanolic neem leaf extract could inhibit the progression of chemical carcinogen-induced mammary tumorigenesis in rats. After the rats were intraperitoneally injected with N-methyl-N-nitrosourea and breast tumors appeared, treatment with ethanolic neem leaf extract was administered. Neem extract proved to be highly efficient at reducing mammary tumor volume and at progression suppression. The treatment enhanced genes with proapoptotic effects and also increased Bcl-2-associated death promoter protein (Bad) caspases, p53, phosphatase and tensin homolog gene (PTEN), B cell lymphoma-2 protein (Bcl-2)-associated X protein (Bax), and c-Jun N-terminal kinase (JNK). It also caused downregulation of angiopoietin and vascular endothelial growth factor A (VEGF-A), cell cycle regulatory proteins (cyclin D1, cyclin-dependent kinase 2 (Cdk2), and Cdk4), NFκB, and mitogen-activated protein kinase 1 (MAPK1).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6321405/",
+       "licence": "CC BY",
+       "year": 2018,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "tradition": {
+   "questions": [
+    "What is neem traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, Azadirachta indica (neem) has been used for various common human ailments.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC9195866#004",
+       "title": "The Antimicrobial Potential of the Neem Tree Azadirachta indica",
+       "section": "The Importance of Azadirachta indica (Neem) as a Medicinal Plant",
+       "passage": "Azadirachta indica (A. Juss), commonly known as the neem tree, is a tropical evergreen tree that is native to the Indian subcontinent. For thousands of years, neem has been recognized for its wide array of beneficial properties, including those in agriculture for pest control and in traditional medicine for various common human ailments. A. indica originally provoked world-wide interest due to its capacity as a non-toxic infection-control agent for use in farming. Indeed, one of the most abundant compounds found within the neem plant, azadirachtin, is an increasingly common biopesticide. However, various parts of the neem tree have been used for millennia in traditional Indian medicine for their claimed antipyretic, antacid, antiparasitic, antibacterial, antiviral, antidiabetic, contraceptive, antidermatitic, anticancer, anti-inflammatory, antioxidant, antifungal, dental, and other healing and protective properties. Almost every part of A. indica (e.g., the stem, bark, roots, leaves, gum, seeds, fruits, flowers, etc.) have been used as house-hold remedies for human illnesses. Moreover, millions of people globally use neem twigs as a source of chewing sticks for dental hygiene.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9195866/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, neem has been used for its antipyretic, antacid, antiparasitic, antibacterial, antiviral, antidiabetic, contraceptive, antidermatitic, anticancer, anti-inflammatory, antioxidant, antifungal, dental, and other healing and protective properties.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC9195866#004",
+       "title": "The Antimicrobial Potential of the Neem Tree Azadirachta indica",
+       "section": "The Importance of Azadirachta indica (Neem) as a Medicinal Plant",
+       "passage": "Azadirachta indica (A. Juss), commonly known as the neem tree, is a tropical evergreen tree that is native to the Indian subcontinent. For thousands of years, neem has been recognized for its wide array of beneficial properties, including those in agriculture for pest control and in traditional medicine for various common human ailments. A. indica originally provoked world-wide interest due to its capacity as a non-toxic infection-control agent for use in farming. Indeed, one of the most abundant compounds found within the neem plant, azadirachtin, is an increasingly common biopesticide. However, various parts of the neem tree have been used for millennia in traditional Indian medicine for their claimed antipyretic, antacid, antiparasitic, antibacterial, antiviral, antidiabetic, contraceptive, antidermatitic, anticancer, anti-inflammatory, antioxidant, antifungal, dental, and other healing and protective properties. Almost every part of A. indica (e.g., the stem, bark, roots, leaves, gum, seeds, fruits, flowers, etc.) have been used as house-hold remedies for human illnesses. Moreover, millions of people globally use neem twigs as a source of chewing sticks for dental hygiene.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9195866/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, neem twigs have been used as a source of chewing sticks for dental hygiene.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC9195866#004",
+       "title": "The Antimicrobial Potential of the Neem Tree Azadirachta indica",
+       "section": "The Importance of Azadirachta indica (Neem) as a Medicinal Plant",
+       "passage": "Azadirachta indica (A. Juss), commonly known as the neem tree, is a tropical evergreen tree that is native to the Indian subcontinent. For thousands of years, neem has been recognized for its wide array of beneficial properties, including those in agriculture for pest control and in traditional medicine for various common human ailments. A. indica originally provoked world-wide interest due to its capacity as a non-toxic infection-control agent for use in farming. Indeed, one of the most abundant compounds found within the neem plant, azadirachtin, is an increasingly common biopesticide. However, various parts of the neem tree have been used for millennia in traditional Indian medicine for their claimed antipyretic, antacid, antiparasitic, antibacterial, antiviral, antidiabetic, contraceptive, antidermatitic, anticancer, anti-inflammatory, antioxidant, antifungal, dental, and other healing and protective properties. Almost every part of A. indica (e.g., the stem, bark, roots, leaves, gum, seeds, fruits, flowers, etc.) have been used as house-hold remedies for human illnesses. Moreover, millions of people globally use neem twigs as a source of chewing sticks for dental hygiene.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9195866/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC13468044",
+   "title": "Antileishmanial Activity of Bioactive Compounds Obtained from Azadirachta indica and Cnidoscolus spp.: Systematic Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13468044/",
+   "licence": "CC BY",
+   "year": "2026",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC12417294",
+   "title": "Hypernatremia Caused by Saltwater Emesis in a Case of Neem Powder Poisoning",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417294/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC10054705",
+   "title": "Combination of St. John's Wort Oil and Neem Oil in Pharmaceuticals: An Effective Treatment Option for Pressure Ulcers in Intensive Care Units",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054705/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC9195866",
+   "title": "The Antimicrobial Potential of the Neem Tree Azadirachta indica",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9195866/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC9495949",
+   "title": "The Azadirachta indica (Neem) Seed Oil Reduced Chronic Redox-Homeostasis Imbalance in a Mice Experimental Model on Ochratoxine A-Induced Hepatotoxicity",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9495949/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC9499809",
+   "title": "Potential of Azadirachta indica as a Capping Agent for Antiviral Nanoparticles against SARS-CoV-2",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9499809/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC7825405",
+   "title": "Azadirachta indica A. Juss. In Vivo Toxicity-An Updated Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7825405/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC8087850",
+   "title": "The protective effect of Azadirachta indica (neem) against metabolic syndrome: A review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087850/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "review"
+  },
+  {
+   "id": "livertox-MargosaOil",
+   "title": "LiverTox: Margosa Oil",
+   "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/MargosaOil/",
+   "licence": "Public domain",
+   "year": "2020",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC6682791",
+   "title": "Effects of graded levels of Azadirachta indica seed oil on growth performance and biochemical profiles of broiler chickens",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6682791/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6897421",
+   "title": "Efficacy of a mixture of neem seed oil (Azadirachta indica) and coconut oil (Cocos nucifera) for topical treatment of tungiasis. A randomized controlled, proof-of-principle study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6897421/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC6321405",
+   "title": "An Overview on the Anticancer Activity of Azadirachta indica (Neem) in Gynecological Cancers",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6321405/",
+   "licence": "CC BY",
+   "year": "2018",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5517525",
+   "title": "Nanocapsules Containing Neem (Azadirachta Indica) Oil: Development, Characterization, And Toxicity Evaluation",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5517525/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC4607367",
+   "title": "Gedunin and Azadiradione: Human Pancreatic Alpha-Amylase Inhibiting Limonoids from Neem (Azadirachta indica) as Anti-Diabetic Agents",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4607367/",
+   "licence": "CC BY",
+   "year": "2015",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC4137610",
+   "title": "Azadirachta indica attenuates cisplatin-induced nephrotoxicity and oxidative stress",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4137610/",
+   "licence": "CC BY",
+   "year": "2014",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC4155053",
+   "title": "Neem (Azadirachta indica L.) leaf extract deteriorates oocyte quality by inducing ROS-mediated apoptosis in mammals",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4155053/",
+   "licence": "CC BY",
+   "year": "2014",
+   "evidence": "review"
+  }
+ ]
+}

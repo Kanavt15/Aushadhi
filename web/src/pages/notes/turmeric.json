@@ -1,0 +1,523 @@
+{
+ "plant": "turmeric",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does turmeric have?",
+    "Is turmeric safe in pregnancy or breastfeeding?",
+    "Can turmeric harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "Turmeric can interact with some medications, affecting cytochromes P450 and altering the pharmacokinetics of drugs such as anticoagulants, antibiotics, antidiabetics, cardiovascular drugs, anticancer drugs, and antidepressants.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC8126655#012",
+       "title": "The Effects of Curcumin on Diabetes Mellitus: A Systematic Review",
+       "section": "Discussion > Curcuma longa",
+       "passage": "Nevertheless, some adverse effects are related to its consumption, such as dyspepsia, nausea, flatulence, and diarrhea. It was also demonstrated that turmeric could interact with some medications; it affects cytochromes P450, and the pharmacokinetics of some conventional drugs such as anticoagulants, antibiotics, antidiabetics, cardiovascular drugs, anticancer drugs, and antidepressants are influenced by curcuminoids.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8126655/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Combining turmeric with prescription medications can lead to increased toxicity or reduced therapeutic efficacy due to potential herb-drug interactions.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12408333#079",
+       "title": "Curcumin, an active component of turmeric: biological activities, nutritional aspects, immunological, bioavailability, and human health benefits - a comprehensive review",
+       "section": "Health benefits and safety of curcumin > General cautionary points for herb-drug interactions",
+       "passage": "Patients must inform their healthcare providers (doctors, pharmacists, nurses) about all herbal supplements, traditional medicines, and dietary supplements they are taking, even if they seem innocuous. Healthcare professionals should proactively inquire about such use. This allows for identifying potential interactions and assessing the patient’s risk factors and modifying drug dosages if necessary. Continuous monitoring for adverse effects or altered drug efficacy is essential. Moreover, it is essential to inform patients about the significance of avoiding self-medication with herbal remedies while undergoing conventional pharmacological therapy, as well as the possible risks of interactions. In conclusion, while herbs such as curcumin offer potential health benefits, their interaction with prescription medications can have significant clinical implications, ranging from increased toxicity to reduced therapeutic efficacy. A cautious and informed approach, with open communication between patients and healthcare providers, is paramount to ensuring patient safety and optimal treatment outcomes.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12408333/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Turmeric has been associated with drug-induced liver injury, highlighting the importance of considering it as a potential cause of hepatic damage.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC9794274#008",
+       "title": "Turmeric-Associated Drug-Induced Liver Injury",
+       "section": "DISCUSSION",
+       "passage": "In conclusion, this report demonstrates turmeric-associated DILI and the importance of recognizing the supplement as a potential cause of hepatic injury. It further emphasizes the importance of detailed medication history and reconciliation, which includes herbal and dietary supplements. It also demonstrates the significance of patient medication counseling and education, so patients know the potential risks and adverse effects of over-the-counter medications. Finally, an interprofessional inquiry into patient's utilization of natural and complementary medicines can assist providers in obtaining essential information regarding possible DILI culprits and potentially preventing further exposure, which could lead to significant adverse effects.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9794274/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "case_report"
+      }
+     ]
+    },
+    {
+     "text": "Turmeric may cause mild side effects such as gastrointestinal upset, dermatitis, and nausea, which are generally uncommon but possible.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "livertox-Turmeric#002",
+       "title": "LiverTox: Turmeric",
+       "section": "OVERVIEW > Background",
+       "passage": "Commercial preparations of turmeric and curcumin vary widely in curcuminoid content. The recommended daily dose varies widely (100 to >1,000 mg daily), depending on the preparation used (curcuminoids vs turmeric extract), formulation (tablets, liquid, root extract, tea) and indications. Side effects are uncommon and mild but may include dermatitis and gastrointestinal upset.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Turmeric/",
+       "licence": "Public domain",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Animal studies suggested that turmeric and curcumin are non-mutagenic and safe during pregnancy.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12408333#072",
+       "title": "Curcumin, an active component of turmeric: biological activities, nutritional aspects, immunological, bioavailability, and human health benefits - a comprehensive review",
+       "section": "Health benefits and safety of curcumin",
+       "passage": "Curcumin interacts with several targets within cancer pathways, notably protein kinases. It inhibits protein kinase C by forming hydrogen bonds with specific residues in the C1B subdomain and fits well within the binding pocket of glycogen synthase kinase-3β through interactions with key amino acids. Curcumin is also reported to act as a non-competitive inhibitor of phosphorylase kinase. Cyclin-dependent kinases (CDKs) are recognized as important cancer targets, with CDK1, CDK2, and CDK4/6 playing significant roles in cell cycle regulation. Disruptions in CDK activity are linked to cancer development. Additional claims regarding curcumin’s antidiabetic, anticancer, and hepatic benefits have been made. However, they are considered weak based on rigorous systematic reviews and meta-analyses. One systematic review linked curcumin’s potential antidiabetic effects to its anti-inflammatory and antioxidant properties. Regarding safety, a recent literature review of double-blinded RCTs examined the safety and toxicity profiles of turmeric and curcumin in medical applications. Both turmeric and curcumin were safe for human use, particularly when taken orally. They were also considered safe in animal studies, showing non-mutagenic properties and safety during pregnancy. However, further studies in humans are recommended. Oral administration of curcumin at a dose of 6 g/day for 4–7 weeks was reported to be safe. However, minor gastrointestinal disturbances may occur.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12408333/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "A case report found that turmeric supplement use led to liver injury in a 49-year-old woman with elevated liver enzymes.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC9794274#000",
+       "title": "Turmeric-Associated Drug-Induced Liver Injury",
+       "section": "Abstract",
+       "passage": "Turmeric is a common herbal supplement used for its possible anti-inflammatory and other properties. It is marketed as safe with few reports of major adverse effects directly related to oral supplementation. We report a case of turmeric supplement-induced liver injury in a 49-year-old woman admitted with elevated aspartate aminotransferase and alanine aminotransferase with no history of liver disease or alcohol use disorder. Thus, this case re-emphasizes the importance of evaluating herbal and dietary supplements as potential drug-induced liver injury causes.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9794274/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "case_report"
+      }
+     ]
+    },
+    {
+     "text": "Another case report described a fatal case of acute liver injury attributed to turmeric in a 62-year-old woman who developed severe hepatitis 14 months after starting turmeric.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "livertox-Turmeric#014",
+       "title": "LiverTox: Turmeric",
+       "section": "CASE REPORTS > Case 3. Fatal case of acute liver injury attributed to turmeric. > Comment",
+       "passage": "A 62 year old woman developed a severe acute hepatitis 14 months after starting turmeric. No other cause for the liver injury was identified. The liver injury did not improve with stopping turmeric and within 3 weeks she demonstrated evidence of acute liver failure. She was listed for liver transplantation but developed an acute myocardial infarction and rapidly developed multiorgan failure and died within 5 weeks of onset. Chemical analysis was done on the herbal product which demonstrated the presence of turmeric without black pepper or other potentially hepatotoxins or herbs. The patient was negative for HLA-B*35:01. The case was judged to be only “probable” liver injury due to turmeric. Against the diagnosis was the long latency (greater than a year), lack of improvement with stopping the herbal product, and absence of HLA-B*35:01.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Turmeric/",
+       "licence": "Public domain",
+       "year": 2025,
+       "evidence": "case_report"
+      }
+     ]
+    }
+   ],
+   "rejected": 2
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about turmeric?"
+   ],
+   "claims": [
+    {
+     "text": "Studies in people found that curcumin and Curcuma longa extract improved symptoms and inflammation levels in those with arthritis.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC9353077#000",
+       "title": "Efficacy and Safety of Curcumin and Curcuma longa Extract in the Treatment of Arthritis: A Systematic Review and Meta-Analysis of Randomized Controlled Trial",
+       "section": "Abstract",
+       "passage": "Modern pharmacological research found that the chemical components of Curcuma longa L. are mainly curcumin and turmeric volatile oil. Several recent randomized controlled trials (RCT) have shown that curcumin improves symptoms and inflammation in patients with arthritis. Pubmed, Cochran Library, CNKI, and other databases were searched to collect the randomized controlled trials (RCTs). Then, the risk of bias of RCTs were assessed and data of RCTs were extracted. Finally, RevMan 5.3 was utilized for meta-analysis. Twenty-nine (29) RCTs involving 2396 participants and 5 types of arthritis were included. The arthritis included Ankylosing Spondylitis (AS), Rheumatoid Arthritis (RA), Osteoarthritis (OA), Juvenile idiopathic arthritis (JIA) and gout/hyperuricemia. Curcumin and Curcuma longa Extract were administered in doses ranging from 120 mg to 1500 mg for a duration of 4-36 weeks. In general, Curcumin and Curcuma longa Extract showed safety in all studies and improved the severity of inflammation and pain levels in these arthritis patients. However, more RCTs are needed in the future to elucidate the effect of Curcumin and Curcuma longa Extract supplementation in patients with arthritis, including RA, OA, AS and JIA. Curcumin and Curcuma longa Extract may improve symptoms and inflammation levels in people with arthritis. However, due to the low quality and small quantity of RCTs, the conclusions need to be interpreted carefully.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9353077/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "Supplementation with curcumin led to a significant decrease in fasting blood glucose and glycated hemoglobin in patients with type 2 diabetes compared to a placebo.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC11644433#000",
+       "title": "Curcumin Attenuates Hyperglycemia and Inflammation in Type 2 Diabetes Mellitus: Quantitative Analysis of Randomized Controlled Trial",
+       "section": "Abstract",
+       "passage": "Controlling hyperglycemia and inflammation in type 2 diabetes (T2D) remains an important approach to control diabetes. The use of phytochemicals found in natural herbs has been investigated widely, and there are inconsistent findings in clinical trials, likely associated with a small sample size. A meta-analysis of clinical trials was performed by conducting a comprehensive literature search on PubMed, Scopus, EBSCOHost, and Web of Sciences. The search terms included Curcumin longa, turmeric, curcumin, curcuma xanthorrhiza, diferuloylmethane, and type 2 diabetes. Data were analyzed using an online meta-analysis tool, Jamovi version 2.4.8 and IBM SPSS statistics version 29. The data were reported as either mean difference (MD) or standard mean difference (SMD) and 95% confidence intervals. The evidence from 18 trials with 1382 T2D with a mean age of 55.9 years was analyzed. Supplementation with curcumin led to a significant decrease in fasting blood glucose, MD = −11.48 mg/dL, 95%CI (−14.26, −8.70), p < 0.01 and glycated hemoglobin, MD = −0.54%, 95%CI (−0.73, −0.35), p < 0.01. Additionally, there was a significant decrease in C-Reactive Protein in curcumin compared to a placebo, SMD = −0.59, 95%CI (−1.11, −0.07), p = 0.03. The findings observed in this study suggest that curcumin can ameliorate hyperglycemia and inflammation in T2D compared to a placebo.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11644433/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "Curcumin could improve depression and anxiety levels in patients with diabetes.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC8126655#005",
+       "title": "The Effects of Curcumin on Diabetes Mellitus: A Systematic Review",
+       "section": "Results",
+       "passage": "Five studies used curcumin, five used nano-curcumin, one used Theracurmin®, one Curcuma-longa, one turmeric powder, three curcuminoids associated with piperine. The doses administered had a wide variation range from 80 mg per day to 2,100 mg per day, and the period of intervention ranged from 8 weeks to 16 weeks The studies showed that the use of Curcuma longa or curcumin (in different formulations) showed significant reduction of lipid peroxidation, fasting blood glucose levels, Glycated hemoglobin (HbA1C), triglycerides, total cholesterol, LDL-c, C-Reactive Protein, systolic and diastolic blood pressure. A significant increase in HDL-c levels and serum antioxidant capacity was also observed. The studies also showed that the use of curcumin could improve depression and anxiety levels. The primary reported adverse effects were epigastric pain and upper abdominal pain ( Table 1). Table 2 shows the risk of bias for the included studies.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8126655/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "Curcumin supplementation improved hepatic steatosis, glycemic control, lipid profiles, and markers of oxidative stress and inflammation in obese patients with type 2 diabetes.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC12525202#015",
+       "title": "Curcumin Attenuates Liver Steatosis via Antioxidant and Anti-Inflammatory Pathways in Obese Patients with Type 2 Diabetes Mellitus: A Randomized Controlled Trial",
+       "section": "5. Conclusions",
+       "passage": "Curcumin, a bioactive polyphenol derived from turmeric, exhibits hepatoprotective, antioxidant, and anti-inflammatory properties. In this 12-month randomized controlled trial, curcumin supplementation improved hepatic steatosis, glycemic control, lipid profiles, and markers of oxidative stress and inflammation in obese patients with T2DM. These findings support curcumin as a promising adjunctive therapy for MASLD. Nevertheless, confirmation of its therapeutic role requires multicenter trials with varied dosing regimens, longer follow-up, and direct comparisons with established pharmacotherapies.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12525202/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "human_trial"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about turmeric?"
+   ],
+   "claims": [
+    {
+     "text": "Animal and lab studies found that curcumin, an active component of turmeric, has antioxidant properties by reducing oxidative stress and inflammation in the liver.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC12408333#089",
+       "title": "Curcumin, an active component of turmeric: biological activities, nutritional aspects, immunological, bioavailability, and human health benefits - a comprehensive review",
+       "section": "Biological activities of curcumin > Antioxidant activity of curcumin",
+       "passage": "Studies on turmeric leaves further demonstrate the antioxidant properties attributed to its bioactive compounds. Braga et al. highlighted curcumin, total phenolic compounds, and flavonoids as some bioactive substances that contribute to the antioxidant capacity of the leaves. Over the last two decades, many studies have examined the underlying mechanisms of curcumin’s antioxidant properties and its ability to scavenge free radicals, thus reducing cellular oxidative damage. Additional tests by Kuncha et al. showed that curcumin can decrease oxidative stress and inflammation in the liver by augmenting antioxidant enzyme activity. Similarly, Jagetia et al. reported that curcumin can prevent stress-induced oxidative damage in the liver, kidneys, and brain of rats. It also shields cells from oxidative damage caused by radiation by reducing ROS production and lipid peroxidation. However, despite these studies, the precise antioxidant mechanism of curcumin remains debated. The key point of contention is whether the activity stems from the enolic hydrogen, the phenolic hydrogen, or the central methylenic hydrogen of the heptadiene moiety. Jovanovic et al. demonstrated that curcumin acts as a potent hydrogen atom donor, primarily through the central methylenic group rather than the phenolic group. This finding contrasts with the traditional view of curcumin as a phenolic chain-breaking antioxidant donating hydrogen atoms from the phenolic group.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12408333/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Laboratory studies showed that curcumin can prevent stress-induced oxidative damage in the liver, kidneys, and brain of rats.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC12408333#089",
+       "title": "Curcumin, an active component of turmeric: biological activities, nutritional aspects, immunological, bioavailability, and human health benefits - a comprehensive review",
+       "section": "Biological activities of curcumin > Antioxidant activity of curcumin",
+       "passage": "Studies on turmeric leaves further demonstrate the antioxidant properties attributed to its bioactive compounds. Braga et al. highlighted curcumin, total phenolic compounds, and flavonoids as some bioactive substances that contribute to the antioxidant capacity of the leaves. Over the last two decades, many studies have examined the underlying mechanisms of curcumin’s antioxidant properties and its ability to scavenge free radicals, thus reducing cellular oxidative damage. Additional tests by Kuncha et al. showed that curcumin can decrease oxidative stress and inflammation in the liver by augmenting antioxidant enzyme activity. Similarly, Jagetia et al. reported that curcumin can prevent stress-induced oxidative damage in the liver, kidneys, and brain of rats. It also shields cells from oxidative damage caused by radiation by reducing ROS production and lipid peroxidation. However, despite these studies, the precise antioxidant mechanism of curcumin remains debated. The key point of contention is whether the activity stems from the enolic hydrogen, the phenolic hydrogen, or the central methylenic hydrogen of the heptadiene moiety. Jovanovic et al. demonstrated that curcumin acts as a potent hydrogen atom donor, primarily through the central methylenic group rather than the phenolic group. This finding contrasts with the traditional view of curcumin as a phenolic chain-breaking antioxidant donating hydrogen atoms from the phenolic group.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12408333/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "In vitro studies indicated that curcumin analogs without phenolic hydrogen still exhibited antioxidant activity comparable to curcumin, possibly due to their ability to donate enolic hydrogen.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC12408333#090",
+       "title": "Curcumin, an active component of turmeric: biological activities, nutritional aspects, immunological, bioavailability, and human health benefits - a comprehensive review",
+       "section": "Biological activities of curcumin > Antioxidant activity of curcumin",
+       "passage": "Recent studies have explored several curcumin analogs to evaluate their antioxidant efficacy. Even with their lack of phenolic hydrogen, these analogs exhibited antioxidant activity comparable to curcumin. Oglah et al. suggested that their ability to donate enolic hydrogen may be a significant contributor to their antioxidant properties. Other studies have highlighted the necessity of curcumin’s phenolic hydroxyl group for scavenging free radicals, with the antioxidant effect further enhanced by the addition of a methoxy group to this hydroxyl group. Numerous curcumin derivatives have been synthesized over the last two decades to develop molecules with enhanced antioxidant activity. Shang et al. assessed the antioxidant potential of three series of curcumin derivatives. Compounds containing O-diphenoxyl- and O-dimethoxy-phenoxyl groups exhibited significantly greater antioxidant activity than those without these moieties. Their findings also showed that the antioxidant activity depends on the presence of a seven-carbon spacer; reducing the spacer to five carbons significantly diminished the activity. Additionally, they proposed that lipophilicity, which is enhanced by increasing the amount of carbon atoms, influences antioxidant efficacy.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12408333/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "tradition": {
+   "questions": [
+    "What is turmeric traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, turmeric has been used to manage diabetes, Alzheimer’s disease, cancer, and rheumatic disorders.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12408333#002",
+       "title": "Curcumin, an active component of turmeric: biological activities, nutritional aspects, immunological, bioavailability, and human health benefits - a comprehensive review",
+       "section": "Introduction",
+       "passage": "Turmeric (Curcuma longa L.) has been extensively researched, and its use is well-documented in the history of Asian traditional medicine. This includes practices from Austronesian peoples with animistic traditions, Siddha, Traditional Chinese Medicine, Unani Medicine, and Ayurveda. The safety of turmeric is evidenced by its staple dietary use across various cultures for centuries. Furthermore, it has also been used for managing several disorders, including diabetes, Alzheimer’s disease, cancer, and rheumatic disorders. Turmeric supplementation is linked to multiple health benefits, which include its anti-inflammatory and antioxidant properties. Turmeric is a widely used spice available globally, especially in the Indian subcontinent. Its rhizomes can be consumed fresh, cooked, dried, and ground into rich orange-yellow powder. The rhizome’s intense yellow color makes it a natural food coloring additive. It is also a seasoning agent in Asian cuisine, particularly in curries, and serves as a dye. Turmeric powder has an earthy, mustard-like aroma with a hint of black pepper. The highest diversity of Curcuma species is found in Thailand and India. However, many wild species exist in other tropical Asian countries.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12408333/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, turmeric has been used to treat anemia, indigestion, hemorrhoids, edema, hepatitis, atherosclerosis, wound healing, urinary diseases, psoriasis, rheumatism, cough, and sinusitis.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12408333#014",
+       "title": "Curcumin, an active component of turmeric: biological activities, nutritional aspects, immunological, bioavailability, and human health benefits - a comprehensive review",
+       "section": "Chemical composition of C. longa",
+       "passage": "Curcumin and turmeric extracts are generally considered nontoxic and highly promising for various biological applications when administered at appropriate doses. Beyond the aforementioned biological activities, turmeric has been used in traditional medicine and contemporary and alternative medicine to manage conditions like anemia, indigestion, diabetes, hemorrhoids, edema, hepatitis, atherosclerosis, hysteria, wound healing, urinary diseases, psoriasis, rheumatism, anorexia, dermal diseases, inflammation, hepatic disorders, cough, and sinusitis.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12408333/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, turmeric has been used in Indian (Ayurvedic) medicine to treat indigestion, upper respiratory infections, and liver diseases.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "livertox-Turmeric#001",
+       "title": "LiverTox: Turmeric",
+       "section": "OVERVIEW > Background",
+       "passage": "Turmeric (tur mer' ik) is a widely used herbal product derived from the roots of Curcuma longa, a perennial plant belonging to the ginger family (Zingiberaceae) that is native to India but grown throughout Southern Asia and in Central America. Extracts of the rhizomes of turmeric contain volatile oils and curcuminoids (such as curcumin, demethoxycurcumin and others) which are believed to be the active antiinflammatory components of the herb and are often collectively referred to as curcumin. Curcumin comprises between 1% and 6% by dry weight of whole turmeric extracts, other components being starch, fats, proteins, fiber, vitamins, minerals, and water. The antiinflammatory effects of turmeric and curcumin are thought to be mediated by inhibition of leukotriene synthesis. Curcumin has also been reported to have antineoplastic effects, mediated perhaps by inhibition of intracellular kinases. Turmeric has been used in traditional Indian (Ayurvedic) medicine to treat many conditions including indigestion, upper respiratory infections and liver diseases. Turmeric and curcumin are under active evaluation as antiinflammatory and antineoplastic agents, for treatment of diabetes and hyperlipidemia and as therapy of liver diseases including nonalcoholic steatohepatitis (NASH). The scientific bases for the purported effects of turmeric are not well established and rigorous proof of its efficacy in any medical condition is lacking.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Turmeric/",
+       "licence": "Public domain",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, turmeric and neem have been used for treating chronic ulcers and scabies.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12408333#121",
+       "title": "Curcumin, an active component of turmeric: biological activities, nutritional aspects, immunological, bioavailability, and human health benefits - a comprehensive review",
+       "section": "Other applications of curcumin > Scabies treatment",
+       "passage": "Traditional Indian medicine systems, including Ayurvedic and Sidha, have long utilized Azadirachta indica (neem) and C. longa (turmeric) for treating chronic ulcers and scabies. In a large-scale study, a paste made from neem and turmeric was applied to 814 individuals with scabies. Remarkably, 97% of cases were cured within 3–15 days. This method offers cost-effective, accessible, highly effective treatment, particularly for rural communities in resource-limited settings. Furthermore, no adverse reactions or toxicity were observed during the treatment.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12408333/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "livertox-Turmeric",
+   "title": "LiverTox: Turmeric",
+   "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Turmeric/",
+   "licence": "Public domain",
+   "year": "2025",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC12322061",
+   "title": "Curcumin supplementation improves the clinical outcomes of patients with diabetes and atherosclerotic cardiovascular risk",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12322061/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC12408333",
+   "title": "Curcumin, an active component of turmeric: biological activities, nutritional aspects, immunological, bioavailability, and human health benefits - a comprehensive review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12408333/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC12525202",
+   "title": "Curcumin Attenuates Liver Steatosis via Antioxidant and Anti-Inflammatory Pathways in Obese Patients with Type 2 Diabetes Mellitus: A Randomized Controlled Trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12525202/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC10962410",
+   "title": "Oxalate nephropathy and chronic turmeric supplementation: a case report",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10962410/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC11123867",
+   "title": "Effects of Mediterranean Diet, Curcumin, and Resveratrol on Mild-to-Moderate Active Ulcerative Colitis: A Multicenter Randomized Clinical Trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11123867/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC11357524",
+   "title": "Curcumin: A Golden Approach to Healthy Aging: A Systematic Review of the Evidence",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11357524/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC11644433",
+   "title": "Curcumin Attenuates Hyperglycemia and Inflammation in Type 2 Diabetes Mellitus: Quantitative Analysis of Randomized Controlled Trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11644433/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC10264675",
+   "title": "Effect of curcumin on rheumatoid arthritis: a systematic review and meta-analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10264675/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC11640709",
+   "title": "Analgesic Efficacy of Curcuma longa (Curcumin) after Surgical Periodontal Therapy",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11640709/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC9330521",
+   "title": "Turmeric-derived nanovesicles as novel nanobiologics for targeted therapy of ulcerative colitis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9330521/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC9353077",
+   "title": "Efficacy and Safety of Curcumin and Curcuma longa Extract in the Treatment of Arthritis: A Systematic Review and Meta-Analysis of Randomized Controlled Trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9353077/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC9794274",
+   "title": "Turmeric-Associated Drug-Induced Liver Injury",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9794274/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC8126655",
+   "title": "The Effects of Curcumin on Diabetes Mellitus: A Systematic Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8126655/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC8202067",
+   "title": "The efficacy and safety of Curcuma longa extract and curcumin supplements on osteoarthritis: a systematic review and meta-analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8202067/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC8335680",
+   "title": "Curcumin inhibits adverse psychological stress-induced proliferation and invasion of glioma cells via down-regulating the ERK/MAPK pathway",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8335680/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC7177778",
+   "title": "Curcumin and Endometriosis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7177778/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC6460672",
+   "title": "Safety and efficacy of curcumin versus diclofenac in knee osteoarthritis: a randomized open-label parallel-arm study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6460672/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC6695654",
+   "title": "Therapeutic Effects of Curcumin-From Traditional Past to Present and Future Clinical Applications",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6695654/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6720683",
+   "title": "Curcumin: Biological, Pharmaceutical, Nutraceutical, and Analytical Aspects",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6720683/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC6770944",
+   "title": "Curcumin Attenuates Lead-Induced Cerebellar Toxicity in Rats via Chelating Activity and Inhibition of Oxidative Stress",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6770944/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6855017",
+   "title": "Drug Induced Liver Injury Attributed to a Curcumin Supplement",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6855017/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC5664031",
+   "title": "Curcumin: A Review of Its Effects on Human Health",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5664031/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC3918227",
+   "title": "Comparative absorption of curcumin formulations",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3918227/",
+   "licence": "CC BY",
+   "year": "2014",
+   "evidence": "human_trial"
+  }
+ ]
+}

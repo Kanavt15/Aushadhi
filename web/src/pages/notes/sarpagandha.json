@@ -1,0 +1,159 @@
+{
+ "plant": "sarpagandha",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does sarpagandha have?",
+    "Is sarpagandha safe in pregnancy or breastfeeding?",
+    "Can sarpagandha harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "The methanolic root extract of Rauwolfia serpentina did not cause elevated ALT levels in experimental animals, suggesting it may not be toxic to the liver under these conditions.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC3535824#000",
+       "title": "Methanolic Root Extract of Rauwolfia serpentina Benth Improves the Glycemic, Antiatherogenic, and Cardioprotective Indices in Alloxan-Induced Diabetic Mice",
+       "section": "Abstract",
+       "passage": "The aim of the study was to evaluate the phytochemistry and the effect of methanolic root extract (MREt) of Rauwolfia serpentina on alloxan-induced diabetic Wister male mice. Mice were divided in control (distilled water at 1 mL/kg) and alloxan-induced diabetic mice which subdivided into diabetic (distilled water at 1 mL/kg), negative (0.05% dimethyl sulfoxide at 1 mL/kg), positive (glibenclamide at 5 mg/kg) controls, and three test groups (MREt at 10, 30, and 60 mg/kg). All treatments were given orally for 14 days. Qualitatively MREt showed the presence of alkaloids, carbohydrates, flavonoids, glycosides, cardiac glycosides, phlobatannins, resins, saponins, steroids, tannins, and triterpenoids, while quantitatively extract was rich in total phenols. The flavonoids, saponins and alkaloids were also determined in root powder. MREt found effective in improving the body weights, glucose and insulin levels, insulin/glucose ratio, glycosylated and total hemoglobin in test groups as compared to diabetic control. Similarly, significantly decreased levels of total cholesterol, triglycerides, low-density lipoprotein (LDL-c), and very low-density lipoprotein (VLDL-c) cholesterols were found in test groups. Significant lipolysis with improved glycogenesis was also found in liver tissues of all test groups. ALT levels were found normal in all groups. Thus, MREt improves the glycemic, antiatherogenic, coronary risk, and cardioprotective indices in alloxan-induced diabetic mice.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3535824/",
+       "licence": "CC BY",
+       "year": 2012,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 5
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about sarpagandha?"
+   ],
+   "claims": [],
+   "rejected": 0
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about sarpagandha?"
+   ],
+   "claims": [
+    {
+     "text": "Methanolic root extract of Rauwolfia serpentina improved glycemic indices in alloxan-induced diabetic mice.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC3535824#000",
+       "title": "Methanolic Root Extract of Rauwolfia serpentina Benth Improves the Glycemic, Antiatherogenic, and Cardioprotective Indices in Alloxan-Induced Diabetic Mice",
+       "section": "Abstract",
+       "passage": "The aim of the study was to evaluate the phytochemistry and the effect of methanolic root extract (MREt) of Rauwolfia serpentina on alloxan-induced diabetic Wister male mice. Mice were divided in control (distilled water at 1 mL/kg) and alloxan-induced diabetic mice which subdivided into diabetic (distilled water at 1 mL/kg), negative (0.05% dimethyl sulfoxide at 1 mL/kg), positive (glibenclamide at 5 mg/kg) controls, and three test groups (MREt at 10, 30, and 60 mg/kg). All treatments were given orally for 14 days. Qualitatively MREt showed the presence of alkaloids, carbohydrates, flavonoids, glycosides, cardiac glycosides, phlobatannins, resins, saponins, steroids, tannins, and triterpenoids, while quantitatively extract was rich in total phenols. The flavonoids, saponins and alkaloids were also determined in root powder. MREt found effective in improving the body weights, glucose and insulin levels, insulin/glucose ratio, glycosylated and total hemoglobin in test groups as compared to diabetic control. Similarly, significantly decreased levels of total cholesterol, triglycerides, low-density lipoprotein (LDL-c), and very low-density lipoprotein (VLDL-c) cholesterols were found in test groups. Significant lipolysis with improved glycogenesis was also found in liver tissues of all test groups. ALT levels were found normal in all groups. Thus, MREt improves the glycemic, antiatherogenic, coronary risk, and cardioprotective indices in alloxan-induced diabetic mice.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3535824/",
+       "licence": "CC BY",
+       "year": 2012,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC3535824#018",
+       "title": "Methanolic Root Extract of Rauwolfia serpentina Benth Improves the Glycemic, Antiatherogenic, and Cardioprotective Indices in Alloxan-Induced Diabetic Mice",
+       "section": "4. Discussion",
+       "passage": "The antidiabetic effect of MREt of R. serpentina is more strengthened by observing the fair control of HbA1c levels in all three test groups treated with the same extract and interestingly, the HbA1c levels in test groups at 14 day of trial were found almost equal to its level observed in normal (control) and positive control mice. However, the high percentage of HbA1c was found in diabetic and negative controls that represents poor glycemic control. It has been reported that in diabetes, increased amount of blood glucose nonezymatically combines with hemoglobin to form glycated (glycosylated) hemoglobin (HbA1c), and hence the HbA1c level reflects the average amount of glucose in blood. Increased concentration of HbA1c in diabetes also affects the total Hb level in blood besides the contribution of other chronic causes such as renal dysfunction, and in this regard several studies reported the presence of unrecognized anemia in diabetic patients. In the present study, MREt significantly improved the total Hb levels in all test groups and brought it back to the level that was observed in control mice, as compared to diabetic and negative controls that showed low levels of same parameter.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3535824/",
+       "licence": "CC BY",
+       "year": 2012,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "The methanolic root extract of Rauwolfia serpentina showed presence of alkaloids, flavonoids, glycosides, and other phytochemical compounds.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC3535824#000",
+       "title": "Methanolic Root Extract of Rauwolfia serpentina Benth Improves the Glycemic, Antiatherogenic, and Cardioprotective Indices in Alloxan-Induced Diabetic Mice",
+       "section": "Abstract",
+       "passage": "The aim of the study was to evaluate the phytochemistry and the effect of methanolic root extract (MREt) of Rauwolfia serpentina on alloxan-induced diabetic Wister male mice. Mice were divided in control (distilled water at 1 mL/kg) and alloxan-induced diabetic mice which subdivided into diabetic (distilled water at 1 mL/kg), negative (0.05% dimethyl sulfoxide at 1 mL/kg), positive (glibenclamide at 5 mg/kg) controls, and three test groups (MREt at 10, 30, and 60 mg/kg). All treatments were given orally for 14 days. Qualitatively MREt showed the presence of alkaloids, carbohydrates, flavonoids, glycosides, cardiac glycosides, phlobatannins, resins, saponins, steroids, tannins, and triterpenoids, while quantitatively extract was rich in total phenols. The flavonoids, saponins and alkaloids were also determined in root powder. MREt found effective in improving the body weights, glucose and insulin levels, insulin/glucose ratio, glycosylated and total hemoglobin in test groups as compared to diabetic control. Similarly, significantly decreased levels of total cholesterol, triglycerides, low-density lipoprotein (LDL-c), and very low-density lipoprotein (VLDL-c) cholesterols were found in test groups. Significant lipolysis with improved glycogenesis was also found in liver tissues of all test groups. ALT levels were found normal in all groups. Thus, MREt improves the glycemic, antiatherogenic, coronary risk, and cardioprotective indices in alloxan-induced diabetic mice.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3535824/",
+       "licence": "CC BY",
+       "year": 2012,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC3535824#015",
+       "title": "Methanolic Root Extract of Rauwolfia serpentina Benth Improves the Glycemic, Antiatherogenic, and Cardioprotective Indices in Alloxan-Induced Diabetic Mice",
+       "section": "4. Discussion",
+       "passage": "The present study demonstrates the presence of alkaloids, carbohydrates, flavonoids, glycosides, cardiac glycosides, phlobatannins, resins, saponins, steroids, tannins, and triterpenoids in MREt. The quantitative profile of the same extract clearly illustrates the presence of high magnitude of antioxidant compounds like total phenols 233 mg/gm of extract. Similarly, flavonoids, alkaloids, and saponins were found as 97, 7, and 20 mg/gm in root powder of same herb. A vast literature provides scientific evidence that plants rich in flavonoids possess potent antidiabetic, hypolipidemic, hypotensive, anti-inflammatory, and antioxidative activities.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3535824/",
+       "licence": "CC BY",
+       "year": 2012,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC3535824#005",
+       "title": "Methanolic Root Extract of Rauwolfia serpentina Benth Improves the Glycemic, Antiatherogenic, and Cardioprotective Indices in Alloxan-Induced Diabetic Mice",
+       "section": "3. Results > 3.2. Phytochemical Profile of MREt",
+       "passage": "Qualitative analysis of MREt showed the presence of alkaloids, carbohydrates, flavonoids, glycosides, cardiac glycosides, phlobatannins, resins, saponins, steroids, tannins, and triterpenoids. Whereas quantitatively the amount of alkaloids, saponins, flavonoids in root powder and total phenols in MREt were found as 7, 97, 20 and 233 mg/gm respectively (Table 1).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3535824/",
+       "licence": "CC BY",
+       "year": 2012,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Rauwolfia serpentina root extract reduced levels of total cholesterol, triglycerides, LDL-c, and VLDL-c in diabetic mice.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC3535824#000",
+       "title": "Methanolic Root Extract of Rauwolfia serpentina Benth Improves the Glycemic, Antiatherogenic, and Cardioprotective Indices in Alloxan-Induced Diabetic Mice",
+       "section": "Abstract",
+       "passage": "The aim of the study was to evaluate the phytochemistry and the effect of methanolic root extract (MREt) of Rauwolfia serpentina on alloxan-induced diabetic Wister male mice. Mice were divided in control (distilled water at 1 mL/kg) and alloxan-induced diabetic mice which subdivided into diabetic (distilled water at 1 mL/kg), negative (0.05% dimethyl sulfoxide at 1 mL/kg), positive (glibenclamide at 5 mg/kg) controls, and three test groups (MREt at 10, 30, and 60 mg/kg). All treatments were given orally for 14 days. Qualitatively MREt showed the presence of alkaloids, carbohydrates, flavonoids, glycosides, cardiac glycosides, phlobatannins, resins, saponins, steroids, tannins, and triterpenoids, while quantitatively extract was rich in total phenols. The flavonoids, saponins and alkaloids were also determined in root powder. MREt found effective in improving the body weights, glucose and insulin levels, insulin/glucose ratio, glycosylated and total hemoglobin in test groups as compared to diabetic control. Similarly, significantly decreased levels of total cholesterol, triglycerides, low-density lipoprotein (LDL-c), and very low-density lipoprotein (VLDL-c) cholesterols were found in test groups. Significant lipolysis with improved glycogenesis was also found in liver tissues of all test groups. ALT levels were found normal in all groups. Thus, MREt improves the glycemic, antiatherogenic, coronary risk, and cardioprotective indices in alloxan-induced diabetic mice.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3535824/",
+       "licence": "CC BY",
+       "year": 2012,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "tradition": {
+   "questions": [
+    "What is sarpagandha traditionally used for?"
+   ],
+   "claims": [],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC11020939",
+   "title": "Rauwolfia polysaccharide can inhibit the progress of ulcerative colitis through NOS2-mediated JAK2/STAT3 pathway",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11020939/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC3535824",
+   "title": "Methanolic Root Extract of Rauwolfia serpentina Benth Improves the Glycemic, Antiatherogenic, and Cardioprotective Indices in Alloxan-Induced Diabetic Mice",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3535824/",
+   "licence": "CC BY",
+   "year": "2012",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6268168",
+   "title": "Assessment of genetic fidelity in Rauvolfia serpentina plantlets grown from synthetic (encapsulated) seeds following in vitro storage at 4 °C",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6268168/",
+   "licence": "CC BY",
+   "year": "2012",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

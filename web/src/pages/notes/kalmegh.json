@@ -1,0 +1,387 @@
+{
+ "plant": "kalmegh",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does kalmegh have?",
+    "Is kalmegh safe in pregnancy or breastfeeding?",
+    "Can kalmegh harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "Kalmegh may cause mild and transient adverse events such as elevated liver enzymes and hepatitis, particularly when taken with antivirals.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC12351123#015",
+       "title": "Exploring the clinical effects of Andrographis paniculata-derived compounds, its extract, or derivatives for the treatment of COVID-19: a systematic review and meta-analysis",
+       "section": "Results > Effects of Andrographis paniculata > Adverse outcomes",
+       "passage": "Adverse events were predominantly mild and transient, with elevated liver enzymes being the most common. Notably, Siripongboonsitti’s study reported mild hepatitis in 24.6% of participants concurrently receiving APE and antivirals, but all cases resolved within 28 days. No significant differences in adverse event profiles were observed between AP and comparator groups in any of the included studies. Overall, AP was generally well-tolerated.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12351123/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "High doses of Kalmegh may lead to reproductive toxicity, including decreased sperm counts and motility, based on animal studies.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC5544222#027",
+       "title": "Andrographis paniculata (Chuān Xīn Lián) for symptomatic relief of acute respiratory tract infections in adults and children: A systematic review and meta-analysis",
+       "section": "Discussion > Safety (adverse events and toxicity)",
+       "passage": "Acute toxicity studies in rats suggested median lethal doses for andrograpolide is more than 40g/kg and 10 mg/kg body weight is when the ADRs became apparent. The European Medicines Agency (EMA) reports no acute or genotoxicity data on Andrographis extracts but there is a possibilty of high doses causing reproductive toxicity, with decreases in sperm counts and motility that were linked to disruption of spermatogenesis in rats. Animal research showed andrographolide-induced induction of CYP1A2, indicating an interaction with theophylline. And Baicalin tends to interact with Omeprazole Chlorzoxazone Losartan, Rosuvastatin and Acetaaminophen. Mechanism of actions among herbal mixtures included in this review were not properly documented to support their use.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5544222/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "There is a possibility of hypersensitivity or allergic reactions associated with highly concentrated methanol extracts of Kalmegh.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC5544222#026",
+       "title": "Andrographis paniculata (Chuān Xīn Lián) for symptomatic relief of acute respiratory tract infections in adults and children: A systematic review and meta-analysis",
+       "section": "Discussion > Safety (adverse events and toxicity)",
+       "passage": "The traditional uses of A. Paniculata are as a liver tonic to help maintain appetite and digestion; alleviate gastro-intestinal upsets and acute diarrhoea; immune function and to support intestinal function. This traditional use may reduce adverse reactions caused by conventional medicines when they are prescribed in conjunction with A Paniculata. Findings of this review showed five cases of minor AEs in A. Paniculata group (two cases were A. Paniculata plus usual care) and 48 cases were reported in control groups in the included trials. Minor AEs were mainly gastrointestinal, while there were two cases of dry mouth (Ribavirin) and six cases of skin reaction (Cefixime and Echinacea purperea) reported. This was not consistent with the recent therapeutic goods administration (TGA) pharmacovigilance analysis, which revealed most common AEs associated with A. Paniculata were hypersensitivity or allergic reactions. The TGA safety report explored association between anaphylactic/allergic type ADRs and A. Paniculata, suggesting that ADRs tend to be related to highly concentrated methanol extracts. Our safety findings are inconclusive as there was an absence of proportionate data on each minor AE in each group thus limiting a comprehensive risk-benefit assessment.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5544222/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 4
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about kalmegh?"
+   ],
+   "claims": [
+    {
+     "text": "A study found that Andrographis paniculata decreased fatigue in patients with relapsing-remitting multiple sclerosis compared to placebo.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC4877819#000",
+       "title": "Andrographis paniculata decreases fatigue in patients with relapsing-remitting multiple sclerosis: a 12-month double-blind placebo-controlled pilot study",
+       "section": "Abstract",
+       "passage": "Andrographis paniculata (A. paniculata), a medicinal plant, has shown anti-inflammatory, neuroprotective and antifibrotic effects in animal models as well as clinical efficacy in different studies, including an anti-fatigue effect in autoimmune diseases such as rheumatoid arthritis. In multiple sclerosis (MS), fatigue is rated as one of the most common and disabling symptoms. In the present trial, we investigated the effect of A. paniculata on relapse rate and fatigue in relapsing-remitting MS (RRMS) patients receiving interferon beta. A randomised double-blind placebo-controlled trial assessed the effects of 170 mg of A. paniculata dried extract tablet b.i.d. p.o. on relapse rate and fatigue using the Fatigue Severity Scores (FSS) over 12 months in RRMS patients receiving interferon. The Expanded Disability Status Scale (EDSS) score, inflammatory parameters and radiological findings were also investigated. Twenty-five patients were enrolled, and twenty-two patients were ultimately analysed and randomised to the active or placebo group. Patients treated with A. paniculata showed a significant reduction in their FSS score as compared to the placebo, equivalent to a 44 % reduction at 12 months. No statistically significant differences were observed for relapse rate, EDSS or inflammatory parameters, with a trend in reducing new lesions among the A. paniculata group.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877819/",
+       "licence": "CC BY",
+       "year": 2016,
+       "evidence": "human_trial"
+      }
+     ]
+    },
+    {
+     "text": "Another study reported no significant difference between Andrographis paniculata and placebo for the Expanded Disability Status Scale (EDSS) score.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC4877819#007",
+       "title": "Andrographis paniculata decreases fatigue in patients with relapsing-remitting multiple sclerosis: a 12-month double-blind placebo-controlled pilot study",
+       "section": "Results > Effect of A. paniculata on EDSS score",
+       "passage": "The EDSS score during the total period of treatment was similar for the A. paniculata and the placebo groups, and no significant differences were observed (Fig. 3). The GLMM analysis revealed that the A. paniculata group did not show a significant reduction of EDSS score compared to time 0. We found no differences within the placebo group.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877819/",
+       "licence": "CC BY",
+       "year": 2016,
+       "evidence": "human_trial"
+      }
+     ]
+    },
+    {
+     "text": "A systematic review suggested that Andrographis paniculata may improve symptoms of acute respiratory tract infections and shorten recovery time, though study quality was poor.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC5544222#001",
+       "title": "Andrographis paniculata (Chuān Xīn Lián) for symptomatic relief of acute respiratory tract infections in adults and children: A systematic review and meta-analysis",
+       "section": "Abstract",
+       "passage": "Paniculata (alone or plus usual care) has a statistically significant effect in improving overall symptoms of ARTIs when compared to placebo, usual care, and other herbal therapies. Evidence also suggested that A. Paniculata (alone or plus usual care) shortened the duration of cough, sore throat and sick leave/time to resolution when compared versus usual care. No major AEs were reported and minor AEs were mainly gastrointestinal. The methodological quality of included trials was overall poor. A. Paniculata appears beneficial and safe for relieving ARTI symptoms and shortening time to symptom resolution. However, these findings should be interpreted cautiously owing to poor study quality and heterogeneity. Well-designed trials evaluating the effectiveness and potential to reduce antibiotic use of A. Paniculata are warranted.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5544222/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "systematic_review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about kalmegh?"
+   ],
+   "claims": [
+    {
+     "text": "Animal or lab studies found that Andrographis paniculata, known as kalmegh, has antimicrobial properties effective against bacteria such as Escherichia coli, Klebsiella pneumoniae, and Staphylococcus aureus.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC11813351#000",
+       "title": "A Systematic Review on the Antimicrobial Activity of Andrographolide",
+       "section": "Abstract",
+       "passage": "Andrographolide, a bioactive compound from Andrographis paniculata, has gained attention for its antimicrobial properties, which include antibacterial, antiviral, antifungal, and antiprotozoal effects. As an herbal extract used in traditional medicines, andrographolide also shows promise for developing new antimicrobial agents, especially in the fight against rising antimicrobial resistance. Following the PRISMA 2020 guidelines, 16 peer-reviewed studies published from 2010 to 2024 and focusing on andrographolide’s effects on bacteria, viruses, fungi, and protozoa were reviewed. The quality and bias risk of these studies were assessed using the In Vitro Quality Evaluation Instrument to ensure methodological rigor. The findings demonstrate that andrographolide is effective against bacteria such as Escherichia coli, Klebsiella pneumoniae, and Staphylococcus aureus. However, its antifungal efficacy is limited, as it was ineffective against Candida albicans and Saccharomyces cerevisiae, but effective against Alternaria solani. It exhibited strong antiviral activity against 2019-nCoV, Dengue virus, and Enterovirus D68, and showed antiprotozoal effects against Plasmodium falciparum and Setaria cervi. Nonetheless, variations in its efficacy across different microorganisms were observed.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11813351/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "In vitro and in vivo studies showed that Andrographis paniculata contributes to hepatoprotective effects when combined with other herbs in a proprietary formulation, BV-7310, by reducing oxidative stress and liver damage.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC7132358#005",
+       "title": "Hepatoprotective Activity of BV-7310, a Proprietary Herbal Formulation of Phyllanthus niruri, Tephrosia purpurea, Boerhavia diffusa, and Andrographis paniculata, in Alcohol-Induced HepG2 Cells and Alcohol plus a Haloalkane, CCl4, Induced Liver Damage in Rats",
+       "section": "3. Results > 3.1. Identification and Characterization of Bioactive Components in the Extracts",
+       "passage": "Pure compounds like Andrographolide from A. paniculata, Boeravinone B from B. diffusa, Phyllanthin from P. niruri, and Rutin from T. purpurea have shown to have antioxidative stress, antilipid peroxidation, steatosis, or antiviral effect in both in-vitro cellular and in-vivo rodent models of hepatotoxicity by a number of pathways including PPARγ, SREBP1, NFκB/TNF-α, HO-1, or IL6/STAT-3 pathway. As mentioned earlier, all four herbs were extracted by a novel, proprietary, and patented method to yield a unique enriched component or fraction of each plant as analyzed by HPLC. As an example, pure commercial Andrographolide was analyzed and observed at a retention time of 6.9 min (Figure 1(a)). In the same solvent system, the proprietary A. paniculata extract gave a HPLC chromatogram (Figure 1(b)) that was enriched in Andrographolide at same retention time and showed other peaks. Similarly commercial Boeravinone B from B. diffusa extract, Phyllanthin from P. nirruri extract, and Rutin from T. purpurea extract showed matching similarities in retention time of the major active components (data not shown). The minor peaks in every preparation may have some additional beneficial effect on prevention of toxicity and/or in potentiating the efficacy.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7132358/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Dietary supplementation of Andrographis paniculata leaves and whole plant in goats increased nutrient digestibility and improved rumen fermentation parameters such as higher rumen pH and propionate concentration.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC5701315#000",
+       "title": "Effects of dietary supplementation of leaves and whole plant of Andrographis paniculata on rumen fermentation, fatty acid composition and microbiota in goats",
+       "section": "Abstract",
+       "passage": "The nature and amount of dietary medicinal plants are known to influence rumen fermentation and nutrient digestibility in ruminants. Nonetheless, changes in nutrient digestibility and rumen metabolism in response to dietary Andrographis paniculata (AP) in goats are unknown. This study examined the effects of dietary supplementation of leaves and whole plant of AP on nutrient digestibility, rumen fermentation, fatty acids and rumen microbial population in goats. Twenty-four Boer crossbred bucks (4 months old; average body weight of 20.18 ± 0.19 kg) were randomly assigned to three dietary groups of eight goats each. The dietary treatments included a control diet (Basal diet without additive), basal diet +1.5% (w/w) Andrographis paniculata leaf powder (APL) and basal diet +1.5% (w/w) Andrographis paniculata whole plant powder (APW). The trial lasted 100 d following 14 d of adjustment. The rumen pH and concentration of propionate were greater (P < 0.05) in goats fed the APL and APW diets than those fed the control diet. The concentrations of ammonia nitrogen and acetate were greater (P < 0.05) in the control goats than the APL and APW goats. The digestibilities of crude protein, dry matter, acid detergent fibre and neutral detergent fibre were greater (P < 0.05) in the APL and APW goats compared to the control goats. Dietary APL and APW decreased (P < 0.05) the ruminal concentration of C18:0 and increased (P < 0.05) the ruminal concentration of C18:2n-6 and C18:3n-3.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5701315/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "tradition": {
+   "questions": [
+    "What is kalmegh traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, Andrographis paniculata has been used for the treatment of bacterial and viral infections such as cough, sore throat, cold, carbuncle, fever, and sores.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC10221142#005",
+       "title": "Anti-Cancer Agent: The Labdane Diterpenoid-Andrographolide",
+       "section": "3. Occurrence and Chemistry of the Labdane Diterpenoid Andrographolide",
+       "passage": "From long ago, the herbaceous plant species Andrographis paniculata (Burm.f.) Nees. which belongs to the family Acanthaceae, has been extensively used in the Chinese, Indian, and South-East Asian countries such as Thailand and Vietnam, in the traditional and clinical system of medicine for the treatment of bacterial and viral infections such as cough, sore throat, cold, carbuncle, fever, and sores. It has several local names in different countries such as kalmegh in India, boner kalomegh in Bangladesh, Chuan-Xin-Lian in China, hempedu bumi in Malaysia, and fah talai in Thailand. It is also known as the known as the “king of bitters”. A. paniculata has been used for centuries in traditional Asian medicines for the treatment of diarrhea, malaria, flu, leptospirosis, leprosy, rabies, syphilis, upper respiratory infections, sinusitis, HIV infection, and tuberculosis.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10221142/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Andrographis paniculata has been used as an herbal remedy for lung infection treatments.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC6943416#000",
+       "title": "Andrographolide, a Natural Antioxidant: An Update",
+       "section": "Abstract",
+       "passage": "Traditionally, Andrographis paniculata has been used as an herbal remedy for lung infection treatments. Its leaves contain a diterpenoid labdane called andrographolide responsible for a wide range of biological activities such as antioxidant, anti-inflammatory, and anti-cancer properties. This manuscript is a brief review of the antioxidant mechanisms and the regulation of the Nrf2 (nuclear factor (erythroid-derived 2)-like 2) signaling pathway by andrographolide.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6943416/",
+       "licence": "CC BY",
+       "year": 2019,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Andrographis paniculata is used as a liver tonic to help maintain appetite and digestion; alleviate gastro-intestinal upsets and acute diarrhoea; immune function and to support intestinal function.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC5544222#026",
+       "title": "Andrographis paniculata (Chuān Xīn Lián) for symptomatic relief of acute respiratory tract infections in adults and children: A systematic review and meta-analysis",
+       "section": "Discussion > Safety (adverse events and toxicity)",
+       "passage": "The traditional uses of A. Paniculata are as a liver tonic to help maintain appetite and digestion; alleviate gastro-intestinal upsets and acute diarrhoea; immune function and to support intestinal function. This traditional use may reduce adverse reactions caused by conventional medicines when they are prescribed in conjunction with A Paniculata. Findings of this review showed five cases of minor AEs in A. Paniculata group (two cases were A. Paniculata plus usual care) and 48 cases were reported in control groups in the included trials. Minor AEs were mainly gastrointestinal, while there were two cases of dry mouth (Ribavirin) and six cases of skin reaction (Cefixime and Echinacea purperea) reported. This was not consistent with the recent therapeutic goods administration (TGA) pharmacovigilance analysis, which revealed most common AEs associated with A. Paniculata were hypersensitivity or allergic reactions. The TGA safety report explored association between anaphylactic/allergic type ADRs and A. Paniculata, suggesting that ADRs tend to be related to highly concentrated methanol extracts. Our safety findings are inconclusive as there was an absence of proportionate data on each minor AE in each group thus limiting a comprehensive risk-benefit assessment.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5544222/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC13589165",
+   "title": "Evaluating Safety and Efficacy of Bio-Immune (Andrographolide) in Managing URTI Symptoms: A Randomized, Double-Blinded, Placebo-Controlled, Single-Center, Comparative Study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13589165/",
+   "licence": "CC BY",
+   "year": "2026",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC12351123",
+   "title": "Exploring the clinical effects of Andrographis paniculata-derived compounds, its extract, or derivatives for the treatment of COVID-19: a systematic review and meta-analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12351123/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC11585289",
+   "title": "The role of andrographolide as a potential anticancer agent against gastric cancer cell lines: a systematic review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11585289/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC11813351",
+   "title": "A Systematic Review on the Antimicrobial Activity of Andrographolide",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11813351/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC10221142",
+   "title": "Anti-Cancer Agent: The Labdane Diterpenoid-Andrographolide",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10221142/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC9924185",
+   "title": "A validated LC-MS/MS method for clinical pharmacokinetics and presumptive phase II metabolic pathways following oral administration of Andrographis paniculata extract",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9924185/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC8512691",
+   "title": "Toxicity of Bioactive Molecule Andrographolide against Spodoptera litura Fab and Its Binding Potential with Detoxifying Enzyme Cytochrome P450",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8512691/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6930369",
+   "title": "Andrographolide Protects Against Adverse Cardiac Remodeling After Myocardial Infarction through Enhancing Nrf2 Signaling Pathway",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6930369/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC7132358",
+   "title": "Hepatoprotective Activity of BV-7310, a Proprietary Herbal Formulation of Phyllanthus niruri, Tephrosia purpurea, Boerhavia diffusa, and Andrographis paniculata, in Alcohol-Induced HepG2 Cells and Alcohol plus a Haloalkane, CCl4, Induced Liver Damage in Rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7132358/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC7203851",
+   "title": "Efficacy of andrographolide in not active progressive multiple sclerosis: a prospective exploratory double-blind, parallel-group, randomized, placebo-controlled trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7203851/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC6943416",
+   "title": "Andrographolide, a Natural Antioxidant: An Update",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6943416/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC5878918",
+   "title": "Andrographolide Ameliorates Liver Fibrosis in Mice: Involvement of TLR4/NF-κB and TGF-β1/Smad2 Signaling Pathways",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5878918/",
+   "licence": "CC BY",
+   "year": "2018",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5471224",
+   "title": "Andrographolide Ameliorates Inflammation and Fibrogenesis and Attenuates Inflammasome Activation in Experimental Non-Alcoholic Steatohepatitis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5471224/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5544222",
+   "title": "Andrographis paniculata (Chuān Xīn Lián) for symptomatic relief of acute respiratory tract infections in adults and children: A systematic review and meta-analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5544222/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC5578028",
+   "title": "Multi-Targeting Andrographolide, a Novel NF-κB Inhibitor, as a Potential Therapeutic Agent for Stroke",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5578028/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC5701315",
+   "title": "Effects of dietary supplementation of leaves and whole plant of Andrographis paniculata on rumen fermentation, fatty acid composition and microbiota in goats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5701315/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC4877819",
+   "title": "Andrographis paniculata decreases fatigue in patients with relapsing-remitting multiple sclerosis: a 12-month double-blind placebo-controlled pilot study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877819/",
+   "licence": "CC BY",
+   "year": "2016",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC4139087",
+   "title": "Andrographolide induces apoptosis of C6 glioma cells via the ERK-p53-caspase 7-PARP pathway",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4139087/",
+   "licence": "CC BY",
+   "year": "2014",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC3703379",
+   "title": "Acute toxicity and the effect of andrographolide on Porphyromonas gingivalis-induced hyperlipidemia in rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3703379/",
+   "licence": "CC BY",
+   "year": "2013",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

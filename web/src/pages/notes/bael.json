@@ -1,0 +1,252 @@
+{
+ "plant": "bael",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does bael have?",
+    "Is bael safe in pregnancy or breastfeeding?",
+    "Can bael harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "There is no scientific evidence supporting the belief that bael leaves may cause abortion or infertility in women.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12176473#007",
+       "title": "Ethnopharmacological Profile, Phytochemistry and Therapeutic Potential of Aegle marmelos L. for the Treatment of Neurological Disorders",
+       "section": "1. Introduction > 1.1. Research Gap and Prior Studies",
+       "passage": "Through ongoing research, scientists are gaining a better understanding of the potential health benefits of plants and plant components, and this knowledge may lead to the development of new treatments for a variety of health conditions. AM belongs to the family ‘Rutaceae' believed to be originated and is extensively available in India. Table 1 displays the taxonomic categorization in many Asian nations. Some of the common names for this plant include Bael, Bengal quince, Golden apple and Wood apple. There may be other names used for this plant in different parts of the world as well. These different names reflect the widespread cultural and traditional uses of the plant in various regions. This is a significant medicinal plant with traditional and folk remedies, as well as ethnomedicinal uses. AM leaves are used to worship Lord Shiva and Goddess Laxmi so that AM is cultivated as temple garden plants. It is true that the fruits of the bael tree have been used as traditional medicine and food for a long time. Specifically, bael fruit has been used to treat diarrhoea and dysentery due to its potential antidiarrheal and antidysenteric properties. In addition, there is some traditional belief in certain parts of India that the leaves of the bael tree may cause abortion and infertility in women. However, this belief is not supported by scientific evidence.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12176473/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 5
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about bael?"
+   ],
+   "claims": [],
+   "rejected": 0
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about bael?"
+   ],
+   "claims": [
+    {
+     "text": "Animal studies found that bael leaf extract reduced total cholesterol, low-density lipoprotein cholesterol, and triglycerides in hyperlipidemic rats.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC5883530#000",
+       "title": "Phytochemical composition, antilipidemic and antihypercholestrolemic perspectives of Bael leaf extracts",
+       "section": "Abstract",
+       "passage": "In recent times, focus on plant research has improved all over the world and essential parts of plants provide bioactive compounds in human diet. The bael (Aegle marmelos) has enormous traditional uses in the treatment of chronic diarrhea, dysentery, peptic ulcers and as a laxative. The main focus of this study was characterization of bael leaf extract for its bioactive constituents, antihypercholestrolemic and antilipidemic perspectives. After proximate composition of bael powder, the aqueous extract of bael leaf was used for phytochemical profiling (alkaloids, total phenolic content and total flavonoid content). Afterwards, normal rats group G0 was administrated basal diet while G1 and G2 normal rat groups were fed diets containing bael leaf extract 125 mg and 250 mg, respectively for consecutive 60 days. In a similar way, hyperlipidemic rats group Gh0 was administrated basal diet while Gh1 and Gh2 hyperlipidemic rat groups were fed diets containing bael leaf extract 125 mg and 250 mg, respectively for consecutive 60 days. The blood drawn on day 0, day 30 and day 60 was analyzed for serum parameters, such as total cholesterol, high-density lipoprotein cholesterol, low–density lipoprotein cholesterol, triglycerides concentration and free and ester cholesterol. Bael leaf powder is a rich source of crude fiber (14.50 ± 0.10 g/100 g). Aqueous extract of bael leaf contains alkaloids (15.58 ± 0.05 mg/g), flavonoids (64.00 ± 0.05 mg/g), phenolics (30.34 ± 0.01 GAEmg/g).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5883530/",
+       "licence": "CC BY",
+       "year": 2018,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Laboratory studies showed that bael leaf contains alkaloids, flavonoids, and phenolic compounds with potential bioactive properties.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC5883530#000",
+       "title": "Phytochemical composition, antilipidemic and antihypercholestrolemic perspectives of Bael leaf extracts",
+       "section": "Abstract",
+       "passage": "In recent times, focus on plant research has improved all over the world and essential parts of plants provide bioactive compounds in human diet. The bael (Aegle marmelos) has enormous traditional uses in the treatment of chronic diarrhea, dysentery, peptic ulcers and as a laxative. The main focus of this study was characterization of bael leaf extract for its bioactive constituents, antihypercholestrolemic and antilipidemic perspectives. After proximate composition of bael powder, the aqueous extract of bael leaf was used for phytochemical profiling (alkaloids, total phenolic content and total flavonoid content). Afterwards, normal rats group G0 was administrated basal diet while G1 and G2 normal rat groups were fed diets containing bael leaf extract 125 mg and 250 mg, respectively for consecutive 60 days. In a similar way, hyperlipidemic rats group Gh0 was administrated basal diet while Gh1 and Gh2 hyperlipidemic rat groups were fed diets containing bael leaf extract 125 mg and 250 mg, respectively for consecutive 60 days. The blood drawn on day 0, day 30 and day 60 was analyzed for serum parameters, such as total cholesterol, high-density lipoprotein cholesterol, low–density lipoprotein cholesterol, triglycerides concentration and free and ester cholesterol. Bael leaf powder is a rich source of crude fiber (14.50 ± 0.10 g/100 g). Aqueous extract of bael leaf contains alkaloids (15.58 ± 0.05 mg/g), flavonoids (64.00 ± 0.05 mg/g), phenolics (30.34 ± 0.01 GAEmg/g).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5883530/",
+       "licence": "CC BY",
+       "year": 2018,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC5883530#010",
+       "title": "Phytochemical composition, antilipidemic and antihypercholestrolemic perspectives of Bael leaf extracts",
+       "section": "Discussion",
+       "passage": "Various studies have been done to analyze the proximate composition of the bael parts, It was found that bael leaf, pulp and seed powder were good source of protein, fat, minerals, crude fiber and energy rich source of available carbohydrates, dietary fiber and also contain antinutrients, which help in controlling cholesterol. Another study reported that bael leaf powder had 10.30 g ash. The proximate composition of wild variety of bael leaves (Gir Forest) and cultivated variety (Gomayasi) Gujarat, India) were studied and it was found that both varieties had good nutritional components, however, the wild variety was superior to the cultivated variety in nutrients, such as carbohydrates, protein, fiber, moisture, ash content. Phytochemical screening of ethanolic extract of bael leaf has been shown to reveal the presence of alkaloids. The alkaloids content was quantitatively estimated and was found in the range of 3.78 ± 0.15 to 16.08 ± 0.05 mg/g in different varieties of bael leaves. Similarly, all the varieties exhibited good quantity of flavonoids and phenols starting from 10.40 ± 0.047 mg/mL and 5.80 ± 0.085 mg/mL, respectively.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5883530/",
+       "licence": "CC BY",
+       "year": 2018,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Laboratory research suggested that bael fruit extract may have neuroprotective effects against Aβ-induced toxicity in human neuroblastoma cells.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC12030591#030",
+       "title": "Mechanistic Insights into the Neuroprotective Potential of Aegle marmelos (L.) Correa Fruits against Aβ-Induced Cell Toxicity in Human Neuroblastoma SH-SY5Y Cells",
+       "section": "3. Discussion",
+       "passage": "Given the multifaceted neuroprotective effects of AMFE, future investigations should explore its potential impact on oligodendrocyte function and myelination, which may further enhance its therapeutic relevance in neurodegenerative disorders. Although the findings of this study are encouraging, additional research is necessary to thoroughly clarify the mechanisms that contribute to the protective effects on the neuronal health of AMFE. Future studies should concentrate on identifying the exact bioactive molecules that account for the observed effects and identifying their exact molecular targets. Furthermore, animal studies and clinical trials are essential to evaluate the safety, efficacy, and pharmacokinetics of AMFE in humans. The development of natural substances as treatment options for AD holds significant potential, as they offer a safer alternative to synthetic drugs and may provide a more comprehensive approach to targeting the complex nature of the condition. AMFE stands out as a promising option for further advancement, and its neuroprotective properties warrant continued investigation.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12030591/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "tradition": {
+   "questions": [
+    "What is bael traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, Aegle marmelos is used to treat chronic diarrhoea and dysentery.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC12176473#011",
+       "title": "Ethnopharmacological Profile, Phytochemistry and Therapeutic Potential of Aegle marmelos L. for the Treatment of Neurological Disorders",
+       "section": "2. Ethnobotanical Uses of AM",
+       "passage": "Various components of AM are employed by numerous Indian Ayurveda practitioners and traditional herbal healers for addressing a range of health issues. Every part of the plant is utilized to make a variety of medicines. Fruit is one of the most significant for curing a wide range of disorders. Various varieties of powder, paste and tablets derived from the bael are utilized. Bael is a significant element in the creation of dasamula, chyavanprash and other dishes. It is used to treat a variety of ailments due to its carminative and digestive effects. In Ayurveda, bael is used to cure chronic diarrhoea and dysentery and as a brain tonic, among other things. Twice daily, AM leaf extract (AME) is taken to treat intestinal worms, ulcers and ophthalmia. Eye diseases are treated with a poultice made from the bael leaves. The leaf extract has several medicinal uses, one of which being the treatment of diabetes. Additionally, those who have a fever or cold are administered a decoction of bael root. Fevers and heart problems can be treated with root and bark decoction. Ethnobotanical uses in different conditions along with the parts used are shown in Table 4.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12176473/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "traditional_use"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Aegle marmelos is used as a brain tonic and to treat fever and heart problems.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC12176473#011",
+       "title": "Ethnopharmacological Profile, Phytochemistry and Therapeutic Potential of Aegle marmelos L. for the Treatment of Neurological Disorders",
+       "section": "2. Ethnobotanical Uses of AM",
+       "passage": "Various components of AM are employed by numerous Indian Ayurveda practitioners and traditional herbal healers for addressing a range of health issues. Every part of the plant is utilized to make a variety of medicines. Fruit is one of the most significant for curing a wide range of disorders. Various varieties of powder, paste and tablets derived from the bael are utilized. Bael is a significant element in the creation of dasamula, chyavanprash and other dishes. It is used to treat a variety of ailments due to its carminative and digestive effects. In Ayurveda, bael is used to cure chronic diarrhoea and dysentery and as a brain tonic, among other things. Twice daily, AM leaf extract (AME) is taken to treat intestinal worms, ulcers and ophthalmia. Eye diseases are treated with a poultice made from the bael leaves. The leaf extract has several medicinal uses, one of which being the treatment of diabetes. Additionally, those who have a fever or cold are administered a decoction of bael root. Fevers and heart problems can be treated with root and bark decoction. Ethnobotanical uses in different conditions along with the parts used are shown in Table 4.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12176473/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "traditional_use"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Aegle marmelos is used to manage asthma, fractures, anemia, wound healing, high blood pressure, jaundice, swollen joints, diarrhoea, and issues with typhoid during pregnancy.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC10072075#006",
+       "title": "Phytochemical and biological review of Aegle marmelos Linn",
+       "section": "Rutaceae family > Aegle marmelos Linn",
+       "passage": "The biologically active chemicals and essential oil were extracted from Bael plants, and phytoconstituents characterization was carried out. Extraction techniques are used on the most active parts of the plant (roots, fruit, leaves, flowers, or stem), using selective solvents and standard operating procedures. The taxonomical classification of A. marmelos is discussed in Table 1. In traditional medicine, A. marmelos are used based on their radio protective, antidiabetic, and anticancer activities. The various components of bael are used for its medicinal properties, such as managing asthma, fractures, anemia, wound healing, high blood pressure, jaundice, swollen joints, diarrhoea, and issues with typhoid during pregnancy. The medicinal importance of A. marmelos has been discussed in Table 2 focusing on each part of the plant. A. marmelos is reported to contain chemical composition like alkaloids (aegeline, fragrine, aegelenine), coumarins (Marmin, Marmelide, Psoralen, Imperatonin), and terpenoids (cineol, Caryophyllene), etc.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10072075/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Aegle marmelos is used to treat intestinal worms, ulcers, and ophthalmia using leaf extract.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC12176473#011",
+       "title": "Ethnopharmacological Profile, Phytochemistry and Therapeutic Potential of Aegle marmelos L. for the Treatment of Neurological Disorders",
+       "section": "2. Ethnobotanical Uses of AM",
+       "passage": "Various components of AM are employed by numerous Indian Ayurveda practitioners and traditional herbal healers for addressing a range of health issues. Every part of the plant is utilized to make a variety of medicines. Fruit is one of the most significant for curing a wide range of disorders. Various varieties of powder, paste and tablets derived from the bael are utilized. Bael is a significant element in the creation of dasamula, chyavanprash and other dishes. It is used to treat a variety of ailments due to its carminative and digestive effects. In Ayurveda, bael is used to cure chronic diarrhoea and dysentery and as a brain tonic, among other things. Twice daily, AM leaf extract (AME) is taken to treat intestinal worms, ulcers and ophthalmia. Eye diseases are treated with a poultice made from the bael leaves. The leaf extract has several medicinal uses, one of which being the treatment of diabetes. Additionally, those who have a fever or cold are administered a decoction of bael root. Fevers and heart problems can be treated with root and bark decoction. Ethnobotanical uses in different conditions along with the parts used are shown in Table 4.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12176473/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "traditional_use"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC12030591",
+   "title": "Mechanistic Insights into the Neuroprotective Potential of Aegle marmelos (L.) Correa Fruits against Aβ-Induced Cell Toxicity in Human Neuroblastoma SH-SY5Y Cells",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12030591/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC12176473",
+   "title": "Ethnopharmacological Profile, Phytochemistry and Therapeutic Potential of Aegle marmelos L. for the Treatment of Neurological Disorders",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12176473/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC10072075",
+   "title": "Phytochemical and biological review of Aegle marmelos Linn",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10072075/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC9911112",
+   "title": "In vitro contraceptive activities, molecular docking, molecular dynamics, MM-PBSA, non-covalent interaction and DFT studies of bioactive compounds from Aegle marmelos. Linn., leaves",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9911112/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5883530",
+   "title": "Phytochemical composition, antilipidemic and antihypercholestrolemic perspectives of Bael leaf extracts",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5883530/",
+   "licence": "CC BY",
+   "year": "2018",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6098993",
+   "title": "Augmentation of hepatoprotective potential of Aegle marmelos in combination with piperine in carbon tetrachloride model in wistar rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6098993/",
+   "licence": "CC BY",
+   "year": "2018",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6320333",
+   "title": "Efficiency of the leaves and fruits of Aegle marmelos methanol extract (L.) Correa and their relative hepatotoxicity induced by CCL4 and identification of their active constituents by using LC/MS/MS",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6320333/",
+   "licence": "CC BY",
+   "year": "2018",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC3967638",
+   "title": "In vivo healing potential of Aegle marmelos in excision, incision, and dead space wound models",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3967638/",
+   "licence": "CC BY",
+   "year": "2014",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC2788518",
+   "title": "Studies on the antidiarrhoeal activity of Aegle marmelos unripe fruit: validating its traditional usage",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2788518/",
+   "licence": "CC BY",
+   "year": "2009",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+/* The pages for reading: pale limewash, dark text. */
+:root { --text: var(--ink); --soft: #46594f; --line: #14201b3d; --on: var(--enamel); --on-text: var(--chalk); --focus: var(--geru); }
+html { scroll-padding-top: 20px; }
+body { background: var(--lime); }
+select, .index input[type='search'] { background: var(--chalk); }
+
+.site-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 32px; padding: 12px var(--edge); background: var(--enamel); color: var(--chalk); --focus: var(--board); }
+.site-head nav { display: flex; gap: 26px; }
+.site-head nav a { padding: 9px 0; text-decoration: none; border-bottom: 3px solid transparent; }
+.site-head nav a:hover { border-color: #ffffff70; }
+.site-head nav a[aria-current] { border-color: var(--chalk); }
+.site-foot { padding: 34px var(--edge) 44px; background: var(--enamel); color: var(--soft-on); --focus: var(--board); }
+.site-foot p { margin: 0 0 6px; max-width: 76ch; }
+:root { --edge: clamp(18px, 5vw, 72px); --soft-on: #c7ddd3; }
+
+main { padding: 0 var(--edge) 80px; }
+main h1 { font: 400 clamp(38px, 5vw, 58px)/1.05 'Yatra One', Mukta, serif; }
+main h2 { font-size: 27px; }
+main ul { list-style: none; margin: 0; padding: 0; }
+
+/* Tiles: a picture with the plant's board standing in front of it. */
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 36px 26px; }
+.tile { display: grid; justify-items: start; text-decoration: none; height: 100%; align-content: start; }
+.tile > * { grid-column: 1; }
+.tile img { grid-row: 1; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.tile .board { grid-row: 1 / 3; align-self: end; margin: 0 0 0 14px; padding: 10px 18px 8px; font-size: 17px; box-shadow: inset 0 0 0 3px var(--board), inset 0 0 0 4.5px var(--ink); transition: transform 0.18s; }
+.tile:hover .board, .tile:focus-visible .board { transform: translateY(-5px); }
+.tile::before { content: ''; grid-row: 2; height: 24px; }
+.tally { grid-row: 3; margin-top: 10px; font-size: 15px; line-height: 1.4; color: var(--soft); }
+.marks { display: flex; flex-wrap: wrap; gap: 1.5px; margin-bottom: 5px; color: var(--enamel); font-size: 13px; }
+
+.index h1 { padding: 44px 0 22px; }
+.filters { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: end; }
+.filters label { display: grid; gap: 4px; font-size: 15px; color: var(--soft); }
+.filters label:first-child { flex: 0 1 430px; }
+.filters input[type='search'], .filters select { font-size: 17px; color: var(--ink); min-height: 48px; border: 1px solid var(--ink); border-radius: 5px; padding: 0 14px; }
+.filters .check { display: flex; align-items: center; gap: 9px; min-height: 48px; font-size: 17px; color: var(--ink); }
+input[type='checkbox'] { width: 20px; height: 20px; accent-color: var(--enamel); }
+.legend { margin: 18px 0 0; color: var(--soft); display: flex; flex-wrap: wrap; gap: 2px 18px; }
+.index section { margin-top: 52px; }
+.index section h2 { margin-bottom: 18px; }
+
+/* One plant: its picture across the page, and the board on two posts, standing where the page begins. */
+.portrait { position: relative; margin: 0 calc(-1 * var(--edge)); height: clamp(420px, 66vh, 700px); background: #5c6f4e; }
+.portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% 40%; }
+.portrait .root { opacity: 0; transition: opacity 0.5s; }
+.portrait .root.shown { opacity: 1; }
+.post { position: absolute; left: var(--edge); bottom: 0; padding-bottom: 64px; }
+.post::before { content: ''; position: absolute; inset: 40% 17% 0; border: solid var(--ink); border-width: 0 9px; }
+.post .board { position: relative; font-size: clamp(25px, 3vw, 36px); padding: 20px 40px 15px; }
+.post .board i { font-size: 20px; }
+.ground { position: absolute; right: var(--edge); bottom: 22px; display: flex; background: var(--enamel); color: var(--chalk); border-radius: 5px; --on: var(--chalk); --on-text: var(--enamel-deep); --focus: var(--board); }
+.ground button { border-color: transparent; }
+
+.plant .body { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 30px 72px; padding: 40px 0 10px; }
+.lead p { margin: 0 0 24px; font-size: 25px; line-height: 1.4; max-width: 34ch; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.facts { margin: 0; display: grid; gap: 12px; align-content: start; }
+.facts div { display: grid; grid-template-columns: 9.5em 1fr; }
+.facts dt { color: var(--soft); }
+.facts dd { margin: 0; }
+
+.notes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 52px 56px; padding-top: 46px; }
+.notes h2, .articles h2, .neighbours h2 { margin-bottom: 16px; }
+.notes ul { display: grid; gap: 22px; }
+.notes li p, .notes section > p { margin: 0 0 4px; font-size: 18.5px; line-height: 1.5; max-width: 62ch; }
+
+.notes section > .caution { font-size: 16px; color: var(--soft); margin-bottom: 16px; }
+.notes .risks { grid-column: 1 / -1; background: var(--chalk); border-left: 12px solid var(--geru); padding: 26px 32px 28px; }
+.notes .risks ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 56px; }
+.notes summary { cursor: pointer; color: var(--soft); min-height: 30px; }
+.notes summary::marker { content: ''; }
+.notes summary::-webkit-details-marker { display: none; }
+.notes .read { text-decoration: underline; text-underline-offset: 3px; margin-left: 8px; font-size: 15px; }
+.notes .evidence { color: var(--enamel); }
+.notes figure { margin: 10px 0 16px; padding: 14px 18px; background: #ffffff8c; font-size: 16px; }
+.notes .risks figure { background: var(--lime); }
+.notes blockquote { margin: 0 0 10px; max-height: 15em; overflow: auto; }
+.notes figcaption { color: var(--soft); }
+.made { grid-column: 1 / -1; margin: 0; max-width: 78ch; color: var(--soft); }
+
+.articles { padding-top: 64px; }
+.articles section { display: grid; grid-template-columns: 15em minmax(0, 1fr); gap: 2px 48px; padding: 18px 0; border-top: 1px solid var(--line); }
+.articles h3 { font-size: 18px; }
+.articles h3 .mark { color: var(--enamel); margin-right: 5px; }
+.articles small { margin-left: 8px; font-size: 16px; font-weight: 400; color: var(--soft); }
+.articles section > p { margin: 0; grid-column: 1; font-size: 15px; line-height: 1.4; color: var(--soft); }
+.articles section > ul { grid-area: 1 / 2 / 4; display: grid; gap: 9px; }
+.articles li { color: var(--soft); font-size: 16px; line-height: 1.4; }
+.articles li a { color: var(--ink); }
+.neighbours { padding-top: 64px; }
+
+@media (max-width: 1100px) {
+  .notes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 860px) {
+  .plant .body, .notes, .notes .risks ul { grid-template-columns: minmax(0, 1fr); gap: 34px; }
+  .notes .risks ul { gap: 22px; }
+  .notes .risks { margin: 0 calc(-1 * var(--edge)); padding: 24px var(--edge) 26px calc(var(--edge) - 2px); }
+  .articles section { grid-template-columns: minmax(0, 1fr); }
+  .articles section > ul { grid-area: auto; margin-top: 8px; }
+  .portrait { height: 74vh; }
+  .portrait img { object-position: 68% 50%; }
+  .post { padding-bottom: 40px; }
+  .post .board { padding: 15px 26px 12px; }
+  .ground { top: 14px; right: 14px; bottom: auto; }
+  .site-head nav { gap: 20px; }
+}
+@media (max-width: 420px) {
+  .facts div { grid-template-columns: 1fr; }
+}

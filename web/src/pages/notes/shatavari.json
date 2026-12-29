@@ -1,0 +1,291 @@
+{
+ "plant": "shatavari",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does shatavari have?",
+    "Is shatavari safe in pregnancy or breastfeeding?",
+    "Can shatavari harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "Trials found no difference between Shatavari and placebo for liver function tests in women with low libido.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC13580530#033",
+       "title": "Safety and efficacy of Shatavari in women with low libido: a randomized, double-blind, placebo-controlled trial",
+       "section": "RESULTS > Safety outcomes > LFT parameters",
+       "passage": "All liver function test (LFT) parameters—including total, direct, and indirect bilirubin; serum glutamic-oxaloacetic transaminase (SGOT); serum glutamic-pyruvic transaminase (SGPT); lactate dehydrogenase (LDH); and serum protein, albumin, and globulin concentrations—remained stable across the 56-day intervention period, with no statistically significant differences observed between the active and placebo groups at Day 56 compared with baseline (all P > 0.05). Both groups exhibited values consistently within established clinical reference ranges, supporting the hepatic safety of the active intervention, suggesting that the supplementation did not adversely influence metabolic or detoxification pathways. These findings collectively confirm that hepatic function was preserved throughout the study period, supporting the favorable safety profile of the active formulation in women with low sexual desire (Table 7).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13580530/",
+       "licence": "CC BY",
+       "year": 2026,
+       "evidence": "human_trial"
+      }
+     ]
+    }
+   ],
+   "rejected": 3
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about shatavari?"
+   ],
+   "claims": [
+    {
+     "text": "A study on pre and postmenopausal women found that Shatavari root extract significantly improved menopausal symptoms such as hot flashes, anxiety, stress, sleep issues, and vaginal dryness.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC11079574#019",
+       "title": "Efficacy and Safety of Shatavari Root Extract for the Management of Menopausal Symptoms: A Double-Blind, Multicenter, Randomized Controlled Trial",
+       "section": "Conclusions",
+       "passage": "Most studies conducted so far are on postmenopausal women, whereas our study was conducted on both pre and postmenopausal women. Moreover, very few studies have shown the safety and efficacy of Shatavari alone on humans. The findings from this study support the positive effects of a novel Shatavari formulation taken for 60 days at a dose of 250 mg twice a day. This study also showed that the test product was safe and well-tolerated with no major adverse events in the participants with menopausal symptoms (hot flashes, anxiety, stress, sleep, etc.). Therefore, it could be a safe alternative to modern drugs. The efficacy of the test product was well demonstrated concerning a significant improvement in menopausal symptoms. It was found to be an effective therapy for psychological and somatic problems related to menopausal syndrome. The findings of our study supported the traditional use of Shatavari with modern scientific evidence. Further, clinical and pharmacological studies with longer durations and larger sample sizes are required to understand the mechanistic actions of this formulation in menopausal women.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11079574/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "human_trial"
+      }
+     ]
+    },
+    {
+     "text": "Another study showed that Shatavari root extract reduced MRS and PSS scores, with trends toward improvement in MENQOL scores, hot flashes, and hormonal changes, though these did not reach statistical significance.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC12695842#019",
+       "title": "Efficacy and safety of Shatavari root extract (Asparagus racemosus) for menopausal symptoms: a randomized, double-blind, three-arm, placebo-controlled study",
+       "section": "Conclusion",
+       "passage": "The Shatavari root extract demonstrated significant reductions in MRS and PSS scores. While improvements in MENQOL scores, hot flashes, and hormonal changes were observed as trends, these did not reach statistical significance and therefore warrant confirmation in larger, longer-term studies. No changes in hepatic and renal markers were reported. There were no significant adverse events reported, indicating it is a safe and effective herbal option. However, the combination with Ashwagandha also showed improvement in most of the parameters as compared to Shatavari alone. Thus, Shatavari was found to be more effective alone and in combination with Ashwagandha in managing menopausal symptoms and in enhancing overall health, well-being, and quality of life in women with menopause. Future well-designed trials with larger and more diverse populations, extended follow-up durations, and incorporation of mechanistic biomarker assessments are recommended to confirm these findings and better understand the long-term efficacy and safety of Shatavari and its combinations.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12695842/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "human_trial"
+      }
+     ]
+    },
+    {
+     "text": "Shatavari supplementation in postmenopausal women was associated with increased handgrip strength and enhanced myosin regulatory light chain phosphorylation, suggesting potential benefits for muscle function.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC8708006#019",
+       "title": "Shatavari Supplementation in Postmenopausal Women Improves Handgrip Strength and Increases Vastus lateralis Myosin Regulatory Light Chain Phosphorylation but Does Not Alter Markers of Bone Turnover",
+       "section": "5. Conclusions",
+       "passage": "Here, we examined the potential benefits of shatavari supplementation for the musculoskeletal system after the menopause and this initial study signposted several novel effects and promising avenues for further research in this area. Discussion of the limitations of our approach and conclusions was integrated into the main discussion; however, we note here that this study was conducted in a small cohort of physically active, healthy older women and further research is required to confirm these findings and to ascertain their generalisability. Specifically, we found that shatavari appears to improve muscle function, potentially mediated by improvements in myosin contractility, and further investigation of its utility in conserving musculoskeletal function in older adults is warranted. Further, the constituents of shatavari that mediate these effects (estrogenic or otherwise) require identification.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8708006/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "human_trial"
+      }
+     ]
+    },
+    {
+     "text": "A 2024 study found that Shatavari improved sexual pain scores in women with low libido, showing a significant improvement compared to placebo at Day 28 and Day 56.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC13580530#016",
+       "title": "Safety and efficacy of Shatavari in women with low libido: a randomized, double-blind, placebo-controlled trial",
+       "section": "RESULTS > Primary study outcomes > Pain domain",
+       "passage": "Sexual pain scores at baseline did not differ significantly between groups (P = 0.453). By Day 28, the active group demonstrated a 37.18% (7.6 ± 2.77) improvement, whereas the placebo group showed 7.64% (5.44 ± 1.74) improvement (P = 0.001). At Day 56, the active group (80.51%, 10 ± 2.51) continued to show better sexual pain scores relative to placebo (9.51%, 5.33 ± 1.59; P < 0.001; Table 3).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13580530/",
+       "licence": "CC BY",
+       "year": 2026,
+       "evidence": "human_trial"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about shatavari?"
+   ],
+   "claims": [
+    {
+     "text": "Histopathological analysis of major organs from mice treated with the herbal formulation containing Asparagus racemosus showed no significant abnormalities.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC11839261#014",
+       "title": "Acute and Subacute Oral Toxicity Study of a Herbal Formulation Containing Asparagus racemosus, Tinospora cordifolia, and Trigonella foenum-graceum in Mice",
+       "section": "3. Results > 3.2. The Safety Profile of the ATTEB > 3.2.2. Repeated-Dose Toxicity Studies > 3.2.2.1. Histopathology of Organs",
+       "passage": "After the repeated dosage toxicity trial, the major organs were subjected to a histological investigation. Figures 3(a), 3(b), 3(c), 3(d), 3(e), 3(f), 3(g), 3(h), and 3(i) show typical photomicrographs of organs from both untreated and ATTEB-treated animals. To observe whether any microscopic changes occurred due to the treatment, the histopathology of vital and other organs defined by regulatory bodies was checked for any microscopic changes. H&E staining of the liver revealed typical hepatic architecture, hepatocytes, and perilobular veins. The glomerulus and tubules in the kidneys of the treated groups seemed normal under the microscope. Cross-sections of hearts from the treated groups revealed healthy myocardial architecture. Sections of the lungs seemed normal, with unremarkable bronchioles and alveoli. The spleen portions appeared normal and included lymphoid follicles and sinuses. The sperm and seminiferous tubules in the testicular portions of the treated groups appeared normal. In conclusion, the subacute study period was not associated with the development of any major pathological organ abnormalities, as evidenced by the results of the histological assay.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11839261/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "The acute toxicity study of a herbal formulation containing Asparagus racemosus found no mortality or significant changes in body weight, food intake, or water consumption in mice.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC11839261#010",
+       "title": "Acute and Subacute Oral Toxicity Study of a Herbal Formulation Containing Asparagus racemosus, Tinospora cordifolia, and Trigonella foenum-graceum in Mice",
+       "section": "3. Results > 3.2. The Safety Profile of the ATTEB > 3.2.1. Acute Toxicity Studies > 3.2.1.1. Body Weight, Food, and Water Intake",
+       "passage": "The weight, diet, and water consumption of the animals were tracked. No significant differences in animal body weight were found between the studied groups. There was also no noticeable change in the amount of food or water the animals consumed (Figures 2(a), 2(b), and 2(c)).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11839261/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "tradition": {
+   "questions": [
+    "What is shatavari traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, Asparagus racemosus (Shatavari) has been used in its fresh tuber form, usually prepared as a milk decoction (ksheerapaka).",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12643005#018",
+       "title": "Phytochemical insights and neuro-gut axis modulation of Asparagus racemosus (Shatavari) in Postpartum Depression: a mini review with HPTLC-Based justification",
+       "section": "Asparagus racemosus: clinical forms and combinations",
+       "passage": "Traditionally, Asparagus racemosus (Shatavari) has been used in its fresh tuber form, usually prepared as a milk decoction (ksheerapaka). The tubers are gently simmered in milk, which serves both as the base and as a nourishing vehicle (anupana), particularly valued in postpartum care and to support lactation. In present-day clinical settings, dried root powder (churna) and standardized aqueous or hydroalcoholic extracts; often in the form of capsules or tablets—are used most often as they provide improved availability, stability and dose standardization. Phytochemical studies show that careful drying and extraction can enhance the yield of key compounds such as steroidal saponins (shatavarins) and inulin-type fructo-oligosaccharides (FOS). On the other hand, uncontrolled high-heat processing may diminish certain heat-sensitive components. For this reason, standardized extracts are generally preferred when reproducibility is important, as in clinical research. Shatavari can be taken on its own or alongside other botanicals. Classical practice often combined the fresh decoction with ghee (ghrita) or incorporated it into compound formulations. It has also been paired with botanicals like Withania somnifera (Ashwagandha) and Emblica officinalis (Amalaki) to enhance rejuvenation and lactation benefits. Today, clinical use includes both standalone preparations—powder or extract—as well as commercial combination products.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643005/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Shatavari is known as a 'feminine tonic' and has been used to stimulate folliculogenesis, regulate menstrual cycles, alleviate dysmenorrhea, and promote fertility.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12971452#014",
+       "title": "Efficacy and safety of Shatavari root extract in women with Polycystic Ovarian Syndrome: a randomized, double-blind, placebo-controlled trial",
+       "section": "Discussion",
+       "passage": "While the neutral effect on ovarian volume indicates that primary structural changes were not achieved, the observed improvements in follicle count and endometrial thickness reflect meaningful reproductive outcomes. The results of the present study align with these experimental observations, where women receiving SHT demonstrated favorable reproductive outcomes, including a significant reduction in follicle count and an increase in endometrial thickness compared to the placebo group. Ayurvedic literature similarly recognizes Shatavari as a key rejuvenative herb for women’s reproductive health. Ayurveda attributes PCOS to an imbalance of doshas (biological energies) and accumulation of toxins (ama), leading to cyst formation and hormonal dysregulation. Traditional management employs a multifaceted approach encompassing dietary and lifestyle interventions, herbal formulations, detoxification (panchakarma), stress management, and rejuvenation therapies. Shatavari is known as a “feminine tonic,” traditionally used to stimulate folliculogenesis, regulate menstrual cycles, alleviate dysmenorrhea, and promote fertility.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12971452/",
+       "licence": "CC BY",
+       "year": 2026,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Shatavari has been paired with botanicals like Withania somnifera (Ashwagandha) and Emblica officinalis (Amalaki) to enhance rejuvenation and lactation benefits.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12643005#018",
+       "title": "Phytochemical insights and neuro-gut axis modulation of Asparagus racemosus (Shatavari) in Postpartum Depression: a mini review with HPTLC-Based justification",
+       "section": "Asparagus racemosus: clinical forms and combinations",
+       "passage": "Traditionally, Asparagus racemosus (Shatavari) has been used in its fresh tuber form, usually prepared as a milk decoction (ksheerapaka). The tubers are gently simmered in milk, which serves both as the base and as a nourishing vehicle (anupana), particularly valued in postpartum care and to support lactation. In present-day clinical settings, dried root powder (churna) and standardized aqueous or hydroalcoholic extracts; often in the form of capsules or tablets—are used most often as they provide improved availability, stability and dose standardization. Phytochemical studies show that careful drying and extraction can enhance the yield of key compounds such as steroidal saponins (shatavarins) and inulin-type fructo-oligosaccharides (FOS). On the other hand, uncontrolled high-heat processing may diminish certain heat-sensitive components. For this reason, standardized extracts are generally preferred when reproducibility is important, as in clinical research. Shatavari can be taken on its own or alongside other botanicals. Classical practice often combined the fresh decoction with ghee (ghrita) or incorporated it into compound formulations. It has also been paired with botanicals like Withania somnifera (Ashwagandha) and Emblica officinalis (Amalaki) to enhance rejuvenation and lactation benefits. Today, clinical use includes both standalone preparations—powder or extract—as well as commercial combination products.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643005/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC12971452",
+   "title": "Efficacy and safety of Shatavari root extract in women with Polycystic Ovarian Syndrome: a randomized, double-blind, placebo-controlled trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12971452/",
+   "licence": "CC BY",
+   "year": "2026",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC13440335",
+   "title": "Comparative efficacy of Shatavari Ghrita eye drops with Shatavari Ksheerapaka versus Triphala Ghrita eye drops with Shatavari Ksheerapaka in postmenopausal ocular surface disease: a randomized, single-blind trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13440335/",
+   "licence": "CC BY",
+   "year": "2026",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC13580530",
+   "title": "Safety and efficacy of Shatavari in women with low libido: a randomized, double-blind, placebo-controlled trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13580530/",
+   "licence": "CC BY",
+   "year": "2026",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC11839261",
+   "title": "Acute and Subacute Oral Toxicity Study of a Herbal Formulation Containing Asparagus racemosus, Tinospora cordifolia, and Trigonella foenum-graceum in Mice",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11839261/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC11939183",
+   "title": "Effects of Integrated Extracts of Trigonella foenum-graecum and Asparagus racemosus on Hot Flash-like Symptoms in Ovariectomized Rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11939183/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC12643005",
+   "title": "Phytochemical insights and neuro-gut axis modulation of Asparagus racemosus (Shatavari) in Postpartum Depression: a mini review with HPTLC-Based justification",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643005/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC12695842",
+   "title": "Efficacy and safety of Shatavari root extract (Asparagus racemosus) for menopausal symptoms: a randomized, double-blind, three-arm, placebo-controlled study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12695842/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC10948523",
+   "title": "Shatavari supplementation in postmenopausal women alters the skeletal muscle proteome and pathways involved in training adaptation",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10948523/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC11079574",
+   "title": "Efficacy and Safety of Shatavari Root Extract for the Management of Menopausal Symptoms: A Double-Blind, Multicenter, Randomized Controlled Trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11079574/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC8911958",
+   "title": "In Vitro and In Vivo Regulation of SRD5A mRNA Expression of Supercritical Carbon Dioxide Extract from Asparagus racemosus Willd. Root as Anti-Sebum and Pore-Minimizing Active Ingredients",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8911958/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC8708006",
+   "title": "Shatavari Supplementation in Postmenopausal Women Improves Handgrip Strength and Increases Vastus lateralis Myosin Regulatory Light Chain Phosphorylation but Does Not Alter Markers of Bone Turnover",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8708006/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "human_trial"
+  }
+ ]
+}

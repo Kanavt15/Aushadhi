@@ -1,0 +1,531 @@
+{
+ "plant": "ginger",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does ginger have?",
+    "Is ginger safe in pregnancy or breastfeeding?",
+    "Can ginger harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "In pregnant women, ginger may increase the risk of belching compared to vitamin B6, according to studies.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC3995184#030",
+       "title": "A systematic review and meta-analysis of the effect and safety of ginger in the treatment of pregnancy-associated nausea and vomiting",
+       "section": "Discussion > Secondary outcomes > Adverse events and side-effects",
+       "passage": "The author team made subjective judgments to classify the occurring adverse events and side-effects as major (serious complications detrimental to the mother or fetus, including arrhythmia, spontaneous abortion, allergic reaction to treatment, and dehydration), or minor (discomfort, but manageable side-effects). According to the available evidence (Table 2), ginger significantly increased the risk of belching compared to vitamin B6 (bearing in mind the very large CI indicating poor precision and thus limiting firm conclusions). Dimenhydrinate significantly increased the risk of drowsiness compared to ginger. Ginger therefore does not seem to pose a risk for any major side-effects or adverse events occurring, and thus no risk for any serious complications detrimental to the mother or fetus.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3995184/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "review"
+      },
+      {
+       "id": "PMC3995184#023",
+       "title": "A systematic review and meta-analysis of the effect and safety of ginger in the treatment of pregnancy-associated nausea and vomiting",
+       "section": "Results > Comparison 2: Ginger versus Vitamin B6 > The occurrence of adverse events and side-effects",
+       "passage": "Two studies reported that none of the participants experienced any adverse events from either ginger or vitamin B6 during the treatment period. Ginger significantly increased the risk of belching compared to vitamin B6 (RR 27.18, 95% CI: 1.63 to 453.06) in one study. For all other adverse events and side-effects reported in the various studies [including arrhythmia, spontaneous abortions, burning sensation after capsule ingestion, drowsiness, dry retching, heartburn, vomiting] there were no significant differences between the ginger and Vitamin B6 treated groups (Table 2).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3995184/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "Ginger did not cause serious adverse events or complications in pregnant women, as per the review.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC3995184#030",
+       "title": "A systematic review and meta-analysis of the effect and safety of ginger in the treatment of pregnancy-associated nausea and vomiting",
+       "section": "Discussion > Secondary outcomes > Adverse events and side-effects",
+       "passage": "The author team made subjective judgments to classify the occurring adverse events and side-effects as major (serious complications detrimental to the mother or fetus, including arrhythmia, spontaneous abortion, allergic reaction to treatment, and dehydration), or minor (discomfort, but manageable side-effects). According to the available evidence (Table 2), ginger significantly increased the risk of belching compared to vitamin B6 (bearing in mind the very large CI indicating poor precision and thus limiting firm conclusions). Dimenhydrinate significantly increased the risk of drowsiness compared to ginger. Ginger therefore does not seem to pose a risk for any major side-effects or adverse events occurring, and thus no risk for any serious complications detrimental to the mother or fetus.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3995184/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "In chemotherapy-induced nausea and vomiting, ginger was associated with mild gastrointestinal symptoms such as heartburn, reflux, and diarrhea, but these were similar to placebo.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC9739555#009",
+       "title": "Effects of Ginger Intake on Chemotherapy-Induced Nausea and Vomiting: A Systematic Review of Randomized Clinical Trials",
+       "section": "3. Results > 3.3. Reported Adverse Events after Intake of Ginger",
+       "passage": "Seven studies reported adverse events, including mild gastrointestinal symptoms, constipation, reflux, heartburn, bruising, flushing, rash, fever, fatigue, diarrhea, anemia, etc. (Table 3). The incidence of these adverse events was similar between the ginger group and the placebo/control group, with no significant difference in adverse effects compared to the placebo. The distribution of serious adverse events between the ginger group and the placebo/control group was similar, with fewer events in the ginger group. Nine studies reported no adverse events occurred during the study. Seven studies reported no information regarding adverse events.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9739555/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "Ginger did not pose a significant risk for spontaneous abortion compared to placebo or vitamin B6 during pregnancy.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC3995184#001",
+       "title": "A systematic review and meta-analysis of the effect and safety of ginger in the treatment of pregnancy-associated nausea and vomiting",
+       "section": "Abstract",
+       "passage": "Ginger did not pose a significant risk for spontaneous abortion compared to placebo (RR 3.14, 95% CI 0.65-15.11, p = 0.15; I2 = 0%), or to vitamin B6 (RR 0.49, 95% CI 0.17-1.42, p = 0.19, I2 = 40%). Similarly, ginger did not pose a significant risk for the side-effects of heartburn or drowsiness. This review suggests potential benefits of ginger in reducing nausea symptoms in pregnancy (bearing in mind the limited number of studies, variable outcome reporting and low quality of evidence). Ginger did not significantly affect vomiting episodes, nor pose a risk for side-effects or adverse events during pregnancy. Based on evidence from this SR, ginger could be considered a harmless and possibly effective alternative option for women suffering from NVP. International Prospective Register of Systematic Reviews (PROSPERO) registration number: CRD42011001237.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3995184/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "No significant differences were found between ginger and placebo treated groups regarding adverse events and side-effects during pregnancy.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC3995184#019",
+       "title": "A systematic review and meta-analysis of the effect and safety of ginger in the treatment of pregnancy-associated nausea and vomiting",
+       "section": "Results > General response to treatment > The occurrence of adverse events and side effects",
+       "passage": "Four studies reported that none of the participants experienced any adverse events from ginger during the treatment period. One study reported that one patient had a spontaneous abortion and one patient asked for a legal abortion. Because this trial had a crossover design and all patients received both treatments, no treatment effect could be calculated for the occurrence of spontaneous abortion after the treatment period. For all reported adverse events and side-effects in the various studies [including allergic reaction, dehydration, spontaneous abortions, abdominal discomfort, diarrhea, drowsiness, headache, heartburn, worsening of symptoms requiring pharmaceutical treatment there were no significant differences between the ginger and placebo treated groups (Table 2).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3995184/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "Ginger has not been linked to serum aminotransferase elevations or clinically apparent liver injury in humans.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "livertox-Ginger#000",
+       "title": "LiverTox: Ginger",
+       "section": "OVERVIEW > Introduction",
+       "passage": "Ginger (Zingiber officinale) is a commonly used spice and herbal medication that is made from the roots (tuberous rhizomes) of a creeping perennial plant native to Southeast Asia. As an herbal supplement, ginger is used predominantly for gastrointestinal upset, nausea, and vomiting. Ginger is generally recognized as safe (GRAS) and has not been linked to serum aminotransferase elevations nor to instances of clinically apparent liver injury.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Ginger/",
+       "licence": "Public domain",
+       "year": 2024,
+       "evidence": "review"
+      },
+      {
+       "id": "livertox-Ginger#003",
+       "title": "LiverTox: Ginger",
+       "section": "OVERVIEW > Hepatotoxicity",
+       "passage": "Ginger has been extensively evaluated in many clinical trials for various conditions, but few studies included prospective monitoring of serum aminotransferase levels or other laboratory results. While ginger has not been linked to serum enzyme elevations during therapy, few studies in humans have included routine liver tests before and during treatment. Ginger is regularly described as well tolerated and often as without side effects. In more than 100 clinical trials of ginger, there were no reports of hepatotoxicity or clinically apparent liver injury. While ginger is a commonly used botanical, it does not appear in lists of herbs known to cause liver injury or reported to pharmacovigilance registries. A single case report from Japan described an elderly lady who developed acute hepatocellular injury with jaundice after having taken a commercial botanical product said to contain ginger for two months. She recovered rapidly after the product was stopped, but its purity, other constituents, and lack of contaminants were not characterized. Thus, ginger is an unlikely cause of acute liver injury but it has not been assessed carefully or thoroughly for the possibility. Likelihood score: E (unlikely cause of clinically apparent liver injury). Other Names: Indian ginger, Shoga, Zingiber officinale, Zingiberis, Zinziber officinale Drug Class: Herbal and Dietary Supplements",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Ginger/",
+       "licence": "Public domain",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "A single case report suggested ginger might be associated with acute hepatocellular injury, but the product's purity and other constituents were not characterized.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "livertox-Ginger#003",
+       "title": "LiverTox: Ginger",
+       "section": "OVERVIEW > Hepatotoxicity",
+       "passage": "Ginger has been extensively evaluated in many clinical trials for various conditions, but few studies included prospective monitoring of serum aminotransferase levels or other laboratory results. While ginger has not been linked to serum enzyme elevations during therapy, few studies in humans have included routine liver tests before and during treatment. Ginger is regularly described as well tolerated and often as without side effects. In more than 100 clinical trials of ginger, there were no reports of hepatotoxicity or clinically apparent liver injury. While ginger is a commonly used botanical, it does not appear in lists of herbs known to cause liver injury or reported to pharmacovigilance registries. A single case report from Japan described an elderly lady who developed acute hepatocellular injury with jaundice after having taken a commercial botanical product said to contain ginger for two months. She recovered rapidly after the product was stopped, but its purity, other constituents, and lack of contaminants were not characterized. Thus, ginger is an unlikely cause of acute liver injury but it has not been assessed carefully or thoroughly for the possibility. Likelihood score: E (unlikely cause of clinically apparent liver injury). Other Names: Indian ginger, Shoga, Zingiber officinale, Zingiberis, Zinziber officinale Drug Class: Herbal and Dietary Supplements",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Ginger/",
+       "licence": "Public domain",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 3
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about ginger?"
+   ],
+   "claims": [
+    {
+     "text": "Studies in people found that ginger significantly lowered fasting blood sugar, hemoglobin A1c (HbA1c), insulin sensitivity, and insulin resistance in those with type 2 diabetes mellitus (T2DM).",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC7019938#014",
+       "title": "Ginger on Human Health: A Comprehensive Systematic Review of 109 Randomized Controlled Trials",
+       "section": "3. Results > 3.3. Clinical Effects of Ginger > 3.3.5. Metabolic Improvement",
+       "passage": "Studies evaluating the efficiency of ginger in metabolic syndromes have also been widely conducted. Most of the included studies assessed the association of type 2 diabetes mellitus (T2DM) and obesity with ginger supplementation. In detail, five studies explored the effect of ginger on the diabetes-related indices such as glycemic markers, lipid level, and blood pressure, while four studies focused on various conditions related to obesity such as cardiovascular disease, serum adipocytokines, and breast cancer. For example, three studies evaluated the influence of ginger on biochemical parameters related to T2DM and demonstrated the significant lowering of fasting blood sugar, hemoglobin A1c (HbA1c), insulin sensitivity, and insulin resistance. Furthermore, lipid profile, inflammatory markers, and antioxidants were also affected by ginger intake, which was demonstrated by the reduction of the C-reactive protein, triglycerides (TG), low-density lipoprotein cholesterol (LDL-C), and malondialdehyde. Another study assessed the relationship between ginger and blood pressure in T2DM but showed no significant differences compared to the control group. Regarding obesity, the included study targeted the effect of ginger on obesity.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7019938/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "Ginger intake was associated with a reduction of C-reactive protein, triglycerides (TG), low-density lipoprotein cholesterol (LDL-C), and malondialdehyde in studies on metabolic syndromes.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC7019938#014",
+       "title": "Ginger on Human Health: A Comprehensive Systematic Review of 109 Randomized Controlled Trials",
+       "section": "3. Results > 3.3. Clinical Effects of Ginger > 3.3.5. Metabolic Improvement",
+       "passage": "Studies evaluating the efficiency of ginger in metabolic syndromes have also been widely conducted. Most of the included studies assessed the association of type 2 diabetes mellitus (T2DM) and obesity with ginger supplementation. In detail, five studies explored the effect of ginger on the diabetes-related indices such as glycemic markers, lipid level, and blood pressure, while four studies focused on various conditions related to obesity such as cardiovascular disease, serum adipocytokines, and breast cancer. For example, three studies evaluated the influence of ginger on biochemical parameters related to T2DM and demonstrated the significant lowering of fasting blood sugar, hemoglobin A1c (HbA1c), insulin sensitivity, and insulin resistance. Furthermore, lipid profile, inflammatory markers, and antioxidants were also affected by ginger intake, which was demonstrated by the reduction of the C-reactive protein, triglycerides (TG), low-density lipoprotein cholesterol (LDL-C), and malondialdehyde. Another study assessed the relationship between ginger and blood pressure in T2DM but showed no significant differences compared to the control group. Regarding obesity, the included study targeted the effect of ginger on obesity.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7019938/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "Some studies showed that ginger had no significant effect on blood pressure in people with T2DM compared to the control group.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC7019938#014",
+       "title": "Ginger on Human Health: A Comprehensive Systematic Review of 109 Randomized Controlled Trials",
+       "section": "3. Results > 3.3. Clinical Effects of Ginger > 3.3.5. Metabolic Improvement",
+       "passage": "Studies evaluating the efficiency of ginger in metabolic syndromes have also been widely conducted. Most of the included studies assessed the association of type 2 diabetes mellitus (T2DM) and obesity with ginger supplementation. In detail, five studies explored the effect of ginger on the diabetes-related indices such as glycemic markers, lipid level, and blood pressure, while four studies focused on various conditions related to obesity such as cardiovascular disease, serum adipocytokines, and breast cancer. For example, three studies evaluated the influence of ginger on biochemical parameters related to T2DM and demonstrated the significant lowering of fasting blood sugar, hemoglobin A1c (HbA1c), insulin sensitivity, and insulin resistance. Furthermore, lipid profile, inflammatory markers, and antioxidants were also affected by ginger intake, which was demonstrated by the reduction of the C-reactive protein, triglycerides (TG), low-density lipoprotein cholesterol (LDL-C), and malondialdehyde. Another study assessed the relationship between ginger and blood pressure in T2DM but showed no significant differences compared to the control group. Regarding obesity, the included study targeted the effect of ginger on obesity.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7019938/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "systematic_review"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about ginger?"
+   ],
+   "claims": [
+    {
+     "text": "In male rats, ginger extract showed protective effects against PCB-induced acute hepatotoxicity by reducing liver damage and preserving hepatocyte membrane integrity.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC9071811#015",
+       "title": "Protective effect of ginger (Zingiber officinale) against PCB-induced acute hepatotoxicity in male rats",
+       "section": "Discussion",
+       "passage": "In this study, we intended to determine the toxic effect of polychlorinated biphenyls (PCBs) on hepatic function, and to verify the protective effects of ginger extract against the toxicity induced by PCBs. In the animal study, we found that the oral administration of PCBs to male rats from the “Wistar” strain induced liver hypertrophy. In accordance with our study, Lai et al. explained this liver hypertrophy by the accumulation of lipids due to disruption of hepatic lipid intake and metabolism.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9071811/",
+       "licence": "CC BY",
+       "year": 2019,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC9071811#022",
+       "title": "Protective effect of ginger (Zingiber officinale) against PCB-induced acute hepatotoxicity in male rats",
+       "section": "Discussion",
+       "passage": "These antioxidant potentials of the ginger extract might be due to its richness in polyphenols and flavonoids. These bioactive compounds are known by their redox properties and might play an important role in chelating transition metals and scavenging free radicals. The studies of Shanmugam et al. showed that the activities of antioxidant enzymes SOD and GPx were improved in the liver tissue of animals pretreated with an ethanolic extract of ginger at a concentration of 100 mg per kg b.w. compared to animals exposed to bromobenzene. The same research team reported that the extract of ginger decreases the activity of cytochrome P450 by reducing the metabolism of bromobenzene into reactive metabolites. Histological examination showed that the PCBs (at both concentrations of 470 mg kg−1 and 940 mg kg−1) induced vacuolization of hepatocytes, prominent and peripheralized nuclei and hypertrophy and turgor of the central vein. The results of this study are consistent with the works of Lai et al. and Wang et al., which showed severe changes in hepatocytes with an increase in the size of the lobules and capsular irregularity. However, the aqueous extract of ginger slightly attenuated these cytological manifestations. This has been demonstrated in the studies of Heeba & Abd-Elghany, showing that the administration of ginger plays an important role in reducing liver damage and preserves the integrity of the hepatocyte membranes.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9071811/",
+       "licence": "CC BY",
+       "year": 2019,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "In high-fat diet-fed C57BL/6 mice, ginger flour reduced body weight gain, hyperglycemia, and hypercholesterolemia by improving energy expenditure and reducing adipose tissue inflammation.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC7828532#007",
+       "title": "Ginger (Zingiber officinale) Attenuates Obesity and Adipose Tissue Remodeling in High-Fat Diet-Fed C57BL/6 Mice",
+       "section": "4. Discussion",
+       "passage": "It has been well demonstrated that ginger possesses antiobesity properties, leading to a reduction in BW and fat mass in various animal models. Moreover, ginger was shown to be effective in reducing cardiovascular disease risk by ameliorating dyslipidemia in humans. In our study, we also found that ginger flour (5%) added to an HF diet (cellulose was substituted with ginger powder) reduced HF-diet-mediated BWG, hyperglycemia, and hypercholesterolemia (Figure 2), in alignment with the recent study showing that ginger water treatment for 4 weeks significantly reduced BW, TG, and TC contents, as well as altered the transcriptional level of energy-metabolizing proteins, in hepatic and adipose tissue. In both in vivo and clinical studies, the consumption of steamed ginger ethanolic extract, with a high amount of 6-shogaol, by healthy obese people (12 week, randomized, double-blind, placebo-controlled clinical trial) led to a significant reduction in BW and body fat. The authors also mentioned that ginger supplementation might result in an increase in the efficacy of physical activity. In our study, hepatic ACOX1, CPT1, and PGC1α levels (Figure 2), as well as adipose tissue CPT1 levels (Figure 3), which are associated with energy expenditure, were upregulated by ginger supplementation. This implies that the ginger-induced reduction in BWG and fat size distribution may involve the regulation of energy expenditure.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7828532/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC7828532#012",
+       "title": "Ginger (Zingiber officinale) Attenuates Obesity and Adipose Tissue Remodeling in High-Fat Diet-Fed C57BL/6 Mice",
+       "section": "4. Discussion",
+       "passage": "Altogether, our results show that 5% ginger flour intake reduced obesity and adipose tissue remodeling via (i) weight loss, (ii) an improvement in blood glucose/lipid level, (iii) hepatic steatosis via an upregulation of fatty-acid oxidation, and (iv) a reduction in visceral adiposity and adipose inflammation, potentially involving ginger’s antioxidant properties. One of the limitations of our study is that we found a slight reduction of body weight in the LF diet (at the third week, Figure 2A). This may have been due to unexpected fasting, fighting against each other, or behavior issues. Although it is still vague, weight loss occurred during the experimental period and final BW and BWG were significantly different between HF and HF+G groups (Figure 2A,B). Moreover, the minimum number of mice per group that we calculated was five animals/group: HF and HF+G group meet the criteria, but not LF (n = 4). Repeating an animal experiment is necessary to improve accuracy and precision.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7828532/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Ginger's bioactive compounds, such as 6-shogaol and 6-gingerol, exhibited antioxidant properties by reducing oxidative stress markers and enhancing antioxidant enzyme activity in various animal models.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC6616534#008",
+       "title": "Bioactive Compounds and Bioactivities of Ginger (Zingiber officinale Roscoe)",
+       "section": "2. Bioactive Components and Bioactivities of Ginger > 2.2. Antioxidant Activity",
+       "passage": "An animal model has also been used to investigate the antioxidant properties of ginger and its bioactive compounds in vivo. There, 6-shogaol exhibited antioxidant potential by inducing the expression of Nrf2 target genes such as MT1, HO-1, and GCLC in the colon of wild-type mice, but not Nrf2−/− mice. In addition, rats with a gastric ulcer induced by diclofenac sodium were treated with the butanol extract of ginger. It could prevent an increase in the level of MDA and a decrease in catalase activity as well as the level of glutathione. Moreover, the 6-gingerol-rich fraction from ginger could reduce the levels of H2O2 and MDA, enhance antioxidant enzyme activity, and increase glutathione in rats with oxidative damage induced by chlorpyrifos. Furthermore, treatment with ginger extract elevated the contents of antioxidants and testosterone in serum and protected rat testes from injuries in chemotherapy with cyclophosphamide.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6616534/",
+       "licence": "CC BY",
+       "year": 2019,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "tradition": {
+   "questions": [
+    "What is ginger traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, ginger has been used to treat digestive problems, sore throats, coughs, fevers, and other ailments.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11187345#001",
+       "title": "A critical review of Ginger's (Zingiber officinale) antioxidant, anti-inflammatory, and immunomodulatory activities",
+       "section": "Introduction",
+       "passage": "Ginger (Zingiber officinale), belonging to the Zingiberaceae family, has been widely used as a spice in various foods and beverages worldwide. In Southeast Asia, ginger has long been used as a traditional medicine to treat digestive problems, sore throats, coughs, fevers, and so on. The biological activity of ginger comes from the content of volatile and non-volatile compounds. The volatile components in ginger are essential oils with a distinctive aroma, which include sesquiterpenes and monoterpenoids. In contrast, the non-volatile components give ginger a pungent, spicy taste, including gingerol, shogaol, zingerone, and paradol. In fresh ginger, the main component is gingerol, which will then be converted to shogaol, zingerone, and paradol in ginger-based products.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11187345/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, ginger has been used as a spice and medicinal plant in Southeast Asia for various health conditions.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11187345#006",
+       "title": "A critical review of Ginger's (Zingiber officinale) antioxidant, anti-inflammatory, and immunomodulatory activities",
+       "section": "Discussion > Ginger (Zingiber officinale)",
+       "passage": "Ginger (Zingiber officinale) has been widely used as a spice in various foods and beverages around the world. In Southeast Asia in particular, ginger has also long been used as a traditional medicine to treat digestive problems, sore throats, coughs, fevers, and so on. While in China, it is known as an herbal plant that is widely used in traditional medicine. In Indonesia, ginger has long been known and used as a spice, medicinal plant, as well as flavor and aroma in various foods and beverages. Ginger is a rhizome plant that has been developed in the medicinal industry as perfume and traditional herbal medicine. Young ginger is eaten as fresh vegetables, processed into pickles, and used as an ingredient in beverages. Ginger is a seasonal herbaceous plant, pseudo-trunked and erect with a height of between 30 cm to 1 m, leaf length of 15–23 mm, leaf width of 8–15 mm, and 2–4 mm long hairy petioles. Morphologically, the ginger plant consists of roots, rhizomes, stems, leaves, and flowers. Ginger has rhizome roots that can last a long time in the soil and can produce new shoots to replace dead leaves and stems. Ginger rhizome branched irregularly, coarsely fibrous, spreading flat and pale-yellow inside. Roots grow from the bottom of the rhizome while shoots will grow from the top of the rhizome. In fact, ginger has different shapes and flavors based on its type (Table 1).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11187345/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, red ginger is used for treating headaches, indigestion, nausea, vomiting, and cancer.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC8840670#006",
+       "title": "Zingiber officinale var. rubrum: Red Ginger's Medicinal Uses",
+       "section": "3. Biological Activities and Molecular Mechanisms of Red Ginger",
+       "passage": "Red ginger is reported to possess a wide range of biological and pharmacological activities. In traditional medicine, it is used for treating headaches, indigestion, nausea, vomiting, and cancer. In addition, it is widely used to treat autoimmune diseases, hypertension, hypercholesteremia, hyperuricemia, bacterial infections, and cancer. A summary of red ginger’s biological activities and molecular mechanisms is given in Table 2.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8840670/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC12845275",
+   "title": "Efficacy and Safety of Steamed Ginger Extract for Body Weight and Body Fat Reduction in Overweight Adults: A Randomized, Double-Blind, Placebo-Controlled Clinical Trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12845275/",
+   "licence": "CC BY",
+   "year": "2026",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC12297875",
+   "title": "Effects of Ginger Supplementation on Markers of Inflammation and Functional Capacity in Individuals with Mild to Moderate Joint Pain",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12297875/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC12343617",
+   "title": "Pharmacological properties of ginger (Zingiber officinale): what do meta-analyses say? a systematic review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12343617/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "livertox-Ginger",
+   "title": "LiverTox: Ginger",
+   "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Ginger/",
+   "licence": "Public domain",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC10844320",
+   "title": "Effect of ginger supplementation on the fecal microbiome in subjects with prior colorectal adenoma",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10844320/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC10911752",
+   "title": "Effect of ginger and P6 acupressure on chemotherapy-induced nausea and vomiting: a randomized controlled study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10911752/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC11187345",
+   "title": "A critical review of Ginger's (Zingiber officinale) antioxidant, anti-inflammatory, and immunomodulatory activities",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11187345/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC10712821",
+   "title": "Beetroot, watermelon and ginger juice supplementation may increase the clinical outcomes of Intracytoplasmic Sperm Injection cycles",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10712821/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC8840670",
+   "title": "Zingiber officinale var. rubrum: Red Ginger's Medicinal Uses",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8840670/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC9654013",
+   "title": "Effect of Ginger on Inflammatory Diseases",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9654013/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC9739555",
+   "title": "Effects of Ginger Intake on Chemotherapy-Induced Nausea and Vomiting: A Systematic Review of Randomized Clinical Trials",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9739555/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC7828532",
+   "title": "Ginger (Zingiber officinale) Attenuates Obesity and Adipose Tissue Remodeling in High-Fat Diet-Fed C57BL/6 Mice",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7828532/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC8051320",
+   "title": "Ginger (Zingiber officinale roscoe) extract could upregulate the renal expression of NRF2 and TNFα and prevents ethanol-induced toxicity in rat kidney",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8051320/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC7019938",
+   "title": "Ginger on Human Health: A Comprehensive Systematic Review of 109 Randomized Controlled Trials",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7019938/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC7171779",
+   "title": "Ginger extract versus Loratadine in the treatment of allergic rhinitis: a randomized controlled trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7171779/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC6455977",
+   "title": "Dietary ginger as a traditional therapy for blood sugar control in patients with type 2 diabetes mellitus: A systematic review and meta-analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6455977/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC6594244",
+   "title": "Effects of Oral Ginger Supplementation on the INR",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6594244/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC6616534",
+   "title": "Bioactive Compounds and Bioactivities of Ginger (Zingiber officinale Roscoe)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6616534/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC9071811",
+   "title": "Protective effect of ginger (Zingiber officinale) against PCB-induced acute hepatotoxicity in male rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9071811/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6316093",
+   "title": "Ginger and Testosterone",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6316093/",
+   "licence": "CC BY",
+   "year": "2018",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC8343718",
+   "title": "Chronic Dysuria Following Ginger (Zingiber officinale) Use: A Case Report",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8343718/",
+   "licence": "CC BY",
+   "year": "2018",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC3995184",
+   "title": "A systematic review and meta-analysis of the effect and safety of ginger in the treatment of pregnancy-associated nausea and vomiting",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3995184/",
+   "licence": "CC BY",
+   "year": "2014",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC3929824",
+   "title": "Acupressure and ginger to relieve nausea and vomiting in pregnancy: a randomized study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3929824/",
+   "licence": "CC BY",
+   "year": "2013",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC2876930",
+   "title": "Subacute thyroiditis following ginger (Zingiber officinale) consumption",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2876930/",
+   "licence": "CC BY",
+   "year": "2010",
+   "evidence": "case_report"
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "plant": "hibiscus",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does hibiscus have?",
+    "Is hibiscus safe in pregnancy or breastfeeding?",
+    "Can hibiscus harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "Hibiscus rosa-sinensis extract may be harmful to healthy individuals and its use should be completely avoided in pregnancy.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC5482446#001",
+       "title": "Beneficial effects of Hibiscus rosa-sinensis L. flower aqueous extract in pregnant rats with diabetes",
+       "section": "Abstract",
+       "passage": "Our results demonstrate beneficial effects of this flower only in pregnant rats with diabetes and their offspring. Although these findings cannot be extrapolated to human clinical use, they show that the indiscriminate intake of H. rosa-sinensis may be harmful to healthy individuals and its use should be completely avoided in pregnancy.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5482446/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC5482446#012",
+       "title": "Beneficial effects of Hibiscus rosa-sinensis L. flower aqueous extract in pregnant rats with diabetes",
+       "section": "Conclusion",
+       "passage": "The present study demonstrates beneficial effects of this plant extract in diabetic pregnant rats, in both mothers and their offspring, and no benefits were identified in non-diabetic rats. However, although these findings cannot be extrapolated to humans, they show that the indiscriminate intake of H. rosa-sinensis extract may be harmful to healthy individuals and its use should be completely avoided in pregnancy.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5482446/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "In non-diabetic pregnant rats, Hibiscus rosa-sinensis extract led to deleterious effects on cardiac and reproductive functions.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC5482446#000",
+       "title": "Beneficial effects of Hibiscus rosa-sinensis L. flower aqueous extract in pregnant rats with diabetes",
+       "section": "Abstract",
+       "passage": "The Hibiscus rosa-sinensis flower is widely used in Brazilian traditional medicine for the treatment of diabetes and has shown antifertility activity in female Wistar rats. However, there is no scientific confirmation of its effect on diabetes and pregnancy. The aim of this study was evaluate the effect of aqueous extract of H. rosa-sinensis flowers on maternal-fetal outcome in pregnant rats with diabetes. Diabetes was induced by streptozotocin (STZ, 40 mg/kg) in virgin, adult, female Wistar rats. After diabetes induction, the rats were mated. The pregnant rats were distributed into four groups (n minimum = 11 animals/group): non-diabetic, non-diabetic treated, diabetic, and diabetic treated. Oral aqueous extract of Hibiscus rosa-sinensis was administered to rats in the treatment groups during pregnancy. At term pregnancy, maternal reproductive outcomes, fetal parameters, and biochemical parameters were analyzed. The non-diabetic treated group showed decreased high density lipoprotein cholesterol, increased atherogenic index (AI) and coronary artery risk index (CRI), and increased preimplantation loss rate compared to the non-diabetic group. Although treatment with H. rosa-sinensis led to no toxicity, it showed deleterious effects on cardiac and reproductive functions. However, the diabetic treated group showed increased maternal and fetal weights, reduced AI and CRI, and reduced preimplantation loss rate compared to the untreated diabetic group.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5482446/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC5482446#011",
+       "title": "Beneficial effects of Hibiscus rosa-sinensis L. flower aqueous extract in pregnant rats with diabetes",
+       "section": "Discussion",
+       "passage": "H. rosa-sinensis extract led to lipid metabolic perturbations in non-diabetic rats, which probably contributed to an inadequate intrauterine environment during embryonic implantation, making embryo attachment more difficult. This is characterized by an increased preimplantation loss rate, evident in our non-diabetic treated and untreated diabetic rats. Other researchers also found similar results after H. rosa-sinensis treatment, such as anti-implantation, abortion, and anti-fertility effects. However, the implanted embryos from treated non-diabetic rats showed normal development. These findings contraindicate H. rosa-sinensis extract use during early pregnancy. In diabetic rats and their offspring, the plant extract showed beneficial effects on maternal reproductive performance. Our findings showed that STZ-induced diabetic rats had increases in both embryo loss and the incidence of fetuses classified as SPA, indicating intrauterine growth restriction, which is in agreement with the high proportion of fetal malformation due to hyperglycemia and/or oxidative stress previously reported. After treatment with H. rosa-sinensis extract, there was a decreased rate of pre-implantation loss in diabetic rats and increased rate of fetuses classified as APA, demonstrating a beneficial effect of this plant extract that is potentially related to the improved lipid profile found in this specific group.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5482446/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 6
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about hibiscus?"
+   ],
+   "claims": [],
+   "rejected": 0
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about hibiscus?"
+   ],
+   "claims": [
+    {
+     "text": "In pregnant rats with diabetes, Hibiscus rosa-sinensis flower extract improved maternal and fetal weights, reduced cardiovascular risk factors, and decreased preimplantation loss rate compared to untreated diabetic rats.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC5482446#000",
+       "title": "Beneficial effects of Hibiscus rosa-sinensis L. flower aqueous extract in pregnant rats with diabetes",
+       "section": "Abstract",
+       "passage": "The Hibiscus rosa-sinensis flower is widely used in Brazilian traditional medicine for the treatment of diabetes and has shown antifertility activity in female Wistar rats. However, there is no scientific confirmation of its effect on diabetes and pregnancy. The aim of this study was evaluate the effect of aqueous extract of H. rosa-sinensis flowers on maternal-fetal outcome in pregnant rats with diabetes. Diabetes was induced by streptozotocin (STZ, 40 mg/kg) in virgin, adult, female Wistar rats. After diabetes induction, the rats were mated. The pregnant rats were distributed into four groups (n minimum = 11 animals/group): non-diabetic, non-diabetic treated, diabetic, and diabetic treated. Oral aqueous extract of Hibiscus rosa-sinensis was administered to rats in the treatment groups during pregnancy. At term pregnancy, maternal reproductive outcomes, fetal parameters, and biochemical parameters were analyzed. The non-diabetic treated group showed decreased high density lipoprotein cholesterol, increased atherogenic index (AI) and coronary artery risk index (CRI), and increased preimplantation loss rate compared to the non-diabetic group. Although treatment with H. rosa-sinensis led to no toxicity, it showed deleterious effects on cardiac and reproductive functions. However, the diabetic treated group showed increased maternal and fetal weights, reduced AI and CRI, and reduced preimplantation loss rate compared to the untreated diabetic group.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5482446/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC5482446#012",
+       "title": "Beneficial effects of Hibiscus rosa-sinensis L. flower aqueous extract in pregnant rats with diabetes",
+       "section": "Conclusion",
+       "passage": "The present study demonstrates beneficial effects of this plant extract in diabetic pregnant rats, in both mothers and their offspring, and no benefits were identified in non-diabetic rats. However, although these findings cannot be extrapolated to humans, they show that the indiscriminate intake of H. rosa-sinensis extract may be harmful to healthy individuals and its use should be completely avoided in pregnancy.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5482446/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC5482446#009",
+       "title": "Beneficial effects of Hibiscus rosa-sinensis L. flower aqueous extract in pregnant rats with diabetes",
+       "section": "Discussion",
+       "passage": "In contrast to non-diabetic rats, diabetic rats treated with the H. rosa-sinensis extract showed improvements in the lipid profile (reduced TG levels and increased HDL levels) and reduced cardiovascular risk, indicating a beneficial effect of the plant extract. The decrease in blood TG levels produced with treatment in the diabetic rats could contribute to this effect, since TG are known to play a regulatory role in lipoprotein interactions, rather than being an independent risk marker. This is supported by evidence that an increased plasma concentration of TG is associated with an elevated rate of coronary artery disease, increased low density lipoprotein (LDL) level, and increased cholesteryl ester transfer (HDL to apolipoprotein B). TG has also been proposed to be a major determinant of cholesterol esterification/transfer and HDL remodeling in human plasma. The treatment with H. rosa-sinensis aqueous extract in diabetic male rats also showed an increased HDL-c level as observed in our study. The main components of Hibiscus rosa-sinensis flowers extract related to antioxidant activities are tannin and anthocyanin. The increase of HDL-c might be related to the anthocyanin action, since studies with anthocyanin supplementation in animals and humans showed similar results with improvement in the atherogenic activity, which was attributed to the action on reverse cholesterol transport. However, the mechanism by which anthocyanins act is not well established.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5482446/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Hibiscus rosa-sinensis flowers increased antioxidant levels such as superoxide dismutase, reduced glutathione, and catalase in some rat studies, but also increased oxidative stress markers like thiobarbituric acid reactive substances.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC1592511#000",
+       "title": "Cardioprotective effect of the Hibiscus rosa sinensis flowers in an oxidative stress model of myocardial ischemic reperfusion injury in rat",
+       "section": "Abstract",
+       "passage": "The present study investigates the cardioprotective effects of Hibiscus rosa sinensis in myocardial ischemic reperfusion injury, particularly in terms of its antioxidant effects. The medicinal values of the flowers of Hibiscus rosa sinensis (Chinese rose) have been mentioned in ancient literature as useful in disorders of the heart. Dried pulverized flower of Hibiscus rosa sinensis was administered orally to Wistar albino rats (150–200 gms) in three different doses [125, 250 and 500 mg/kg in 2% carboxy methyl cellulose (CMC)], 6 days per week for 4 weeks. Thereafter, rats were sacrificed; either for the determination of baseline changes in cardiac endogenous antioxidants [superoxide dismutase, reduced glutathione and catalase] or the hearts were subjected to isoproterenol induced myocardial necrosis. There was significant increase in the baseline contents of thiobarbituric acid reactive substances (TBARS) [a measure of lipid per oxidation] with both doses of Hibiscus Rosa sinensis. In the 250 mg/kg treated group, there was significant increase in superoxide dismutase, reduced glutathione, and catalase levels but not in the 125 and 500 mg/kg treated groups. Significant rise in myocardial thiobarbituric acid reactive substances and loss of superoxide dismutase, catalase and reduced glutathione (suggestive of increased oxidative stress) occurred in the vehicle treated hearts subjected to in vivo myocardial ischemic reperfusion injury.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1592511/",
+       "licence": "CC BY",
+       "year": 2006,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC1592511#015",
+       "title": "Cardioprotective effect of the Hibiscus rosa sinensis flowers in an oxidative stress model of myocardial ischemic reperfusion injury in rat",
+       "section": "Discussion",
+       "passage": "In the present study chronic oral administration of Hibiscus rosa sinensis flower powder caused significant rise in myocardial TBARS as well as with endogenous antioxidants (SOD, GSH and Catalase) in the 250 and 500 mg/kg treated groups but not with other baseline treated groups. The increase in TBARS is indicative of an enhanced oxidative stress, which in the absence of any evidence of cellular injury (as evidenced by histological studies), may be considered as non-lethal. It is, therefore possible that the increase in oxidative stress was non-lethal and might be responsible for cellular adaptive mechanisms. Recent studies show that various plants and plant extracts can also stimulate the synthesis of cellular antioxidants. Hibiscus rosa sinensis flowers and Grape contain anthocyanins, which may be responsible for its antioxidant effects. Augmentation of endogenous antioxidants by therapeutic substances has recently evoked scientific interest because any such property of a therapeutic agent can be expected to cause significant improvement in the endogenous defense against oxidative stress. The principal finding of the present study is that ischemic reperfusion injury (IRI) was associated with oxidative stress, as evidenced by increase in myocardial TBARS and depletion of myocardial endogenous antioxidant status (SOD, GSH and catalase). Similar observations were made earlier by other studies.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1592511/",
+       "licence": "CC BY",
+       "year": 2006,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "In non-diabetic pregnant rats, Hibiscus rosa-sinensis extract had no effect on blood glucose levels but showed deleterious effects on cardiac and reproductive functions.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC5482446#000",
+       "title": "Beneficial effects of Hibiscus rosa-sinensis L. flower aqueous extract in pregnant rats with diabetes",
+       "section": "Abstract",
+       "passage": "The Hibiscus rosa-sinensis flower is widely used in Brazilian traditional medicine for the treatment of diabetes and has shown antifertility activity in female Wistar rats. However, there is no scientific confirmation of its effect on diabetes and pregnancy. The aim of this study was evaluate the effect of aqueous extract of H. rosa-sinensis flowers on maternal-fetal outcome in pregnant rats with diabetes. Diabetes was induced by streptozotocin (STZ, 40 mg/kg) in virgin, adult, female Wistar rats. After diabetes induction, the rats were mated. The pregnant rats were distributed into four groups (n minimum = 11 animals/group): non-diabetic, non-diabetic treated, diabetic, and diabetic treated. Oral aqueous extract of Hibiscus rosa-sinensis was administered to rats in the treatment groups during pregnancy. At term pregnancy, maternal reproductive outcomes, fetal parameters, and biochemical parameters were analyzed. The non-diabetic treated group showed decreased high density lipoprotein cholesterol, increased atherogenic index (AI) and coronary artery risk index (CRI), and increased preimplantation loss rate compared to the non-diabetic group. Although treatment with H. rosa-sinensis led to no toxicity, it showed deleterious effects on cardiac and reproductive functions. However, the diabetic treated group showed increased maternal and fetal weights, reduced AI and CRI, and reduced preimplantation loss rate compared to the untreated diabetic group.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5482446/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC5482446#007",
+       "title": "Beneficial effects of Hibiscus rosa-sinensis L. flower aqueous extract in pregnant rats with diabetes",
+       "section": "Discussion",
+       "passage": "Our results show that treatment with aqueous extract of H. rosa-sinensis flowers has no effect on blood glucose levels in non-diabetic and STZ-induced pregnant rats with severe diabetes. Others studies have shown a hypoglycemic effect of H. rosa-sinensis based on studies on traditional medicine, although these studies used a leaf aqueous extract and flower ethanol extract in non-pregnant rats. The absence of a hypoglycemic effect of H. rosa-sinensis in our study may be also related to the severity of diabetes. In fact, in the work by Venkatesh et al., they used alloxan to induce diabetes, causing a more moderate increase in blood glucose levels than in our STZ-diabetic rats. Rats with severe diabetes induced by STZ in adult life reproduce blood glucose levels similar to that of humans with uncontrolled type 1 diabetes mellitus. The plant extract was insufficient to reduce persistent hyperglycemia in this study; this suggests that treatment in rats with moderate hyperglycemia might lead to beneficial results. Other factors that could explain the absence of a hypoglycemic effect in this study include the short treatment period, plant collect period, and the difference in sensitivity considering gender of animals tested.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5482446/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "The cardioprotective effects of Hibiscus rosa-sinensis flowers may be related to anthocyanins and tannins, which are known for their antioxidant properties.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC5482446#009",
+       "title": "Beneficial effects of Hibiscus rosa-sinensis L. flower aqueous extract in pregnant rats with diabetes",
+       "section": "Discussion",
+       "passage": "In contrast to non-diabetic rats, diabetic rats treated with the H. rosa-sinensis extract showed improvements in the lipid profile (reduced TG levels and increased HDL levels) and reduced cardiovascular risk, indicating a beneficial effect of the plant extract. The decrease in blood TG levels produced with treatment in the diabetic rats could contribute to this effect, since TG are known to play a regulatory role in lipoprotein interactions, rather than being an independent risk marker. This is supported by evidence that an increased plasma concentration of TG is associated with an elevated rate of coronary artery disease, increased low density lipoprotein (LDL) level, and increased cholesteryl ester transfer (HDL to apolipoprotein B). TG has also been proposed to be a major determinant of cholesterol esterification/transfer and HDL remodeling in human plasma. The treatment with H. rosa-sinensis aqueous extract in diabetic male rats also showed an increased HDL-c level as observed in our study. The main components of Hibiscus rosa-sinensis flowers extract related to antioxidant activities are tannin and anthocyanin. The increase of HDL-c might be related to the anthocyanin action, since studies with anthocyanin supplementation in animals and humans showed similar results with improvement in the atherogenic activity, which was attributed to the action on reverse cholesterol transport. However, the mechanism by which anthocyanins act is not well established.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5482446/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "tradition": {
+   "questions": [
+    "What is hibiscus traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, Hibiscus rosa-sinensis has been used to modulate regular menstrual cycles by preparing decoctions from its flowers in Bangladesh.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12658387#010",
+       "title": "Hibiscus rosa-sinensis: A Multifunctional Flower Bridging Nutrition, Medicine, and Molecular Therapeutics",
+       "section": "Traditional Applications",
+       "passage": "H. rosa‐sinensis has been traditionally used in primary healthcare systems to cure multiple disorders. Healthcare professionals formulate different decoctions, amalgams, and creams using parts of H. rosa‐sinensis against specific ailments. These formulations vary from region to region. Bangladesh prepares decoctions by using the flowers of H. rosa‐sinensis to modulate the regular menstrual cycles. At the same time, the Chinese formulate hot water extract from their flowers and bark to regulate menstrual periods and reduce menstrual pain. In addition to menstruation regulation, H. rosa‐sinensis also contains other traditional health implementations (Bala et al.). The hot water extracts of its dried leaves and flowers are used to treat sick infants, gonorrhea, influenza, dry and productive cough, stimulate labor during delivery, and bronchitis. Its roots and bark are beneficial in the management of sexually transmitted disorders (HIV and AIDS), cough, skin disorders, and menorrhagia (Amtaghri et al.; Magdalita and San Pascual; De Boer and Cotingting). Table 1 includes the traditional uses of H. rosa‐sinensis different parts in various regions of the world (Bala et al.).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12658387/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Hibiscus rosa-sinensis has been used to regulate menstrual periods and reduce menstrual pain by formulating hot water extracts from its flowers and bark in China.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12658387#010",
+       "title": "Hibiscus rosa-sinensis: A Multifunctional Flower Bridging Nutrition, Medicine, and Molecular Therapeutics",
+       "section": "Traditional Applications",
+       "passage": "H. rosa‐sinensis has been traditionally used in primary healthcare systems to cure multiple disorders. Healthcare professionals formulate different decoctions, amalgams, and creams using parts of H. rosa‐sinensis against specific ailments. These formulations vary from region to region. Bangladesh prepares decoctions by using the flowers of H. rosa‐sinensis to modulate the regular menstrual cycles. At the same time, the Chinese formulate hot water extract from their flowers and bark to regulate menstrual periods and reduce menstrual pain. In addition to menstruation regulation, H. rosa‐sinensis also contains other traditional health implementations (Bala et al.). The hot water extracts of its dried leaves and flowers are used to treat sick infants, gonorrhea, influenza, dry and productive cough, stimulate labor during delivery, and bronchitis. Its roots and bark are beneficial in the management of sexually transmitted disorders (HIV and AIDS), cough, skin disorders, and menorrhagia (Amtaghri et al.; Magdalita and San Pascual; De Boer and Cotingting). Table 1 includes the traditional uses of H. rosa‐sinensis different parts in various regions of the world (Bala et al.).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12658387/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Hibiscus rosa-sinensis has been used to treat sick infants, gonorrhea, influenza, dry and productive cough, stimulate labor during delivery, and bronchitis using hot water extracts of its dried leaves and flowers.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12658387#010",
+       "title": "Hibiscus rosa-sinensis: A Multifunctional Flower Bridging Nutrition, Medicine, and Molecular Therapeutics",
+       "section": "Traditional Applications",
+       "passage": "H. rosa‐sinensis has been traditionally used in primary healthcare systems to cure multiple disorders. Healthcare professionals formulate different decoctions, amalgams, and creams using parts of H. rosa‐sinensis against specific ailments. These formulations vary from region to region. Bangladesh prepares decoctions by using the flowers of H. rosa‐sinensis to modulate the regular menstrual cycles. At the same time, the Chinese formulate hot water extract from their flowers and bark to regulate menstrual periods and reduce menstrual pain. In addition to menstruation regulation, H. rosa‐sinensis also contains other traditional health implementations (Bala et al.). The hot water extracts of its dried leaves and flowers are used to treat sick infants, gonorrhea, influenza, dry and productive cough, stimulate labor during delivery, and bronchitis. Its roots and bark are beneficial in the management of sexually transmitted disorders (HIV and AIDS), cough, skin disorders, and menorrhagia (Amtaghri et al.; Magdalita and San Pascual; De Boer and Cotingting). Table 1 includes the traditional uses of H. rosa‐sinensis different parts in various regions of the world (Bala et al.).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12658387/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Hibiscus rosa-sinensis has been used in the management of sexually transmitted disorders (HIV and AIDS), cough, skin disorders, and menorrhagia using its roots and bark.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12658387#010",
+       "title": "Hibiscus rosa-sinensis: A Multifunctional Flower Bridging Nutrition, Medicine, and Molecular Therapeutics",
+       "section": "Traditional Applications",
+       "passage": "H. rosa‐sinensis has been traditionally used in primary healthcare systems to cure multiple disorders. Healthcare professionals formulate different decoctions, amalgams, and creams using parts of H. rosa‐sinensis against specific ailments. These formulations vary from region to region. Bangladesh prepares decoctions by using the flowers of H. rosa‐sinensis to modulate the regular menstrual cycles. At the same time, the Chinese formulate hot water extract from their flowers and bark to regulate menstrual periods and reduce menstrual pain. In addition to menstruation regulation, H. rosa‐sinensis also contains other traditional health implementations (Bala et al.). The hot water extracts of its dried leaves and flowers are used to treat sick infants, gonorrhea, influenza, dry and productive cough, stimulate labor during delivery, and bronchitis. Its roots and bark are beneficial in the management of sexually transmitted disorders (HIV and AIDS), cough, skin disorders, and menorrhagia (Amtaghri et al.; Magdalita and San Pascual; De Boer and Cotingting). Table 1 includes the traditional uses of H. rosa‐sinensis different parts in various regions of the world (Bala et al.).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12658387/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC12658387",
+   "title": "Hibiscus rosa-sinensis: A Multifunctional Flower Bridging Nutrition, Medicine, and Molecular Therapeutics",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12658387/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC12832763",
+   "title": "Natural polymers in diabetes management: formulation prospects of Hibiscus rosa-sinensis mucilage for metformin sustained release",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12832763/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC11061284",
+   "title": "Microwave-assisted synthesis, characterization and in vitro biomedical applications of Hibiscus rosa-sinensis Linn.-mediated carbon quantum dots",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11061284/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5482446",
+   "title": "Beneficial effects of Hibiscus rosa-sinensis L. flower aqueous extract in pregnant rats with diabetes",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5482446/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC1592511",
+   "title": "Cardioprotective effect of the Hibiscus rosa sinensis flowers in an oxidative stress model of myocardial ischemic reperfusion injury in rat",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1592511/",
+   "licence": "CC BY",
+   "year": "2006",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "plant": "guggulu",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does guggulu have?",
+    "Is guggulu safe in pregnancy or breastfeeding?",
+    "Can guggulu harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "Gugulipid caused endothelial dysfunction, increased atherosclerosis, and premature death by ischemic heart disease in male mice.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC5598962#019",
+       "title": "Gugulipid causes hypercholesterolemia leading to endothelial dysfunction, increased atherosclerosis, and premature death by ischemic heart disease in male mice",
+       "section": "Discussion",
+       "passage": "In summary, gugulipid impaired SR-BI–mediated HDL metabolism, caused endothelial dysfunction and liver damage, increased atherosclerosis, and accelerated cardiovascular death in male mice. Taken together, these data clearly show significant adverse effects of gugulipid administration and strongly suggest that the use of this natural product may have deleterious cardiovascular consequences for human health, in particular for patients at high risk for cardiovascular disease. Our findings are fully consistent with a recent review by the Natural Standard Research Collaboration group indicating that there is not enough scientific evidence to support the use of guggul for any medical condition and that it may cause serious side effects and interactions. This study also highlights the need for rigorous preclinical and clinical studies to provide guidance on the consumption of natural products and regulation of their use in the general population.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5598962/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "MYG tablets and its guggulsterone isomers showed inhibitory activity towards CYP3A4 which may lead to clinically significant drug interactions.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC7803744#000",
+       "title": "CYP3A4 mediated pharmacokinetics drug interaction potential of Maha-Yogaraj Gugglu and E, Z guggulsterone",
+       "section": "Abstract",
+       "passage": "Maha yogaraja guggulu (MYG) is a classical herbomineral polyherbal formulation being widely used since centuries. The aim of this study was to investigate the effect of MYG formulation and its major constituents E & Z guggulsterone on CYP3A4 mediated metabolism. In vitro inhibition of MYG and Guggulsterone isomers on CYP3A4 was evaluated by high throughput fluorometric assay. Eighteen Adult male Sprague–Dawley rats (200 ± 25 g body weight) were randomly divided into three groups. Group A, Group B and Group C were treated with placebo, MYG and Standard E & Z guggulsterone for 14 days respectively by oral route. On 15th day, midazolam (5 mg/kg) was administered orally to all rats in each group. Blood samples (0.3 mL) were collected from the retro orbital vein at 0.25, 0.5, 0.75, 1, 2, 4, 6, 12 and 24 h of each rat were collected. The findings from the in vitro & in vivo study proposed that the MYG tablets and its guggulsterone isomers have drug interaction potential when consumed along with conventional drugs which are CYP3A4 substrates. In vivo pharmacokinetic drug interaction study of midazolam pointed out that the MYG tablets and guggulsterone isomers showed an inhibitory activity towards CYP3A4 which may have leads to clinically significant interactions.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7803744/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "The use of guggul may cause serious side effects and interactions according to a review indicating there is not enough scientific evidence to support its use for any medical condition.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC5598962#019",
+       "title": "Gugulipid causes hypercholesterolemia leading to endothelial dysfunction, increased atherosclerosis, and premature death by ischemic heart disease in male mice",
+       "section": "Discussion",
+       "passage": "In summary, gugulipid impaired SR-BI–mediated HDL metabolism, caused endothelial dysfunction and liver damage, increased atherosclerosis, and accelerated cardiovascular death in male mice. Taken together, these data clearly show significant adverse effects of gugulipid administration and strongly suggest that the use of this natural product may have deleterious cardiovascular consequences for human health, in particular for patients at high risk for cardiovascular disease. Our findings are fully consistent with a recent review by the Natural Standard Research Collaboration group indicating that there is not enough scientific evidence to support the use of guggul for any medical condition and that it may cause serious side effects and interactions. This study also highlights the need for rigorous preclinical and clinical studies to provide guidance on the consumption of natural products and regulation of their use in the general population.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5598962/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Administration of Mahayograj guggulu was associated with moderate elevation of ALP activity, moderate decrease in total WBC and lymphocyte count, and tendency toward decreased platelet count suggesting myelosuppression.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC2996572#012",
+       "title": "Mahayograj guggulu: Heavy metal estimation and safety studies",
+       "section": "DISCUSSION",
+       "passage": "Thus, the administration of the herbomineral formulation presents a highly complex biological situation that cannot be explained simply on the basis of simple measurements of the heavy metal content in them. Even the toxicokinetic study with tissue estimation of the metal contents may not clarify the issue unless the speciation of the metal in the biological system can be established. Thus, the only reliable indicator of safety of these preparations is assessing their effect in biological systems. In the present study, this was carried out in the form of a chronic toxicity study (120 days). In spite such a long duration of administration, no serious toxic effects could be observed, especially at doses equivalent to the clinically advocated dose. In conclusion, this study indicated that Mahayograj guggulu is generally well tolerated. The only possible cause for concern was the moderate elevation of ALP activity and moderate decrease in the total WBC and lymphocyte count and the tendency toward a decreased platelet count, all of which suggest myelosuppression. Importantly, none of the effects observed were dose dependent in nature, and a histopathological examination showed an almost normal cytoarchitecture of the organs studied, ruling out a serious toxicity potential at the therapeutic dose levels.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2996572/",
+       "licence": "CC BY",
+       "year": 2010,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Gugulipid caused liver damage in male mice, including hepatomegaly, hepatocellular tumefaction, and elevated plasma ALT levels.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC5598962#019",
+       "title": "Gugulipid causes hypercholesterolemia leading to endothelial dysfunction, increased atherosclerosis, and premature death by ischemic heart disease in male mice",
+       "section": "Discussion",
+       "passage": "In summary, gugulipid impaired SR-BI–mediated HDL metabolism, caused endothelial dysfunction and liver damage, increased atherosclerosis, and accelerated cardiovascular death in male mice. Taken together, these data clearly show significant adverse effects of gugulipid administration and strongly suggest that the use of this natural product may have deleterious cardiovascular consequences for human health, in particular for patients at high risk for cardiovascular disease. Our findings are fully consistent with a recent review by the Natural Standard Research Collaboration group indicating that there is not enough scientific evidence to support the use of guggul for any medical condition and that it may cause serious side effects and interactions. This study also highlights the need for rigorous preclinical and clinical studies to provide guidance on the consumption of natural products and regulation of their use in the general population.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5598962/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Guggulsterone induced apoptosis of liver cells and abrogated the beneficial effects of some hepatoprotective agents in rodent models with liver damage.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC5598962#012",
+       "title": "Gugulipid causes hypercholesterolemia leading to endothelial dysfunction, increased atherosclerosis, and premature death by ischemic heart disease in male mice",
+       "section": "Discussion",
+       "passage": "This study demonstrates significant deleterious effects of gugulipid treatment on liver tissue, HDL metabolism, and atherosclerosis in different mouse models, including wild-type and atherosclerosis-prone male mice. First, gugulipid administration led to liver damage, including hepatomegaly, hepatocellular tumefaction, and elevated plasma ALT levels. In previous studies, guggulsterone induced apoptosis of liver cells and abrogated the beneficial effects of some hepatoprotective agents in rodent models with liver damage. In addition, the use of equisterol, an over-the-counter lipid-lowering product containing guggulsterone E and red yeast rice, was associated with hypertransaminasemia and severe hepatic lobular necro-inflammatory changes. Due to lack of previous reports, the authors ruled out a role of guggulsterone as a cause of liver damage in this patient and they suggested that liver damage was due to the statin-like content of red yeast rice. Based on our study, potential hepatic adverse effects of gugulipid and/or guggulsterone should be considered during its clinical use. Indeed, toxicology studies of guggul, the gum resin obtained from the Commiphora mukul tree, have shown liver toxicity in patients with previous chronic inflammatory conditions. Taken together, these findings advocate for more detailed side-effect studies on the use of guggul extract and its derivatives in clinical settings.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5598962/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Toxicology studies of guggul have shown liver toxicity in patients with previous chronic inflammatory conditions.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC5598962#012",
+       "title": "Gugulipid causes hypercholesterolemia leading to endothelial dysfunction, increased atherosclerosis, and premature death by ischemic heart disease in male mice",
+       "section": "Discussion",
+       "passage": "This study demonstrates significant deleterious effects of gugulipid treatment on liver tissue, HDL metabolism, and atherosclerosis in different mouse models, including wild-type and atherosclerosis-prone male mice. First, gugulipid administration led to liver damage, including hepatomegaly, hepatocellular tumefaction, and elevated plasma ALT levels. In previous studies, guggulsterone induced apoptosis of liver cells and abrogated the beneficial effects of some hepatoprotective agents in rodent models with liver damage. In addition, the use of equisterol, an over-the-counter lipid-lowering product containing guggulsterone E and red yeast rice, was associated with hypertransaminasemia and severe hepatic lobular necro-inflammatory changes. Due to lack of previous reports, the authors ruled out a role of guggulsterone as a cause of liver damage in this patient and they suggested that liver damage was due to the statin-like content of red yeast rice. Based on our study, potential hepatic adverse effects of gugulipid and/or guggulsterone should be considered during its clinical use. Indeed, toxicology studies of guggul, the gum resin obtained from the Commiphora mukul tree, have shown liver toxicity in patients with previous chronic inflammatory conditions. Taken together, these findings advocate for more detailed side-effect studies on the use of guggul extract and its derivatives in clinical settings.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5598962/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about guggulu?"
+   ],
+   "claims": [],
+   "rejected": 3
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about guggulu?"
+   ],
+   "claims": [
+    {
+     "text": "Animal studies found Mahayograj guggulu to be safe at all tested dose levels, with no significant behavioral changes observed.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC2996572#000",
+       "title": "Mahayograj guggulu: Heavy metal estimation and safety studies",
+       "section": "Abstract",
+       "passage": "This study was conducted to estimate the heavy metal profile and determine the safety of Mahayograj guggulu, an Ayurvedic herbo-mineral preparation. Mahayograj guggulu, manufactured by Shree Baidynath Ayurved Bhawan Pvt. Ltd., Gwalior Road, Jhansi - 284 003 (of batch number-07 and manufacturing date October 2004) was procured from the local market. Heavy metal concentrations were measured using an atomic absorption spectrophotometer. A total of 40 Charles Foster strain albino rats of either sex with an average body weight of 160–250 g were divided into four groups (Groups I, II, III and IV), with 10 animals in each group. Group I served as the control, while Group II, III and IV rats received Mahayograj guggulu at a dose of 54 (dose equivalent to human therapeutic dose), 270 (five-times the dose equivalent to the human therapeutic dose) and 540 (10-times the dose equivalent to human therapeutic dose) mg/kg, p.o. for 120 days. The effect of drug administration was noted on the ponderal, biochemical, hematological and histopathological parameters. In addition, urine examination was also carried out. At the end of the study, only six rats per group were sacrificed as per the IAEC advice. Mahayograj guggulu was found to be safe at all dose levels tested. No significant behavioral changes were noted in any of the groups studied. The effect on food and water consumption and fecal and urine output remained unaffected in all groups during the study period.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2996572/",
+       "licence": "CC BY",
+       "year": 2010,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "In vivo pharmacokinetic studies suggested that MYG tablets and its guggulsterone isomers may have drug interaction potential when consumed with conventional drugs which are CYP3A4 substrates.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC7803744#000",
+       "title": "CYP3A4 mediated pharmacokinetics drug interaction potential of Maha-Yogaraj Gugglu and E, Z guggulsterone",
+       "section": "Abstract",
+       "passage": "Maha yogaraja guggulu (MYG) is a classical herbomineral polyherbal formulation being widely used since centuries. The aim of this study was to investigate the effect of MYG formulation and its major constituents E & Z guggulsterone on CYP3A4 mediated metabolism. In vitro inhibition of MYG and Guggulsterone isomers on CYP3A4 was evaluated by high throughput fluorometric assay. Eighteen Adult male Sprague–Dawley rats (200 ± 25 g body weight) were randomly divided into three groups. Group A, Group B and Group C were treated with placebo, MYG and Standard E & Z guggulsterone for 14 days respectively by oral route. On 15th day, midazolam (5 mg/kg) was administered orally to all rats in each group. Blood samples (0.3 mL) were collected from the retro orbital vein at 0.25, 0.5, 0.75, 1, 2, 4, 6, 12 and 24 h of each rat were collected. The findings from the in vitro & in vivo study proposed that the MYG tablets and its guggulsterone isomers have drug interaction potential when consumed along with conventional drugs which are CYP3A4 substrates. In vivo pharmacokinetic drug interaction study of midazolam pointed out that the MYG tablets and guggulsterone isomers showed an inhibitory activity towards CYP3A4 which may have leads to clinically significant interactions.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7803744/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 2
+  },
+  "tradition": {
+   "questions": [
+    "What is guggulu traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, guggul is used to treat internal tumors, malignant sores, obesity, liver dysfunction, intestinal worms, leucoderma, sinus, and edema.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC6087759#002",
+       "title": "Googling the Guggul (Commiphora and Boswellia) for Prevention of Chronic Diseases",
+       "section": "Introduction",
+       "passage": "The history of guggul goes as far back as 1700 BC. Ancient script on medicine and surgery; Sushrut Samhita, describes that guggul when taken orally can cure internal tumors, malignant sores, obesity, liver dysfunction, intestinal worms, leucoderma, sinus, and edema. It is also used as an Ayurvedic medicine for the prevention and treatment of various other diseases such as inflammatory bowel disease (IBD), ulcers, arthritis, cardiovascular diseases (CVDs), diabetes etc. (Shishodia et al.,). The main ingredients of guggul are guggulsterone (GS) and boswellic acid (BA) which are obtained from Commiphora and Boswellia respectively. It also contains a huge number of lignans and ketosterols, which contributes to the vivid health beneficiary effects of guggul (Arora et al.,,; Kimura et al.,; Zhu et al.,; Francis et al.,).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6087759/",
+       "licence": "CC BY",
+       "year": 2018,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, guggul is used to improve heart condition, vascular health, wound healing, and to treat vitiligo.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC9400725#008",
+       "title": "Potential of guggulsterone, a farnesoid X receptor antagonist, in the prevention and treatment of cancer",
+       "section": "Traditional uses of C. wightii",
+       "passage": "The importance of C. wightii has been mentioned in its ancient medicinal writings of Ayurveda. The Sushruta Samhita explains the use of this plant and its gum resin against various diseases. These medicinal writings mention the oral consumption of guggul can be used to heal conditions such as internal tumors and malignant sores, intestinal worms, liver dysfunction, edema, and to treat inflammatory diseases, gynaecological diseases, and obesity. C. wightii is one of the common ancient medicinal plants, that is taken to improve heart condition, vascular health, wound healing, and to treat vitiligo in Ayurveda. Further, the gum resin of C. wightii finds its use in TCM for the treatment of arthritis, trauma, and other blood-related diseases. The guggul is also used in Yunani medicine for treating nervous diseases, scrofulous infections, urinary disorders, and skin diseases. It is also locally applied as a paste in hemorrhoids, incipient abscesses, and ulcers.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9400725/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "traditional_use"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, guggul is used in Ayurveda for the prevention and treatment of inflammatory bowel disease (IBD), ulcers, arthritis, cardiovascular diseases (CVDs), diabetes, and other diseases.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC6087759#002",
+       "title": "Googling the Guggul (Commiphora and Boswellia) for Prevention of Chronic Diseases",
+       "section": "Introduction",
+       "passage": "The history of guggul goes as far back as 1700 BC. Ancient script on medicine and surgery; Sushrut Samhita, describes that guggul when taken orally can cure internal tumors, malignant sores, obesity, liver dysfunction, intestinal worms, leucoderma, sinus, and edema. It is also used as an Ayurvedic medicine for the prevention and treatment of various other diseases such as inflammatory bowel disease (IBD), ulcers, arthritis, cardiovascular diseases (CVDs), diabetes etc. (Shishodia et al.,). The main ingredients of guggul are guggulsterone (GS) and boswellic acid (BA) which are obtained from Commiphora and Boswellia respectively. It also contains a huge number of lignans and ketosterols, which contributes to the vivid health beneficiary effects of guggul (Arora et al.,,; Kimura et al.,; Zhu et al.,; Francis et al.,).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6087759/",
+       "licence": "CC BY",
+       "year": 2018,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC10185795",
+   "title": "Anti-cancer activity of guggulsterone by modulating apoptotic markers: a systematic review and meta-analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10185795/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC7803744",
+   "title": "CYP3A4 mediated pharmacokinetics drug interaction potential of Maha-Yogaraj Gugglu and E, Z guggulsterone",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7803744/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC8074380",
+   "title": "(E)-Guggulsterone Inhibits Dengue Virus Replication by Upregulating Antiviral Interferon Responses through the Induction of Heme Oxygenase-1 Expression",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8074380/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC9400725",
+   "title": "Potential of guggulsterone, a farnesoid X receptor antagonist, in the prevention and treatment of cancer",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9400725/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC6727431",
+   "title": "The anti-diabetic and antioxidant effects of a combination of Commiphora mukul, Commiphora myrrha and Terminalia chebula in diabetic rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6727431/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6087759",
+   "title": "Googling the Guggul (Commiphora and Boswellia) for Prevention of Chronic Diseases",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6087759/",
+   "licence": "CC BY",
+   "year": "2018",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC5598962",
+   "title": "Gugulipid causes hypercholesterolemia leading to endothelial dysfunction, increased atherosclerosis, and premature death by ischemic heart disease in male mice",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5598962/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC3735424",
+   "title": "Targeting beta-catenin signaling to induce apoptosis in human breast cancer cells by z-guggulsterone and Gugulipid extract of Ayurvedic medicine plant Commiphora mukul",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3735424/",
+   "licence": "CC BY",
+   "year": "2013",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC3766613",
+   "title": "Solid lipid nanoparticles of guggul lipid as drug carrier for transdermal drug delivery",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3766613/",
+   "licence": "CC BY",
+   "year": "2013",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC2996572",
+   "title": "Mahayograj guggulu: Heavy metal estimation and safety studies",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2996572/",
+   "licence": "CC BY",
+   "year": "2010",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

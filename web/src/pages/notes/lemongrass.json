@@ -1,0 +1,274 @@
+{
+ "plant": "lemongrass",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does lemongrass have?",
+    "Is lemongrass safe in pregnancy or breastfeeding?",
+    "Can lemongrass harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "Lemongrass oil can cause skin irritation and allergic reactions in some individuals.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC7162540#008",
+       "title": "Lemongrass (Cymbopogon citratus) oil: A promising miticidal and ovicidal agent against Sarcoptes scabiei",
+       "section": "Discussion",
+       "passage": "When used as a topical treatment, potential side effects of essential oils should also be considered. A review on patch tests demonstrated that 1.8% of the participants had positive allergic reactions to 2% of lemongrass oil. Lemongrass oil is a mixture (Table 1), no study has clearly showed which compounds are responsible for the allergic reactions. Compounds such as geraniol and citronellol have been identified as potential skin sensitizers. However, both geraniol and citronellol were considered as less important or weak sensitizer in terms of frequency of sensitization and both compounds accounted for very small percentage (1.55% and 1.10%) in the whole oil. According to the results of our study, lemongrass oil at the concentration of 5% is effective against both mites and eggs. A comprehensive review showed that the threshold for citral (a major component accounting for 69.37% in the present study) to induce dermal sensitization in human is 1.4 mg/cm2, which guaranteed the safe usage of lemongrass oil (1 mL of 5% lemongrass oil contain about 35 μg citral) for this purpose.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7162540/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Lemongrass products may have a safety profile that requires further characterization, including potential pharmacological interactions.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC9598547#037",
+       "title": "Exploring the Anti-Hypertensive Potential of Lemongrass-A Comprehensive Review",
+       "section": "4. Conclusions",
+       "passage": "Lemongrass extracts and essential oils, and the major compound citral, have all shown anti-hypertensive effects in animal models and in humans. Such effects are attributed to: (1) vasodilation through the potentiation of endothelial NO secretion and smooth muscle relaxation; (2) central nervous system-depressing activity, leading to a parasympathetic-mediated cardiac depression and to reduction in anxiety levels; and (3) potentiation of diuresis. Further studies are needed to identify other compounds in lemongrass with anti-hypertensive activity and explore additional pharmacological pathways. The safety profile of citral and lemongrass products, including pharmacological interactions, should also be better characterized in the future. This paper contributes to highlighting the anti-hypertensive potential of lemongrass, from which new drugs and/or plant-based medicines can be designed.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9598547/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 4
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about lemongrass?"
+   ],
+   "claims": [],
+   "rejected": 0
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about lemongrass?"
+   ],
+   "claims": [
+    {
+     "text": "Lemongrass extracts and essential oils induced vasorelaxation in arteries and veins of animals, with mechanisms involving endothelial-dependent nitric oxide secretion and endothelium-independent actions on vascular smooth muscle calcium channels.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC9598547#021",
+       "title": "Exploring the Anti-Hypertensive Potential of Lemongrass-A Comprehensive Review",
+       "section": "3. Cardiovascular Activity of Lemongrass and Citral > 3.5. Vasorelaxant Activity of Lemongrass Products Ex Vivo",
+       "passage": "The vasorelaxant activity of lemongrass extracts and essential oils have been explored in both animal and human arteries, as well as in human veins, with considerable variability between them. The main results of these studies are summarized in Table 4. The probable vasorelaxation mechanisms of lemongrass products are represented in Figure 3. Methanolic extracts of lemongrass induced vasorelaxation of PE-precontracted and of norepinephrine (NE)-precontracted aorta of Wistar-Kyoto rats. In the study by Devi et al., no specific vasorelaxation mechanisms were characterized. In the study by Abeywardena et al. this response was significantly decreased by incubation with Nω-nitro-L-arginine (NOLA, i.e., nitric oxide synthase inhibitor) and by endothelium denudation, whereas in the study by Runnie et al. only NOLA was able to decrease lemongrass-induced vasorelaxation. In Wistar rats, a hydroalcoholic tincture of lemongrass induced vasorelaxation of endothelium-denuded aortae precontracted with PE or KCl. Taken together, these results suggest that lemongrass induces vasorelaxation by potentiation of endothelial-dependent NO secretion as well as by an endothelium-independent mechanism, probably by acting on VSM calcium channels.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9598547/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Lemongrass oil showed significant miticidal effects against all life-stages of Sarcoptes scabiei mites, with higher concentrations killing mites faster than lower concentrations.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC7162540#007",
+       "title": "Lemongrass (Cymbopogon citratus) oil: A promising miticidal and ovicidal agent against Sarcoptes scabiei",
+       "section": "Discussion",
+       "passage": "The present study revealed that lemongrass oil exhibited a significant concentration dependent miticidal effect against all life-stages of S. scabiei. Lemongrass oil at 10% and 5% concentration killed all mites within 10 min and 25 min, respectively. In a previous study, the lethal time of 10% and 5% tea tree oil was reported to be 30 and 90 min, respectively. The results indicated that lemongrass oil could be comparable if not better than tea tree oil when used as miticide. There was a significant decrease in hatching rate of Sarcoptes eggs exposed to all concentrations of lemongrass oil. The ovicidal activity of different essential oils has been demonstrated against the eggs of head lice (Pediculus humanus capitis) and poultry red mite (Dermanyssus gallinae). A study evaluated the ovicidal activity of lemongrass oil against Haemonchus contortus (a nematode parasite of ruminants) eggs, resulting in a EC50 value of 0.14 mg/mL. To the authors’ knowledge, the present study is the first to report the investigation of the ovicidal activity of an essential oil against Sarcoptes eggs. Since few available miticides possess ovicidal efficacy against Sarcoptes mites, lemongrass oil could be particularly beneficial in the control of scabies as it would reduce the need for multiple treatments to kill newly hatched larvae.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7162540/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Intravenous administration of lemongrass essential oil to Wistar rats resulted in a significant decrease in blood pressure and heart rate, suggesting potential anti-hypertensive properties.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC9598547#028",
+       "title": "Exploring the Anti-Hypertensive Potential of Lemongrass-A Comprehensive Review",
+       "section": "3. Cardiovascular Activity of Lemongrass and Citral > 3.6. Anti-Hypertensive Activities of Lemongrass In Vivo > 3.6.1. Vasodilation and Cardiac Suppression Activity",
+       "passage": "The essential oil of lemongrass displays similar activity to that of the extract. The intravenous administration of a single dose of lemongrass essential oil to conscious Wistar rats resulted in a significant decrease in blood pressure and heart rate. The observed bradycardia was less pronounced when the animals were pre-treated with atropine (i.e., muscarinic receptor antagonist). Additionally, bradycardia was less pronounced in animals anesthetized with sodium thiopental, a drug known to have vagolytic and central nervous system depressant activity. Therefore, it appears that certain bioactive compounds in the lemongrass essential oil may act as cardiac muscarinic agonists, as suggested by ex vivo studies, in addition to inducing some level of central depression which consequently decreases heart rate. The hypotensive effect, however, was practically unaffected by anesthesia or muscarine, showing that the essential oil of lemongrass also evokes vasodilation with a decrease in peripheral vascular resistance. Since the hypotensive response was not different, regardless of whether the essential oil was administered alone or with L-NAME or indomethacin, it seems that the endothelial release of NO or prostanoids did not contribute to vasodilation.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9598547/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Lemongrass oil exhibited antifungal activity against Aspergillus fumigatum, with complete mycelial growth inhibition observed at 100 µl concentration over 2–7 days of incubation.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC8800409#010",
+       "title": "Essential oil from Cymbopogon citratus exhibits \"anti-aspergillosis\" potential: in-silico molecular docking and in vitro studies",
+       "section": "Results > In vitro antifungal activity of lemon grass oil",
+       "passage": "In order to validate the in-silico findings, wet-lab experiment was designed to evaluate antifungal potential of lemon grass oil against fungal strains: Aspergillus fumigatum. In fungal strain, at 50 µl essential oil concentration during 2 to 3 days, no fungal growth was observed. However, some fungal growth was observed after 7 days of incubation. On the contrary, at 100 µl concentration, complete mycelial growth inhibition was observed during 2 to 7 days of incubation (Fig. 4, Additional file 1: Fig. S1). Negative control plates depicted sufficient fungal growth even at 2 and 3 days of incubation. Full lawn was observed after 7 days of incubation. Positive plates did not shown any sign of fungal growth at 2 and 3 days but shown some fungal growth at 7 days of incubation. MIC studies of LGO were also conducted using six different concentration of lemon grass essential oil. It was observed that at lower concentrations (15–35 µl), some marked inhibition in fungal growth was observed. However, no growth was observed at 100 µl of LGO (Additional file 1: Fig. S1).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8800409/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "tradition": {
+   "questions": [
+    "What is lemongrass traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, lemongrass has been used to lower blood pressure in countries such as Spain (Canary Islands), Cuba, Cameroon, Egypt and Brazil.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC9598547#005",
+       "title": "Exploring the Anti-Hypertensive Potential of Lemongrass-A Comprehensive Review",
+       "section": "1. Introduction",
+       "passage": "For medicinal purposes, the most relevant parts of the plant are the leaves, which can be used fresh or dried, although the stems and rhizomes have also been explored. From these parts, different products can be made, namely, water or alcohol extracts, as well as essential oils. Lemongrass has been employed as a folk medicine in many countries for a variety of purposes. In fact, several biological activities have been reported throughout the years from scientific studies, including antibacterial, antifungal, antiprotozoal, anti-inflammatory, antioxidant and anti-carcinogenic activities, among others. Given its vast array of applications, it is not surprising that the popularity of lemongrass has increased in recent years, with an increasing number of scientific publications in the last two decades. Several of these publications mention that lemongrass has been used as a folk medicine to lower blood pressure in different countries such as Spain (Canary Islands), Cuba, Cameroon, Egypt and Brazil.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9598547/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, lemongrass has been used in Ayurvedic herbalism as well as Asian folk medicine for its purported effects on the central nervous, respiratory and digestive systems as well as its antipyretic effect and beneficial effect in skin disorders.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC10892616#005",
+       "title": "Exploring the Clinical Applications of Lemongrass Essential Oil: A Scoping Review",
+       "section": "1. Introduction",
+       "passage": "C. pendulus also provides lemongrass oil, but its cultivation is limited compared to the other two species. In contrast to C. flexuosus and C. pendulus, which are grown in India, C. citratus is most widely cultivated in Central and South America. Asian and Caribbean cuisines frequently use lemongrass, which has gained popularity around the world in recent decades. It is most valuable to industry as a fragrance in cosmetics (soaps, perfumes). However, lemongrass has been utilized in Ayurvedic herbalism as well as Asian folk medicine for its purported effects on the central nervous, respiratory and digestive systems as well as its antipyretic effect and beneficial effect in skin disorders. The presence of essential oils in lemongrass is primarily responsible for its health benefits.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10892616/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, lemongrass leaves and stems have been used as a culinary flavoring agent in curries, soups, seafood and poultry.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC9598547#004",
+       "title": "Exploring the Anti-Hypertensive Potential of Lemongrass-A Comprehensive Review",
+       "section": "1. Introduction",
+       "passage": "Lemongrass is a tall perennial and fast-growing herb displaying a tuft of leaves that sprout from annulate and sparingly branched rhizomes (Figure 1). It has many bulbous stems that increase the bulk size of the plant as it grows, and can reach a height greater than 2 m and a width of around 1 m.. The leaves are distinctively bluish-green, lemon scented (justifying the name of the herb), with a width of 5–15 mm, and do not produce seeds. Lemongrass likely originates from India or Sri Lanka and it is nowadays cultivated in tropical and subtropical humid regions of North and South America, Europe, North Africa, the Indian subcontinent and Australia. It is known by many different common names wherever it is used, as reviewed elsewhere. The appealing citrus aroma of the plant has justified its use in the cosmetic industry and in the development of perfumes. In Latin American, African and Asian countries, lemongrass leaves and stems have been used as a culinary flavoring agent in curries, soups, seafood and poultry. The leaves are extensively used in herbal teas as a lemon-flavoring ingredient, as well as for other popular drinks. In the food industry, it has recently been explored as a food preservative. Lemongrass is also an abundant source of lignocellulose, a raw material used for the production of paper and pulp, silica, composites and adsorbing materials, and bioenergy.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9598547/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, lemongrass tea has been used to relieve stress and remove cough and nasal congestion.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC8773226#031",
+       "title": "Lemongrass Essential Oil Components with Antimicrobial and Anticancer Activities",
+       "section": "3. LEO Therapeutics > 3.4. Miscellaneous",
+       "passage": "Lemongrass tea relieves stress and removes cough and nasal congestion. LEO is exploited in the production of various mouthwashes. The distinct fragrance of lemongrass is exploited in the flavour and perfume industries. Asian cuisine has long used lemongrass in numerous traditional dishes’ preparations. LEO coating on berries slows down the increase in total anthocyanin concentration, a known marker for the ripening of berry fruits, thus delaying berry ripening and spoilage. Lemongrass oil and its components, such as citral, myrcene, and citronellol, show antimalarial potential against Plasmodium spp. as well as confer total mortality of stage III and stage IV larvae in Anopheles funestus s.s. Furthermore, multiple reports suggest LEO can suppress larval growth and production in various insects. The lemongrass active constituent, citral, in combination with other components can regulate neuroreceptor activities, signal transduction, hormonal balance, membrane integrity, and cytotoxicity in insects. Other minor components, including caryophyllene, caryophyllene oxide, and germacrene-D, discourage insect invasion and are effective against common houseflies and mosquitoes as well. LEO can retard the activities of different neurotransmitters such as acetylcholine esterase and octopamine, activate olfactory receptor neurons, and induce related neurotoxic responses in insects.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8773226/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC12453915",
+   "title": "Safety Evaluation of the Aqueous Extract of the Mixture of Persea americana (Lauraceae), Cymbopogon citratus (Poaceae), Fruits of Citrus medica (Rutaceae), and Honey in Wistar Rat",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12453915/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC10892616",
+   "title": "Exploring the Clinical Applications of Lemongrass Essential Oil: A Scoping Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10892616/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC10727804",
+   "title": "Acute and Subchronic Toxicity Assessment of Conventional Soxhlet Cymbopogon citratus Leaves Extracts in Sprague-Dawley Rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10727804/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC8800409",
+   "title": "Essential oil from Cymbopogon citratus exhibits \"anti-aspergillosis\" potential: in-silico molecular docking and in vitro studies",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8800409/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC9598547",
+   "title": "Exploring the Anti-Hypertensive Potential of Lemongrass-A Comprehensive Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9598547/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC9733988",
+   "title": "Acute and Subchronic Toxicity Studies on the Aqueous Extract of the Plant Mixture (Bidens pilosa and Cymbopogon citratus Aerial Parts) in Rat Model",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9733988/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC8773226",
+   "title": "Lemongrass Essential Oil Components with Antimicrobial and Anticancer Activities",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8773226/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC7162540",
+   "title": "Lemongrass (Cymbopogon citratus) oil: A promising miticidal and ovicidal agent against Sarcoptes scabiei",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7162540/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6555811",
+   "title": "Bioactivity of the Cymbopogon citratus (Poaceae) essential oil and its terpenoid constituents on the predatory bug, Podisus nigrispinus (Heteroptera: Pentatomidae)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6555811/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

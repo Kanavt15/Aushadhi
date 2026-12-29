@@ -1,0 +1,320 @@
+{
+ "plant": "amla",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does amla have?",
+    "Is amla safe in pregnancy or breastfeeding?",
+    "Can amla harm the liver?"
+   ],
+   "claims": [],
+   "rejected": 3
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about amla?"
+   ],
+   "claims": [
+    {
+     "text": "Amla intake showed significant improvements in blood fluidity compared to placebo in healthy human subjects.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC6926135#000",
+       "title": "Clinical evaluation of Emblica Officinalis Gatertn (Amla) in healthy human subjects: Health benefits and safety results from a randomized, double-blind, crossover placebo-controlled study",
+       "section": "Abstract",
+       "passage": "The preventive efficacies and safety of Emblica Officinalis Gatertn (Amla), a most important and extensively studied plant in the traditional Indian Ayurvedic system of medicine, are presented. Eligible healthy adult subjects (n = 15) were randomized to receive either amla or placebo (500 mg per day) during an 18-week study. The efficacy parameters evaluated were the vascular function, blood hematology, oxidative and inflammatory biomarkers, glucose and lipid profiles, urinalysis, and liver hepatotoxicity. The amla intake showed significant improvements in the primary efficacy parameter of blood fluidity. There were also improvements in the secondary endpoints including lowering of von Willebrand factor (vWF), reduced 8-hydroxy-2′-deoxyguanosine (8-OHdG) as well as thrombin (TM) biomarkers of oxidative stress along with a significant improvement in HDL-cholesterol and lowering the LDL-cholesterol levels. No substantial changes were observed in liver hepatotoxicity, urinalysis, and hematology after consumption of amla compared to baseline or placebo. In addition, no adverse events, changes safety parameters or tolerance issues were observed after consumption of amla. In conclusion, amla supplementation showed acceptable palatability, improved endothelial functions and reduced oxidative stress.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6926135/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "human_trial"
+      },
+      {
+       "id": "PMC6926135#005",
+       "title": "Clinical evaluation of Emblica Officinalis Gatertn (Amla) in healthy human subjects: Health benefits and safety results from a randomized, double-blind, crossover placebo-controlled study",
+       "section": "Results > Physiological and vascular parameters",
+       "passage": "Most of the physiological parameters changes with the time duration. Weight and BMI were in the normal range, and no significant differences were found. Also, no significant difference was observed for SBP, DBP, and pulse rate over the study. On the other hand, the blood fluidity was higher after the amla treatment compared to baseline. Significance differences by ANCOVA were observed in blood fluidity after two weeks (P = 0.012), four weeks (P = 0.024), and even after withdrawal (P = 0.036) of the amla treatment. Vascular age measured from the waveform index-I was only found to significant after the withdrawal of the amla intake (P = 0.041) compared to placebo (Table 1).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6926135/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "human_trial"
+      }
+     ]
+    },
+    {
+     "text": "Amla was associated with reduced oxidative stress markers such as von Willebrand factor and 8-hydroxy-2′-deoxyguanosine.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC6926135#000",
+       "title": "Clinical evaluation of Emblica Officinalis Gatertn (Amla) in healthy human subjects: Health benefits and safety results from a randomized, double-blind, crossover placebo-controlled study",
+       "section": "Abstract",
+       "passage": "The preventive efficacies and safety of Emblica Officinalis Gatertn (Amla), a most important and extensively studied plant in the traditional Indian Ayurvedic system of medicine, are presented. Eligible healthy adult subjects (n = 15) were randomized to receive either amla or placebo (500 mg per day) during an 18-week study. The efficacy parameters evaluated were the vascular function, blood hematology, oxidative and inflammatory biomarkers, glucose and lipid profiles, urinalysis, and liver hepatotoxicity. The amla intake showed significant improvements in the primary efficacy parameter of blood fluidity. There were also improvements in the secondary endpoints including lowering of von Willebrand factor (vWF), reduced 8-hydroxy-2′-deoxyguanosine (8-OHdG) as well as thrombin (TM) biomarkers of oxidative stress along with a significant improvement in HDL-cholesterol and lowering the LDL-cholesterol levels. No substantial changes were observed in liver hepatotoxicity, urinalysis, and hematology after consumption of amla compared to baseline or placebo. In addition, no adverse events, changes safety parameters or tolerance issues were observed after consumption of amla. In conclusion, amla supplementation showed acceptable palatability, improved endothelial functions and reduced oxidative stress.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6926135/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "human_trial"
+      }
+     ]
+    },
+    {
+     "text": "Amla did not affect liver hepatotoxicity, urinalysis, or hematology parameters compared to placebo in healthy human subjects.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC6926135#000",
+       "title": "Clinical evaluation of Emblica Officinalis Gatertn (Amla) in healthy human subjects: Health benefits and safety results from a randomized, double-blind, crossover placebo-controlled study",
+       "section": "Abstract",
+       "passage": "The preventive efficacies and safety of Emblica Officinalis Gatertn (Amla), a most important and extensively studied plant in the traditional Indian Ayurvedic system of medicine, are presented. Eligible healthy adult subjects (n = 15) were randomized to receive either amla or placebo (500 mg per day) during an 18-week study. The efficacy parameters evaluated were the vascular function, blood hematology, oxidative and inflammatory biomarkers, glucose and lipid profiles, urinalysis, and liver hepatotoxicity. The amla intake showed significant improvements in the primary efficacy parameter of blood fluidity. There were also improvements in the secondary endpoints including lowering of von Willebrand factor (vWF), reduced 8-hydroxy-2′-deoxyguanosine (8-OHdG) as well as thrombin (TM) biomarkers of oxidative stress along with a significant improvement in HDL-cholesterol and lowering the LDL-cholesterol levels. No substantial changes were observed in liver hepatotoxicity, urinalysis, and hematology after consumption of amla compared to baseline or placebo. In addition, no adverse events, changes safety parameters or tolerance issues were observed after consumption of amla. In conclusion, amla supplementation showed acceptable palatability, improved endothelial functions and reduced oxidative stress.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6926135/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "human_trial"
+      },
+      {
+       "id": "PMC6926135#011",
+       "title": "Clinical evaluation of Emblica Officinalis Gatertn (Amla) in healthy human subjects: Health benefits and safety results from a randomized, double-blind, crossover placebo-controlled study",
+       "section": "Results > Urinalysis parameters",
+       "passage": "Urinalysis of the most common chemicals before and after the placebo and amla intake periods were collected. The pH range was slightly acidic (5.5–6.1) and the specific gravity range of urine was always less than 1.02 during the trial periods, but no significant changes were noted. Quantitative assay of urobilinogen showed normal levels for all subjects (n = 13) throughout the study. Quantitative protein and sugar levels were also normal except somewhat doubt (no immediate concern) was registered for one subject during the post-supplementation periods of placebo (protein, n = 1) and amla (sugar, n = 1), respectively. The placebo group had nine subjects with normal occult blood in urine and four subjects with some borderline doubt but in healthy condition (n = 9, A1-judgment; n = 4, A2-judgment) at baseline and remained unchanged during the placebo period. The amla intake group registered twelve subjects without abnormalities and one with no immediate concerns at baseline, however, eight subjects without abnormalities and five subjects with no immediate concerns were reported at the end of amla treatment possibly due to crossover nature of the study trial (see Table ST3; supplementary information).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6926135/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "human_trial"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about amla?"
+   ],
+   "claims": [
+    {
+     "text": "In vitro and in vivo studies showed that amla fruit extracts increased antioxidant enzyme activities like GSH, CAT, and SOD in mice, while also reducing lipid peroxidation and reactive oxygen species (ROS) levels.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC9137578#008",
+       "title": "Functional and Nutraceutical Significance of Amla (Phyllanthus emblica L.): A Review",
+       "section": "4. Potential Health Benefits > 4.1. Antioxidant Activity",
+       "passage": "Diverse in vitro, in vivo, and human studies support the antioxidant activity of P. emblica L. components. In the case of in vitro studies, the content of polyphenols in this fruit has also been associated with high antioxidant activity, particularly with the capacity to scavenge free radicals such as the 1,1-diphenyl, 2-picrylhydrazyl (DPPH) radical. Other studies also reported the antioxidant activity of amla phytochemicals by 2,2′-azino-bis(3-ethylbenzothiazoline-6-sulfonic acid) (ABTS) and NO radical scavenging methods, the Ferric Reducing Antioxidant Power (FRAP), and LDL oxidation assay method. Additionally, amla polyphenols can also scavenge superoxide anion and hydroxyl free radicals as well as chelated iron (III). The observed antioxidant activity observed from extracts and isolated compounds from amla fruit using chemical methods has also been observed in a more complex biological system that includes cells, animals, and clinical trials (Table 2). In this case, the antioxidant defense system, has an important role in the protection against oxidative damage in vivo. This system is composed of non-enzyme compounds (glutathione; GSH) and enzymes (such as catalase (CAT), GSH reductase, glutathione peroxidase (GPx), and superoxide dismutase (SOD)).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9137578/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC9137578#010",
+       "title": "Functional and Nutraceutical Significance of Amla (Phyllanthus emblica L.): A Review",
+       "section": "4. Potential Health Benefits > 4.1. Antioxidant Activity",
+       "passage": "The protective effect of amla fruit compounds against oxidative damage has also been observed at the animal level. In this case, the daily administration of 500 mg/kg body weight (BW) of amla fruit extract during 28 days induced the activity of GSH, CAT, and SOD in the thymus of mice.. Accordingly, these authors also observed that lipid peroxidation and reactive oxygen species (ROS) levels were reduced. A similar experiment with amla fruit extract revealed a significant reduction in the lipid peroxidation levels, simultaneously decreased the levels of conjugated dienes and CAT levels, and ameliorated the reduction in SOD levels in the liver of mice (500 mg/100 g BW) caused by arsenic. In another study, the amla fruit extract (50–250 µg/mL) induced SOD and CAT activities and reduced lipid peroxidation in the kidneys of mice.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9137578/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "tradition": {
+   "questions": [
+    "What is amla traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, amla is used to reduce anxiety and burning sensation in skin and eyes.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC9137578#001",
+       "title": "Functional and Nutraceutical Significance of Amla (Phyllanthus emblica L.): A Review",
+       "section": "1. Introduction",
+       "passage": "Phyllanthus emblica L. (popular known as amla or Indian gooseberry) is an ephemeral tree belonging to the Euphorbiaceae family. Amla fruits are edible and are mainly found in regions of India, Southeast Asia, China, Iran, and Pakistan. Amla has an important role in the traditional medicine of India to reduce anxiety and burning sensation in skin and eyes, improve anemic condition, favor the health of the male reproductive system and reproduction, facilitate digestion, improve liver health, and also exert a tonic effect in the cardiovascular system.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9137578/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, amla is used to improve anemic condition.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC9137578#001",
+       "title": "Functional and Nutraceutical Significance of Amla (Phyllanthus emblica L.): A Review",
+       "section": "1. Introduction",
+       "passage": "Phyllanthus emblica L. (popular known as amla or Indian gooseberry) is an ephemeral tree belonging to the Euphorbiaceae family. Amla fruits are edible and are mainly found in regions of India, Southeast Asia, China, Iran, and Pakistan. Amla has an important role in the traditional medicine of India to reduce anxiety and burning sensation in skin and eyes, improve anemic condition, favor the health of the male reproductive system and reproduction, facilitate digestion, improve liver health, and also exert a tonic effect in the cardiovascular system.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9137578/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, amla is used to favor the health of the male reproductive system and reproduction.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC9137578#001",
+       "title": "Functional and Nutraceutical Significance of Amla (Phyllanthus emblica L.): A Review",
+       "section": "1. Introduction",
+       "passage": "Phyllanthus emblica L. (popular known as amla or Indian gooseberry) is an ephemeral tree belonging to the Euphorbiaceae family. Amla fruits are edible and are mainly found in regions of India, Southeast Asia, China, Iran, and Pakistan. Amla has an important role in the traditional medicine of India to reduce anxiety and burning sensation in skin and eyes, improve anemic condition, favor the health of the male reproductive system and reproduction, facilitate digestion, improve liver health, and also exert a tonic effect in the cardiovascular system.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9137578/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, amla is used to exert a tonic effect in the cardiovascular system.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC9137578#001",
+       "title": "Functional and Nutraceutical Significance of Amla (Phyllanthus emblica L.): A Review",
+       "section": "1. Introduction",
+       "passage": "Phyllanthus emblica L. (popular known as amla or Indian gooseberry) is an ephemeral tree belonging to the Euphorbiaceae family. Amla fruits are edible and are mainly found in regions of India, Southeast Asia, China, Iran, and Pakistan. Amla has an important role in the traditional medicine of India to reduce anxiety and burning sensation in skin and eyes, improve anemic condition, favor the health of the male reproductive system and reproduction, facilitate digestion, improve liver health, and also exert a tonic effect in the cardiovascular system.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9137578/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC12196397",
+   "title": "Effects of 12 Weeks of Chromium, Phyllanthus emblica Fruit Extract, and Shilajit Supplementation on Markers of Cardiometabolic Health, Fitness, and Weight Loss in Men and Women with Risk Factors to Metabolic Syndrome Initiating an Exercise and Diet Intervention: A Randomized Double-Blind, Placebo-Controlled Trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12196397/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC11178350",
+   "title": "Phyllanthus emblica fruit extract alleviates halitosis and reduces the inflammatory response to oral bacteria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11178350/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC10251691",
+   "title": "Clinical effects of Emblica officinalis fruit consumption on cardiovascular disease risk factors: a systematic review and meta-analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10251691/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC9137578",
+   "title": "Functional and Nutraceutical Significance of Amla (Phyllanthus emblica L.): A Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9137578/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC7801590",
+   "title": "Advances in biotechnology of Emblica officinalis Gaertn. syn. Phyllanthus emblica L.: a nutraceuticals-rich fruit tree with multifaceted ethnomedicinal uses",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7801590/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "traditional_use"
+  },
+  {
+   "id": "PMC8225603",
+   "title": "Antioxidant effects of Emblica officinalis and Zingiber officinalis on arsenic and lead induced toxicity on Albino rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8225603/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6926135",
+   "title": "Clinical evaluation of Emblica Officinalis Gatertn (Amla) in healthy human subjects: Health benefits and safety results from a randomized, double-blind, crossover placebo-controlled study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6926135/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC6341673",
+   "title": "A randomized, double blind, placebo controlled, multicenter clinical trial to assess the efficacy and safety of Emblica officinalis extract in patients with dyslipidemia",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6341673/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC6503348",
+   "title": "Evaluation of the effects of a standardized aqueous extract of Phyllanthus emblica fruits on endothelial dysfunction, oxidative stress, systemic inflammation and lipid profile in subjects with metabolic syndrome: a randomised, double blind, placebo controlled clinical study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6503348/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC5561106",
+   "title": "Amalaki rasayana, a traditional Indian drug enhances cardiac mitochondrial and contractile functions and improves cardiac function in rats with hypertrophy",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5561106/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5045924",
+   "title": "Therapeutic Potential and Molecular Mechanisms of Emblica officinalis Gaertn in Countering Nephrotoxicity in Rats Induced by the Chemotherapeutic Agent Cisplatin",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5045924/",
+   "licence": "CC BY",
+   "year": "2016",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5078946",
+   "title": "Evaluation of phytochemicals, antioxidant activity and amelioration of pulmonary fibrosis with Phyllanthus emblica leaves",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5078946/",
+   "licence": "CC BY",
+   "year": "2016",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5188415",
+   "title": "Analgesic Effect of Indian Gooseberry (Emblica officinalis Fruit) Extracts on Postoperative and Neuropathic Pain in Rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5188415/",
+   "licence": "CC BY",
+   "year": "2016",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC4390209",
+   "title": "Supplementation of a standardized extract from Phyllanthus emblica improves cardiovascular risk factors and platelet aggregation in overweight/class-1 obese adults",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4390209/",
+   "licence": "CC BY",
+   "year": "2015",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC3824715",
+   "title": "Emblica officinalis Garten fruits extract ameliorates reproductive injury and oxidative testicular toxicity induced by chlorpyrifos in male rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3824715/",
+   "licence": "CC BY",
+   "year": "2013",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

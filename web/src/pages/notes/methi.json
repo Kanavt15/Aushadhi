@@ -1,0 +1,517 @@
+{
+ "plant": "methi",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does methi have?",
+    "Is methi safe in pregnancy or breastfeeding?",
+    "Can methi harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "Fenugreek may cause herb-drug interactions, particularly when taken in high doses with antiplatelet drugs and warfarin.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "livertox-Fenugreek#002",
+       "title": "LiverTox: Fenugreek",
+       "section": "OVERVIEW > Hepatotoxicity",
+       "passage": "Despite being widely used, fenugreek has not been implicated in cases of clinically apparent liver injury and, in prospective studies, has had no effect on serum enzyme levels. In vitro studies have demonstrated hepatoprotective activity of fenugreek extracts in several animal models. Because of the high fiber content, estrogenic and coumadin-like effects of fenugreek, it has a potential to cause herb-drug interactions particularly if taken in high doses with antiplatelet drugs and warfarin. Likelihood score: E (unlikely cause of clinically apparent liver injury). Other Names: Alholva, Bird’s Foot, Bockshornklee, Fenogreco, Greek Clover, Greek Hay, Hu Lu Ba, Methi, Trigonella, Woo Lu Bar. Drug Class: Herbal and Dietary Supplements",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Fenugreek/",
+       "licence": "Public domain",
+       "year": 2018,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Fenugreek can lead to mild gastrointestinal side effects such as abdominal distension, stomach discomfort, nausea, and diarrhea.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC10531284#019",
+       "title": "The Effect of Fenugreek in Type 2 Diabetes and Prediabetes: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+       "section": "4. Discussion > 4.4. Toxicity and Adverse Effect",
+       "passage": "Two studies did not report any adverse effects, while Gholaman M et al., 2018, concluded that fenugreek is safe. Except for these two studies, eight additional studies indicated the absence of liver or renal dysfunctions. Nevertheless, three studies reported cases of abdominal distension, stomach discomfort, nausea, and diarrhea, and one study reported light-headedness. However, these symptoms resolved without the need for special treatment. Verma MK et al., 2021, discovered that fenugreek has a gastroprotective effect by reducing the volume of gastric juice and total acidity by antagonizing the H+/K+-ATPase pump. Proton Pump Inhibitors (PPIs), which act through a similar mechanism, have reported gastrointestinal disturbance during short-term administration, but they are generally well-tolerated by individuals. Likewise, the regulatory effect of fenugreek on gastric acid secretion may result in minor gastrointestinal side effects in some individuals, but these effects are tolerable. Additionally, apart from some gastrointestinal side effects, none of the included studies reported any serious adverse effects associated with fenugreek intake.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10531284/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Fenugreek has a potential for causing teratogenic activity and reproductive toxicity in rodents, though this has not been widely studied in humans.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC7166263#013",
+       "title": "Trigonella foenum-graecum L. Sprouted Seed Extract: Its Chemical HPLC Analysis, Abortive Effect, and Neurodevelopmental Toxicity on Mice",
+       "section": "4. Discussion",
+       "passage": "The investigation of the side effects of medicinal plants is highly required for safe and appropriate use of herbal drugs. Although fenugreek is one of the oldest and most commonly used medicinal plants and while considering that it has benefited from numerous studies investigating its various pharmacological effects, the teratogenic activity of this herb has not been commonly known until recent years. In fact, some studies revealed a big impact of the seeds' extracts on rodents' reproduction including fertility and teratogenicity. For the fenugreek sprouts, the majority of published studies have focused on its beneficial effects such as antidiabetic activity, antiobesity effect, and antioxidant action. However, no studies have been carried out about the sprouts' side effects on reproduction even if there are multiple shreds of evidence about the teratogenic and antifertilizing activities of dormant seeds.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7166263/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Fenugreek seeds are not recommended to be consumed during pregnancy due to their estrogenic activity, as studies with rabbits showed that fenugreek affected fetal development when pregnant rabbits were fed 30% fenugreek seeds for three months.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11240913#010",
+       "title": "The Role of Fenugreek in the Management of Type 2 Diabetes",
+       "section": "2. The Role of Natural Compounds in Diabetes Management > 2.3. Toxicity and Adverse Effects",
+       "passage": "Since fenugreek is consumed through diet, it is considered safe to ingest; however, this is dependent on the doses consumed, and different studies report conflicting results. Animal experiments have been used to assess the toxicity of fenugreek seed extract. Doses below 1000 milligrams per kilogram weight showed no toxicity in Wistar rats or their offspring after 90 days of repeated doses. Another study with leaf glycosidic fenugreek extracts administered to mice (at 0.2–1 g per kilogram for up to 7 days) showed minimal adverse effects. However, due to its estrogenic activity, fenugreek seeds are not recommended to be consumed during pregnancy. Studies with rabbits showed that fenugreek affected fetal development when pregnant rabbits were fed 30% fenugreek seeds for three months.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11240913/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "The consumption of sprouted fenugreek should be avoided during pregnancy as maternal exposure to germinated seeds induced spontaneous abortive activity in mice and elicited adverse effects on offspring such as perturbation of motor skills and behavior.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC7166263#019",
+       "title": "Trigonella foenum-graecum L. Sprouted Seed Extract: Its Chemical HPLC Analysis, Abortive Effect, and Neurodevelopmental Toxicity on Mice",
+       "section": "5. Conclusion",
+       "passage": "Our work casts a new light on the abortive, antifertilizing, and teratogenic activities of fenugreek in mice. We found that maternal exposure to germinated seeds induces a spontaneous abortive activity in mice and elicited adverse effects on offspring, such as the perturbation of motor skills and behavior. As we have argued previously the comparison of germinated and nongerminated seeds of fenugreek revealed an increase in phenolic compounds which is the result of seed germination, the presence of these compounds could be the cause of this reproductive toxicity in mice. Further research is needed to confirm this novel finding and investigate the association between the presence of phenolic compounds and developmental toxicity. Nonetheless, on this basis, we can conclude that the consumption of sprouted fenugreek should be avoided during pregnancy.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7166263/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "No adverse metabolic effects were observed on the dam at mid- and end-lactation or on offspring when fenugreek was used in rodent models of lactation challenge.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC6893785#033",
+       "title": "Impact of Fenugreek on Milk Production in Rodent Models of Lactation Challenge",
+       "section": "5. Conclusions",
+       "passage": "The current study confirms the galactologue effect of fenugreek in another mammal model, suggesting that this dietary supplement may be helpful in humans. We tested the capacity of dams’ fenugreek to increase milk production and subsequent pup growth in two models of the lactation challenges. The galactologue effect of fenugreek was confirmed, but only in the challenge by litter size increase when dams had no physiological impairment in their ability to produce milk. In contrast, the lack of effect of fenugreek under maternal dietary protein restriction suggests that fenugreek cannot overcome the lactation impairment due to undernutrition. Thus, fenugreek supplementation might enhance milk production in the case of insufficient maternal milk production, due to maternal stress, difficulties in breastfeeding management, first parity, or when mothers are breastfeeding twins, but fenugreek is unlikely to be effective in situations that affect lactation physiology, such as undernutrition deficiency, mammary hypoplasia, and hormonal deregulation. Finally, we observed no adverse metabolic effect neither on the dam at mid- and end-lactation nor on offspring, with preliminary evidence that fenugreek might even enhance insulin sensitivity in the long run. The 16% increase in milk production, thanks to fenugreek, is of significance and clearly warrants the design of clinical trials in breastfeeding women",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893785/",
+       "licence": "CC BY",
+       "year": 2019,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Fenugreek has not been implicated in causing liver injury.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "livertox-Fenugreek#002",
+       "title": "LiverTox: Fenugreek",
+       "section": "OVERVIEW > Hepatotoxicity",
+       "passage": "Despite being widely used, fenugreek has not been implicated in cases of clinically apparent liver injury and, in prospective studies, has had no effect on serum enzyme levels. In vitro studies have demonstrated hepatoprotective activity of fenugreek extracts in several animal models. Because of the high fiber content, estrogenic and coumadin-like effects of fenugreek, it has a potential to cause herb-drug interactions particularly if taken in high doses with antiplatelet drugs and warfarin. Likelihood score: E (unlikely cause of clinically apparent liver injury). Other Names: Alholva, Bird’s Foot, Bockshornklee, Fenogreco, Greek Clover, Greek Hay, Hu Lu Ba, Methi, Trigonella, Woo Lu Bar. Drug Class: Herbal and Dietary Supplements",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Fenugreek/",
+       "licence": "Public domain",
+       "year": 2018,
+       "evidence": "review"
+      },
+      {
+       "id": "livertox-Fenugreek#000",
+       "title": "LiverTox: Fenugreek",
+       "section": "OVERVIEW > Introduction",
+       "passage": "Fenugreek is an herb prepared from the dried seeds of Trigonella foenum-graecum which is used for its antioxidant and glucose- and cholesterol-lowering effects in the treatment of fever, vomiting, poor appetite, diabetes and hypercholesterolemia. Fenugreek has not been implicated in causing liver injury.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Fenugreek/",
+       "licence": "Public domain",
+       "year": 2018,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "In prospective studies, fenugreek had no effect on serum enzyme levels.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "livertox-Fenugreek#002",
+       "title": "LiverTox: Fenugreek",
+       "section": "OVERVIEW > Hepatotoxicity",
+       "passage": "Despite being widely used, fenugreek has not been implicated in cases of clinically apparent liver injury and, in prospective studies, has had no effect on serum enzyme levels. In vitro studies have demonstrated hepatoprotective activity of fenugreek extracts in several animal models. Because of the high fiber content, estrogenic and coumadin-like effects of fenugreek, it has a potential to cause herb-drug interactions particularly if taken in high doses with antiplatelet drugs and warfarin. Likelihood score: E (unlikely cause of clinically apparent liver injury). Other Names: Alholva, Bird’s Foot, Bockshornklee, Fenogreco, Greek Clover, Greek Hay, Hu Lu Ba, Methi, Trigonella, Woo Lu Bar. Drug Class: Herbal and Dietary Supplements",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Fenugreek/",
+       "licence": "Public domain",
+       "year": 2018,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 2
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about methi?"
+   ],
+   "claims": [
+    {
+     "text": "Fenugreek significantly improved lipid profiles by reducing total cholesterol, triglycerides, and increasing high-density lipoprotein (HDL) cholesterol in people with type 2 diabetes.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC10531284#000",
+       "title": "The Effect of Fenugreek in Type 2 Diabetes and Prediabetes: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+       "section": "Abstract",
+       "passage": "Fenugreek is a widely used herbal medicine as a complementary therapy for diabetes mellitus. Lots of clinical trials have proved its beneficial effect on glycemic control parameters and lipid profiles. Thus, we conducted a systematic review and meta-analysis to evaluate the effectiveness and safety of fenugreek as a treatment for type 2 diabetes mellitus. We searched PubMed, Embase, Cochrane, China Knowledge Resource Integrated Database (CNKI), Korean studies Information Service System (KISS), Research Information Sharing Service (RISS), and ScienceON to select RCTs which used fenugreek targeting hyperglycemia with a control group. We used either a random effect model or a fixed model in a meta-analysis of Fasting blood glucose (FBG), 2 h plasma glucose during a 75 g oral glucose tolerance test (OGTT) (2-hPG), homeostatic model assessment for insulin resistance (HOMA-IR), glycosylated hemoglobin (HbA1c)/total cholesterol (TC), triglyceride (TG), high density lipoprotein (HDL-C), low density lipoprotein (LDL-C), body mass index (BMI). After screening, a total of 10 studies (706 participants) remained. Fenugreek significantly reduced FBG, 2-hPG, and HbA1c, but it did not significantly decrease HOMA-IR. Moreover, it significantly improved TC, TG, and HDL-C, while there were no significant differences in LDL-C and BMI.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10531284/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "Some studies showed no significant difference in homeostatic model assessment for insulin resistance (HOMA-IR) between fenugreek users and controls.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC10531284#000",
+       "title": "The Effect of Fenugreek in Type 2 Diabetes and Prediabetes: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+       "section": "Abstract",
+       "passage": "Fenugreek is a widely used herbal medicine as a complementary therapy for diabetes mellitus. Lots of clinical trials have proved its beneficial effect on glycemic control parameters and lipid profiles. Thus, we conducted a systematic review and meta-analysis to evaluate the effectiveness and safety of fenugreek as a treatment for type 2 diabetes mellitus. We searched PubMed, Embase, Cochrane, China Knowledge Resource Integrated Database (CNKI), Korean studies Information Service System (KISS), Research Information Sharing Service (RISS), and ScienceON to select RCTs which used fenugreek targeting hyperglycemia with a control group. We used either a random effect model or a fixed model in a meta-analysis of Fasting blood glucose (FBG), 2 h plasma glucose during a 75 g oral glucose tolerance test (OGTT) (2-hPG), homeostatic model assessment for insulin resistance (HOMA-IR), glycosylated hemoglobin (HbA1c)/total cholesterol (TC), triglyceride (TG), high density lipoprotein (HDL-C), low density lipoprotein (LDL-C), body mass index (BMI). After screening, a total of 10 studies (706 participants) remained. Fenugreek significantly reduced FBG, 2-hPG, and HbA1c, but it did not significantly decrease HOMA-IR. Moreover, it significantly improved TC, TG, and HDL-C, while there were no significant differences in LDL-C and BMI.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10531284/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "The quality and heterogeneity of the studies on fenugreek remain a concern, suggesting that more rigorous double-blinded randomized controlled trials are needed to confirm its effects.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC9962665#000",
+       "title": "Effect of Fenugreek on Hyperglycemia: A Systematic Review and Meta-Analysis",
+       "section": "Abstract",
+       "passage": "Fenugreek is used for medicinal purposes in various traditions. Some studies have demonstrated that the seeds of this plant may have an anti-diabetic effect by lowering fasting blood sugar levels and improving glucose tolerance. We conducted a systematic review of the hypoglycemic effects of fenugreek. An electronic literature search was carried out in the PubMed, Google Scholar, Scopus, and Cochrane Library databases through 18 November 2022 to find trials that assessed fasting blood glucose, postprandial blood glucose, and HbA1c changes in participants treated with fenugreek and in the control group. The mean difference with 95% confidence intervals (CI) was calculated to represent the analysis. Fourteen trials, consisting of 894 participants, were included in the meta-analysis. The results showed a reduction in fasting blood glucose levels (MD: 3.70, 95% CI of −27.02, 19.62; p = 0.76), postprandial blood glucose (MD: −10.61, 95% CI of −68.48, 47.26; p = 0.72), and HbA1c (MD: −0.88, 95% CI −1.49, −0.27; p = 0.00) with fenugreek consumption. While this review and included trials that found beneficial effects of fenugreek consumption on glycemic control, the quality and heterogeneity of studies remain a concern. Given the wider availability and lower cost of fenugreek, rigorous double-blinded randomized controlled trials should be conducted with fenugreek to understand its true potential as a diabetes control herbal agent.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9962665/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "systematic_review"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about methi?"
+   ],
+   "claims": [
+    {
+     "text": "Fenugreek extract increased tyrosine phosphorylation of IR, IRS1, and translocation of GLUT4 in cell lines.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC11521722#008",
+       "title": "Antidiabetic potential of fenugreek (Trigonella foenum-graecum): A magic herb for diabetes mellitus",
+       "section": "RESULTS AND DISCUSSION > Preclinical (in vitro and in vivo) antidiabetic studies of fenugreek",
+       "passage": "Several reports have been found that investigate the relationship between the PI3K/Akt pathway and fenugreek. Vijayakumar et al. first reported that the dialyzed aqueous extract of fenugreek seeds increased tyrosine phosphorylation of IR, IRS1, the p85 subunit of PI3K, and translocation of GLUT4. However, the rise of GLUT4 translocation was associated with protein kinase C (PKC) and the uptake of glucose was related to dose (maximum uptake, 25 μg/mL). This study was performed on cell lines including CHO‐HIRc‐mycGLUT4eGFP, 3T3‐L1‐mycGLUT4, 3T3‐L1, HepG2, and A431. In addition, 15 mg/kg of fenugreek extract reduced the glucose level by 50% in alloxan‐induced diabetic mice (Vijayakumar et al.,). Liu et al. investigated a polyherbal formulation of mulberry leaf, fenugreek seeds, and Cinnamon cassia extracts (6:5:3) on alloxan and high‐fat diet (HFD) induced diabetic mice and found that the formulation improved the IRS1 phosphorylation similar to the normal group (Liu et al.,). According to Kan et al., fenugreek seed boosted glucose absorption and insulin sensitivity in human adipocyte cell lines at submaximal insulin levels at lower dosages of 3 and 11 g/mL. However, on HFD and alloxan‐induced diabetic rats, the tested polyherbal formulation containing fenugreek seeds, American ginseng, and mulberry leaf extracts (42.33, 169.33, and 84.66 mg/kg, respectively) significantly reduced the lowered PDK1 and GLUT4 expression in adipose tissue.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11521722/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "GLUT4 translocation was increased in alloxan-induced diabetic rats.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC11521722#009",
+       "title": "Antidiabetic potential of fenugreek (Trigonella foenum-graecum): A magic herb for diabetes mellitus",
+       "section": "RESULTS AND DISCUSSION > Preclinical (in vitro and in vivo) antidiabetic studies of fenugreek",
+       "passage": "In addition, GLUT4 translocation was increased in alloxan‐induced diabetic rats (Kan et al.,). Another study reported that the oral administration of 5% fenugreek seeds powder restored GLUT4 expression in alloxan‐induced diabetic rats' brain (Kumar, Kale, & Baquer,). In an earlier study conducted by Kumar et al., it was observed that GLUT4 expression and membrane distribution were considerably elevated in alloxan‐induced diabetic rats given 5% fenugreek seed powder mixed with the diet (Kumar et al.,). Mohammad, Taha, Akhtar, et al. found that fenugreek seed powder increased the translocation of GLUT4 to the plasma membrane in alloxan‐induced diabetic rats.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11521722/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "In high-fat-fed mice, fenugreek supplementation decreased serum glucose, insulin, and TAG levels, and reduced insulin resistance as measured by HOMA-IR.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC5630574#008",
+       "title": "Fenugreek supplementation during high-fat feeding improves specific markers of metabolic health",
+       "section": "Discussion",
+       "passage": "In these experiments, they observed decreased serum glucose, insulin and TAG levels, and less insulin resistance as calculated by HOMA-IR. The second study used the same dose and delivery method for 20 weeks and liver lipid accumulation was assessed. Similar to our studies, these studies concluded that fenugreek had minimal or no effect on hepatic steatosis. There are several explanations for why our glucose- and insulin-related measurements are distinct from these studies. First, we performed the more rigorous analysis of performing OGTTs and ITTs rather than examining fasting insulin and glucose. Also, HOMA-IR is a proxy for insulin resistance, but arguably a sub-optimal measure, particularly in mice. Finally, the mice in our study were only fed a HF-diet for 16 weeks as opposed to 18 and 20 weeks in the other studies,. Any one or all of these factors could account for the differences in our observations regarding the amplitude of the anti-diabetic effects of fenugreek in high fat-fed C57BL/6J male mice.﻿ Another consideration in the interpretation of our results is that we incorporated whole fenugreek seeds into the diet. Some of the health-promoting effects of fenugreek have been attributed to identified-phytochemical-bioa﻿ctives (reviewed in) and these bioactives may have different bioavailabilities within each delivery method.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5630574/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "tradition": {
+   "questions": [
+    "What is methi traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, T. foenum-graecum L. has been used as a demulcent, lactation stimulant, and laxative.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC9182856#009",
+       "title": "Revisiting Trigonella foenum-graecum L.: Pharmacology and Therapeutic Potentialities",
+       "section": "3. Traditional Uses of T. foenum-graecum",
+       "passage": "Trigonella foenum-graecum has been utilized as a medicinal plant in Central Asia since approximately 4000 BC. The benefits and medicinal purposes have been found reported in one of the oldest medicinal documents, the Ebers papyrus. Traditionally, T. foenum-graecum L. has a long history of medical uses in Ayurvedic and Chinese medicine as a demulcent, lactation stimulant, and laxatives. In ancient Rome, fenugreek was used to aid labour, period cramps, and as a tonic for metabolism. Whereas, in ancient Egypt, fenugreek was used to boost milk production in breastfeeding mothers, and modern Egyptian women still consume these seeds to alleviate menstrual cramps. It has also been used as folk medicines to treat cellulitis, boils, and tuberculosis. In the 19th century, fenugreek remained the main ingredient in patent medicine for dysmenorrhoeal and postmenopausal symptoms. Besides that, Yadav and Kaushik mentioned that the gelatinous texture of fenugreek seeds may have some topical effect in soothing irritation caused by eczema. Traditional Chinese medicine also uses fenugreek seeds in kidney problems and kidney stones as fenugreek reduces the amount of calcium oxalate, which is the crystal that contributes to the formation of kidney stones. Fenugreek is also known to help clear congestion and used as a detoxifying agent in removing toxic wastes, dead cells, and trapped protein through the lymphatic system. Table 3 lists the traditional uses of fenugreek throughout time.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9182856/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "traditional_use"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, T. foenum-graecum L. was used to aid labour, period cramps, and as a tonic for metabolism in ancient Rome.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC9182856#009",
+       "title": "Revisiting Trigonella foenum-graecum L.: Pharmacology and Therapeutic Potentialities",
+       "section": "3. Traditional Uses of T. foenum-graecum",
+       "passage": "Trigonella foenum-graecum has been utilized as a medicinal plant in Central Asia since approximately 4000 BC. The benefits and medicinal purposes have been found reported in one of the oldest medicinal documents, the Ebers papyrus. Traditionally, T. foenum-graecum L. has a long history of medical uses in Ayurvedic and Chinese medicine as a demulcent, lactation stimulant, and laxatives. In ancient Rome, fenugreek was used to aid labour, period cramps, and as a tonic for metabolism. Whereas, in ancient Egypt, fenugreek was used to boost milk production in breastfeeding mothers, and modern Egyptian women still consume these seeds to alleviate menstrual cramps. It has also been used as folk medicines to treat cellulitis, boils, and tuberculosis. In the 19th century, fenugreek remained the main ingredient in patent medicine for dysmenorrhoeal and postmenopausal symptoms. Besides that, Yadav and Kaushik mentioned that the gelatinous texture of fenugreek seeds may have some topical effect in soothing irritation caused by eczema. Traditional Chinese medicine also uses fenugreek seeds in kidney problems and kidney stones as fenugreek reduces the amount of calcium oxalate, which is the crystal that contributes to the formation of kidney stones. Fenugreek is also known to help clear congestion and used as a detoxifying agent in removing toxic wastes, dead cells, and trapped protein through the lymphatic system. Table 3 lists the traditional uses of fenugreek throughout time.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9182856/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "traditional_use"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, T. foenum-graecum L. was used to boost milk production in breastfeeding mothers in ancient Egypt.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC9182856#009",
+       "title": "Revisiting Trigonella foenum-graecum L.: Pharmacology and Therapeutic Potentialities",
+       "section": "3. Traditional Uses of T. foenum-graecum",
+       "passage": "Trigonella foenum-graecum has been utilized as a medicinal plant in Central Asia since approximately 4000 BC. The benefits and medicinal purposes have been found reported in one of the oldest medicinal documents, the Ebers papyrus. Traditionally, T. foenum-graecum L. has a long history of medical uses in Ayurvedic and Chinese medicine as a demulcent, lactation stimulant, and laxatives. In ancient Rome, fenugreek was used to aid labour, period cramps, and as a tonic for metabolism. Whereas, in ancient Egypt, fenugreek was used to boost milk production in breastfeeding mothers, and modern Egyptian women still consume these seeds to alleviate menstrual cramps. It has also been used as folk medicines to treat cellulitis, boils, and tuberculosis. In the 19th century, fenugreek remained the main ingredient in patent medicine for dysmenorrhoeal and postmenopausal symptoms. Besides that, Yadav and Kaushik mentioned that the gelatinous texture of fenugreek seeds may have some topical effect in soothing irritation caused by eczema. Traditional Chinese medicine also uses fenugreek seeds in kidney problems and kidney stones as fenugreek reduces the amount of calcium oxalate, which is the crystal that contributes to the formation of kidney stones. Fenugreek is also known to help clear congestion and used as a detoxifying agent in removing toxic wastes, dead cells, and trapped protein through the lymphatic system. Table 3 lists the traditional uses of fenugreek throughout time.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9182856/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "traditional_use"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, T. foenum-graecum L. has been used as folk medicine to treat cellulitis, boils, and tuberculosis.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC9182856#009",
+       "title": "Revisiting Trigonella foenum-graecum L.: Pharmacology and Therapeutic Potentialities",
+       "section": "3. Traditional Uses of T. foenum-graecum",
+       "passage": "Trigonella foenum-graecum has been utilized as a medicinal plant in Central Asia since approximately 4000 BC. The benefits and medicinal purposes have been found reported in one of the oldest medicinal documents, the Ebers papyrus. Traditionally, T. foenum-graecum L. has a long history of medical uses in Ayurvedic and Chinese medicine as a demulcent, lactation stimulant, and laxatives. In ancient Rome, fenugreek was used to aid labour, period cramps, and as a tonic for metabolism. Whereas, in ancient Egypt, fenugreek was used to boost milk production in breastfeeding mothers, and modern Egyptian women still consume these seeds to alleviate menstrual cramps. It has also been used as folk medicines to treat cellulitis, boils, and tuberculosis. In the 19th century, fenugreek remained the main ingredient in patent medicine for dysmenorrhoeal and postmenopausal symptoms. Besides that, Yadav and Kaushik mentioned that the gelatinous texture of fenugreek seeds may have some topical effect in soothing irritation caused by eczema. Traditional Chinese medicine also uses fenugreek seeds in kidney problems and kidney stones as fenugreek reduces the amount of calcium oxalate, which is the crystal that contributes to the formation of kidney stones. Fenugreek is also known to help clear congestion and used as a detoxifying agent in removing toxic wastes, dead cells, and trapped protein through the lymphatic system. Table 3 lists the traditional uses of fenugreek throughout time.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9182856/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "traditional_use"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC13415164",
+   "title": "Fenugreek Is Superior to Guar Gum, Locust Bean Gum and Tara Gum for Metabolic Health: A Systematic Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13415164/",
+   "licence": "CC BY",
+   "year": "2026",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC13534118",
+   "title": "Effects of oral fenugreek-derived preparations on testosterone-related outcomes in adult men: a systematic review and meta-analysis of randomized placebo-controlled trials",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13534118/",
+   "licence": "CC BY",
+   "year": "2026",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC13567633",
+   "title": "Sprouted Fenugreek-Enriched Wheat Flatbread Attenuates Postprandial Glycemic and Insulinemic Responses in Healthy Adults: A Randomized Crossover Pilot Study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13567633/",
+   "licence": "CC BY",
+   "year": "2026",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC11719421",
+   "title": "Suspected fenugreek (Trigonella foenum-graecum L.) toxicosis in a herd of Saskatchewan beef cattle",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11719421/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC11240913",
+   "title": "The Role of Fenugreek in the Management of Type 2 Diabetes",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11240913/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC11407615",
+   "title": "Effect of a plant extract of fenugreek (Trigonella foenum-graecum) on testosterone in blood plasma and saliva in a double blind randomized controlled intervention study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11407615/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC11521722",
+   "title": "Antidiabetic potential of fenugreek (Trigonella foenum-graecum): A magic herb for diabetes mellitus",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11521722/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC10531284",
+   "title": "The Effect of Fenugreek in Type 2 Diabetes and Prediabetes: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10531284/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC10720763",
+   "title": "The Healing Callus-Promoting Effect of Fenugreek in a Humerus Shaft Fracture: A Case Report",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720763/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC9962665",
+   "title": "Effect of Fenugreek on Hyperglycemia: A Systematic Review and Meta-Analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9962665/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC9182856",
+   "title": "Revisiting Trigonella foenum-graecum L.: Pharmacology and Therapeutic Potentialities",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9182856/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC7166263",
+   "title": "Trigonella foenum-graecum L. Sprouted Seed Extract: Its Chemical HPLC Analysis, Abortive Effect, and Neurodevelopmental Toxicity on Mice",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7166263/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC7478223",
+   "title": "Nigella sativa and Trigonella foenum-graecum Supplemented Chapatis Safely Improve HbA1c, Body Weight, Waist Circumference, Blood Lipids, and Fatty Liver in Overweight and Diabetic Subjects: A Twelve-Week Safety and Efficacy Study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7478223/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC6748210",
+   "title": "Antidiabetic Effect of Fenugreek Seed Powder Solution (Trigonella foenum-graecum L.) on Hyperlipidemia in Diabetic Patients",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6748210/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC6893785",
+   "title": "Impact of Fenugreek on Milk Production in Rodent Models of Lactation Challenge",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893785/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "livertox-Fenugreek",
+   "title": "LiverTox: Fenugreek",
+   "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Fenugreek/",
+   "licence": "Public domain",
+   "year": "2018",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC5877632",
+   "title": "Insulin-Sensitizer Effects of Fenugreek Seeds in Parallel with Changes in Plasma MCH Levels in Healthy Volunteers",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5877632/",
+   "licence": "CC BY",
+   "year": "2018",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC5630574",
+   "title": "Fenugreek supplementation during high-fat feeding improves specific markers of metabolic health",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5630574/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6273931",
+   "title": "4-Hydroxyisoleucine from Fenugreek (Trigonella foenum-graecum): Effects on Insulin Resistance Associated with Obesity",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6273931/",
+   "licence": "CC BY",
+   "year": "2016",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC4774730",
+   "title": "Pharmacodynamic interaction of fenugreek, insulin and glimepiride on sero-biochemical parameters in diabetic Sprague-Dawley rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4774730/",
+   "licence": "CC BY",
+   "year": "2015",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC3901758",
+   "title": "Effect of fenugreek (Trigonella foenum-graecum L.) intake on glycemia: a meta-analysis of clinical trials",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3901758/",
+   "licence": "CC BY",
+   "year": "2014",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC3292492",
+   "title": "Dose-dependent effects, safety and tolerability of fenugreek in diet-induced metabolic disorders in rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3292492/",
+   "licence": "CC BY",
+   "year": "2011",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

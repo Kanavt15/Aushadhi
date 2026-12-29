@@ -1,0 +1,12 @@
+{
+ "written": 473,
+ "published": 332,
+ "rejected": 141,
+ "faults": {
+  "not in the passage": 79,
+  "beside the question": 20,
+  "incomplete": 15,
+  "repeat": 14,
+  "no finding": 13
+ }
+}

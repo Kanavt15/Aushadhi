@@ -1,0 +1,202 @@
+{
+ "plant": "punarnava",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does punarnava have?",
+    "Is punarnava safe in pregnancy or breastfeeding?",
+    "Can punarnava harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "Punarnava (Boerhavia diffusa) extracts may interact with medications used for cardiac complications and hypertensive crisis because it has diuretic, vasodilatory, and ACE inhibitory activities.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4053255#039",
+       "title": "Phytochemical, therapeutic, and ethnopharmacological overview for a traditionally important herb: Boerhavia diffusa Linn",
+       "section": "6. Drug Interactions",
+       "passage": "BD extracts have several documented activities. To name a few there are diuretic, vasodilatory, immunomodulatory, ACE inhibitory, and anticonvulsant activities. So it can be devised that the products containing BD as main ingredient can have potential for interaction with medications having similar or opposing activities. It is of therapeutic consideration that diuresis, vasodilation, and ACE inhibition are routinely used in cardiac complications and hypertensive crisis and in such cases a delicate balance has to be maintained for patients survival. So it could be advised that the persons with the above kind of cardiac complications should take the formulations containing BD under medical supervision. BD extracts have shown an anticonvulsant activity so it can potentiate the actions of anxiolytics especially benzodiazepines and barbiturates.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4053255/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "The use of Punarnava formulations should be under medical supervision in patients with cardiac complications due to potential interactions with existing treatments.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4053255#039",
+       "title": "Phytochemical, therapeutic, and ethnopharmacological overview for a traditionally important herb: Boerhavia diffusa Linn",
+       "section": "6. Drug Interactions",
+       "passage": "BD extracts have several documented activities. To name a few there are diuretic, vasodilatory, immunomodulatory, ACE inhibitory, and anticonvulsant activities. So it can be devised that the products containing BD as main ingredient can have potential for interaction with medications having similar or opposing activities. It is of therapeutic consideration that diuresis, vasodilation, and ACE inhibition are routinely used in cardiac complications and hypertensive crisis and in such cases a delicate balance has to be maintained for patients survival. So it could be advised that the persons with the above kind of cardiac complications should take the formulations containing BD under medical supervision. BD extracts have shown an anticonvulsant activity so it can potentiate the actions of anxiolytics especially benzodiazepines and barbiturates.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4053255/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Punarnava may potentiate the effects of anxiolytics such as benzodiazepines and barbiturates due to its anticonvulsant activity.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4053255#039",
+       "title": "Phytochemical, therapeutic, and ethnopharmacological overview for a traditionally important herb: Boerhavia diffusa Linn",
+       "section": "6. Drug Interactions",
+       "passage": "BD extracts have several documented activities. To name a few there are diuretic, vasodilatory, immunomodulatory, ACE inhibitory, and anticonvulsant activities. So it can be devised that the products containing BD as main ingredient can have potential for interaction with medications having similar or opposing activities. It is of therapeutic consideration that diuresis, vasodilation, and ACE inhibition are routinely used in cardiac complications and hypertensive crisis and in such cases a delicate balance has to be maintained for patients survival. So it could be advised that the persons with the above kind of cardiac complications should take the formulations containing BD under medical supervision. BD extracts have shown an anticonvulsant activity so it can potentiate the actions of anxiolytics especially benzodiazepines and barbiturates.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4053255/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 3
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about punarnava?"
+   ],
+   "claims": [],
+   "rejected": 0
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about punarnava?",
+    "What did studies in rats find about punarnava?"
+   ],
+   "claims": [],
+   "rejected": 5
+  },
+  "tradition": {
+   "questions": [
+    "What is punarnava traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, Boerhaavia diffusa is used for gastrointestinal, hepatoprotective, and gynecological indications.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4053255#001",
+       "title": "Phytochemical, therapeutic, and ethnopharmacological overview for a traditionally important herb: Boerhavia diffusa Linn",
+       "section": "1. Introduction",
+       "passage": "Boerhavia diffusa (BD) Linn. (Nyctaginaceae) is a well-known medicinal plant in traditional Indian medicine as well as other parts of world, for example, Southern American and African continent. Its various parts and especially roots have been used for gastrointestinal, hepatoprotective, and gynecological indications in above mentioned parts of the world and also throughout India. In ayurvedic texts, more than 35 formulations of different types contain it as major ingredient. In Ayurveda, BD has been classified as “rasayana” herb which is said to possess properties like antiaging, reestablishing youth, strengthening life and brain power, and disease prevention, all of which imply that they increase the resistance of the body against any onslaught, in other words, providing hepatoprotection and immunomodulation.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4053255/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Boerhaavia diffusa is used as a rejuvenator or 'Rasayan' for its anti-aging and antioxidant properties.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4053255#001",
+       "title": "Phytochemical, therapeutic, and ethnopharmacological overview for a traditionally important herb: Boerhavia diffusa Linn",
+       "section": "1. Introduction",
+       "passage": "Boerhavia diffusa (BD) Linn. (Nyctaginaceae) is a well-known medicinal plant in traditional Indian medicine as well as other parts of world, for example, Southern American and African continent. Its various parts and especially roots have been used for gastrointestinal, hepatoprotective, and gynecological indications in above mentioned parts of the world and also throughout India. In ayurvedic texts, more than 35 formulations of different types contain it as major ingredient. In Ayurveda, BD has been classified as “rasayana” herb which is said to possess properties like antiaging, reestablishing youth, strengthening life and brain power, and disease prevention, all of which imply that they increase the resistance of the body against any onslaught, in other words, providing hepatoprotection and immunomodulation.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4053255/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Boerhaavia diffusa is used in Ayurveda for disease prevention, strengthening life and brain power, and providing immunomodulation.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4053255#001",
+       "title": "Phytochemical, therapeutic, and ethnopharmacological overview for a traditionally important herb: Boerhavia diffusa Linn",
+       "section": "1. Introduction",
+       "passage": "Boerhavia diffusa (BD) Linn. (Nyctaginaceae) is a well-known medicinal plant in traditional Indian medicine as well as other parts of world, for example, Southern American and African continent. Its various parts and especially roots have been used for gastrointestinal, hepatoprotective, and gynecological indications in above mentioned parts of the world and also throughout India. In ayurvedic texts, more than 35 formulations of different types contain it as major ingredient. In Ayurveda, BD has been classified as “rasayana” herb which is said to possess properties like antiaging, reestablishing youth, strengthening life and brain power, and disease prevention, all of which imply that they increase the resistance of the body against any onslaught, in other words, providing hepatoprotection and immunomodulation.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4053255/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Boerhaavia diffusa is used for urinary disorders, including kidney troubles and urinary stones.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4053255#026",
+       "title": "Phytochemical, therapeutic, and ethnopharmacological overview for a traditionally important herb: Boerhavia diffusa Linn",
+       "section": "5. Pharmacological Activities > 5.6. Diuretic and Renal Activity",
+       "passage": "BD is a well-known diuretic and renoprotective plant in the traditional system of medicine. Studies approving diuretic and kidney stone dissolving properties of BD extracts along with the isolation of a diuretic alkaloid, punarnavine, describe the use of BD in urinary disorders. Formulations containing BD as the main ingredient are routinely used in ascites, anasarca, dropsy, kidney troubles, urinary stones, and swelling of the legs. In case of ascites, cirrhosis is the major cause which is followed by congestive heart failure. Diuretics are the first line of therapy in such cases because all of these diseases involve abnormalities in fluid dynamics in the body; however hepatoprotective activity of BD would be an added benefit in such a case. The use of BD could also be beneficial in congestive heart failure by means of decreasing cardiac load and ACE inhibitor activity.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4053255/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC10682173",
+   "title": "Ethnomedicinal values of Boerhaavia diffusa L. as a panacea against multiple human ailments: a state of art review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10682173/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC9097504",
+   "title": "Livogrit, a herbal formulation of Boerhavia diffusa, Phyllanthus niruri and Solanum nigrum reverses the thioacetamide induced hepatocellular toxicity in zebrafish model",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9097504/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC9105516",
+   "title": "Anti-Obesity Action of Boerhavia diffusa in Rats against High-Fat Diet-Induced Obesity by Blocking the Cannabinoid Receptors",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9105516/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC7132358",
+   "title": "Hepatoprotective Activity of BV-7310, a Proprietary Herbal Formulation of Phyllanthus niruri, Tephrosia purpurea, Boerhavia diffusa, and Andrographis paniculata, in Alcohol-Induced HepG2 Cells and Alcohol plus a Haloalkane, CCl4, Induced Liver Damage in Rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7132358/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC4005769",
+   "title": "Protective effect of Boerhaavia diffusa L. against mitochondrial dysfunction in angiotensin II induced hypertrophy in H9c2 cardiomyoblast cells",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4005769/",
+   "licence": "CC BY",
+   "year": "2014",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC4053255",
+   "title": "Phytochemical, therapeutic, and ethnopharmacological overview for a traditionally important herb: Boerhavia diffusa Linn",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4053255/",
+   "licence": "CC BY",
+   "year": "2014",
+   "evidence": "review"
+  }
+ ]
+}

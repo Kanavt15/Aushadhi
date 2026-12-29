@@ -1,0 +1,191 @@
+{
+ "plant": "vasaka",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does vasaka have?",
+    "Is vasaka safe in pregnancy or breastfeeding?",
+    "Can vasaka harm the liver?"
+   ],
+   "claims": [],
+   "rejected": 2
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about vasaka?"
+   ],
+   "claims": [],
+   "rejected": 4
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about vasaka?"
+   ],
+   "claims": [
+    {
+     "text": "In vitro studies found that vasicine from Adhatoda vasica leaves showed antimicrobial activity against E. coli and Bacillus badius.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC10099809#014",
+       "title": "Valorization of Adhatoda vasica leaves: Extraction, in vitro analyses and in silico approaches",
+       "section": "3. Results and discussion > 3.2. In vitro pharmacological evaluation > 3.2.7. In silico studies",
+       "passage": "The study against E. coli and Bacillus badius confirms the antibacterial activity of purified vasicine. A comparative antioxidant study of 30 different plants extracts using ABTS+ radical scavenging assay. Radical scavenging activities are very important due to the deleterious role of free radicals in food and in biological systems. The result of study showed significant reduction in concentration of ABTS+ due to scavenging property of vasicine, which supports our study results with vasicine. Antioxidant activity reflects that vasicine inhibited ABTS. The activity increases with the increase in the concentration/ dose of the compound. In FRAP assay, the percentage inhibition increased with the increasing concentration of vasicine. With an increase in the concentrations of vasicine, an increase in the DPPH free radical scavenging activity of vasicine was observed. Researchers Ali et al. investigated investigation of methanolic extract of A. vasica L. leaves by GC-MS and identified many bioactive constituents. A significant reduction in free radicals against DPPH was reported, which revealed the antioxidant potential of A. vasica leaves. Further, the scavenging action of vasicine on hydroxyl radical and H2O2 was observed to an appreciable extent and the inhibitory activity was increased with an increase in the concentration of vasicine. Denaturation of proteins is well-documented in inflammation. Vasicine was found to be effective in inhibiting heat-induced albumin denaturation.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10099809/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Animal or lab studies reported that vasicine from Adhatoda vasica had antioxidant properties, including scavenging ABTS+, DPPH, hydroxyl radicals, and hydrogen peroxide.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC10099809#000",
+       "title": "Valorization of Adhatoda vasica leaves: Extraction, in vitro analyses and in silico approaches",
+       "section": "Abstract",
+       "passage": "Adhatoda vasica (also called Vasaka) is a traditional medicinal herb used traditionally for the relief of cough, asthma, nasal congestion, bronchial inflammation, upper respiratory infections, bleeding disorders, skin diseases, leprosy, tuberculosis, diabetes, allergic conditions, rheumatism, tumor, and many more diseases. The present study aims to investigate the biological activities of vasicine, a potent alkaloid from A. vasica with different biological/ pharmacological assays and in silico techniques. Vasicine showed antimicrobial activity as evidenced fromthe colony-forming unit assay. It showed antioxidant activity in ABTS scavenging assay (IC50 = 11.5 μg/ml), ferric reducing power assay (IC50 = 15 μg/ml), DPPH radical scavenging assay (IC50 = 18.2 μg/ml), hydroxyl radical scavenging assay (IC50 = 22 μg/ml), and hydrogen peroxide assay (IC50 = 27.8 μg/ml). It also showed anti-inflammatory activity in proteinase inhibitory assay (IC50 = 76 μg/ml), BSA method (IC50 = 51.7 μg/ml), egg albumin method (IC50 = 53.2 μg/ml), and lipooxygenase inhibition assay (IC50 = 76 μg/ml). Vasicine showed antidiabetic activity in α-amylase inhibition assay (IC50 = 47.6 μg/ml), α-glucosidase inhibition assay (IC50 = 49.68 μg/ml), and non-enzymatic glycosylation of hemoglobin assay. It showed antiviral activity against HIV-protease (IC50 = 38.5 μg/ml). Vasicine also showed anticancer activity against lung cancer cells (IC50 = 46.5 μg/ml) and human fibroblast cells (IC50 = 82.5 μg/ml).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10099809/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC10099809#014",
+       "title": "Valorization of Adhatoda vasica leaves: Extraction, in vitro analyses and in silico approaches",
+       "section": "3. Results and discussion > 3.2. In vitro pharmacological evaluation > 3.2.7. In silico studies",
+       "passage": "The study against E. coli and Bacillus badius confirms the antibacterial activity of purified vasicine. A comparative antioxidant study of 30 different plants extracts using ABTS+ radical scavenging assay. Radical scavenging activities are very important due to the deleterious role of free radicals in food and in biological systems. The result of study showed significant reduction in concentration of ABTS+ due to scavenging property of vasicine, which supports our study results with vasicine. Antioxidant activity reflects that vasicine inhibited ABTS. The activity increases with the increase in the concentration/ dose of the compound. In FRAP assay, the percentage inhibition increased with the increasing concentration of vasicine. With an increase in the concentrations of vasicine, an increase in the DPPH free radical scavenging activity of vasicine was observed. Researchers Ali et al. investigated investigation of methanolic extract of A. vasica L. leaves by GC-MS and identified many bioactive constituents. A significant reduction in free radicals against DPPH was reported, which revealed the antioxidant potential of A. vasica leaves. Further, the scavenging action of vasicine on hydroxyl radical and H2O2 was observed to an appreciable extent and the inhibitory activity was increased with an increase in the concentration of vasicine. Denaturation of proteins is well-documented in inflammation. Vasicine was found to be effective in inhibiting heat-induced albumin denaturation.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10099809/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Laboratory research indicated that vasicine from Adhatoda vasica exhibited anti-inflammatory effects by inhibiting proteinase activity, BSA denaturation, egg albumin denaturation, and lipooxygenase activity.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC10099809#000",
+       "title": "Valorization of Adhatoda vasica leaves: Extraction, in vitro analyses and in silico approaches",
+       "section": "Abstract",
+       "passage": "Adhatoda vasica (also called Vasaka) is a traditional medicinal herb used traditionally for the relief of cough, asthma, nasal congestion, bronchial inflammation, upper respiratory infections, bleeding disorders, skin diseases, leprosy, tuberculosis, diabetes, allergic conditions, rheumatism, tumor, and many more diseases. The present study aims to investigate the biological activities of vasicine, a potent alkaloid from A. vasica with different biological/ pharmacological assays and in silico techniques. Vasicine showed antimicrobial activity as evidenced fromthe colony-forming unit assay. It showed antioxidant activity in ABTS scavenging assay (IC50 = 11.5 μg/ml), ferric reducing power assay (IC50 = 15 μg/ml), DPPH radical scavenging assay (IC50 = 18.2 μg/ml), hydroxyl radical scavenging assay (IC50 = 22 μg/ml), and hydrogen peroxide assay (IC50 = 27.8 μg/ml). It also showed anti-inflammatory activity in proteinase inhibitory assay (IC50 = 76 μg/ml), BSA method (IC50 = 51.7 μg/ml), egg albumin method (IC50 = 53.2 μg/ml), and lipooxygenase inhibition assay (IC50 = 76 μg/ml). Vasicine showed antidiabetic activity in α-amylase inhibition assay (IC50 = 47.6 μg/ml), α-glucosidase inhibition assay (IC50 = 49.68 μg/ml), and non-enzymatic glycosylation of hemoglobin assay. It showed antiviral activity against HIV-protease (IC50 = 38.5 μg/ml). Vasicine also showed anticancer activity against lung cancer cells (IC50 = 46.5 μg/ml) and human fibroblast cells (IC50 = 82.5 μg/ml).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10099809/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC10099809#015",
+       "title": "Valorization of Adhatoda vasica leaves: Extraction, in vitro analyses and in silico approaches",
+       "section": "3. Results and discussion > 3.2. In vitro pharmacological evaluation > 3.2.7. In silico studies",
+       "passage": "Inhibition of proteinase activity, BSA denaturation, egg albumin denaturation and lipooxygenase activity proved the anti-inflammatory activity of vasicine. Different studies on various plant extracts highlighted the role of vasicine to control hyperglycemia. Because of the inhibition of α-amylase and α-glucosidase vasicine could be used as a backup treatment for type-2 diabetes. As indicated by an increasing hemoglobin concentration in non-enzymatic glycosylation of hemoglobin assay, it can be observed that vasicine (in comparison to the standard drug) substantially inhibits hemoglobin glycosylation. The antidiabetic activity of vasicine has been reported for first time with this approach. The purified form of vasicine showed higher inhibition of HIV-protease. The present study confirmed that vasicine is an efficient inhibitor of HIV-protease. A. vasica was traditionally used to treat lung cancers via oral treatment. In the present study, a microscopic view of the MTT assay inferred that the cells were detached from the substance and they form a group in the medium. Vasicine exhibited cytotoxic effect against the lung cancer cell line. More than 50% inhibition of cell growth was observed. The cytotoxic effect was also observed against fibroblast cell lines. From this microscopic view of the MTT assay, inferred that the cells were connected to the substance and they are cannot form a group in the medium at a lower concentration.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10099809/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "In vitro experiments showed that vasicine from Adhatoda vasica had antidiabetic potential by inhibiting α-amylase and α-glucosidase, as well as reducing non-enzymatic glycosylation of hemoglobin.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC10099809#000",
+       "title": "Valorization of Adhatoda vasica leaves: Extraction, in vitro analyses and in silico approaches",
+       "section": "Abstract",
+       "passage": "Adhatoda vasica (also called Vasaka) is a traditional medicinal herb used traditionally for the relief of cough, asthma, nasal congestion, bronchial inflammation, upper respiratory infections, bleeding disorders, skin diseases, leprosy, tuberculosis, diabetes, allergic conditions, rheumatism, tumor, and many more diseases. The present study aims to investigate the biological activities of vasicine, a potent alkaloid from A. vasica with different biological/ pharmacological assays and in silico techniques. Vasicine showed antimicrobial activity as evidenced fromthe colony-forming unit assay. It showed antioxidant activity in ABTS scavenging assay (IC50 = 11.5 μg/ml), ferric reducing power assay (IC50 = 15 μg/ml), DPPH radical scavenging assay (IC50 = 18.2 μg/ml), hydroxyl radical scavenging assay (IC50 = 22 μg/ml), and hydrogen peroxide assay (IC50 = 27.8 μg/ml). It also showed anti-inflammatory activity in proteinase inhibitory assay (IC50 = 76 μg/ml), BSA method (IC50 = 51.7 μg/ml), egg albumin method (IC50 = 53.2 μg/ml), and lipooxygenase inhibition assay (IC50 = 76 μg/ml). Vasicine showed antidiabetic activity in α-amylase inhibition assay (IC50 = 47.6 μg/ml), α-glucosidase inhibition assay (IC50 = 49.68 μg/ml), and non-enzymatic glycosylation of hemoglobin assay. It showed antiviral activity against HIV-protease (IC50 = 38.5 μg/ml). Vasicine also showed anticancer activity against lung cancer cells (IC50 = 46.5 μg/ml) and human fibroblast cells (IC50 = 82.5 μg/ml).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10099809/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC10099809#015",
+       "title": "Valorization of Adhatoda vasica leaves: Extraction, in vitro analyses and in silico approaches",
+       "section": "3. Results and discussion > 3.2. In vitro pharmacological evaluation > 3.2.7. In silico studies",
+       "passage": "Inhibition of proteinase activity, BSA denaturation, egg albumin denaturation and lipooxygenase activity proved the anti-inflammatory activity of vasicine. Different studies on various plant extracts highlighted the role of vasicine to control hyperglycemia. Because of the inhibition of α-amylase and α-glucosidase vasicine could be used as a backup treatment for type-2 diabetes. As indicated by an increasing hemoglobin concentration in non-enzymatic glycosylation of hemoglobin assay, it can be observed that vasicine (in comparison to the standard drug) substantially inhibits hemoglobin glycosylation. The antidiabetic activity of vasicine has been reported for first time with this approach. The purified form of vasicine showed higher inhibition of HIV-protease. The present study confirmed that vasicine is an efficient inhibitor of HIV-protease. A. vasica was traditionally used to treat lung cancers via oral treatment. In the present study, a microscopic view of the MTT assay inferred that the cells were detached from the substance and they form a group in the medium. Vasicine exhibited cytotoxic effect against the lung cancer cell line. More than 50% inhibition of cell growth was observed. The cytotoxic effect was also observed against fibroblast cell lines. From this microscopic view of the MTT assay, inferred that the cells were connected to the substance and they are cannot form a group in the medium at a lower concentration.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10099809/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "tradition": {
+   "questions": [
+    "What is vasaka traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, the leaves of Adhatoda vasica are administered orally for bronchial asthma, colds, cough, whooping cough, dyspnea, fever, headache, phthisis, jaundice, and diarrhea.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC10696694#020",
+       "title": "Adhatoda vasica and Tinospora cordifolia extracts ameliorate clinical and molecular markers in mild COVID-19 patients: a randomized open-label three-armed study",
+       "section": "Discussion",
+       "passage": "According to WHO Clinical Progression Scale, all the patients recruited in the study were mild (scores ≤ 2). During the clinical trial, two patients progressed to the moderate stage. At the end of the trial, all the patients in each group reverted to score of zero, i.e., healthy, asymptomatic, and uninfected. Daily monitoring of oxygen saturation (SpO2) and respiratory rate revealed that none of the patients clinically progressed to higher stages or developed any complications. The heart rate, systolic, and diastolic blood pressure of patients remained normal throughout the trial period signifying the protective effect of Vasa and Guduchi on the cardiovascular system health during COVID-19. The leaves of AV are administered orally for bronchial asthma, colds, cough, whooping cough, dyspnea, fever, headache, phthisis, jaundice, and diarrhea. The decoction prepared from Adhatoda leaves possesses a soothing effect that helps to clear throat irritation and can also act as an expectorant.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10696694/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC10099809",
+   "title": "Valorization of Adhatoda vasica leaves: Extraction, in vitro analyses and in silico approaches",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10099809/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC10696694",
+   "title": "Adhatoda vasica and Tinospora cordifolia extracts ameliorate clinical and molecular markers in mild COVID-19 patients: a randomized open-label three-armed study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10696694/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC9737760",
+   "title": "In Vitro Anticancer Activity of Methanolic Extract of Justicia adhatoda Leaves with Special Emphasis on Human Breast Cancer Cell Line",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9737760/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC8342666",
+   "title": "In vitro anticancer activity of ethanol extract of Adhatoda vasica Nees on human ovarian cancer cell lines",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8342666/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5559387",
+   "title": "Concurrent production and relative quantification of vasicinone from in vivo and in vitro plant parts of Malabar nut (Adhatoda vasica Nees)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5559387/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

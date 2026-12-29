@@ -1,0 +1,212 @@
+{
+ "plant": "babul",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does babul have?",
+    "Is babul safe in pregnancy or breastfeeding?",
+    "Can babul harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "In vivo toxicity evaluation found that higher concentrations of Acacia nilotica leaf extract increased serum bilirubin and creatinine levels, which are indicators of possible kidney and liver stress.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC4223376#016",
+       "title": "In vitro protection of biological macromolecules against oxidative stress and in vivo toxicity evaluation of Acacia nilotica (L.) and ethyl gallate in rats",
+       "section": "Results and discussion > Biochemical analysis",
+       "passage": "Toxicity to the liver or kidney tissues has been reported for some phytotherapeutic products such as pyrrolizidine alkaloids, β-asarone, estragole etc.. The markers such as AST, ALT and ALP were evaluated for liver function. The presence of these enzymes in the cytosol or mitochondria indicates serious hepatocellular damage or changes in the membrane permeability. Figures 11 and 12 shows the levels of total bilirubin, creatinine and specific liver markers such as AST, ALT and ALP in the serum of control and experimental groups. The total serum bilirubin level was found to increase monotonically in proportion with the increase in concentration of the test substances in comparison with the control. Similarly, the creatinine level was also found to be elevated in the serum as the dose of the test substances increased. Creatinine is considered as a critical marker of damage for nephron function as it is eliminated by glomerular filtration.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4223376/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 3
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about babul?"
+   ],
+   "claims": [],
+   "rejected": 0
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about babul?"
+   ],
+   "claims": [
+    {
+     "text": "Animal and lab studies found that Acacia nilotica bark contains betulin, which showed strong antioxidant, anti-inflammatory, and anticancer activities in vitro.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC9174266#000",
+       "title": "Isolation, characterization and biological activities of betulin from Acacia nilotica bark",
+       "section": "Abstract",
+       "passage": "Medicinal plants are in use of humankind since ancient and still they are playing an important role in effective and safer natural drug delivery systems. Acacia nilotica (native of Egypt) commonly known as babul belongs to family Fabaceae, widely spread in India, Sri Lanka and Sudan. Being a common and important plant, using in many ways from fodder (shoots and leaves to animals) to dyeing (leather coloration) to medicine (root, bark, leaves, flower, gum, pods). The present study is focused on investigating the natural chemistry and important biological activities of the plant. Employing bioassay guided fractionation coupled with TLC and column chromatography, a pure fraction named AN-10 was isolated from ethyl acetate fraction of crude methanol extract which identified as “Betulin (Lupan-3ß,28-diol)” by Liebermann-Burchard test and structure elucidation by UV–Vis, NMR and MS techniques. A battery of in vitro biological assays for antioxidant, anti-inflammatory and anticancer were performed and betulin showed excellent potential in all assays. It was found that the inhibitory potential in all assays were dose dependent manner and after a range of concentration, the activities get leveled off with no further increase in activity.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9174266/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Acacia nilotica extracts demonstrated antibacterial activity against multidrug-resistant Staphylococcus aureus and Escherichia coli, with zones of inhibition between 18 and 23 mm.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC10609126#000",
+       "title": "Validating Interactions of Pathogenic Proteins of Staphylococcus aureus and E. coli with Phytochemicals of Ziziphus jujube and Acacia nilotica",
+       "section": "Abstract",
+       "passage": "This study focused on the assessment of the antimicrobial resistance of Staphylococcus aureus (S. aureus) and Escherichia coli (E. coli) isolated from bovine mastitis milk samples and the revealing anti-mastitis potential of phytocompounds of Ziziphus jujube and Acacia nilotica through molecular docking analysis. The mastitis milk samples were collected from various dairy farms for the isolation of the bacteria (S. aureus and E. coli) and their response to antibiotics. Ethanolic extracts of both plants were prepared. Their antibacterial activity was evaluated, and they were processed for phytochemical analysis after which, molecular docking analysis with pathogenic proteins of the bacteria was carried out. Parametric and non-parametric statistical analyses were performed to reach the conclusions of this study. The findings of the study revealed a higher drug resistance (≥40%) of E. coli against ampicillin, amikacin, and vancomycin, while S. aureus exhibited the highest resistance to ampicillin, erythromycin, and ciprofloxacin. The ethanolic extracts of the Ziziphus jujube and Acacia nilotica plants produced a ZOI between 18 and 23 mm against multidrug-resistant S. aureus and E. coli. Gas chromatography–mass spectrophotometry (GC–MS) was used to explore 15 phytocompounds from Ziziphus jujube and 18 phytocompounds from Acacia nilotica.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10609126/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Phenolic compounds in Acacia nilotica, such as gallic acid, quercetin, myricetin, rutin, kaempferol, catechin, epicatechin, ferulic acid, betulin, and umbelliferone, were identified through HPLC analysis.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC9174266#012",
+       "title": "Isolation, characterization and biological activities of betulin from Acacia nilotica bark",
+       "section": "Discussion",
+       "passage": "The HPLC based phenolic fingerprinting of methanol extract of A. nilotica showed the presence of many phenolic components such as gallic acid, quercetin, myricetin, rutin, kaempferol, catechin, epicatechin, ferulic acid, betulin and umbelliferone and are very significant to understand the relationship between the phenolic composition and bioactivities. The enrichment of the extract with polyphenols might responsible for the potent biological activities of the extract. Several previous studies have reported that these polyphenols exhibited strong antioxidative, anticancer, and anti-inflammatory activities–. The methanol extract of A. nilotica showed the highest amount of TPC (835 mg/g as GAE) which lead us for the chromatographic & spectroscopic analysis of methanol extract. The chromatographic analysis on precoated Kieselgel 60254 plate (0.2 mm thick; Merck, India), showed many spots of UV & iodine sensitive compounds. The repeated column chromatography of the fraction 54–156 (group 3) as shown in Fig. 2, resulted in the isolation of white amorphous powder which was positive in the Liebermann-Burchard test for triterpenoids (M+H]+ at m/z 443 & molecular formula C30H50O2). The NMR, Mass spectroscopy techniques and previous reports established the chemical structure of compound as Betulin (Lupan-3ß,28-diol).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9174266/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "tradition": {
+   "questions": [
+    "What is babul traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, Vachellia nilotica has been used to treat respiratory, gastrointestinal and urogenital ailments.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11678605#000",
+       "title": "The Acacia (Vachellia nilotica (L.) P.J.H. Hurter & Mabb.): Traditional Uses and Recent Advances on Its Pharmacological Attributes and Potential Activities",
+       "section": "Abstract",
+       "passage": "For thousands of years, Vachellia nilotica has been widely used as an herbal medicine to treat some diseases and symptoms, including respiratory, gastrointestinal and urogenital ailments. The present study was adapted to document and assemble existing information about V. nilotica and its evidence-based ethnopharmacological activities, with brief reviews on the description, geographical distribution, ecology, medical uses and phytochemistry. A literature review and information up to 2024 was performed in various scientific databases, including PubMed, Science Direct and Google Scholar. The keywords were “Acacia nilotica”, “Botany”, “ecology”, “Traditional uses”, “Phytochemistry”, “Polyphenols”, “Molecular docking”, “Ethnopharmacological activities” and “toxicity”, among others. V. nilotica has a wide range of uses, with low toxicity, reported in different countries. It can be infused into oils or tea or incorporated into paste, poultice and biscuits, used as an emollient, antidiarrheal, astringent and as an antidote for bite poisons. Glucose and lipid-lowering, anti-inflammatory, analgesic, antipyretic, antioxidant, antihypertensive, antibacterial, antifungal, antiviral and anthelmintic activities are the most prominent. Over 150 chemical components have been identified from V. nilotica that could be associated with its potential actions.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11678605/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Vachellia nilotica has been used as an emollient, antidiarrheal, astringent and antidote for bite poisons.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC11678605#000",
+       "title": "The Acacia (Vachellia nilotica (L.) P.J.H. Hurter & Mabb.): Traditional Uses and Recent Advances on Its Pharmacological Attributes and Potential Activities",
+       "section": "Abstract",
+       "passage": "For thousands of years, Vachellia nilotica has been widely used as an herbal medicine to treat some diseases and symptoms, including respiratory, gastrointestinal and urogenital ailments. The present study was adapted to document and assemble existing information about V. nilotica and its evidence-based ethnopharmacological activities, with brief reviews on the description, geographical distribution, ecology, medical uses and phytochemistry. A literature review and information up to 2024 was performed in various scientific databases, including PubMed, Science Direct and Google Scholar. The keywords were “Acacia nilotica”, “Botany”, “ecology”, “Traditional uses”, “Phytochemistry”, “Polyphenols”, “Molecular docking”, “Ethnopharmacological activities” and “toxicity”, among others. V. nilotica has a wide range of uses, with low toxicity, reported in different countries. It can be infused into oils or tea or incorporated into paste, poultice and biscuits, used as an emollient, antidiarrheal, astringent and as an antidote for bite poisons. Glucose and lipid-lowering, anti-inflammatory, analgesic, antipyretic, antioxidant, antihypertensive, antibacterial, antifungal, antiviral and anthelmintic activities are the most prominent. Over 150 chemical components have been identified from V. nilotica that could be associated with its potential actions.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11678605/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      },
+      {
+       "id": "PMC11678605#013",
+       "title": "The Acacia (Vachellia nilotica (L.) P.J.H. Hurter & Mabb.): Traditional Uses and Recent Advances on Its Pharmacological Attributes and Potential Activities",
+       "section": "6. Ethnomedicinal Uses",
+       "passage": "Using plant extracts in the therapy of human and animal diseases dates back to ancient traditions and has more recently triggered the interest of researchers. V. nilotica can be infused into oils or tea or incorporated into paste, poultice and biscuits, used as an emollient, antidiarrheal, astringent and as an antidote for bite poisons. Table 3 illustrates the main ethnomedicinal uses and dosage forms of V. nilotica.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11678605/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "traditional_use"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Vachellia nilotica has been used for the tanning of leather and as a dye for leather, wool, cotton and silk.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11678605#008",
+       "title": "The Acacia (Vachellia nilotica (L.) P.J.H. Hurter & Mabb.): Traditional Uses and Recent Advances on Its Pharmacological Attributes and Potential Activities",
+       "section": "4. Commercial Production Values",
+       "passage": "Tanning: V. nilotica has been traditionally used for the tanning of leather. The high tannin content in the pods and the cohesive molecular weight distribution of tannins provide good tanning properties through cross-linking capability with collagen by the formation of multiple hydrogen bonds. V. nilotica pods show high resistance to microbial activity and putrefaction. Dyes: Extracts from the bark, leaves and pods are used for dyeing leather, wool, cotton and silk. The dark brown color of V. nilotica and its dyeing properties are attributed to quercetin, acacetin and ellagitannins. Gum: The gum exudate from vachellia trees varies from pale yellow to black depending on the amount of tannin it contains. It is soluble in water and has unique emulsification, film-forming and encapsulation properties. It is used in foods, baked goods and sweetmeats. In pharmaceuticals, it can be a carrier in capsules and in high soluble fiber supplements. It is also used in water colors, emulsion prints, glues and inks. Timber: V. nilotica wood has easy mechanical and finishing properties, so it is suitable for furniture, wood decorations and shipbuilding. Fuel: V. nilotica is used for the production of biofuel as a renewable energy source.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11678605/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC11678605",
+   "title": "The Acacia (Vachellia nilotica (L.) P.J.H. Hurter & Mabb.): Traditional Uses and Recent Advances on Its Pharmacological Attributes and Potential Activities",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11678605/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC10609126",
+   "title": "Validating Interactions of Pathogenic Proteins of Staphylococcus aureus and E. coli with Phytochemicals of Ziziphus jujube and Acacia nilotica",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10609126/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC9174266",
+   "title": "Isolation, characterization and biological activities of betulin from Acacia nilotica bark",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9174266/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC7684731",
+   "title": "In vitro activities of Acacia nilotica (L.) Delile bark fractions against Oral Bacteria, Glucosyltransferase and as antioxidant",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7684731/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5703060",
+   "title": "Comparison of the in vitro anthelmintic effects of Acacia nilotica and Acacia raddiana",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5703060/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC4223376",
+   "title": "In vitro protection of biological macromolecules against oxidative stress and in vivo toxicity evaluation of Acacia nilotica (L.) and ethyl gallate in rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4223376/",
+   "licence": "CC BY",
+   "year": "2014",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+{
+ "plant": "tulsi",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does tulsi have?",
+    "Is tulsi safe in pregnancy or breastfeeding?",
+    "Can tulsi harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "Animal studies showed that prolonged consumption of Ocimum sanctum L. leaves reduced reproductive organ weights, sperm count and semen parameter values, but these changes may be reversed after discontinuation.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11678315#012",
+       "title": "Harnessing the Antibacterial, Anti-Diabetic and Anti-Carcinogenic Properties of Ocimum sanctum Linn (Tulsi)",
+       "section": "4. Pharmacological Activity > 4.5. Antifertility Agent",
+       "passage": "Ursolic acid, found in high concentrations in the leaves of O sanctum L., has the ability to inhibit estrogenic activity and acts as an antifertility drug. It has been demonstrated to reduce spermatogenesis in males and to impair ovum implantation in females, which makes it a promising and safe antifertility treatment option. In addition, feeding tests conducted over extended periods of time on animal models demonstrated significant reductions in reproductive organ weights, sperm count and semen parameter values. However, it is notable that these alterations may be reversed, as shown by successful pregnancies in female rabbits after they stopped consuming O. sanctum L. leaves for a month. This demonstrates that the nature of these changes can be reversed. It is necessary to conduct additional studies in order to investigate the mechanisms and therapeutic applications of O. sanctum L. and the ursolic acid that makes up its active component in the context of infertility therapies.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11678315/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 5
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about tulsi?"
+   ],
+   "claims": [
+    {
+     "text": "Studies found that tulsi may help improve immune response in humans.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC5376420#012",
+       "title": "The Clinical Efficacy and Safety of Tulsi in Humans: A Systematic Review of the Literature",
+       "section": "3. Results > 3.5. Immunomodulation and Inflammation",
+       "passage": "Enhanced immune response was reported in five clinical studies. A small randomized double-blind, and placebo-controlled trial found increased immune response with increased Natural Killer (NK) and T-helper cells in healthy adult participants compared to placebo volunteers after 4 weeks of 300 mg or ethanolic tulsi leaf extract daily taken before food. Another 2-week controlled randomized study in which young adult volunteers were provided with nutrition bars fortified with 1 g of ethanolic tulsi leaf extract found that compared to control participants, the intervention group had significantly improved VO2 max, less fatigue, reduced Creatine Kinase, and improved immune response to viral infection as indicated by reduced load of human herpesvirus 6 in saliva. Two clinical trials studied the effect of daily administration of 10 g of an aqueous extract of fresh tulsi leaves in patients with acute viral infections, with a study on patients with acute viral encephalitis reporting increased survival after 4 weeks in the tulsi group compared to a group given dexamethasone and a study on viral hepatitis reporting symptomatic improvement after 2 weeks. A further study of asthmatic patients found that 500 mg of dried tulsi leaves taken three times daily improved vital capacity and provided relief of asthmatic symptoms within 3 days.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5376420/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "Some studies suggest that tulsi might have positive effects on metabolic disorders such as diabetes and obesity.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC5376420#008",
+       "title": "The Clinical Efficacy and Safety of Tulsi in Humans: A Systematic Review of the Literature",
+       "section": "3. Results > 3.4. Metabolic Disorders",
+       "passage": "Seventeen clinical trials reported on metabolic conditions with ten studies reporting on type 2 diabetes or metabolic syndrome with measures of blood glucose, lipids, and blood pressure, yet only one study reported on the clinical symptoms associated with type 2 diabetes such as polydipsia, polyphagia, polyuria, sweating, fatigue, burning feet, itching, and headache. In addition one study reported on obesity and two studies on uric acid changes in participants with gouty arthritis. Six of the identified trials on metabolic conditions were randomized clinical trials with placebo controls. In addition, eight studies were of 2–5 weeks duration, three were of 6–8 weeks, and six were of 12-13 weeks. When the duration of the tulsi intervention was increased from 4-5 weeks to 12-13 weeks there was a more dramatic reduction in fasting blood glucose (FBG) and postprandial glucose (PPG) compared to controls. In particular, HbA1c (35.8%) significantly decreased when tulsi was added as adjunct therapy to hypoglycemic medication compared to drug medication alone.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5376420/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "Tulsi was associated with improvements in blood glucose levels, lipid profiles, and blood pressure in some clinical trials.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC5376420#006",
+       "title": "The Clinical Efficacy and Safety of Tulsi in Humans: A Systematic Review of the Literature",
+       "section": "3. Results > 3.2. Effectiveness and Safety Evaluation",
+       "passage": "The most common outcome measurements were related to blood glucose levels (8 studies), lipid profile (6 studies), blood pressure (6 studies), immune response (6 studies), and neurocognitive changes (4 studies). Other outcomes included mood (3 studies), fatigue (2 studies), uric acid levels (2 studies), diabetes secondary symptoms (1 study), and sleep (1 study). Fifteen of the 24 included studies reported no adverse events and eight studies did not describe or refer to any adverse events. Only one study that used tulsi leaf extract as 250 mg capsule taken before meals twice daily in 16 obese adults reported the occurrence of occasional nausea.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5376420/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "systematic_review"
+      },
+      {
+       "id": "PMC5376420#008",
+       "title": "The Clinical Efficacy and Safety of Tulsi in Humans: A Systematic Review of the Literature",
+       "section": "3. Results > 3.4. Metabolic Disorders",
+       "passage": "Seventeen clinical trials reported on metabolic conditions with ten studies reporting on type 2 diabetes or metabolic syndrome with measures of blood glucose, lipids, and blood pressure, yet only one study reported on the clinical symptoms associated with type 2 diabetes such as polydipsia, polyphagia, polyuria, sweating, fatigue, burning feet, itching, and headache. In addition one study reported on obesity and two studies on uric acid changes in participants with gouty arthritis. Six of the identified trials on metabolic conditions were randomized clinical trials with placebo controls. In addition, eight studies were of 2–5 weeks duration, three were of 6–8 weeks, and six were of 12-13 weeks. When the duration of the tulsi intervention was increased from 4-5 weeks to 12-13 weeks there was a more dramatic reduction in fasting blood glucose (FBG) and postprandial glucose (PPG) compared to controls. In particular, HbA1c (35.8%) significantly decreased when tulsi was added as adjunct therapy to hypoglycemic medication compared to drug medication alone.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5376420/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "Most studies reported no significant adverse events when tulsi was used by humans.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC5376420#006",
+       "title": "The Clinical Efficacy and Safety of Tulsi in Humans: A Systematic Review of the Literature",
+       "section": "3. Results > 3.2. Effectiveness and Safety Evaluation",
+       "passage": "The most common outcome measurements were related to blood glucose levels (8 studies), lipid profile (6 studies), blood pressure (6 studies), immune response (6 studies), and neurocognitive changes (4 studies). Other outcomes included mood (3 studies), fatigue (2 studies), uric acid levels (2 studies), diabetes secondary symptoms (1 study), and sleep (1 study). Fifteen of the 24 included studies reported no adverse events and eight studies did not describe or refer to any adverse events. Only one study that used tulsi leaf extract as 250 mg capsule taken before meals twice daily in 16 obese adults reported the occurrence of occasional nausea.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5376420/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "systematic_review"
+      },
+      {
+       "id": "PMC5376420#000",
+       "title": "The Clinical Efficacy and Safety of Tulsi in Humans: A Systematic Review of the Literature",
+       "section": "Abstract",
+       "passage": "Tulsi, also known as holy basil, is indigenous to the Indian continent and highly revered for its medicinal uses within the Ayurvedic and Siddha medical systems. Many in vitro, animal and human studies attest to tulsi having multiple therapeutic actions including adaptogenic, antimicrobial, anti-inflammatory, cardioprotective, and immunomodulatory effects, yet to date there are no systematic reviews of human research on tulsi's clinical efficacy and safety. We conducted a comprehensive literature review of human studies that reported on a clinical outcome after ingestion of tulsi. We searched for studies published in books, theses, conference proceedings, and electronic databases including Cochrane Library, Google Scholar, Embase, Medline, PubMed, Science Direct, and Indian Medical databases. A total of 24 studies were identified that reported therapeutic effects on metabolic disorders, cardiovascular disease, immunity, and neurocognition. All studies reported favourable clinical outcomes with no studies reporting any significant adverse events. The reviewed studies reinforce traditional uses and suggest tulsi is an effective treatment for lifestyle-related chronic diseases including diabetes, metabolic syndrome, and psychological stress. Further studies are required to explore mechanisms of action, clarify the dosage and dose form, and determine the populations most likely to benefit from tulsi's therapeutic effects.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5376420/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "systematic_review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about tulsi?"
+   ],
+   "claims": [
+    {
+     "text": "Animal studies found that hydroalcoholic extract of Tulsi (Ocimum sanctum) showed more significant hepatoprotective effects than alcoholic extracts against galactosamine-induced toxicity in rats.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC10582332#000",
+       "title": "Hepatoprotective effects of bioactive compounds from traditional herb Tulsi (Ocimum sanctum Linn) against galactosamine-induced hepatotoxicity in rats",
+       "section": "Abstract",
+       "passage": "Ocimum sanctum L. (Tulsi; Family: libiaceae), also known as “The Queen of herbs” or “Holy Basil,” is an omnipresent, multipurpose plant that has been used in folk medicine of many countries as a remedy against several pathological conditions, including anticancer, antidiabetic, cardio-protective, antispasmodic, diaphoretic, and adaptogenic actions. This study aims to assess O. sanctum L.’s hepatoprotective potential against galactosamine-induced toxicity, as well as investigate bioactive compounds in each extract and identify serum metabolites. The extraction of O. sanctum L as per Ayurveda was simultaneously standardized and quantified for biochemical markers: rutin, ellagic acid, kaempferol, caffeic acid, quercetin, and epicatechin by HPTLC. Hepatotoxicity was induced albino adult rats by intra-peritoneal injection of galactosamine (400 mg/kg). The quantified hydroalcoholic and alcoholic extract of O. sanctum L (100 and 200 mg/kg body weight/day) were compared for evaluation of hepatoprotective potential, which were assessed in terms of reduction in histological damage, change in serum enzymes such as AST, ALT, ALP and increase TBARS. Twenty chemical constituents of serum metabolites of O. sanctum were identified and characterized based on matching recorded mass spectra by GC-MS with those obtained from the library-Wiley/NIST.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10582332/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC10582332#009",
+       "title": "Hepatoprotective effects of bioactive compounds from traditional herb Tulsi (Ocimum sanctum Linn) against galactosamine-induced hepatotoxicity in rats",
+       "section": "3 Results and discussion > 3.2 Histopathological observation",
+       "passage": "Following histology, the normal control animals’ livers had a well-defined central vein, a well-preserved cytoplasm, and a conspicuous nucleus and nucleolus. The galactosamine-treated animals’ liver sections revealed severely toxic liver cells that had necrotic liver cells, focal hemorrhages in the periportal region, inflammatory cell collection, and distributed inflammation throughout the liver parenchyma. The hepatic cells with a well-preserved cytoplasm revealed that the O. sanctum hydroalcoholic extracts appeared to be more significant than the other extracts for the avoidance of galactosamine toxicity. Silymarin also defended against the hepatic alterations induced by galactosamine. Further, the hepatotoxic galactosamine-treated rats’ liver sections underwent a histological analysis, which revealed a clear inflammatory cell infiltration around the portal triad. In the periportal region, it was found that there were necrotic liver cells and localized bleeding. However, the absence of necrosis and the development of normal hepatic cells in the liver sections of the rats given silymarin and the alcoholic and hydroalcoholic extracts of O. sanctum in various groups indicated signals of protection at a significant level. Figure 3 shows a histopathologic segment of liver (400X) stained with hematoxylin and eosin to reveal the cell nucleus and cytoplasm with extracellular matrix in purple blue and pink colours, respectively.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10582332/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC10582332#008",
+       "title": "Hepatoprotective effects of bioactive compounds from traditional herb Tulsi (Ocimum sanctum Linn) against galactosamine-induced hepatotoxicity in rats",
+       "section": "3 Results and discussion > 3.1 Effect of different extracts of O. sanctum on biochemical parameters in rats",
+       "passage": "The present study showed that analyzed biochemical markers, which included AST, ALT, ALP, and TBARS Figures 1A–D respectively, were found to be considerably higher in galactosamine-treated rat compared to the normal control group (p < 0.01) There was also a substantial drop in SOD, CAT, and glutathione Figures 2A–C respectively levels in the tissue (p > 0.05). Hydroalcoholic extract was found to be more effective than ethanolic extracts. Figures 1, 2 shows the effect of alcoholic, hydroalcoholic and silymarin pretreatment on biochemical parameters of galactosamine-intoxicated rats. Previous study, only O. sanctum extract has been reported to have hepatoprotective activity against paracetamol-induced liver damage in Albino rats. The hepatoprotective and antioxidant activities of the crude fractions of the endophytic fungi of O. sanctum in rats were reported by revealed that only crude extracts are responsible for activity but did not isolate active ingredients. Present investigation, the hepatoprotection may be attributable to numerous bioactive active moieties discovered in high concentrations in the hydroalcoholic extract of O. sanctum. Such moieties include bioactive compounds were simultaneously quantified using HPTLC. Bioactive active moieties act as potent free radical scavenging ability of hydroalcoholic extract provides evidence for the role of tannins and flavonoids as potential secondary metabolite responsible for hepatoprotection.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10582332/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC10582332#017",
+       "title": "Hepatoprotective effects of bioactive compounds from traditional herb Tulsi (Ocimum sanctum Linn) against galactosamine-induced hepatotoxicity in rats",
+       "section": "4 Conclusion",
+       "passage": "The recommended HPTLC method is unique, as it documents the first time that bioactive compounds in O. sanctum (Linn) were identified and quantified using a single solvent system. Feeding experiments were carried out with various concentrations (100 and 200 mg/kg, b w) of alcoholic and aqueous–alcoholic extracts (50%) of selected medicinal plants, and the identification of serum metabolites from the extract-fed rats was carried out using GC-MS. It might be concluded that the metabolites of the serum extract contain a lot of fatty and aliphatic compounds not responsible for hepatoprotective activity. The impact of pretreatment with the alcoholic and hydroalcoholic extracts of O. sanctum and silymarin on the biochemical parameters of the rats’ given galactosamine intoxication was examined. According to the findings, the hydroalcoholic extract had a greater hepatoprotective effect than the alcoholic extracts. The hydroalcoholic extract was fractionated into petroleum ether, ethyl acetate, chloroform, and water based on polarity. O. sanctum’s ethyl acetate fraction had more hepatoprotective effects than the other fractions. Hence, it was concluded that ethyl acetate is the best fraction for vacuum liquid chromatography. Our research reveals that bioactive compounds extracted from O. sanctum provide significant protective benefits against hepatotoxicity caused by galactosamine. This might be a result of the antioxidant and membrane-stabilizing properties of these chemicals.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10582332/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "In laboratory studies, the ethyl acetate fraction of Tulsi was found to have more hepatoprotective activity than other fractions against CCl4-induced hepatotoxicity in Chang liver cells.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC10582332#013",
+       "title": "Hepatoprotective effects of bioactive compounds from traditional herb Tulsi (Ocimum sanctum Linn) against galactosamine-induced hepatotoxicity in rats",
+       "section": "3 Results and discussion > 3.5 Hepatoprotective activity of fractionated extracts of O. sanctum",
+       "passage": "investigated cytotoxicity assay of O. sanctum extract on leukemic cell lines: A preliminary in-vitro study. We are looking into the cytotoxicity of extracts against Chang liver cells. Drugs concentrations ranging from 100 to 1000 μg/ml were used to evaluate the percentage growth inhibition of the drugs on cell lines. The drug sample exhibited a CTC50 value greater than 1000 μg/ml (concentration required to inhibit viability by 50%). We assessed the hepatoprotective activity of several O. sanctum fractions based on polarity and studied the activity in each phase (hexane, chloroform, and ethyl acetate) as well as against CCl4-induced hepatotoxicity. The CCL4 treatment of Chang liver cells resulted in a considerable drop in cell viability. When compared to the other fractions, treatment with the ethyl acetate soluble fractions showed more significant dose-dependent protection against cell damage brought on by CCL4 exposure. The results are presented using the formula mean standard error mean (S.E.M.). Figure 5 shows the percentage of protection graphically.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10582332/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Laboratory studies identified several bioactive compounds in Tulsi, including rutin, ellagic acid, kaempferol, caffeic acid, quercetin, and epicatechin, which may contribute to its hepatoprotective effects.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC10582332#000",
+       "title": "Hepatoprotective effects of bioactive compounds from traditional herb Tulsi (Ocimum sanctum Linn) against galactosamine-induced hepatotoxicity in rats",
+       "section": "Abstract",
+       "passage": "Ocimum sanctum L. (Tulsi; Family: libiaceae), also known as “The Queen of herbs” or “Holy Basil,” is an omnipresent, multipurpose plant that has been used in folk medicine of many countries as a remedy against several pathological conditions, including anticancer, antidiabetic, cardio-protective, antispasmodic, diaphoretic, and adaptogenic actions. This study aims to assess O. sanctum L.’s hepatoprotective potential against galactosamine-induced toxicity, as well as investigate bioactive compounds in each extract and identify serum metabolites. The extraction of O. sanctum L as per Ayurveda was simultaneously standardized and quantified for biochemical markers: rutin, ellagic acid, kaempferol, caffeic acid, quercetin, and epicatechin by HPTLC. Hepatotoxicity was induced albino adult rats by intra-peritoneal injection of galactosamine (400 mg/kg). The quantified hydroalcoholic and alcoholic extract of O. sanctum L (100 and 200 mg/kg body weight/day) were compared for evaluation of hepatoprotective potential, which were assessed in terms of reduction in histological damage, change in serum enzymes such as AST, ALT, ALP and increase TBARS. Twenty chemical constituents of serum metabolites of O. sanctum were identified and characterized based on matching recorded mass spectra by GC-MS with those obtained from the library-Wiley/NIST.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10582332/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC10582332#008",
+       "title": "Hepatoprotective effects of bioactive compounds from traditional herb Tulsi (Ocimum sanctum Linn) against galactosamine-induced hepatotoxicity in rats",
+       "section": "3 Results and discussion > 3.1 Effect of different extracts of O. sanctum on biochemical parameters in rats",
+       "passage": "The present study showed that analyzed biochemical markers, which included AST, ALT, ALP, and TBARS Figures 1A–D respectively, were found to be considerably higher in galactosamine-treated rat compared to the normal control group (p < 0.01) There was also a substantial drop in SOD, CAT, and glutathione Figures 2A–C respectively levels in the tissue (p > 0.05). Hydroalcoholic extract was found to be more effective than ethanolic extracts. Figures 1, 2 shows the effect of alcoholic, hydroalcoholic and silymarin pretreatment on biochemical parameters of galactosamine-intoxicated rats. Previous study, only O. sanctum extract has been reported to have hepatoprotective activity against paracetamol-induced liver damage in Albino rats. The hepatoprotective and antioxidant activities of the crude fractions of the endophytic fungi of O. sanctum in rats were reported by revealed that only crude extracts are responsible for activity but did not isolate active ingredients. Present investigation, the hepatoprotection may be attributable to numerous bioactive active moieties discovered in high concentrations in the hydroalcoholic extract of O. sanctum. Such moieties include bioactive compounds were simultaneously quantified using HPTLC. Bioactive active moieties act as potent free radical scavenging ability of hydroalcoholic extract provides evidence for the role of tannins and flavonoids as potential secondary metabolite responsible for hepatoprotection.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10582332/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC10582332#017",
+       "title": "Hepatoprotective effects of bioactive compounds from traditional herb Tulsi (Ocimum sanctum Linn) against galactosamine-induced hepatotoxicity in rats",
+       "section": "4 Conclusion",
+       "passage": "The recommended HPTLC method is unique, as it documents the first time that bioactive compounds in O. sanctum (Linn) were identified and quantified using a single solvent system. Feeding experiments were carried out with various concentrations (100 and 200 mg/kg, b w) of alcoholic and aqueous–alcoholic extracts (50%) of selected medicinal plants, and the identification of serum metabolites from the extract-fed rats was carried out using GC-MS. It might be concluded that the metabolites of the serum extract contain a lot of fatty and aliphatic compounds not responsible for hepatoprotective activity. The impact of pretreatment with the alcoholic and hydroalcoholic extracts of O. sanctum and silymarin on the biochemical parameters of the rats’ given galactosamine intoxication was examined. According to the findings, the hydroalcoholic extract had a greater hepatoprotective effect than the alcoholic extracts. The hydroalcoholic extract was fractionated into petroleum ether, ethyl acetate, chloroform, and water based on polarity. O. sanctum’s ethyl acetate fraction had more hepatoprotective effects than the other fractions. Hence, it was concluded that ethyl acetate is the best fraction for vacuum liquid chromatography. Our research reveals that bioactive compounds extracted from O. sanctum provide significant protective benefits against hepatotoxicity caused by galactosamine. This might be a result of the antioxidant and membrane-stabilizing properties of these chemicals.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10582332/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Animal studies showed that Tulsi treatment reduced oxidative stress markers and increased antioxidant enzyme levels in rats with galactosamine-induced hepatotoxicity.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC10582332#000",
+       "title": "Hepatoprotective effects of bioactive compounds from traditional herb Tulsi (Ocimum sanctum Linn) against galactosamine-induced hepatotoxicity in rats",
+       "section": "Abstract",
+       "passage": "Ocimum sanctum L. (Tulsi; Family: libiaceae), also known as “The Queen of herbs” or “Holy Basil,” is an omnipresent, multipurpose plant that has been used in folk medicine of many countries as a remedy against several pathological conditions, including anticancer, antidiabetic, cardio-protective, antispasmodic, diaphoretic, and adaptogenic actions. This study aims to assess O. sanctum L.’s hepatoprotective potential against galactosamine-induced toxicity, as well as investigate bioactive compounds in each extract and identify serum metabolites. The extraction of O. sanctum L as per Ayurveda was simultaneously standardized and quantified for biochemical markers: rutin, ellagic acid, kaempferol, caffeic acid, quercetin, and epicatechin by HPTLC. Hepatotoxicity was induced albino adult rats by intra-peritoneal injection of galactosamine (400 mg/kg). The quantified hydroalcoholic and alcoholic extract of O. sanctum L (100 and 200 mg/kg body weight/day) were compared for evaluation of hepatoprotective potential, which were assessed in terms of reduction in histological damage, change in serum enzymes such as AST, ALT, ALP and increase TBARS. Twenty chemical constituents of serum metabolites of O. sanctum were identified and characterized based on matching recorded mass spectra by GC-MS with those obtained from the library-Wiley/NIST.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10582332/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC10582332#008",
+       "title": "Hepatoprotective effects of bioactive compounds from traditional herb Tulsi (Ocimum sanctum Linn) against galactosamine-induced hepatotoxicity in rats",
+       "section": "3 Results and discussion > 3.1 Effect of different extracts of O. sanctum on biochemical parameters in rats",
+       "passage": "The present study showed that analyzed biochemical markers, which included AST, ALT, ALP, and TBARS Figures 1A–D respectively, were found to be considerably higher in galactosamine-treated rat compared to the normal control group (p < 0.01) There was also a substantial drop in SOD, CAT, and glutathione Figures 2A–C respectively levels in the tissue (p > 0.05). Hydroalcoholic extract was found to be more effective than ethanolic extracts. Figures 1, 2 shows the effect of alcoholic, hydroalcoholic and silymarin pretreatment on biochemical parameters of galactosamine-intoxicated rats. Previous study, only O. sanctum extract has been reported to have hepatoprotective activity against paracetamol-induced liver damage in Albino rats. The hepatoprotective and antioxidant activities of the crude fractions of the endophytic fungi of O. sanctum in rats were reported by revealed that only crude extracts are responsible for activity but did not isolate active ingredients. Present investigation, the hepatoprotection may be attributable to numerous bioactive active moieties discovered in high concentrations in the hydroalcoholic extract of O. sanctum. Such moieties include bioactive compounds were simultaneously quantified using HPTLC. Bioactive active moieties act as potent free radical scavenging ability of hydroalcoholic extract provides evidence for the role of tannins and flavonoids as potential secondary metabolite responsible for hepatoprotection.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10582332/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "tradition": {
+   "questions": [
+    "What is tulsi traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, Tulsi is used to treat epilepsy, asthma or dyspnea, hiccups, congestion, skin and hematological diseases, parasite infections, neuralgia, migraines, wounds, inflammation, and dental issues.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11678315#004",
+       "title": "Harnessing the Antibacterial, Anti-Diabetic and Anti-Carcinogenic Properties of Ocimum sanctum Linn (Tulsi)",
+       "section": "1. Introduction",
+       "passage": "A number of studies revealed that the plant has been used historically to treat epilepsy, asthma or dyspnea, hiccups, congestion, skin and hematological diseases, parasite infections, neuralgia, migraines, wounds, inflammation, and dental issues (Table 1). Its medicinal properties make it a valuable resource for addressing a vast array of health issues across cultures. The leaf juice is reportedly used in traditional medicine to treat earaches, while the root and stems are employed to treat serpent and insect bites. In Ayurvedic treatments for malaria, poisoning, gastrointestinal issues, colds and gastric problems, O. sanctum L. extracts have been utilized. Tulsi, with its numerous secondary metabolites, essential oils and therapeutic properties, has influenced numerous facets of human existence, including dietary customs. Bioactive compounds such as camphor, eucalyptol, eugenol, alpha-bisabolene, beta-bisabolene and beta-caryophyllene are abundant in Tulsi essential oil. It is believed that these compounds are responsible for the antimicrobial properties of leaf extracts. It has been demonstrated that Tulsi leaves, which contain high concentrations of eugenol, have anticancer properties. Eugenol exerts its antitumor effects via a variety of mechanisms in a variety of malignancies. For health benefits, O. sanctum L. fresh leaves, dried powder and herbal tea are ingested. Additionally, dried Tulsi leaves have been used for centuries to repel insects from stored cereals.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11678315/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, the leaf juice of Tulsi is used to treat earaches.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11678315#004",
+       "title": "Harnessing the Antibacterial, Anti-Diabetic and Anti-Carcinogenic Properties of Ocimum sanctum Linn (Tulsi)",
+       "section": "1. Introduction",
+       "passage": "A number of studies revealed that the plant has been used historically to treat epilepsy, asthma or dyspnea, hiccups, congestion, skin and hematological diseases, parasite infections, neuralgia, migraines, wounds, inflammation, and dental issues (Table 1). Its medicinal properties make it a valuable resource for addressing a vast array of health issues across cultures. The leaf juice is reportedly used in traditional medicine to treat earaches, while the root and stems are employed to treat serpent and insect bites. In Ayurvedic treatments for malaria, poisoning, gastrointestinal issues, colds and gastric problems, O. sanctum L. extracts have been utilized. Tulsi, with its numerous secondary metabolites, essential oils and therapeutic properties, has influenced numerous facets of human existence, including dietary customs. Bioactive compounds such as camphor, eucalyptol, eugenol, alpha-bisabolene, beta-bisabolene and beta-caryophyllene are abundant in Tulsi essential oil. It is believed that these compounds are responsible for the antimicrobial properties of leaf extracts. It has been demonstrated that Tulsi leaves, which contain high concentrations of eugenol, have anticancer properties. Eugenol exerts its antitumor effects via a variety of mechanisms in a variety of malignancies. For health benefits, O. sanctum L. fresh leaves, dried powder and herbal tea are ingested. Additionally, dried Tulsi leaves have been used for centuries to repel insects from stored cereals.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11678315/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, the root and stems of Tulsi are employed to treat serpent and insect bites.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11678315#004",
+       "title": "Harnessing the Antibacterial, Anti-Diabetic and Anti-Carcinogenic Properties of Ocimum sanctum Linn (Tulsi)",
+       "section": "1. Introduction",
+       "passage": "A number of studies revealed that the plant has been used historically to treat epilepsy, asthma or dyspnea, hiccups, congestion, skin and hematological diseases, parasite infections, neuralgia, migraines, wounds, inflammation, and dental issues (Table 1). Its medicinal properties make it a valuable resource for addressing a vast array of health issues across cultures. The leaf juice is reportedly used in traditional medicine to treat earaches, while the root and stems are employed to treat serpent and insect bites. In Ayurvedic treatments for malaria, poisoning, gastrointestinal issues, colds and gastric problems, O. sanctum L. extracts have been utilized. Tulsi, with its numerous secondary metabolites, essential oils and therapeutic properties, has influenced numerous facets of human existence, including dietary customs. Bioactive compounds such as camphor, eucalyptol, eugenol, alpha-bisabolene, beta-bisabolene and beta-caryophyllene are abundant in Tulsi essential oil. It is believed that these compounds are responsible for the antimicrobial properties of leaf extracts. It has been demonstrated that Tulsi leaves, which contain high concentrations of eugenol, have anticancer properties. Eugenol exerts its antitumor effects via a variety of mechanisms in a variety of malignancies. For health benefits, O. sanctum L. fresh leaves, dried powder and herbal tea are ingested. Additionally, dried Tulsi leaves have been used for centuries to repel insects from stored cereals.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11678315/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Tulsi is used in Ayurvedic treatments for malaria, poisoning, gastrointestinal issues, colds and gastric problems.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11678315#004",
+       "title": "Harnessing the Antibacterial, Anti-Diabetic and Anti-Carcinogenic Properties of Ocimum sanctum Linn (Tulsi)",
+       "section": "1. Introduction",
+       "passage": "A number of studies revealed that the plant has been used historically to treat epilepsy, asthma or dyspnea, hiccups, congestion, skin and hematological diseases, parasite infections, neuralgia, migraines, wounds, inflammation, and dental issues (Table 1). Its medicinal properties make it a valuable resource for addressing a vast array of health issues across cultures. The leaf juice is reportedly used in traditional medicine to treat earaches, while the root and stems are employed to treat serpent and insect bites. In Ayurvedic treatments for malaria, poisoning, gastrointestinal issues, colds and gastric problems, O. sanctum L. extracts have been utilized. Tulsi, with its numerous secondary metabolites, essential oils and therapeutic properties, has influenced numerous facets of human existence, including dietary customs. Bioactive compounds such as camphor, eucalyptol, eugenol, alpha-bisabolene, beta-bisabolene and beta-caryophyllene are abundant in Tulsi essential oil. It is believed that these compounds are responsible for the antimicrobial properties of leaf extracts. It has been demonstrated that Tulsi leaves, which contain high concentrations of eugenol, have anticancer properties. Eugenol exerts its antitumor effects via a variety of mechanisms in a variety of malignancies. For health benefits, O. sanctum L. fresh leaves, dried powder and herbal tea are ingested. Additionally, dried Tulsi leaves have been used for centuries to repel insects from stored cereals.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11678315/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC12430141",
+   "title": "The Neuroprotective Potential of Ocimum Plant Species: Seasoning the Mind with Sweet and Holy Basil",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12430141/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC11521583",
+   "title": "A Comprehensive Review of the Phytochemical Constituents and Bioactivities of Ocimum tenuiflorum",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11521583/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC11678315",
+   "title": "Harnessing the Antibacterial, Anti-Diabetic and Anti-Carcinogenic Properties of Ocimum sanctum Linn (Tulsi)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11678315/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC10582332",
+   "title": "Hepatoprotective effects of bioactive compounds from traditional herb Tulsi (Ocimum sanctum Linn) against galactosamine-induced hepatotoxicity in rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10582332/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC9524226",
+   "title": "A randomized, double-blind, placebo-controlled trial investigating the effects of an Ocimum tenuiflorum (Holy Basil) extract (HolixerTM) on stress, mood, and sleep in adults experiencing stress",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9524226/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC7896914",
+   "title": "The protective effect of Ocimum sanctum leaf extract against lead acetate-induced nephrotoxicity and hepatotoxicity in mice (Mus musculus)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7896914/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC8400819",
+   "title": "An In Vitro Anti-Cancer Activity of Ocimum tenuiflorum Essential Oil by Inducing Apoptosis in Human Gastric Cancer Cell Line",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8400819/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6023537",
+   "title": "Beneficial Effect of Ocimum sanctum (Linn) against Monocrotaline-Induced Pulmonary Hypertension in Rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6023537/",
+   "licence": "CC BY",
+   "year": "2018",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5376420",
+   "title": "The Clinical Efficacy and Safety of Tulsi in Humans: A Systematic Review of the Literature",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5376420/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC1397864",
+   "title": "Effect of Curcuma longa and Ocimum sanctum on myocardial apoptosis in experimentally induced myocardial ischemic-reperfusion injury",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1397864/",
+   "licence": "CC BY",
+   "year": "2006",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

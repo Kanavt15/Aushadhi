@@ -1,0 +1,242 @@
+{
+ "plant": "pudina",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does pudina have?",
+    "Is pudina safe in pregnancy or breastfeeding?",
+    "Can pudina harm the liver?"
+   ],
+   "claims": [],
+   "rejected": 2
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about pudina?"
+   ],
+   "claims": [
+    {
+     "text": "A spearmint extract called PSE improved reactive agility in healthy adults after 90 days of daily consumption, as measured by the Makoto device.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC6291964#026",
+       "title": "Efficacy of a nootropic spearmint extract on reactive agility: a randomized, double-blind, placebo-controlled, parallel trial",
+       "section": "Conclusion",
+       "passage": "The present study is the first to observe an improvement in reactive agility following consumption of 900 mg of PSE for 90 days, as measured by the Makoto device using both the stationary test and the multi-directional test with footplates at selected timepoints. By demonstrating improvements on specific measurements of choice reaction performance in a young, healthy population, the findings of the present study expand on previous studies on PSE which showed improvement in cognitive function. The present study supports the use of PSE as a safe nootropic with potential downstream benefits in athletic performance, particularly in combat sports. Future research should be conducted to verify the hypothesis that the measured improvements in reactive agility will indeed translate to statistically significant and practically relevant improvements in athletic performance.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6291964/",
+       "licence": "CC BY",
+       "year": 2018,
+       "evidence": "human_trial"
+      },
+      {
+       "id": "PMC6291964#000",
+       "title": "Efficacy of a nootropic spearmint extract on reactive agility: a randomized, double-blind, placebo-controlled, parallel trial",
+       "section": "Abstract",
+       "passage": "Proprietary spearmint extract (PSE) containing a minimum 14.5% rosmarinic acid and 24% total phenolic content, has evinced positive effects on cognition in individuals aged 50–70 with memory impairment after chronic supplementation. To address the growing interest in connecting mental and physical performance, the present study examined whether the nootropic effects of PSE translate into changes in reactive agility following daily supplementation with PSE. Utilizing a randomized, double-blind, placebo-controlled, parallel design, healthy, recreationally-active men and women (n = 142) received 900 mg of PSE or placebo (PLA) daily for 90 days. Reactive agility, our primary outcome, was determined by measuring the number of hits and average reaction time (ART) on a Makoto Arena II, a 3600 audio-visual device that measures stationary, lateral, and multi-directional active choice reaction performance. Safety was evaluated using complete blood count, comprehensive metabolic panel, and blood lipids. Measurements were evaluated on days 7, 30, and 90 of supplementation. An overall treatment effect (p = 0.019) was evident for increased hits with PSE on the stationary test with footplates, with between group differences at Day 30 (PSE vs. PLA: 28.96 ± 2.08 vs. 28.09 ± 1.92 hits; p = 0.040) and Day 90 (PSE vs. PLA: 28.42 ± 2.54 vs. 27.02 ± 3.55 hits; p = 0.002). On the same task, ART improved (treatment effect, p = 0.036) with PSE at Day 7 (PSE vs. PLA: 0.5896 ± 0.060 vs.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6291964/",
+       "licence": "CC BY",
+       "year": 2018,
+       "evidence": "human_trial"
+      },
+      {
+       "id": "PMC6291964#009",
+       "title": "Efficacy of a nootropic spearmint extract on reactive agility: a randomized, double-blind, placebo-controlled, parallel trial",
+       "section": "Results > Reaction performance assessments",
+       "passage": "Data and statistical analyses for outcomes obtained utilizing the Makoto device are shown in Table 2. The hits obtained with the stationary test with footplates for 30 s (Fig. 4) were significantly higher in PSE compared with PLA at Day 30 (PSE vs. PLA: 28.96 ± 2.08 vs. 28.09 ± 1.92 hits; p = 0.040; d = 0.435) and Day 90 (PSE vs. PLA: 28.42 ± 2.54 vs. 27.02 ± 3.55 hits; p = 0.002; d = 0.454). ART for the stationary test with footplates measured for 30 s were significantly lower in PSE compared with PLA at Day 7 (PSE vs. PLA: 0.5896 ± 0.060 vs. 0.6141 ± 0.073 s; p = 0.049; d = − 0.367) and Day 30 (PSE vs. PLA: 0.5811 ± 0.068 vs. 0.6033 ± 0.055 s; p = 0.049; d = − 0.359). The hits obtained with the multi-directional test with footplates (Fig. 5) for 30 s were significantly higher in PSE compared with PLA at Day 30 (PSE vs. PLA: 19.25 ± 1.84 vs. 18.45 ± 1.48 hits; p = 0.007; d = 0.479) and Day 90 (PSE vs. PLA: 19.39 ± 1.90 vs. 18.66 ± 1.64 hits; p = 0.026; d = 0.411). Significant differences were not observed in the remaining Makoto tests.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6291964/",
+       "licence": "CC BY",
+       "year": 2018,
+       "evidence": "human_trial"
+      }
+     ]
+    },
+    {
+     "text": "The improvement in reactive agility with PSE was seen in both stationary and multi-directional tests using the Makoto device.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC6291964#000",
+       "title": "Efficacy of a nootropic spearmint extract on reactive agility: a randomized, double-blind, placebo-controlled, parallel trial",
+       "section": "Abstract",
+       "passage": "Proprietary spearmint extract (PSE) containing a minimum 14.5% rosmarinic acid and 24% total phenolic content, has evinced positive effects on cognition in individuals aged 50–70 with memory impairment after chronic supplementation. To address the growing interest in connecting mental and physical performance, the present study examined whether the nootropic effects of PSE translate into changes in reactive agility following daily supplementation with PSE. Utilizing a randomized, double-blind, placebo-controlled, parallel design, healthy, recreationally-active men and women (n = 142) received 900 mg of PSE or placebo (PLA) daily for 90 days. Reactive agility, our primary outcome, was determined by measuring the number of hits and average reaction time (ART) on a Makoto Arena II, a 3600 audio-visual device that measures stationary, lateral, and multi-directional active choice reaction performance. Safety was evaluated using complete blood count, comprehensive metabolic panel, and blood lipids. Measurements were evaluated on days 7, 30, and 90 of supplementation. An overall treatment effect (p = 0.019) was evident for increased hits with PSE on the stationary test with footplates, with between group differences at Day 30 (PSE vs. PLA: 28.96 ± 2.08 vs. 28.09 ± 1.92 hits; p = 0.040) and Day 90 (PSE vs. PLA: 28.42 ± 2.54 vs. 27.02 ± 3.55 hits; p = 0.002). On the same task, ART improved (treatment effect, p = 0.036) with PSE at Day 7 (PSE vs. PLA: 0.5896 ± 0.060 vs.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6291964/",
+       "licence": "CC BY",
+       "year": 2018,
+       "evidence": "human_trial"
+      },
+      {
+       "id": "PMC6291964#009",
+       "title": "Efficacy of a nootropic spearmint extract on reactive agility: a randomized, double-blind, placebo-controlled, parallel trial",
+       "section": "Results > Reaction performance assessments",
+       "passage": "Data and statistical analyses for outcomes obtained utilizing the Makoto device are shown in Table 2. The hits obtained with the stationary test with footplates for 30 s (Fig. 4) were significantly higher in PSE compared with PLA at Day 30 (PSE vs. PLA: 28.96 ± 2.08 vs. 28.09 ± 1.92 hits; p = 0.040; d = 0.435) and Day 90 (PSE vs. PLA: 28.42 ± 2.54 vs. 27.02 ± 3.55 hits; p = 0.002; d = 0.454). ART for the stationary test with footplates measured for 30 s were significantly lower in PSE compared with PLA at Day 7 (PSE vs. PLA: 0.5896 ± 0.060 vs. 0.6141 ± 0.073 s; p = 0.049; d = − 0.367) and Day 30 (PSE vs. PLA: 0.5811 ± 0.068 vs. 0.6033 ± 0.055 s; p = 0.049; d = − 0.359). The hits obtained with the multi-directional test with footplates (Fig. 5) for 30 s were significantly higher in PSE compared with PLA at Day 30 (PSE vs. PLA: 19.25 ± 1.84 vs. 18.45 ± 1.48 hits; p = 0.007; d = 0.479) and Day 90 (PSE vs. PLA: 19.39 ± 1.90 vs. 18.66 ± 1.64 hits; p = 0.026; d = 0.411). Significant differences were not observed in the remaining Makoto tests.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6291964/",
+       "licence": "CC BY",
+       "year": 2018,
+       "evidence": "human_trial"
+      }
+     ]
+    },
+    {
+     "text": "No significant differences were found between the spearmint extract group and the placebo group for most safety measures, including blood counts, metabolic profiles, and vital signs.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC6291964#011",
+       "title": "Efficacy of a nootropic spearmint extract on reactive agility: a randomized, double-blind, placebo-controlled, parallel trial",
+       "section": "Results > Safety assessment",
+       "passage": "Adverse events were collected for all participants throughout the study. There was no difference in the total number of AE between groups (p = 0.5935). In addition, the total number of AE related to study product did not differ between groups (p = 0.3020). Complete blood count, complete metabolic profile, lipids, body metrics, and vital signs were assessed to evaluate overall health status over the study period. No overall treatment effects were observed for any of the outcomes (Additional file 1: Tables S1-S4). Four outcomes: absolute monocytes, absolute granulocytes, granulocyte percentages, and systolic blood pressure did evince significant treatment x visit interactions; however, any differences evident at day 30 were not significant at day 90 and all values remained within normal limits and were not deemed clinically relevant.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6291964/",
+       "licence": "CC BY",
+       "year": 2018,
+       "evidence": "human_trial"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about pudina?"
+   ],
+   "claims": [
+    {
+     "text": "In vitro studies found that spearmint (Mentha spicata) shoots grown in nutrient-restricted conditions had higher levels of rosmarinic acid (RA), a phenolic compound with strong antioxidant properties.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC12736703#019",
+       "title": "Culture System and Nutrient Restriction Shape Antioxidant Activity in In Vitro Spearmint (Mentha spicata L.) Shoots",
+       "section": "3. Discussion",
+       "passage": "Rosmarinic acid (RA), one of the most abundant phenolic compounds in the aerial parts of Lamiaceae family plants, has great therapeutic potential due to its anticancer, anti-inflammatory, antidiabetic, antimicrobial, and antiviral properties. These properties are partly associated with its strong antioxidant properties. This compound was found to be the most abundant in the spearmint shoot extracts analyzed in this study (Figure 4), exhibiting the highest levels in shoots incubated in MS/2 culture media and in the L culture system (panel i, in Figure 1, Figure 2 and Figure 3). Previous studies on nutrient limitation in in vitro cultures of spearmint using MS and MS culture media with reduced nutrient levels (by half or a quarter) have revealed an inverse relationship between nutrient levels and the accumulation of phenolic compounds. This behavior is explained by competition between primary and secondary metabolism when nutrients are adequately supplied. Other studies carried out with different Lamiaceae species cultivated in vitro have shown that nutrient limitation generally increases the levels of secondary metabolites and specifically increases the levels of phenolic compounds, including (RA).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12736703/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Spearmint extracts, particularly those from shoots grown in liquid media with nutrient limitation, showed greater inhibition of the pancreatic enzyme α-amylase (AMY), which may help control blood glucose levels.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC12736703#022",
+       "title": "Culture System and Nutrient Restriction Shape Antioxidant Activity in In Vitro Spearmint (Mentha spicata L.) Shoots",
+       "section": "3. Discussion",
+       "passage": "In addition to RA, other phenolic compounds were detected in the extracts of spearmint. Both caffeic acid and the derivatives of hydroxycinnamic acids and unidentified flavonoids (Figure 4) are expected to have antioxidant activity and, in general, significant biological activity. As found in other studies, the correlation between antioxidant capacity tests and TPC, TFC, and RA levels is very high, suggesting that these compounds are primarily responsible for this capacity in the tissues of M. spicata and other species. The properties of RA and other phenolic compounds include a wide spectrum of biological activities. One of the most interesting therapeutic applications of RA is its use in the treatment of diabetes, through an effect mediated by reducing the expression of the enzyme phosphoenolpyruvate carboxykinase and increasing the expression of the glucose transporter GLUT4. Another mechanism by which RA and other phenolic compounds can control blood glucose levels is through the inhibition of the pancreatic enzyme α-amylase (AMY). In our study, it was observed that extracts from shoots grown in liquid media, and in particular those with nutrient limitation, showed greater AMY inhibitory activity, which is in line with the RA, TPC, and TFC levels found.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12736703/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Laboratory studies indicated that spearmint essential oils exhibited antioxidant activity in chemical assays and in vivo tests using C. elegans, though peppermint EO showed stronger effects compared to other mint species.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC6696458#000",
+       "title": "Chemical Composition and Antioxidant Properties of Essential Oils from Peppermint, Native Spearmint and Scotch Spearmint",
+       "section": "Abstract",
+       "passage": "Natural antioxidants have drawn growing interest for use in animal feed and the food industry. In the current study, essential oils (EOs) obtained from hydrodistillation of three mentha species, including Mentha piperita (peppermint), Mentha spicata (native spearmint) and Mentha gracilis (Scotch spearmint), harvested in the Midwest region in the United States, were analyzed for their chemical composition using gas chromatography-mass spectrometry, and their antioxidant properties were assessed through chemical assays, in vitro cell culture modeling and in Caenorhabditis elegans (C. elegans). The activity of ferric iron reduction and free-radical scavenging capacity were assessed through chemical-based assays, including the reducing power assay, 2,2-diphenyl-1-picrylhydrazyl (DPPH) radical scavenging assay, and Trolox equivalent antioxidant capacity assay (TEAC). Subsequently, the capacity of EOs to mitigate lipid peroxidation was analyzed at various doses using fresh liver homogenates from pigs. A porcine jejunum epithelial cell line (IPEC-J2) was employed as in vitro model to study the cellular antioxidant activity of the mint EOs. Finally, the effectiveness of mint EOs to alleviate acute systemic oxidative damage were evaluated in vivo using C. elegans. Data were analyzed by the MIXED procedure of SAS. Contrast statement was performed to assess linear or quadratic effects of mint EOs given at various doses.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6696458/",
+       "licence": "CC BY",
+       "year": 2019,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC6696458#018",
+       "title": "Chemical Composition and Antioxidant Properties of Essential Oils from Peppermint, Native Spearmint and Scotch Spearmint",
+       "section": "2. Results and Discussion > 2.5. In Vivo Antioxidant Analysis with Nematode Model",
+       "passage": "Our study employed multi-tests approach that holistically evaluated antioxidant effects of three mint Eos, including in vitro chemical- and cell-based assays and in vivo tests with C. elegans model. Collectively, all three mint-derived EOs showed significant antioxidant activity in chemical-based assays. The inhibitory effect against lipid peroxidation were comparable among three products. Peppermint EO, however, exhibited greater antioxidant capacity in DPPH, TEAC, and FRAP assays compared to EOs from native spearmint and Scotch spearmint. Furthermore, the maximal CAA response was observed at a much lower dose for peppermint EO (5 µg/mL) than for native or Scotch spearmint EOs (100 µg/mL). Results of IAA assay and in vivo C. elegans survival assays indicate that different cellular mechanisms may be involved in the antioxidant activity of peppermint, native spearmint, and Scotch spearmint EOs. Results of this experiment also suggested the potential use of all three mint EOs as alternative in-feed antioxidant in animal diets. The potential antibacterial effect of mint EO may benefit feed preservation. However, proper processing techniques that could prevent loss of the volatile components of mint EOs is necessary because many of these compounds have antioxidant effects. More research should be conducted to verify the modes of action.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6696458/",
+       "licence": "CC BY",
+       "year": 2019,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "tradition": {
+   "questions": [
+    "What is pudina traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, spearmint has been used to reduce inflammation.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC6291964#023",
+       "title": "Efficacy of a nootropic spearmint extract on reactive agility: a randomized, double-blind, placebo-controlled, parallel trial",
+       "section": "Discussion",
+       "passage": "Blood biomarkers of inflammation and stress were evaluated with all outcomes showing improvement over baseline; however, only CRP scores were significant. The decrease in the inflammatory biomarker CRP is congruent with traditional usage of mint as an herbal medicine and the literature in which spearmint decreased inflammatory signaling. Though studies in humans are scarce, multiple in vitro and in vivo studies have demonstrated the anti-inflammatory benefits of spearmint consumption. A variety of spearmint bred for high rosmarinic acid was incubated in gastric and intestinal fluids to simulate digestion and absorption, then subsequently exposed to cartilage cultured with lipopolysaccharide (LPS). The spearmint significantly inhibited LPS-induced prostaglandin E2 and nitric oxide expression. In rats, four solvent fractions of Mentha spicata were evaluated after acute and 7-day chronic oral administration. The ethyl acetate extract (160 mg/kg body weight in 25% DMSO) reduced inflammation after both acute and chronic administration at levels comparable to anti-inflammatory drugs, which served as a positive control. Pearson et al. demonstrated that horses fed 28.1 g/d of high-rosmarinic acid mint for 24 days and then injected with LPS on day 21 exhibited reduced markers of inflammation and immune response in their synovial fluid, including prostaglandin E2, glycosaminoglycans, white blood cells, segmented neutrophils, and lymphocytes.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6291964/",
+       "licence": "CC BY",
+       "year": 2018,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC11927014",
+   "title": "The Interaction of Ocimum basilicum, Perilla frutescens and Mentha spicata Essential Oils With Norfloxacin Against Antibiotic-Resistant Salmonella Spp. That Cause Disease in Chickens",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11927014/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC12736703",
+   "title": "Culture System and Nutrient Restriction Shape Antioxidant Activity in In Vitro Spearmint (Mentha spicata L.) Shoots",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12736703/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC9019422",
+   "title": "Medicinal Uses, Phytochemistry, Pharmacology, and Toxicology of Mentha spicata",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9019422/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC6696458",
+   "title": "Chemical Composition and Antioxidant Properties of Essential Oils from Peppermint, Native Spearmint and Scotch Spearmint",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6696458/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6291964",
+   "title": "Efficacy of a nootropic spearmint extract on reactive agility: a randomized, double-blind, placebo-controlled, parallel trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6291964/",
+   "licence": "CC BY",
+   "year": "2018",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC4553199",
+   "title": "Chemical Composition and In Vitro Antibacterial Activity of Mentha spicata Essential Oil against Common Food-Borne Pathogenic Bacteria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4553199/",
+   "licence": "CC BY",
+   "year": "2015",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

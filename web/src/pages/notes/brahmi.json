@@ -1,0 +1,457 @@
+{
+ "plant": "brahmi",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does Bacopa monnieri have?",
+    "Is Bacopa monnieri safe in pregnancy or breastfeeding?",
+    "Can Bacopa monnieri harm the liver?",
+    "Does Bacopa monnieri interact with medicines for the thyroid?"
+   ],
+   "claims": [
+    {
+     "text": "Bacopa monnieri can cause gastrointestinal disorders such as nausea, excessive abdominal cramps, and frequent bowel movements, according to a study by Morgan and Stevens.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12158153#026",
+       "title": "Bacopa monnieri: Preclinical and Clinical Evidence of Neuroactive Effects, Safety of Use and the Search for Improved Bioavailability",
+       "section": "4. Safety of Use > 4.3. Possible Side Effects",
+       "passage": "At the moment, there are no reports of serious adverse effects. The most common side effects are gastrointestinal disorders. A study by Morgan and Stevens evaluating the effects of Bacopa monnieri on the memory of the elderly found that nausea, excessive abdominal cramps, and frequent bowel movements appeared after prolonged use. Singh and Singh conducted a study to assess the effect of Bacopa monnieri extract on mouse fecundity. Bacopa monnieri was found to have the ability to induce reversible suppression of spermatogenesis and fertility in mice. However, it does not affect libido or cause toxic effects. Administration of a dose of 500 mg/kg to rats resulted in decreased appetite and increased concentrations of albumin, urea, nitrogen, and aspartate aminotransferase, among others. Nevertheless, no notable changes in organ weights were observed at the end of the 90-day study.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158153/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "In mice, Bacopa monnieri extract was found to induce reversible suppression of spermatogenesis and fertility, but it does not affect libido or cause toxic effects.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12158153#026",
+       "title": "Bacopa monnieri: Preclinical and Clinical Evidence of Neuroactive Effects, Safety of Use and the Search for Improved Bioavailability",
+       "section": "4. Safety of Use > 4.3. Possible Side Effects",
+       "passage": "At the moment, there are no reports of serious adverse effects. The most common side effects are gastrointestinal disorders. A study by Morgan and Stevens evaluating the effects of Bacopa monnieri on the memory of the elderly found that nausea, excessive abdominal cramps, and frequent bowel movements appeared after prolonged use. Singh and Singh conducted a study to assess the effect of Bacopa monnieri extract on mouse fecundity. Bacopa monnieri was found to have the ability to induce reversible suppression of spermatogenesis and fertility in mice. However, it does not affect libido or cause toxic effects. Administration of a dose of 500 mg/kg to rats resulted in decreased appetite and increased concentrations of albumin, urea, nitrogen, and aspartate aminotransferase, among others. Nevertheless, no notable changes in organ weights were observed at the end of the 90-day study.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158153/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Bacopa monnieri may interact with certain drugs by inhibiting cytochrome isoenzymes (CYP2C9, CYP2C19, CYP1A2, CYP2D6, CYP3A4), potentially leading to side effects when taken with amitriptyline, agomelatine, or Moclobemide.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12158153#027",
+       "title": "Bacopa monnieri: Preclinical and Clinical Evidence of Neuroactive Effects, Safety of Use and the Search for Improved Bioavailability",
+       "section": "4. Safety of Use > 4.4. Contraindications",
+       "passage": "Despite the high tolerance and safety of using Bacopa monnieri extract, there are also contraindications to using preparations containing this herb. Studies have shown that due to the inhibition of cytochrome isoenzymes (CYP2C9, CYP2C19, CYP1A2, CYP2D6, CYP3A4), interactions occur between the drug and the herb. Such interaction occurs between the extract of Bacopa monnieri and amitriptyline (a drug with antidepressant and sedative effects). Bacopa monnieri, by inhibiting cytochrome isoenzymes CYP3A and CYP2C responsible for the metabolism of amitriptyline, reduces the first-pass metabolism of this drug and additionally decreases the clearance of the mentioned drug after oral administration. Inhibition of cytochrome isoenzymes by Bacopa may lead to side effects of drugs metabolized by the inhibited isoenzymes. It has been shown that due to the herb–drug interaction, side effects occurred with the simultaneous intake of Bacopa extract and agomelatine—an antidepressant (metabolized by CYP1A2); back pain and excessive sweating were observed. A similar interaction is shown with the combination of Bacopa monnieri and Moclobemide—an antidepressant (metabolized by CYP2C19); myocardial infarction was observed as a side effect.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158153/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "The cholinergic action of Bacopa monnieri can increase acetylcholine levels and may lead to bradycardia in individuals predisposed to slow heart rates, and it should be used cautiously with acetylcholinesterase inhibitors used for Alzheimer’s disease.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12158153#030",
+       "title": "Bacopa monnieri: Preclinical and Clinical Evidence of Neuroactive Effects, Safety of Use and the Search for Improved Bioavailability",
+       "section": "4. Safety of Use > 4.4. Contraindications",
+       "passage": "The cholinergic action of Bacopa monnieri results in increased acetylcholine levels (acetylcholinesterase inhibition), so special attention should be paid when simultaneously administering Bacopa monnieri extract and acetylcholinesterase inhibitors (AChE-I) currently used in treating Alzheimer’s disease, to avoid a radical increase in acetylcholine levels. Due to its function, high acetylcholine levels may lead to bradycardia, so individuals predisposed to slow heart rates should consult their doctor about whether Bacopa monnieri extract supplementation is safe. Early studies suggest that the concomitant use of Bacopa monnieri and galantamine may have a synergistic effect on cognitive function. Still, there is a need for further research into the potential risk of side effects and pharmacodynamic interactions. Considering also its acetylcholine-enhancing properties, it can cause stomach ulcers, worsening of asthma, and chronic obstructive pulmonary disease or urogenital tract obstruction, which indicates monitoring of patients at risk. It is also important to monitor patients taking medications for hypothyroidism through the effect of Bacopa on the release of thyroid hormones to avoid excessive concentrations of the drug in the body, which can cause health risks for patients.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158153/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "There is a lack of clinical studies on the safety of Bacopa monnieri extract during pregnancy and lactation, as only animal studies are available.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12158153#022",
+       "title": "Bacopa monnieri: Preclinical and Clinical Evidence of Neuroactive Effects, Safety of Use and the Search for Improved Bioavailability",
+       "section": "4. Safety of Use",
+       "passage": "Evaluating the safety of plant raw materials is important for many reasons. It allows assessing the impact on both human health and the environment. Bacopa monnieri, which is widely known in Ayuverdhist medicine, has also been of scientific interest for its effects on the nervous system. Currently, however, there is still a lack of research on the safe use of the raw materials in pregnant and breastfeeding women, which is important from the point of view of fetal and child development in the early months of life.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158153/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Many researchers note that women should not use Bacopa-containing supplements during pregnancy or while breastfeeding due to insufficient evidence.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12158153#032",
+       "title": "Bacopa monnieri: Preclinical and Clinical Evidence of Neuroactive Effects, Safety of Use and the Search for Improved Bioavailability",
+       "section": "4. Safety of Use > 4.5. Bacopa Extract in At-Risk and Sensitive Groups",
+       "passage": "Another vulnerable population is the elderly. A recent study conducted by Best et al. on middle-aged and elderly patients (35–65 years) used a mixture containing Bacopa monnieri. Despite the sensitivity of this group to a number of medicinal substances, in this case, no side effects or intolerance to the received preparation were found during the study or during the follow-up phase. Some studies reported the appearance of gastrointestinal disorders, in particular nausea, increased bowel movements and abdominal cramps, or, less frequently, dry mouth. Other side effects included fatigue and “flu-like” symptoms. In the case of the last sensitive population, which is pregnant and lactating women, there is a lack of clinical studies on the safety of Bacopa monnieri extract. Only animal studies are available that do not address the aspect of safety during pregnancy and lactation. As a result, many researchers note that women should not use Bacopa-containing supplements during this time. Further clinical studies evaluating the potential benefits and risks in this population are needed.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158153/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Bacopa monnieri has not been linked to clinically apparent liver disease despite its widespread use.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "livertox-Bacopa#003",
+       "title": "LiverTox: Bacopa monnieri",
+       "section": "OVERVIEW > Mechanism of liver injury",
+       "passage": "There is no evidence to indicate that Bacopa monnieri causes liver injury despite the fact that it has multiple ingredients including triterpenoid bacopa saponins and saponin glycosides. Other Names: Brahmi (a name also used for Gotu kola), Andri, Water Hyssop, Indian Pennywort Drug Class: Herbal and Dietary Supplements",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Bacopa/",
+       "licence": "Public domain",
+       "year": 2024,
+       "evidence": "review"
+      },
+      {
+       "id": "livertox-Bacopa#002",
+       "title": "LiverTox: Bacopa monnieri",
+       "section": "OVERVIEW > Hepatotoxicity",
+       "passage": "Bacopa extract has not been linked to serum enzyme elevations during therapy, although there have been few prospective studies in humans that have reported on laboratory test results during treatment. Importantly, despite widespread use, bacopa has not been implicated in cases of clinically apparent liver disease. Likelihood score: E (unlikely cause of clinically apparent liver injury).",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Bacopa/",
+       "licence": "Public domain",
+       "year": 2024,
+       "evidence": "review"
+      },
+      {
+       "id": "livertox-Bacopa#000",
+       "title": "LiverTox: Bacopa monnieri",
+       "section": "OVERVIEW > Introduction",
+       "passage": "Bacopa is an herbal extract made from the leaves of Bacopa monnieri, a herbaceous plant native to the Indian subcontinent which has been used in Ayurvedic medicine for centuries to treat anxiety, insomnia, and epilepsy and to improve memory and cognitive function. Bacopa has not been linked to liver enzyme elevations during therapy nor to instances of clinically apparent acute liver injury.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Bacopa/",
+       "licence": "Public domain",
+       "year": 2024,
+       "evidence": "review"
+      },
+      {
+       "id": "livertox-Bacopa#001",
+       "title": "LiverTox: Bacopa monnieri",
+       "section": "OVERVIEW > Background",
+       "passage": "Bacopa is an herbal extract made from the fresh or dried leaves of Bacopa monnieri, a creeping, herbaceous plant native to the Indian subcontinent that has been used for centuries in Ayurvedic medicine to treat anxiety, depression, memory loss, and epilepsy. Currently it is widely used to boost memory and improve cognitive function and mental focus. Also known as water hyssop, bacopa monnieri leaves and roots have more than 100 components including flavonoids, flavones, saponins, triterpenoids, glycosides, sterols, and lipids. The active ingredients are thought to be saponin glycosides referred to as bacosides. In vitro and in vivo studies suggest that bacosides have anxiolytic, antiinflammatory, antioxidant, antiulcer, and neuroprotective properties leading to purported effects in many diseases and disease conditions including dementia, hyperactivity, memory loss, and depression. However, bacopa has not been shown to be effective for any disease or medical symptom in adequately controlled, prospective trials in humans, and bacopa is not approved in the United States as therapy of any medical condition. Nevertheless, Bacopa monnieri is available in multiple over-the-counter herbal products. The typical dose is 300 to 600 mg of the extract daily, the equivalent of 5 to 10 grams of the dried herb. Bacopa has only minor and usually short-lived side effects which may include abdominal pain, nausea, diarrhea, flatulence, dry mouth, headache, dizziness, insomnia, and rash.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Bacopa/",
+       "licence": "Public domain",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Bacopa monnieri may interact with medicines for the thyroid because it can increase thyroxine (T4) levels, which could be harmful for individuals with hyperthyroidism.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12158153#030",
+       "title": "Bacopa monnieri: Preclinical and Clinical Evidence of Neuroactive Effects, Safety of Use and the Search for Improved Bioavailability",
+       "section": "4. Safety of Use > 4.4. Contraindications",
+       "passage": "The cholinergic action of Bacopa monnieri results in increased acetylcholine levels (acetylcholinesterase inhibition), so special attention should be paid when simultaneously administering Bacopa monnieri extract and acetylcholinesterase inhibitors (AChE-I) currently used in treating Alzheimer’s disease, to avoid a radical increase in acetylcholine levels. Due to its function, high acetylcholine levels may lead to bradycardia, so individuals predisposed to slow heart rates should consult their doctor about whether Bacopa monnieri extract supplementation is safe. Early studies suggest that the concomitant use of Bacopa monnieri and galantamine may have a synergistic effect on cognitive function. Still, there is a need for further research into the potential risk of side effects and pharmacodynamic interactions. Considering also its acetylcholine-enhancing properties, it can cause stomach ulcers, worsening of asthma, and chronic obstructive pulmonary disease or urogenital tract obstruction, which indicates monitoring of patients at risk. It is also important to monitor patients taking medications for hypothyroidism through the effect of Bacopa on the release of thyroid hormones to avoid excessive concentrations of the drug in the body, which can cause health risks for patients.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158153/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      },
+      {
+       "id": "PMC12158153#028",
+       "title": "Bacopa monnieri: Preclinical and Clinical Evidence of Neuroactive Effects, Safety of Use and the Search for Improved Bioavailability",
+       "section": "4. Safety of Use > 4.4. Contraindications",
+       "passage": "Particular caution should be exercised in cases of hyperthyroidism, as an in vivo study on male mice demonstrated that Bacopa monnieri leaf extract (200 mg/kg) significantly affects T4 (thyroxine) levels. The concentration of this hormone increased by 41%, which is undesirable in hyperthyroidism, where this hormone is already elevated. Attention should be paid to medications affecting T4 levels when simultaneously using Bacopa monnieri to avoid further increasing thyroxine levels.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158153/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Studies suggest that Bacopa monnieri affects the release of thyroid hormones, so patients taking medications for hypothyroidism should monitor their condition when using this herb.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12158153#030",
+       "title": "Bacopa monnieri: Preclinical and Clinical Evidence of Neuroactive Effects, Safety of Use and the Search for Improved Bioavailability",
+       "section": "4. Safety of Use > 4.4. Contraindications",
+       "passage": "The cholinergic action of Bacopa monnieri results in increased acetylcholine levels (acetylcholinesterase inhibition), so special attention should be paid when simultaneously administering Bacopa monnieri extract and acetylcholinesterase inhibitors (AChE-I) currently used in treating Alzheimer’s disease, to avoid a radical increase in acetylcholine levels. Due to its function, high acetylcholine levels may lead to bradycardia, so individuals predisposed to slow heart rates should consult their doctor about whether Bacopa monnieri extract supplementation is safe. Early studies suggest that the concomitant use of Bacopa monnieri and galantamine may have a synergistic effect on cognitive function. Still, there is a need for further research into the potential risk of side effects and pharmacodynamic interactions. Considering also its acetylcholine-enhancing properties, it can cause stomach ulcers, worsening of asthma, and chronic obstructive pulmonary disease or urogenital tract obstruction, which indicates monitoring of patients at risk. It is also important to monitor patients taking medications for hypothyroidism through the effect of Bacopa on the release of thyroid hormones to avoid excessive concentrations of the drug in the body, which can cause health risks for patients.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158153/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 3
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about Bacopa monnieri?",
+    "Does Bacopa monnieri improve memory or attention in adults?"
+   ],
+   "claims": [
+    {
+     "text": "A human trial reported that an antioxidant mix containing bacopa, lycopene, astaxanthin, and vitamin B12 significantly improved aspects of cognitive performance among healthy elderly subjects, including executive function.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC7824614#023",
+       "title": "Improvement of Executive Function after Short-Term Administration of an Antioxidants Mix Containing Bacopa, Lycopene, Astaxanthin and Vitamin B12: The BLAtwelve Study",
+       "section": "5. Conclusions",
+       "passage": "The results of the current study indicate that the regular intake of an antioxidant mix containing bacopa, lycopene, astaxanthin, and vitamin B12 can improve aspects of cognitive performance among healthy elderly subjects. These findings provide encouraging evidence that regular dietary supplementation with bacopa, lycopene, astaxanthin, and vitamin B12 may be an effective dietary approach for counteracting cognitive changes associated with brain aging.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7824614/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "human_trial"
+      },
+      {
+       "id": "PMC7824614#000",
+       "title": "Improvement of Executive Function after Short-Term Administration of an Antioxidants Mix Containing Bacopa, Lycopene, Astaxanthin and Vitamin B12: The BLAtwelve Study",
+       "section": "Abstract",
+       "passage": "During the last few years increasing interest has been focused on antioxidants as potentially useful agents in the prevention of the onset and progression of cognitive dysfunction. In this randomized, double-blind, controlled, parallel arm study, the effects of daily consumption of an antioxidant mix on cognitive function in healthy older adults were evaluated. After a 1 week run-in period, 80 subjects aged 60 years or more, and with no evidence of cognitive dysfunction, were randomly allocated to a mix of four bioactive compounds (bacopa, lycopene, astaxanthin, and vitamin B12) or matched placebo, taken orally once a day for 8 weeks. The primary objective of the study was to evaluate the changes in trial making test (TMT) scores from baseline to 8 weeks of treatment, analyzed in the following hierarchical order: TMT-B, TMT-A, and TMT-B minus TMT-A. TMT-B increased in the control group (+3.46 s) and decreased in the active group (−17.63 s). The treatment difference was −21.01 s in favor of the active group (95% C.I. −26.80 to −15.2, p < 0.0001). The decrease in TMT-A was significantly higher in the active group (−6.86 s) than in the control group (−0.37 s). TMT-B minus TMT-A increased in the control group (+3.84 s) and decreased in the active group (−10.46 s). The increase in letter fluency in the verbal fluency test (VFT) was also significantly higher in the active group and statistically significant (+5.28 vs. +1.07 words; p < 0.001).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7824614/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "human_trial"
+      },
+      {
+       "id": "PMC7824614#001",
+       "title": "Improvement of Executive Function after Short-Term Administration of an Antioxidants Mix Containing Bacopa, Lycopene, Astaxanthin and Vitamin B12: The BLAtwelve Study",
+       "section": "Abstract",
+       "passage": "Our findings provide encouraging evidence that regular dietary supplementation with bacopa, lycopene, astaxanthin, and vitamin B12 may be an effective dietary approach for counteracting cognitive changes associated with brain aging.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7824614/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "human_trial"
+      }
+     ]
+    }
+   ],
+   "rejected": 10
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about Bacopa monnieri?"
+   ],
+   "claims": [
+    {
+     "text": "In vitro studies showed that Bacopa monnieri leaf extract significantly inhibited Staphylococcus aureus with minimum inhibitory concentrations (MIC) of ≥16 μg/ml.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC4405885#000",
+       "title": "Molecular docking and inhibition studies on the interactions of Bacopa monnieri's potent phytochemicals against pathogenic Staphylococcus aureus",
+       "section": "Abstract",
+       "passage": "Bacopa monnieri Linn. (Plantaginaceae), a well-known medicinal plant, is widely used in traditional medicine system. It has long been used in gastrointestinal discomfort, skin diseases, epilepsy and analgesia. This research investigated the in vitro antimicrobial activity of Bacopa monnieri leaf extract against Staphylococcus aureus and the interaction of possible compounds involved in this antimicrobial action. Non-edible plant parts were extracted with ethanol and evaporated in vacuo to obtain the crude extract. A zone of inhibition studies and the minimum inhibitory concentration (MIC) of plant extracts were evaluated against clinical isolates by the microbroth dilution method. Docking study was performed to analyze and identify the interactions of possible antimicrobial compounds of Bacopa monnieri in the active site of penicillin binding protein and DNA gyrase through GOLD 4.12 software. A zone of inhibition studies showed significant (p < 0.05) inhibition capacity of different concentrations of Bacopa monnieri’s extract against Staphylococcus aureus. The extract also displayed very remarkable minimum inhibitory concentrations (≥16 μg/ml) which was significant compared to that (≥75 μg/ml) of the reference antibiotic against the experimental strain Staphylococcus aureus.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4405885/",
+       "licence": "CC BY",
+       "year": 2015,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Bacopa monnieri extract increased coronary flow and protected against myocardial ischemia/reperfusion injury in rat hearts, reducing infarct size by up to 51%.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC5319078#015",
+       "title": "Bacopa monnieri extract increases rat coronary flow and protects against myocardial ischemia/reperfusion injury",
+       "section": "Discussion",
+       "passage": "Our B. monnieri extract appeared to be cytotoxic at a threshold concentration of ~50 μg/ml but, nevertheless, it increased LVDP suggesting that toxicity was absent in the intact myocardium. The explanation for this discrepancy may be a combination of: (i) toxicity was studied in culture where myocytes are directly exposed to the extract, while in the perfused heart the concentration of the extract within the extracellular space is likely to be lower, (ii) the incubation time of cultured myocytes in the extract was longer (1 h) than the 10 min perfusion. Importantly, the intriguing notion is that if those components of B. monnieri having beneficial and having cytotoxic actions are different, the cardioprotective components could display a greater efficacy for post-ischemic recovery. This study has revealed an improved coronary flow, increased myocardial function and contracted infarct area. The additional anti-inflammatory, antioxidant defenses and reduced Ca2+-overload demonstrated in other systems, suggest that B. monnieri might provide a multipronged defense against ischemic cell death. Nevertheless, the model used here, and most of the animal models for I/R poorly replicate the human condition where the underlying vascular pathology develops over a generation and is influenced by ‘conditioning’. Thus, major impacts in the treatment of I/R will only become translatable when accurate animal models for the human condition emerge.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5319078/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Animal studies suggest that Bacopa monnieri may have neuroprotective effects, but human trials for neurodegenerative diseases like Alzheimer’s are limited and conflicting.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC11047749#047",
+       "title": "Investigating the Neuroprotective and Cognitive-Enhancing Effects of Bacopa monnieri: A Systematic Review Focused on Inflammation, Oxidative Stress, Mitochondrial Dysfunction, and Apoptosis",
+       "section": "4. Understanding the Neuroprotective and Cognitive-Enhancing Effects of Bacopa monnieri: Focus on Inflammation, Oxidative Stress, and Mitochondrial Dysfunction > 4.4. BM and Neurodegenerative Diseases: Evidence from In Vitro and In Vivo Studies",
+       "passage": "BM has shown neuroprotective effects in animal and in vitro studies, but studies in human patients with Alzheimer’s Disease have been conflicting. Therefore, a review presented difficulties in designing clinical trials of BM in neurodegenerative diseases was conducted, and their evidence-based recommendations were proposed. It was found that BM trials need improvement, particularly in effect size and sample size estimation, and assessment and outcomes measures need a more comprehensive approach and newer scales for diagnosing and monitoring prodromal AD. Following the CONSORT and STROBE guidelines would enhance the quality of evidence and the evaluation BM’s efficiency in Alzheimer’s disease/prodromal Alzheimer’s disease and other neurodegenerative dementia treatments. The studies should also implement more randomized controlled trials with an appropriate sample size of accurately diagnosed AD/prodromal AD patients, administering a recommended dosage of BM and for a predetermined amount of time estimated to achieve sufficient power for the study. Additionally, more sensitive cognitive scales, especially for prodromal AD, should be developed, and BM evaluated with more rigorous standards.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11047749/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "tradition": {
+   "questions": [
+    "What is Bacopa monnieri traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, Bacopa monnieri has been used to enhance memory.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12158153#002",
+       "title": "Bacopa monnieri: Preclinical and Clinical Evidence of Neuroactive Effects, Safety of Use and the Search for Improved Bioavailability",
+       "section": "1. Introduction",
+       "passage": "Bacopa monnieri has traditionally been used to enhance memory, and this study aims to review the potential use of the plant in the treatment of Alzheimer’s disease, Parkinson’s disease, ADHD, and depression. While some modest improvements in memory performance and benefits in conditions like Alzheimer’s and depression were observed, the results were inconsistent across tests, indicating the need for more robust, standardized clinical studies. Studies on the activity of plant raw materials are particularly challenging due to the various types of extracts, which differ in composition and concentration of active compounds. The complexity of plant matrices and the diversity of extraction methods further complicate the standardization and reproducibility of results. A review of current research and discussion of safety aspects will help guide future studies in this area.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158153/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Bacopa monnieri has been used for insomnia, epilepsy, and as an anti-anxiety agent.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12158153#001",
+       "title": "Bacopa monnieri: Preclinical and Clinical Evidence of Neuroactive Effects, Safety of Use and the Search for Improved Bioavailability",
+       "section": "1. Introduction",
+       "passage": "Bacopa monnieri is a plant that has been used for 5000 years in Ayurveda, the traditional Indian medicine. It belongs to the Scrophulariaceae family and grows naturally in the southeastern regions of Asia (India, Australia, Sri Lanka). This plant, characterized by its obovate leaves and small white flowers, is used in traditional medicine to enhance memory. Additionally, it is used to control blood sugar levels. In the book Charaka Samhita, which describes Ayurvedic culture, Bacopa is presented as a plant for treating various mental disorders and is referred to as “medhya rasayana”, which translates to “rejuvenating (or revitalizing) herbs” that are believed to enhance memory, mental health, and intellect, as well as to promote long life and rejuvenation. Therefore, in Ayurveda, Bacopa was used for insomnia, epilepsy and as an anti-anxiety agent. However, this herb has broader applications in various diseases due to the presence of compounds such as alkaloids and saponins, for example, bacosides A, which may be used to support the treatment of gastric ulcers or Alzheimer’s disease (Figure 1). Despite human studies showing that Bacopa monnieri positively affects learning and word recall, the FDA (Food and Drug Administration) has not approved the medical use of this herb and additionally issued a warning in 2019 to dietary supplement manufacturers producing Bacopa monnieri preparations not to make any therapeutic claims regarding this herb.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158153/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC13110477",
+   "title": "Protective effects of Bacopa monnieri against cisplatin-induced hepatorenal toxicity in rats: biochemical, oxidative stress, histopathological, and Kidney Injury Molecule-1-based evidence",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13110477/",
+   "licence": "CC BY",
+   "year": "2026",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC13329668",
+   "title": "Changes in MoCA scores with sequential administration of Trikatu Cūrṇa and Brahmi Ghṛta in mild cognitive impairment: an exploratory single-arm clinical study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13329668/",
+   "licence": "CC BY",
+   "year": "2026",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC12158153",
+   "title": "Bacopa monnieri: Preclinical and Clinical Evidence of Neuroactive Effects, Safety of Use and the Search for Improved Bioavailability",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158153/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "review"
+  },
+  {
+   "id": "livertox-Bacopa",
+   "title": "LiverTox: Bacopa monnieri",
+   "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Bacopa/",
+   "licence": "Public domain",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC11047749",
+   "title": "Investigating the Neuroprotective and Cognitive-Enhancing Effects of Bacopa monnieri: A Systematic Review Focused on Inflammation, Oxidative Stress, Mitochondrial Dysfunction, and Apoptosis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11047749/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC9241182",
+   "title": "Suspected cholinergic toxicity due to cevimeline hydrochloride and Bacopa monnieri interaction: a case report",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9241182/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC8156768",
+   "title": "Characterization of Metabolites in Plasma, Urine and Feces of Healthy Participants after Taking Brahmi Essence for Twelve Weeks Using LC-ESI-QTOF-MS Metabolomic Approach",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8156768/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC7824614",
+   "title": "Improvement of Executive Function after Short-Term Administration of an Antioxidants Mix Containing Bacopa, Lycopene, Astaxanthin and Vitamin B12: The BLAtwelve Study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7824614/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC6630913",
+   "title": "Vasodilatory Effects and Mechanisms of Action of Bacopa monnieri Active Compounds on Rat Mesenteric Arteries",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6630913/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5319078",
+   "title": "Bacopa monnieri extract increases rat coronary flow and protects against myocardial ischemia/reperfusion injury",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5319078/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5750610",
+   "title": "Systematic Overview of Bacopa monnieri (L.) Wettst. Dominant Poly-Herbal Formulas in Children and Adolescents",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5750610/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC4405885",
+   "title": "Molecular docking and inhibition studies on the interactions of Bacopa monnieri's potent phytochemicals against pathogenic Staphylococcus aureus",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4405885/",
+   "licence": "CC BY",
+   "year": "2015",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC3635207",
+   "title": "Brain enhancing ingredients from Āyurvedic medicine: quintessential example of Bacopa monniera, a narrative review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3635207/",
+   "licence": "CC BY",
+   "year": "2013",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC3776558",
+   "title": "Standardized Extract of Bacopa monniera Attenuates Okadaic Acid Induced Memory Dysfunction in Rats: Effect on Nrf2 Pathway",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3776558/",
+   "licence": "CC BY",
+   "year": "2013",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

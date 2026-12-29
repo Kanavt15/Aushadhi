@@ -7,7 +7,7 @@ import { createServer } from 'vite'
 
 const PAGES = 4
 // Which photos are for testing is decided in one place, leaf/train.py.
-const rows = JSON.parse(execFileSync('../api/.venv/Scripts/python.exe', ['-c', `
+const rows = JSON.parse(execFileSync(process.platform === 'win32' ? '../api/.venv/Scripts/python.exe' : '../api/.venv/bin/python', ['-c', `
 import json, sys
 sys.path.insert(0, "../leaf")
 import numpy as np, train

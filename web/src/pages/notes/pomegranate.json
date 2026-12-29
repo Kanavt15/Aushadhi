@@ -1,0 +1,396 @@
+{
+ "plant": "pomegranate",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does pomegranate have?",
+    "Is pomegranate safe in pregnancy or breastfeeding?",
+    "Can pomegranate harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "Pomegranate preparations may interact with medications as they can inhibit hepatic cytochrome P450, potentially affecting drug metabolism.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4359844#019",
+       "title": "Efficacy and safety of pomegranate medicinal products for cancer",
+       "section": "5. Safety Aspects > 5.3. Risk of Interactions",
+       "passage": "If pomegranate preparations are taken over longer periods, putative interactions with other medications need to be considered. This is because the pomegranate active principle interacts with hepatic cytochrome P450. The in vitro 1′-hydroxylase activity of midazolam, catalysed by human CYP3A, was inhibited less by a commercial pomegranate juice than by the juices from grapefruit, black mulberry, and wild grape. Pomegranate juice did not impair the clearance of oral or intravenous midazolam in volunteers,. However, rhabdomyolysis has been associated with pomegranate juice consumption in a patient taking synthetic rosuvastatin, though the latter is not known to be metabolized by hepatic P450 3A4. More studies are needed to determine whether these and other interactions such as the interaction between pomegranate-containing products and the immunosuppressive agent tacrolimus are clinically significant.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4359844/",
+       "licence": "CC BY",
+       "year": 2015,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "There is a reported case of rhabdomyolysis associated with pomegranate juice consumption in a patient taking rosuvastatin, though the exact mechanism is unclear.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4359844#019",
+       "title": "Efficacy and safety of pomegranate medicinal products for cancer",
+       "section": "5. Safety Aspects > 5.3. Risk of Interactions",
+       "passage": "If pomegranate preparations are taken over longer periods, putative interactions with other medications need to be considered. This is because the pomegranate active principle interacts with hepatic cytochrome P450. The in vitro 1′-hydroxylase activity of midazolam, catalysed by human CYP3A, was inhibited less by a commercial pomegranate juice than by the juices from grapefruit, black mulberry, and wild grape. Pomegranate juice did not impair the clearance of oral or intravenous midazolam in volunteers,. However, rhabdomyolysis has been associated with pomegranate juice consumption in a patient taking synthetic rosuvastatin, though the latter is not known to be metabolized by hepatic P450 3A4. More studies are needed to determine whether these and other interactions such as the interaction between pomegranate-containing products and the immunosuppressive agent tacrolimus are clinically significant.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4359844/",
+       "licence": "CC BY",
+       "year": 2015,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Pomegranate may interact with immunosuppressive agents like tacrolimus, but more research is needed to determine clinical significance.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4359844#019",
+       "title": "Efficacy and safety of pomegranate medicinal products for cancer",
+       "section": "5. Safety Aspects > 5.3. Risk of Interactions",
+       "passage": "If pomegranate preparations are taken over longer periods, putative interactions with other medications need to be considered. This is because the pomegranate active principle interacts with hepatic cytochrome P450. The in vitro 1′-hydroxylase activity of midazolam, catalysed by human CYP3A, was inhibited less by a commercial pomegranate juice than by the juices from grapefruit, black mulberry, and wild grape. Pomegranate juice did not impair the clearance of oral or intravenous midazolam in volunteers,. However, rhabdomyolysis has been associated with pomegranate juice consumption in a patient taking synthetic rosuvastatin, though the latter is not known to be metabolized by hepatic P450 3A4. More studies are needed to determine whether these and other interactions such as the interaction between pomegranate-containing products and the immunosuppressive agent tacrolimus are clinically significant.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4359844/",
+       "licence": "CC BY",
+       "year": 2015,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 4
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about pomegranate?",
+    "Does pomegranate lower blood sugar in people?"
+   ],
+   "claims": [
+    {
+     "text": "Some studies suggest that pomegranate can help reduce body weight, blood pressure, glycemia, triglycerides, total cholesterol, and low-density lipoprotein cholesterol.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC9032502#000",
+       "title": "Pomegranate (Punica granatum L.) and Metabolic Syndrome Risk Factors and Outcomes: A Systematic Review of Clinical Studies",
+       "section": "Abstract",
+       "passage": "Pomegranate (Punica granatum L.) can be considered a multipurpose medicinal and dietary plant due to its anti-inflammatory and antioxidant actions. Pomegranate can be used to prevent or treat metabolic syndrome (MetS) risk factors. Although previously published reviews addressed the effects of pomegranate on different diseases, there is no systematic review that exclusively focuses on clinical trials related to all MetS-related risk factors. In view of this limitation, the objective of this up-to-date, comprehensive, and systematic review is to critically evaluate the potential of pomegranate (P. granatum) on various MetS risk factors on the basis of clinical studies. PubMed, EMBASE, MEDLINE, Google Scholar, COCHRANE, and Clinical Trials.gov databases were searched on 15 October 2021. The Preferred Reporting Items for a Systematic Review and Meta-Analysis guidelines were followed, and the bias risk evaluation was performed according to the Cochrane Handbook for Systematic Reviews of Interventions. We identified 5683 studies in the databases. After removing the duplicates, 3418 studies remained. Of these, 147 studies met the eligibility criteria, and finally, only 20 were included in the qualitative analysis. The included studies suggest that pomegranate can be beneficial to reduce body weight, blood pressure, glycemia, triglycerides, total cholesterol, and low-density lipoprotein cholesterol.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9032502/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "Trials found no difference between pomegranate and placebo for fasting blood glucose (FBG) in humans.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC5629805#000",
+       "title": "Lack of efficacy of pomegranate supplementation for glucose management, insulin levels and sensitivity: evidence from a systematic review and meta-analysis",
+       "section": "Abstract",
+       "passage": "The potential glucose-lowering effects of pomegranate have been reported in animal and observational studies, but intervention studies in humans have generated mixed results. In this paper, we aimed to conduct a systematic review and meta-analysis of randomized controlled trials (RCTs) to evaluate the precise effects of pomegranate supplementation on measures of glucose control, insulin levels and insulin sensitivity in humans. Comprehensive electronic searches were conducted in PubMed, Embase, and the Cochrane Library. Studies included were RCTs that evaluated the changes in diabetes biomarkers among adults (≥18 years) following pomegranate interventions. The predefined outcomes included fasting blood glucose (FBG), fasting blood insulin (FBI), glycated haemoglobin (HbA1c), and homeostatic model assessment of insulin resistance (HOMA-IR). Endpoints were calculated as weighted mean differences (WMDs) with 95% confidence intervals (CIs) by using a random-effects model. Publication bias, subgroup analyses, sensitivity analysis and random-effects meta-regression were also performed to explore the influence of covariates on the net changes in fasting glucose and insulin concentrations. Sixteen eligible trials with 538 subjects were included.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5629805/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "Pomegranate supplementation did not significantly affect glucose levels during recovery from weightlifting training sessions.",
+     "evidence": "human_trial",
+     "sources": [
+      {
+       "id": "PMC5072630#009",
+       "title": "Pomegranate Supplementation Accelerates Recovery of Muscle Damage and Soreness and Inflammatory Markers after a Weightlifting Training Session",
+       "section": "Results > Effect of pomegranate on the biological parameters before and after the training sessions > Recovery kinetic of core temperature, heart rate, systolic blood pressure, glucose and creatinine",
+       "passage": "In both conditions (i.e., PLA and POMj), statistical analysis showed a significant decrease (p<0.001) from 3min to 48h after training sessions for oral temperature, HR and SBP with higher rate of decrease for SBP during POMj condition (7.97±1.52%). However, for GLC and CRE no significant changes were registered during the two conditions. For all these parameters (i.e., temperature, HR, SBP, GLC and CRE) and in both conditions, 48h of recovery was a sufficient period to return the post-training values (3min) to the resting levels.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5072630/",
+       "licence": "CC BY",
+       "year": 2016,
+       "evidence": "human_trial"
+      }
+     ]
+    }
+   ],
+   "rejected": 4
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about pomegranate?"
+   ],
+   "claims": [
+    {
+     "text": "Pomegranate methanol extract (PME) showed antiproliferative effects on various cancer cell lines, including breast, endometrial, cervical, and ovarian cancers.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC4000966#000",
+       "title": "Pomegranate fruit as a rich source of biologically active compounds",
+       "section": "Abstract",
+       "passage": "Pomegranate is a widely used plant having medicinal properties. In this review, we have mainly focused on the already published data from our laboratory pertaining to the effect of methanol extract of pericarp of pomegranate (PME) and have compared it with other relevant literatures on Punica. Earlier, we had shown its antiproliferative effect using human breast (MCF-7, MDA MB-231), and endometrial (HEC-1A), cervical (SiHa, HeLa), and ovarian (SKOV3) cancer cell lines, and normal breast fibroblasts (MCF-10A) at concentration of 20–320 μg/mL. The expressions of selected estrogen responsive genes (PR, pS2, and C-Myc) were downregulated by PME. Unlike estradiol, PME did not increase the uterine weight and proliferation in bilaterally ovariectomized Swiss-Albino mice models and its cardioprotective effects were comparable to that of 17β-estradiol. We had further assessed the protective role of PME on skeletal system, using MC3T3-E1 cells. The results indicated that PME (80 μg/mL) significantly increased ALP (Alkaline Phosphatase) activity, supporting its suggested role in modulating osteoblastic cell differentiation. The antiosteoporotic potential of PME was also evaluated in ovariectomized (OVX) rodent model. The results from our studies and from various other studies support the fact that pomegranate fruit is indeed a source of biologically active compounds.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4000966/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Pomegranate extracts reduced vascular endothelial growth factor (VEGF) expression and inhibited angiogenesis in cancer models.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC12128004#000",
+       "title": "Pomegranate Extracts as Dual Regulators of Angiogenesis: A Systematic Review of Preclinical Evidence in Cancer and Chronic Wound Healing",
+       "section": "Abstract",
+       "passage": "Angiogenesis plays a critical role in both tumor progression and wound healing. This systematic review investigates the effect of pomegranate (Punica granatum, PG) extracts as both anti‐ and pro‐angiogenic agents in preclinical models of cancer and chronic wound healing (CWH), respectively. Following PRISMA guidelines, 14 studies (10 cancer, 4 CWH) were identified from PubMed, Scopus, and Google Scholar databases. In cancer models, PG extracts (juice, peel extract, seed oil) reduced vascular endothelial growth factor (VEGF) expression, and endothelial tube formation across multiple cancer types, with concomitant decrease in matrix metalloproteinases and inflammatory mediators. Conversely, in CWH models, topical PG peel extract applications enhanced VEGF expression and wound closure in diabetic and burn injuries. This dual angiogenic effect appears mechanistically linked to peroxisome proliferator‐activated receptor signaling pathways and synergistic interactions among PG polyphenols, particularly ellagitannins. Assessment of study quality revealed generally low risk of bias across in vitro studies, while animal studies demonstrated variable methodological rigor. Despite promising preclinical evidence, standardization of extraction methods, exploration of molecular mechanisms, and translation to clinical investigations remain critical research priorities.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12128004/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Pomegranate peel extract enhanced wound closure in chronic wound healing models by increasing VEGF expression.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC12128004#000",
+       "title": "Pomegranate Extracts as Dual Regulators of Angiogenesis: A Systematic Review of Preclinical Evidence in Cancer and Chronic Wound Healing",
+       "section": "Abstract",
+       "passage": "Angiogenesis plays a critical role in both tumor progression and wound healing. This systematic review investigates the effect of pomegranate (Punica granatum, PG) extracts as both anti‐ and pro‐angiogenic agents in preclinical models of cancer and chronic wound healing (CWH), respectively. Following PRISMA guidelines, 14 studies (10 cancer, 4 CWH) were identified from PubMed, Scopus, and Google Scholar databases. In cancer models, PG extracts (juice, peel extract, seed oil) reduced vascular endothelial growth factor (VEGF) expression, and endothelial tube formation across multiple cancer types, with concomitant decrease in matrix metalloproteinases and inflammatory mediators. Conversely, in CWH models, topical PG peel extract applications enhanced VEGF expression and wound closure in diabetic and burn injuries. This dual angiogenic effect appears mechanistically linked to peroxisome proliferator‐activated receptor signaling pathways and synergistic interactions among PG polyphenols, particularly ellagitannins. Assessment of study quality revealed generally low risk of bias across in vitro studies, while animal studies demonstrated variable methodological rigor. Despite promising preclinical evidence, standardization of extraction methods, exploration of molecular mechanisms, and translation to clinical investigations remain critical research priorities.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12128004/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Pomegranate methanol extract increased alkaline phosphatase (ALP) activity in osteoblastic cells, suggesting potential antiosteoporotic effects.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC4000966#000",
+       "title": "Pomegranate fruit as a rich source of biologically active compounds",
+       "section": "Abstract",
+       "passage": "Pomegranate is a widely used plant having medicinal properties. In this review, we have mainly focused on the already published data from our laboratory pertaining to the effect of methanol extract of pericarp of pomegranate (PME) and have compared it with other relevant literatures on Punica. Earlier, we had shown its antiproliferative effect using human breast (MCF-7, MDA MB-231), and endometrial (HEC-1A), cervical (SiHa, HeLa), and ovarian (SKOV3) cancer cell lines, and normal breast fibroblasts (MCF-10A) at concentration of 20–320 μg/mL. The expressions of selected estrogen responsive genes (PR, pS2, and C-Myc) were downregulated by PME. Unlike estradiol, PME did not increase the uterine weight and proliferation in bilaterally ovariectomized Swiss-Albino mice models and its cardioprotective effects were comparable to that of 17β-estradiol. We had further assessed the protective role of PME on skeletal system, using MC3T3-E1 cells. The results indicated that PME (80 μg/mL) significantly increased ALP (Alkaline Phosphatase) activity, supporting its suggested role in modulating osteoblastic cell differentiation. The antiosteoporotic potential of PME was also evaluated in ovariectomized (OVX) rodent model. The results from our studies and from various other studies support the fact that pomegranate fruit is indeed a source of biologically active compounds.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4000966/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "tradition": {
+   "questions": [
+    "What is pomegranate traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, pomegranate has been used to treat dysentery, diarrhea, and respiratory infections.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12148722#002",
+       "title": "Effects of pomegranate extract on preventing dental caries: a systematic review",
+       "section": "Introduction",
+       "passage": "Various preventive strategies have been proposed to reduce dental caries, such as limiting sugar intake, water fluoridation, improving oral hygiene, regular dental visits, fissure sealants, and silver diamine fluoride application. Medicinal plant extracts have also gained attention for their potential to inhibit biofilm formation by either preventing bacterial adhesion or reducing cariogenic bacterial counts. However, few natural compounds have been widely adopted due to limitations in taste, cost, efficacy, odor, and stability. Among natural agents, pomegranate (Punica granatum L.) has been extensively studied for its antimicrobial properties. Traditionally used to treat dysentery, diarrhea, and respiratory infections. pomegranate extracts have demonstrated efficacy against bacterial and viral pathogens. Notably, pomegranate aril and peel extracts exhibit antimicrobial activity against Staphylococcus aureus and Escherichia coli. The fruit's phytochemicals, particularly ellagic acid and hydrolyzable tannins (e.g., punicalagin), contribute to its antimicrobial effects. Recent studies have demonstrated that pomegranate peel polyphenolic extracts are effective against both planktonic and biofilm-forming oral bacteria such as S. mutans, S. mitis, S. oralis, and R. dentocariosa. Synergistic effects with agents like myrtle or honey further enhance biofilm disruption through mechanisms such as adhesion inhibition, interference with matrix synthesis, and membrane destabilization.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12148722/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC12128004",
+   "title": "Pomegranate Extracts as Dual Regulators of Angiogenesis: A Systematic Review of Preclinical Evidence in Cancer and Chronic Wound Healing",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12128004/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC12148722",
+   "title": "Effects of pomegranate extract on preventing dental caries: a systematic review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12148722/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC12472374",
+   "title": "Effects of Pomegranate Extract on IGF-1 Levels and Telomere Length in Older Adults (55-70 Years): Findings from a Randomised Double-Blinded Controlled Trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12472374/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC11396831",
+   "title": "Pomegranate (Punica granatum L.) Extract Effects on Inflammaging",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11396831/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC11644541",
+   "title": "Antiangiogenic Potential of Pomegranate Extracts",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11644541/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC9032502",
+   "title": "Pomegranate (Punica granatum L.) and Metabolic Syndrome Risk Factors and Outcomes: A Systematic Review of Clinical Studies",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9032502/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC9121255",
+   "title": "Pomegranate seed oil protects against tacrolimus-induced toxicity in the heart and kidney by modulation of oxidative stress in rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9121255/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC9635601",
+   "title": "The effect of pomegranate seed oil on human health, especially epidemiology of polycystic ovary syndrome; a systematic review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9635601/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC9739468",
+   "title": "Evaluation of a Dietary Supplementation Combining Protein and a Pomegranate Extract in Older People: A Safety Study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9739468/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC7878922",
+   "title": "A randomized controlled trial investigating the impact of maternal dietary supplementation with pomegranate juice on brain injury in infants with IUGR",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7878922/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC8169097",
+   "title": "Transient Hyperphosphatasemia Due to Pomegranate Juice",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8169097/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC7085358",
+   "title": "Pomegranate Seeds Extract Possesses a Protective Effect against Tramadol-Induced Testicular Toxicity in Experimental Rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7085358/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC7695807",
+   "title": "Pomegranate Metabolites Impact Tryptophan Metabolism in Humans and Mice",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7695807/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6775069",
+   "title": "Chitin-glucan and pomegranate polyphenols improve endothelial dysfunction",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6775069/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6880535",
+   "title": "Molecular targets of pomegranate (Punica granatum) in preventing cancer metastasis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880535/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC5579613",
+   "title": "Effects of Pomegranate Juice Supplementation on Oxidative Stress Biomarkers Following Weightlifting Exercise",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5579613/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC5629805",
+   "title": "Lack of efficacy of pomegranate supplementation for glucose management, insulin levels and sensitivity: evidence from a systematic review and meta-analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5629805/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC5072630",
+   "title": "Pomegranate Supplementation Accelerates Recovery of Muscle Damage and Soreness and Inflammatory Markers after a Weightlifting Training Session",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5072630/",
+   "licence": "CC BY",
+   "year": "2016",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC6273428",
+   "title": "Punica granatum L. Hydrogel for Wound Care Treatment: From Case Study to Phytomedicine Standardization",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6273428/",
+   "licence": "CC BY",
+   "year": "2016",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC4359844",
+   "title": "Efficacy and safety of pomegranate medicinal products for cancer",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4359844/",
+   "licence": "CC BY",
+   "year": "2015",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC3975840",
+   "title": "Does Pomegranate intake attenuate cardiovascular risk factors in hemodialysis patients?",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3975840/",
+   "licence": "CC BY",
+   "year": "2014",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC4000966",
+   "title": "Pomegranate fruit as a rich source of biologically active compounds",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4000966/",
+   "licence": "CC BY",
+   "year": "2014",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

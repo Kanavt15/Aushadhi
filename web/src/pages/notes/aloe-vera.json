@@ -1,0 +1,527 @@
+{
+ "plant": "aloe-vera",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does aloe vera have?",
+    "Is aloe vera safe in pregnancy or breastfeeding?",
+    "Can aloe vera harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "Aloe vera may interact with drugs and has potential side effects, including possible toxicity when taken orally.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11241682#102",
+       "title": "Aloe vera-An Extensive Review Focused on Recent Studies",
+       "section": "11. Conclusions",
+       "passage": "Despite so many benefits, people should pay attention to the possible side effects of AV and its potential interactions with drugs. However, given the conflicting data and opinions regarding AV toxicity, it is necessary to continue research to definitely evaluate the influence of this plant and its products on human health.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11241682/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Oral administration of aloe vera may cause strong laxative effects and is generally not recommended during pregnancy or lactation due to risks of uterine stimulation and contraction.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11241682#004",
+       "title": "Aloe vera-An Extensive Review Focused on Recent Studies",
+       "section": "1. Introduction",
+       "passage": "Given its multiple activities, recent studies have often addressed the use of biofertilizers that could improve the growth and development of the AV plant. Regarding the potential toxicity of AV, the topical use of gel is considered safe, whereas the safety of AV taken orally is still controversial. Some studies on AV extract or juice consider it to be safe, whereas other studies assess it to be toxic and to have adverse clinical effects. During pregnancy or lactation, topical use is safe, with no known pregnancy-related adverse effects, whereas oral administration is generally not recommended; indeed, the strong laxative potential may cause stimulation of the uterus, contraction, and abortion. The use of AV must also be avoided in people suffering from abdominal pain, appendicitis, or intestinal obstruction. Recently, the photocatalytic activity of AV zinc oxide nanoparticles, prepared with a green synthesis, has been described. They may reduce environmental pollution due to dye and drug releases from industries. In this review, we summarize the pharmacological activities of AV and the main compounds responsible for its various activities. Literature research was done on the PubMed/MEDLINE, Scopus, and Google Scholar search engines using general keywords such as “Aloe vera”, “Aloe barbadensis Miller”, “Aloe barbadensis Mill.”, and “activities of Aloe vera”. All abstracts and full-text articles were examined for their relevance to this review.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11241682/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Aloe vera has been found to be safe for topical use, with almost no side-effects reported in the treatment of oral ulcers compared to other interventions.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC11640788#015",
+       "title": "Effects of Aloe Vera in the Treatment of Oral Ulcers: A Systematic Review and Meta-Analysis of Randomised Controlled Trials",
+       "section": "Conclusion",
+       "passage": "As a promising medicine to promote the healing of oral ulcers, aloe vera has demonstrated better therapeutic effects and shorter healing times than other medications or placebo. Furthermore, it possessed the same effects in relieving pain and reducing ulcer size as other interventions, but it has higher safety and almost no side-effects. Therefore, the results of this meta-analysis should be further confirmed by higher quality, multicenter clinical trials with larger sample sizes.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11640788/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "Topical use of aloe vera is considered safe during pregnancy or lactation with no known adverse effects.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11241682#004",
+       "title": "Aloe vera-An Extensive Review Focused on Recent Studies",
+       "section": "1. Introduction",
+       "passage": "Given its multiple activities, recent studies have often addressed the use of biofertilizers that could improve the growth and development of the AV plant. Regarding the potential toxicity of AV, the topical use of gel is considered safe, whereas the safety of AV taken orally is still controversial. Some studies on AV extract or juice consider it to be safe, whereas other studies assess it to be toxic and to have adverse clinical effects. During pregnancy or lactation, topical use is safe, with no known pregnancy-related adverse effects, whereas oral administration is generally not recommended; indeed, the strong laxative potential may cause stimulation of the uterus, contraction, and abortion. The use of AV must also be avoided in people suffering from abdominal pain, appendicitis, or intestinal obstruction. Recently, the photocatalytic activity of AV zinc oxide nanoparticles, prepared with a green synthesis, has been described. They may reduce environmental pollution due to dye and drug releases from industries. In this review, we summarize the pharmacological activities of AV and the main compounds responsible for its various activities. Literature research was done on the PubMed/MEDLINE, Scopus, and Google Scholar search engines using general keywords such as “Aloe vera”, “Aloe barbadensis Miller”, “Aloe barbadensis Mill.”, and “activities of Aloe vera”. All abstracts and full-text articles were examined for their relevance to this review.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11241682/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Aloe vera has been associated with rare instances of clinically apparent liver injury, typically occurring after long-term oral use in high doses.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "livertox-AloeVera#000",
+       "title": "LiverTox: Aloe Vera",
+       "section": "OVERVIEW > Introduction",
+       "passage": "Aloe vera is a cactus-like plant belonging to the Lily family, extracts of which are used topically for skin care and orally as a component of many herbal mixtures claimed to have medicinal benefits. Oral forms of aloe vera have been linked to rare instances of clinically apparent liver injury.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/AloeVera/",
+       "licence": "Public domain",
+       "year": 2022,
+       "evidence": "review"
+      },
+      {
+       "id": "livertox-AloeVera#002",
+       "title": "LiverTox: Aloe Vera",
+       "section": "OVERVIEW > Hepatotoxicity",
+       "passage": "Liver injury attributable to oral preparations of aloe vera was first reported in 2005 and at least a dozen cases of clinically apparent liver injury have been published or mentioned in the literature. The injury typically arises between 3 and 24 weeks after starting oral aloe vera, usually provided in high doses to treat constipation, dyspepsia, aging, weight loss or to improve wellness. The typical pattern of injury is hepatocellular and the clinical course resembles acute viral hepatitis (Case 1). Immunoallergic and autoimmune features are rare. Liver biopsy shows changes typical of hepatitis with spotty cell injury and lobular and portal inflammation. The injury is rarely severe and fatal cases have not been reported. Likelihood score: B (likely but rare cause of clinically apparent liver injury).",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/AloeVera/",
+       "licence": "Public domain",
+       "year": 2022,
+       "evidence": "review"
+      },
+      {
+       "id": "livertox-AloeVera#006",
+       "title": "LiverTox: Aloe Vera",
+       "section": "CASE REPORTS > Case 1. Acute hepatitis due to aloe vera extract. > Comment",
+       "passage": "This was the first published report of hepatitis from aloe vera. An elderly woman with no exposures to viral hepatitis or other reasons to have liver disease developed an acute hepatitis-like syndrome after taking an oral aloe vera extract for a month. Most other causes of acute hepatitis were adequately excluded. A liver biopsy showed an acute hepatitis with cholestasis and eosinophils suggestive of a drug induced liver injury. Biochemical recovery was somewhat prolonged. While there did not appear to be other possible causes for liver injury in this case, the issue of possible contamination is always present and the aloe vera product being used had been purchased outside of Germany.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/AloeVera/",
+       "licence": "Public domain",
+       "year": 2022,
+       "evidence": "case_report"
+      },
+      {
+       "id": "livertox-AloeVera#008",
+       "title": "LiverTox: Aloe Vera",
+       "section": "CASE REPORTS > Case 2. Recurrent acute hepatitis due to aloe vera. > Comment",
+       "passage": "This is one of the better documented cases of acute liver injury due to an aloe vera product in the literature. The latency to onset was 3 months initially and the patient developed fairly severe jaundice. Serum aminotransferase levels were quite high and the pattern of injury was clearly hepatocellular. A week after the aloe vera was stopped, liver tests began to improve and they were almost normal 6 weeks later. This patient was an herbal salesperson and restarted the aloe vera on her own, despite having been told that it probably caused the liver injury. The latency on reexposure was only one month, although the injury was somewhat less severe, with enzyme elevations without jaundice. However, six months later she returned with jaundice and a similar pattern of serum enzyme elevations, but refused further evaluation. While recurrent toxic hepatitis due to reexposure was the most likely diagnosis, the other possibility was a relapsing, acute onset of autoimmune hepatitis.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/AloeVera/",
+       "licence": "Public domain",
+       "year": 2022,
+       "evidence": "case_report"
+      },
+      {
+       "id": "PMC11241682#095",
+       "title": "Aloe vera-An Extensive Review Focused on Recent Studies",
+       "section": "10. Toxicity Concerns of Aloe vera",
+       "passage": "Despite such widespread use of AV, several reports assessed its toxicity, specifically related to its activities in the liver, kidney and heart. Although a major part of the literature reports the protective effect exerted by AV against liver injury, several cases of acute liver injury have been also described. For instance, Kanat et al. (2006) reported the case of a 24-year-old man hospitalized with complaints of jaundice, pruritis, fatigue, and right upper abdominal discomfort, together with mild nausea and vomiting. He had no previous history of liver disease, blood transfusion, or alcohol consumption, but he took capsules containing 500 mg of AV extract for 3 weeks, before symptoms presentation. AV was immediately discontinued, and the patient’s symptoms resolved completely within 7 days. Rabe et al. (2005) described a case of hepatitis in a 57-year-old female likely linked to the ingestion of AV. Also in this case, the patient’s hepatitis resolved completely after discontinuing the ingestion. Curciarello et al. (2008) reported the case of a 26-year-old man who developed severe acute hepatitis after the consumption of an AV tea. The symptom onset was 2–4 weeks after the AV tea consumption, and the patient improved after the withdrawal of the AV tea. Yang et al. (2010) described three cases of AV-induced toxic hepatitis for three women, aged between 55 and 62 years, who had taken AV preparations orally for months, then were admitted to the hospital for acute hepatitis.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11241682/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Oral aloe vera can cause hepatocellular liver injury resembling acute viral hepatitis, with symptoms including jaundice and elevated serum aminotransferase levels.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "livertox-AloeVera#002",
+       "title": "LiverTox: Aloe Vera",
+       "section": "OVERVIEW > Hepatotoxicity",
+       "passage": "Liver injury attributable to oral preparations of aloe vera was first reported in 2005 and at least a dozen cases of clinically apparent liver injury have been published or mentioned in the literature. The injury typically arises between 3 and 24 weeks after starting oral aloe vera, usually provided in high doses to treat constipation, dyspepsia, aging, weight loss or to improve wellness. The typical pattern of injury is hepatocellular and the clinical course resembles acute viral hepatitis (Case 1). Immunoallergic and autoimmune features are rare. Liver biopsy shows changes typical of hepatitis with spotty cell injury and lobular and portal inflammation. The injury is rarely severe and fatal cases have not been reported. Likelihood score: B (likely but rare cause of clinically apparent liver injury).",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/AloeVera/",
+       "licence": "Public domain",
+       "year": 2022,
+       "evidence": "review"
+      },
+      {
+       "id": "livertox-AloeVera#006",
+       "title": "LiverTox: Aloe Vera",
+       "section": "CASE REPORTS > Case 1. Acute hepatitis due to aloe vera extract. > Comment",
+       "passage": "This was the first published report of hepatitis from aloe vera. An elderly woman with no exposures to viral hepatitis or other reasons to have liver disease developed an acute hepatitis-like syndrome after taking an oral aloe vera extract for a month. Most other causes of acute hepatitis were adequately excluded. A liver biopsy showed an acute hepatitis with cholestasis and eosinophils suggestive of a drug induced liver injury. Biochemical recovery was somewhat prolonged. While there did not appear to be other possible causes for liver injury in this case, the issue of possible contamination is always present and the aloe vera product being used had been purchased outside of Germany.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/AloeVera/",
+       "licence": "Public domain",
+       "year": 2022,
+       "evidence": "case_report"
+      },
+      {
+       "id": "livertox-AloeVera#008",
+       "title": "LiverTox: Aloe Vera",
+       "section": "CASE REPORTS > Case 2. Recurrent acute hepatitis due to aloe vera. > Comment",
+       "passage": "This is one of the better documented cases of acute liver injury due to an aloe vera product in the literature. The latency to onset was 3 months initially and the patient developed fairly severe jaundice. Serum aminotransferase levels were quite high and the pattern of injury was clearly hepatocellular. A week after the aloe vera was stopped, liver tests began to improve and they were almost normal 6 weeks later. This patient was an herbal salesperson and restarted the aloe vera on her own, despite having been told that it probably caused the liver injury. The latency on reexposure was only one month, although the injury was somewhat less severe, with enzyme elevations without jaundice. However, six months later she returned with jaundice and a similar pattern of serum enzyme elevations, but refused further evaluation. While recurrent toxic hepatitis due to reexposure was the most likely diagnosis, the other possibility was a relapsing, acute onset of autoimmune hepatitis.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/AloeVera/",
+       "licence": "Public domain",
+       "year": 2022,
+       "evidence": "case_report"
+      },
+      {
+       "id": "PMC11241682#095",
+       "title": "Aloe vera-An Extensive Review Focused on Recent Studies",
+       "section": "10. Toxicity Concerns of Aloe vera",
+       "passage": "Despite such widespread use of AV, several reports assessed its toxicity, specifically related to its activities in the liver, kidney and heart. Although a major part of the literature reports the protective effect exerted by AV against liver injury, several cases of acute liver injury have been also described. For instance, Kanat et al. (2006) reported the case of a 24-year-old man hospitalized with complaints of jaundice, pruritis, fatigue, and right upper abdominal discomfort, together with mild nausea and vomiting. He had no previous history of liver disease, blood transfusion, or alcohol consumption, but he took capsules containing 500 mg of AV extract for 3 weeks, before symptoms presentation. AV was immediately discontinued, and the patient’s symptoms resolved completely within 7 days. Rabe et al. (2005) described a case of hepatitis in a 57-year-old female likely linked to the ingestion of AV. Also in this case, the patient’s hepatitis resolved completely after discontinuing the ingestion. Curciarello et al. (2008) reported the case of a 26-year-old man who developed severe acute hepatitis after the consumption of an AV tea. The symptom onset was 2–4 weeks after the AV tea consumption, and the patient improved after the withdrawal of the AV tea. Yang et al. (2010) described three cases of AV-induced toxic hepatitis for three women, aged between 55 and 62 years, who had taken AV preparations orally for months, then were admitted to the hospital for acute hepatitis.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11241682/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Some case reports describe recurrent acute hepatitis due to re-exposure to aloe vera products, suggesting potential for repeated liver damage.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "livertox-AloeVera#008",
+       "title": "LiverTox: Aloe Vera",
+       "section": "CASE REPORTS > Case 2. Recurrent acute hepatitis due to aloe vera. > Comment",
+       "passage": "This is one of the better documented cases of acute liver injury due to an aloe vera product in the literature. The latency to onset was 3 months initially and the patient developed fairly severe jaundice. Serum aminotransferase levels were quite high and the pattern of injury was clearly hepatocellular. A week after the aloe vera was stopped, liver tests began to improve and they were almost normal 6 weeks later. This patient was an herbal salesperson and restarted the aloe vera on her own, despite having been told that it probably caused the liver injury. The latency on reexposure was only one month, although the injury was somewhat less severe, with enzyme elevations without jaundice. However, six months later she returned with jaundice and a similar pattern of serum enzyme elevations, but refused further evaluation. While recurrent toxic hepatitis due to reexposure was the most likely diagnosis, the other possibility was a relapsing, acute onset of autoimmune hepatitis.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/AloeVera/",
+       "licence": "Public domain",
+       "year": 2022,
+       "evidence": "case_report"
+      },
+      {
+       "id": "PMC11241682#095",
+       "title": "Aloe vera-An Extensive Review Focused on Recent Studies",
+       "section": "10. Toxicity Concerns of Aloe vera",
+       "passage": "Despite such widespread use of AV, several reports assessed its toxicity, specifically related to its activities in the liver, kidney and heart. Although a major part of the literature reports the protective effect exerted by AV against liver injury, several cases of acute liver injury have been also described. For instance, Kanat et al. (2006) reported the case of a 24-year-old man hospitalized with complaints of jaundice, pruritis, fatigue, and right upper abdominal discomfort, together with mild nausea and vomiting. He had no previous history of liver disease, blood transfusion, or alcohol consumption, but he took capsules containing 500 mg of AV extract for 3 weeks, before symptoms presentation. AV was immediately discontinued, and the patient’s symptoms resolved completely within 7 days. Rabe et al. (2005) described a case of hepatitis in a 57-year-old female likely linked to the ingestion of AV. Also in this case, the patient’s hepatitis resolved completely after discontinuing the ingestion. Curciarello et al. (2008) reported the case of a 26-year-old man who developed severe acute hepatitis after the consumption of an AV tea. The symptom onset was 2–4 weeks after the AV tea consumption, and the patient improved after the withdrawal of the AV tea. Yang et al. (2010) described three cases of AV-induced toxic hepatitis for three women, aged between 55 and 62 years, who had taken AV preparations orally for months, then were admitted to the hospital for acute hepatitis.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11241682/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about aloe vera?"
+   ],
+   "claims": [
+    {
+     "text": "Studies in people found that aloe vera gel may reduce pain in patients with recurrent oral ulcers.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC11640788#010",
+       "title": "Effects of Aloe Vera in the Treatment of Oral Ulcers: A Systematic Review and Meta-Analysis of Randomised Controlled Trials",
+       "section": "Results > Study Outcomes > Size of ulcers and pain sensation",
+       "passage": "Five studies reported the size of ulcers and seven studies reported pain sensation. In two studies,, topical triamcinolone acetonide 0.1% was found to be more effective than aloe vera in wound healing (as measured by the diameter of ulcer). In contrast, aloe vera gel yielded a better response in terms of pain and burning sensation. One study showed the duration of complete wound healing, pain score, wound size and inflammation zone diameter in the group treated with aloe vera were statistically significantly lower/smaller than in the control group (p ≤ 0.05) at specific time points after treatment. One study suggested that aloe vera was superior in decreasing ulcer size, erythema, and exudation. One study did not demonstrate any consistent effectiveness for the gel containing allantoin, aloe vera, and silicon dioxide on ulcers in the oral cavity, and two studies, suggested that aloe vera gel can reduce pain in patients with recurrent oral ulcers. The pooled data of four trials,,, showed no statistically significant differences in the size of ulcers between aloe vera and control groups (I2 = 88%, p = 0.60; SMD: -0.29, 95% CI: -1.39, 0.81) (Fig 4). The pooled data of four trials-, showed no statistically significant differences in pain sensation between aloe vera and control groups (I2 = 95%, p = 0.89; SMD: -0.12, 95% CI: -1.84, 1.60) (Fig 5).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11640788/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "Some studies in people showed that aloe vera gel had statistically significantly lower ulcer size and inflammation compared to control groups at specific time points after treatment.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC11640788#010",
+       "title": "Effects of Aloe Vera in the Treatment of Oral Ulcers: A Systematic Review and Meta-Analysis of Randomised Controlled Trials",
+       "section": "Results > Study Outcomes > Size of ulcers and pain sensation",
+       "passage": "Five studies reported the size of ulcers and seven studies reported pain sensation. In two studies,, topical triamcinolone acetonide 0.1% was found to be more effective than aloe vera in wound healing (as measured by the diameter of ulcer). In contrast, aloe vera gel yielded a better response in terms of pain and burning sensation. One study showed the duration of complete wound healing, pain score, wound size and inflammation zone diameter in the group treated with aloe vera were statistically significantly lower/smaller than in the control group (p ≤ 0.05) at specific time points after treatment. One study suggested that aloe vera was superior in decreasing ulcer size, erythema, and exudation. One study did not demonstrate any consistent effectiveness for the gel containing allantoin, aloe vera, and silicon dioxide on ulcers in the oral cavity, and two studies, suggested that aloe vera gel can reduce pain in patients with recurrent oral ulcers. The pooled data of four trials,,, showed no statistically significant differences in the size of ulcers between aloe vera and control groups (I2 = 88%, p = 0.60; SMD: -0.29, 95% CI: -1.39, 0.81) (Fig 4). The pooled data of four trials-, showed no statistically significant differences in pain sensation between aloe vera and control groups (I2 = 95%, p = 0.89; SMD: -0.12, 95% CI: -1.84, 1.60) (Fig 5).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11640788/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "systematic_review"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about aloe vera?"
+   ],
+   "claims": [
+    {
+     "text": "Aloe vera attenuated liver injury in mice with acetaminophen-induced hepatitis.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC4227002#015",
+       "title": "Aloe vera attenuated liver injury in mice with acetaminophen-induced hepatitis",
+       "section": "Discussion",
+       "passage": "Our previous study demonstrated that curcumin administration caused significantly elevated inflammatory mediators, IL-12 and IL-18 levels, in the serum of mice with APAP induced-hepatitis by using ELISA method. However, the effect of Aloe vera on inflammatory mediators, IL-12 and IL-18, in animal models with APAP-induced hepatitis has never been investigated. In this study, we found significant rises in inflammatory mediators, IL-12 and IL-18, in the liver Kupffer cells of the APAP group compared to the control group through increases the number of IL-12 and IL-18 positive stained cells (%) by using immunohistochemistry method. Thus, the detailed mechanisms of both IL-12 and IL-18 involving in liver Kupffer cells inflammation should be further investigated. Moreover, treatment with Aloe vera could attenuate liver injury in mice with APAP-induced hepatitis. Despite its inconclusive mechanism of action, we clearly demonstrated that Aloe vera has a protective and beneficial effect on APAP-induced hepatitis in mice. Further study requires for confirm our hypothesis and benefit of Aloe vera on the expression of these inflammatory mediators in APAP-induced hepatitis in animal model.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4227002/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC4227002#013",
+       "title": "Aloe vera attenuated liver injury in mice with acetaminophen-induced hepatitis",
+       "section": "Discussion",
+       "passage": "This study demonstrated that administration of N-acetyl-P-aminophenol (APAP) or paracetamol overdose induced hepatitis results in oxidative stress, liver injury, liver histopathology, and hepatic GSH depletion in mice. GSH is essential for detoxification of APAP metabolites and NAPQI that cause hepatic necroinflammation. These could be attenuated by treatment with Aloe vera extraction. Our result corresponds to previous observations studied in mice and rats models. Aloe vera contains polysaccharide active substances “Acemannan” and other anti-oxidative agents that prior animal-model studies reporting about hepatoprotective effect in alcoholic hepatitis or chemical-induced hepatotoxicity such as carbon tetrachloride, lindane, azoxymethan, etc.. In this study, we found that Aloe vera extract results in minimization of hepatic MDA level, which is the main metabolite in the intracellular lipid peroxidation reaction. The ability of Aloe vera to exert a significant and prevention on the oxidative damage caused by APAP overdose when given in mice confirms its anti-oxidative damage effect.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4227002/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Aloe vera extract protected against Bisphenol A-induced testicular toxicity in rats by improving antioxidant status and tissue structure.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC5893300#000",
+       "title": "Protective Effect of Aloe vera Extract against Bisphenol A Induced Testicular Toxicity in Wistar Rats",
+       "section": "Abstract",
+       "passage": "Bisphenol A (BPA), an endocrine-disrupting chemical, has been considered as a possible risk factor for fertility because it induces testicular toxicity. Thus, we sought to analyze the effect of Aloe vera as plant with antioxidant properties on tissues and oxidative stress parameters in male rats. In this experimental study, 50 adult male Wistar rats (200 ± 20 g) have been used in this 56 day study. Animals were completely randomized and divided into five groups: A1(control), A2(vehicle control), A3 (Aloe vera gel 300 mg/kg), B1(BPA 20 µg/kg bw) and B2(Aloe vera gel+ BPA). At the end of the study, the rats were anesthetized and 2 ml blood samples were obtained for evaluation of oxidative stress markers. Also, both testes were collected for histological examinations. BPA significantly decreased (P<0.05) body and testis weights. Seminiferous tubule diameter (STD) and height of seminiferous epithelium (HSE), were significantly decreased (P<0.05) in the groups receiving BPA as compared to the control. There was also a reduction in the quantity of spermatocyte and spermatids. Moreover, malondialdehyde (MDA) increased and thiol protein (G-SH) decreased. But, co-administration of Aloe vera with BPA accelerated the total antioxidant capacity and testicular tissue structure healing. According to our findings, Aloe vera gel extract can overcome the damaging effects of BPA on the reproductive system of rats and protects rats’ testes against BPA-induced toxicity.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5893300/",
+       "licence": "CC BY",
+       "year": 2018,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC5893300#008",
+       "title": "Protective Effect of Aloe vera Extract against Bisphenol A Induced Testicular Toxicity in Wistar Rats",
+       "section": "Discussion",
+       "passage": "The present findings confirmed the results of a previous study conducted by Moghaddam et al.. Aloe vera was found to be effective in increasing the G-SH and decreasing the MDA compared to the BPA-fed group confirming the previously recorded antioxidant effect of Aloe vera, due to its phenolic and flavonoids contents. Also, Haritha et al. showed that Aloe vera can reduce highly reactive oxygen species that can cause extensive damage to cell membranes lipids, and decrease MDA, which is in consitency with our study. The higher levels of G-SH in rats which received Aloe vera, show the plant’s potentials in reducing the damaging effects of toxic substances, in male reproduction system, suggesting its possible application for improvement of fertility.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5893300/",
+       "licence": "CC BY",
+       "year": 2018,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Aloe vera showed anti-inflammatory effects in vitro by inhibiting myofibroblast differentiation and reducing contractile properties of fibroblasts and myofibroblasts.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC11241682#087",
+       "title": "Aloe vera-An Extensive Review Focused on Recent Studies",
+       "section": "7. Studies on Nanoparticles, Phytosomes, and Liposomes Containing Aloe vera",
+       "passage": "Nanoparticles containing metals and AV have been widely described for their biological activities. Silver NPs fabricated from AV extract showed antimicrobial, antioxidant, wound healing, antiparasitic, UV protecting, and catalytic activities. Additionally, gold NPs evidenced antibacterial activity against E. coli and S. aureus, and selenium NPs synthesized from AV exerted antioxidant, antibacterial, and antifungal activities. Titanium dioxide NPs obtained from AV have also been examined for their photocatalytic activity against methylene blue dye. The use of AV extract enhanced the antimicrobial activity of biotemplated TiO2 nanoparticles. Metal oxide NPs have also demonstrated interesting results; for example, CuO NPs showed antimicrobial activity and the photocatalytic degradation of dye. Ramiréz et al. (2024) reported a study on nanovesicles (NVs) derived from AV peels (AVpNVs) as anti-inflammatory agents, which simultaneously diminished myofibroblast differentiation and contraction. The study was carried out in two macrophage cell lines stimulated with LPS (Raw264.7, THP-1 M0 phenotype), fibroblasts (HDNFs), and keratinocytes (HaCat) stimulated with LPS, via MTT and LDH assays. A strong anti-inflammatory effect was demonstrated in human macrophages, as well as human keratinocytes. AVpNVs also inhibited TGFβ-stimulated myofibroblast differentiation and reduced the contractile properties of fibroblasts and myofibroblasts in vitro.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11241682/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "tradition": {
+   "questions": [
+    "What is aloe vera traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, Aloe vera has been used to treat skin injuries such as burns, cuts, insect bites, and eczemas.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC7144722#000",
+       "title": "Pharmacological Update Properties of Aloe Vera and its Major Active Constituents",
+       "section": "Abstract",
+       "passage": "Aloe vera has been traditionally used to treat skin injuries (burns, cuts, insect bites, and eczemas) and digestive problems because its anti-inflammatory, antimicrobial, and wound healing properties. Research on this medicinal plant has been aimed at validating traditional uses and deepening the mechanism of action, identifying the compounds responsible for these activities. The most investigated active compounds are aloe-emodin, aloin, aloesin, emodin, and acemannan. Likewise, new actions have been investigated for Aloe vera and its active compounds. This review provides an overview of current pharmacological studies (in vitro, in vivo, and clinical trials), written in English during the last six years (2014–2019). In particular, new pharmacological data research has shown that most studies refer to anti-cancer action, skin and digestive protective activity, and antimicrobial properties. Most recent works are in vitro and in vivo. Clinical trials have been conducted just with Aloe vera, but not with isolated compounds; therefore, it would be interesting to study the clinical effect of relevant metabolites in different human conditions and pathologies. The promising results of these studies in basic research encourage a greater number of clinical trials to test the clinical application of Aloe vera and its main compounds, particularly on bone protection, cancer, and diabetes.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7144722/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Aloe vera has been used to treat digestive problems.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC7144722#000",
+       "title": "Pharmacological Update Properties of Aloe Vera and its Major Active Constituents",
+       "section": "Abstract",
+       "passage": "Aloe vera has been traditionally used to treat skin injuries (burns, cuts, insect bites, and eczemas) and digestive problems because its anti-inflammatory, antimicrobial, and wound healing properties. Research on this medicinal plant has been aimed at validating traditional uses and deepening the mechanism of action, identifying the compounds responsible for these activities. The most investigated active compounds are aloe-emodin, aloin, aloesin, emodin, and acemannan. Likewise, new actions have been investigated for Aloe vera and its active compounds. This review provides an overview of current pharmacological studies (in vitro, in vivo, and clinical trials), written in English during the last six years (2014–2019). In particular, new pharmacological data research has shown that most studies refer to anti-cancer action, skin and digestive protective activity, and antimicrobial properties. Most recent works are in vitro and in vivo. Clinical trials have been conducted just with Aloe vera, but not with isolated compounds; therefore, it would be interesting to study the clinical effect of relevant metabolites in different human conditions and pathologies. The promising results of these studies in basic research encourage a greater number of clinical trials to test the clinical application of Aloe vera and its main compounds, particularly on bone protection, cancer, and diabetes.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7144722/",
+       "licence": "CC BY",
+       "year": 2020,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC13375724",
+   "title": "Clinical and radiographic outcomes of Aloe vera as a pulpotomy medicament in primary teeth: a systematic review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13375724/",
+   "licence": "CC BY",
+   "year": "2026",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC11241682",
+   "title": "Aloe vera-An Extensive Review Focused on Recent Studies",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11241682/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC10223823",
+   "title": "Amelioration of Hepatotoxic and Neurotoxic Effect of Cartap by Aloe vera in Wistar Rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10223823/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC10289538",
+   "title": "Aloe vera gel for prevention of chemotherapy-induced hyperpigmentation: Four case reports",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10289538/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC10497150",
+   "title": "Rapid increase in immune surveillance and expression of NKT and γδT cell activation markers after consuming a nutraceutical supplement containing Aloe vera gel, extracts of Poria cocos and rosemary. A randomized placebo-controlled cross-over trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10497150/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "livertox-AloeVera",
+   "title": "LiverTox: Aloe Vera",
+   "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/AloeVera/",
+   "licence": "Public domain",
+   "year": "2022",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC11640788",
+   "title": "Effects of Aloe Vera in the Treatment of Oral Ulcers: A Systematic Review and Meta-Analysis of Randomised Controlled Trials",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11640788/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC9463213",
+   "title": "Efficacy and safety of a colostrum- and Aloe vera-based oral care protocol to prevent and treat severe oral mucositis in patients undergoing hematopoietic stem cell transplantation: a single-arm phase II study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9463213/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC9689851",
+   "title": "Aloe Vera-Fermented Beverage Ameliorates Obesity and Gut Dysbiosis in High-Fat-Diet Mice",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9689851/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC11641162",
+   "title": "Clinical Evaluation of the Effects of Topical Indocyanine-green Mediated Photosensiti﻿ser vs Aloe Vera Gel as Adjunct Therapy to Scaling and Root Planing in Chronic Periodontitis Patients",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11641162/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC7997006",
+   "title": "Safety evaluation of Aloe vera soft capsule in acute, subacute toxicity and genotoxicity study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7997006/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC7144722",
+   "title": "Pharmacological Update Properties of Aloe Vera and its Major Active Constituents",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7144722/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC6420980",
+   "title": "In Vitro Immunomodulatory Effect of Food Supplement from Aloe vera",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6420980/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6515206",
+   "title": "Extraction, Purification, Structural Characteristics, Biological Activities and Pharmacological Applications of Acemannan, a Polysaccharide from Aloe vera: A Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6515206/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC5893300",
+   "title": "Protective Effect of Aloe vera Extract against Bisphenol A Induced Testicular Toxicity in Wistar Rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5893300/",
+   "licence": "CC BY",
+   "year": "2018",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC6162886",
+   "title": "The effect of Aloe Vera gel on prevention of pressure ulcers in patients hospitalized in the orthopedic wards: a randomized triple-blind clinical trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6162886/",
+   "licence": "CC BY",
+   "year": "2018",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC4963864",
+   "title": "Efficacy of Aloe Vera Supplementation on Prediabetes and Early Non-Treated Diabetic Patients: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4963864/",
+   "licence": "CC BY",
+   "year": "2016",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC4227002",
+   "title": "Aloe vera attenuated liver injury in mice with acetaminophen-induced hepatitis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4227002/",
+   "licence": "CC BY",
+   "year": "2014",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC4796446",
+   "title": "Aloe vera gel and cesarean wound healing; a randomized controlled clinical trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4796446/",
+   "licence": "CC BY",
+   "year": "2014",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC3346674",
+   "title": "A randomized comparative trial on the therapeutic efficacy of topical aloe vera and Calendula officinalis on diaper dermatitis in children",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3346674/",
+   "licence": "CC BY",
+   "year": "2012",
+   "evidence": "human_trial"
+  }
+ ]
+}

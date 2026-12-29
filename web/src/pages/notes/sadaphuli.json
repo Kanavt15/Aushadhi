@@ -1,0 +1,202 @@
+{
+ "plant": "sadaphuli",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does sadaphuli have?",
+    "Is sadaphuli safe in pregnancy or breastfeeding?",
+    "Can sadaphuli harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "Catharanthus roseus can cause neurotoxicity, including symptoms like lower leg numbness and paresthesia, as seen in a case report of intoxication.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC10993546#004",
+       "title": "Catharanthus roseus intoxication mimicking acute cholangitis",
+       "section": "Discussion",
+       "passage": "Catharanthus roseus is a raw material of anticancer drugs vinblastine, vincristine. and vinorelbine which is widely used for chemotherapy, mainly for hematological malignancies. The toxicity of Catharanthus roseus includes bone marrow suppression and gastrointestinal toxicity, similar to the toxic effects of these vinca alkaloids, but also includes paresthesia, stomatitis, fever and could lead to multi-organ failure. Our case presented with symptoms of lower leg numbness indicative of neurotoxicity following the ingestion of Catharanthus roseus. Alkaloids like vincristine are known to exert neurotoxic effects by interfering with microtubule formation, leading to disruption of normal cellular processes. Hepatotoxicity is characterized by abnormalities in liver function tests and clinical signs of liver dysfunction. While hepatotoxicity associated with Catharanthus roseus is less commonly reported, it is plausible that certain alkaloids may exert adverse effects on hepatic tissues. According to one animal study in albino rats, a dose of 300 mg of Catharanthus roseus could cause biochemical and histopathological toxicity in liver, kidney and heart. Similarly, hepatotoxicity is not a common concern in patients using vinca alkaloids as part of chemotherapy, even though it is metabolized by the liver and excreted in the bile. While the exact reason for this is unknown, it is possible that resting liver tissue is less susceptible to disruption of cell division.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10993546/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "case_report"
+      }
+     ]
+    },
+    {
+     "text": "Oral consumption of Catharanthus roseus can be dangerous and may lead to hallucinogenic effects, as noted in Louisiana State Act 159 under its synonym Vinca rosea.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4312627#023",
+       "title": "Ornamental exterior versus therapeutic interior of Madagascar periwinkle (Catharanthus roseus): the two faces of a versatile herb",
+       "section": "8. Phytobioactivity > 8.2. Toxicity and Side Effects",
+       "passage": "MP can be dangerous if consumed orally. It can be hallucinogenic and is cited as such (under its synonym Vinca rosea) in the Louisiana State Act 159. TIAs have been applied clinically since the end of the 1950s as major drugs in the treatment of acute lymphoblastic leukemia, non-Hodgkin lymphomas, myeloma, and Hodgkin lymphoma. Despite their benefits, all of the MP alkaloids have neurotoxic activity, especially vincristine, affecting neurotransmission. Vincristine and vinblastine are highly toxic antimitotics, blocking mitosis in metaphase after binding to the microtubules. Moreover, many side effects have been reported for these drugs comprising myelosuppression, alopecia, abdominal cramps, constipation, nausea/vomiting, paralytic ileus, ulcerations of the mouth, hepatocellular damage, kidney impairment, pulmonary fibrosis, urinary retention, amenorrhoea, azoospermia, orthostatic hypotension, and hypertension. The dosage and administration must be carefully controlled to reduce side effects.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4312627/",
+       "licence": "CC BY",
+       "year": 2015,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "The alkaloids in Catharanthus roseus, such as vincristine and vinblastine, are highly toxic antimitotics that can cause myelosuppression, constipation, nausea/vomiting, and kidney impairment.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC4312627#023",
+       "title": "Ornamental exterior versus therapeutic interior of Madagascar periwinkle (Catharanthus roseus): the two faces of a versatile herb",
+       "section": "8. Phytobioactivity > 8.2. Toxicity and Side Effects",
+       "passage": "MP can be dangerous if consumed orally. It can be hallucinogenic and is cited as such (under its synonym Vinca rosea) in the Louisiana State Act 159. TIAs have been applied clinically since the end of the 1950s as major drugs in the treatment of acute lymphoblastic leukemia, non-Hodgkin lymphomas, myeloma, and Hodgkin lymphoma. Despite their benefits, all of the MP alkaloids have neurotoxic activity, especially vincristine, affecting neurotransmission. Vincristine and vinblastine are highly toxic antimitotics, blocking mitosis in metaphase after binding to the microtubules. Moreover, many side effects have been reported for these drugs comprising myelosuppression, alopecia, abdominal cramps, constipation, nausea/vomiting, paralytic ileus, ulcerations of the mouth, hepatocellular damage, kidney impairment, pulmonary fibrosis, urinary retention, amenorrhoea, azoospermia, orthostatic hypotension, and hypertension. The dosage and administration must be carefully controlled to reduce side effects.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4312627/",
+       "licence": "CC BY",
+       "year": 2015,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "A case report suggests that Catharanthus roseus intoxication can lead to hepatocellular injury, which might be due to alkaloids present in the plant.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC10993546#005",
+       "title": "Catharanthus roseus intoxication mimicking acute cholangitis",
+       "section": "Discussion",
+       "passage": "The liver plays a crucial role in the metabolism and detoxification of various substances, and any disruption in its normal function can have systemic repercussions. In this case, it is conceivable that the alkaloids present in Catharanthus roseus may have contributed to hepatocellular injury, leading to the observed hepatotoxic effects. Our case underscores the potential hepatotoxic effects of Catharanthus roseus, which, to our knowledge, has not been extensively documented in the literature and to our best understanding this might be first documented case in human. Another animal study in sheep with accidental poisoning of Catharanthus roseus were observed to have anorexia and marked increase in Activated Partial Thromboplastin Time (APTT), D-DIMER, hemoglobin, urea and creatinine levels with the decrease in cholinesterase activity and calcium levels. However, relevant laboratory findings suggestive of disseminated intravascular coagulation (DIC) were not observed in our patient except for liver function derangement, which was seen in an albino rat study. Two reasons might be due: first, the metabolism of Catharanthus roseus in rats and sheep might be different from that in humans, which causes different abnormal laboratory findings; and second, the difference in dosages ingested among animals and humans might cause different kinds of toxicity.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10993546/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "case_report"
+      }
+     ]
+    },
+    {
+     "text": "Animal studies have shown that Catharanthus roseus can induce biochemical and histopathological toxicity in the liver.",
+     "evidence": "case_report",
+     "sources": [
+      {
+       "id": "PMC10993546#004",
+       "title": "Catharanthus roseus intoxication mimicking acute cholangitis",
+       "section": "Discussion",
+       "passage": "Catharanthus roseus is a raw material of anticancer drugs vinblastine, vincristine. and vinorelbine which is widely used for chemotherapy, mainly for hematological malignancies. The toxicity of Catharanthus roseus includes bone marrow suppression and gastrointestinal toxicity, similar to the toxic effects of these vinca alkaloids, but also includes paresthesia, stomatitis, fever and could lead to multi-organ failure. Our case presented with symptoms of lower leg numbness indicative of neurotoxicity following the ingestion of Catharanthus roseus. Alkaloids like vincristine are known to exert neurotoxic effects by interfering with microtubule formation, leading to disruption of normal cellular processes. Hepatotoxicity is characterized by abnormalities in liver function tests and clinical signs of liver dysfunction. While hepatotoxicity associated with Catharanthus roseus is less commonly reported, it is plausible that certain alkaloids may exert adverse effects on hepatic tissues. According to one animal study in albino rats, a dose of 300 mg of Catharanthus roseus could cause biochemical and histopathological toxicity in liver, kidney and heart. Similarly, hepatotoxicity is not a common concern in patients using vinca alkaloids as part of chemotherapy, even though it is metabolized by the liver and excreted in the bile. While the exact reason for this is unknown, it is possible that resting liver tissue is less susceptible to disruption of cell division.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10993546/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "case_report"
+      }
+     ]
+    }
+   ],
+   "rejected": 2
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about sadaphuli?"
+   ],
+   "claims": [],
+   "rejected": 0
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about sadaphuli?",
+    "What did studies in rats or mice find about sadaphuli?"
+   ],
+   "claims": [],
+   "rejected": 0
+  },
+  "tradition": {
+   "questions": [
+    "What is sadaphuli traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, Catharanthus roseus has been used to treat wasp stings.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC10957771#024",
+       "title": "An overview of the ameliorative efficacy of Catharanthus roseus extract against Cd2+ toxicity: implications for human health and remediation strategies",
+       "section": "Therapeutic efficacy of medicinal plants in mitigating cadmium-induced toxicity > Overview of Catharanthus roseus (L.)",
+       "passage": "The Indian subcontinent is home to a diverse range of medicinal plants, many of which have not been researched to their full potential. The evergreen herbaceous plant C. roseus is also known as rose Catharanthus. In common parlance, periwinkle is referred to as “Nayantara” or “Sadabhar.” The name “Catharanthus roseus” comes from the Greek language and literally translates to “perfect flower.” The word “roseus” can also indicate red, rose, or rosy. It has been discovered that this plant is critically endangered in its natural habitat, and the principal reason for their dwindling numbers is the destruction of their natural habitat by agricultural practices that involve slashing and burning. This plant has a long history of medicinal applications, and it has been used to cure a wide variety of illnesses. For ages, people in Europe used it as a home cure to treat diabetes. Wasp stings were alleviated using the juice extracted from the leaves in India. Poultices used to staunch bleeding were traditionally made in Hawaii by boiling the plant. In China, people used it as a treatment for coughs as well as for astringent and diuretic uses. In Central and South America, it was used as a home medicine for the common cold to relieve symptoms of inflammation. Oral administration of a humid extract of dehydrated leaves is used to treat menorrhagia and diabetes in Australia, and oral administration of an extract of root bark is used to treat fever.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10957771/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC10957771",
+   "title": "An overview of the ameliorative efficacy of Catharanthus roseus extract against Cd2+ toxicity: implications for human health and remediation strategies",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10957771/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC10993546",
+   "title": "Catharanthus roseus intoxication mimicking acute cholangitis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10993546/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "case_report"
+  },
+  {
+   "id": "PMC10199296",
+   "title": "Novel plant-derived exosome-like nanovesicles from Catharanthus roseus: preparation, characterization, and immunostimulatory effect via TNF-α/NF-κB/PU.1 axis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10199296/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC9698421",
+   "title": "Protective Effect of Catharanthus roseus Extract on Cadmium-Induced Toxicity in Albino Rats: A Putative Mechanism of Detoxification",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9698421/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC7049865",
+   "title": "Catharanthus roseus Combined with Ursolic Acid Attenuates Streptozotocin-Induced Diabetes through Insulin Secretion and Glycogen Storage",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7049865/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC4312627",
+   "title": "Ornamental exterior versus therapeutic interior of Madagascar periwinkle (Catharanthus roseus): the two faces of a versatile herb",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4312627/",
+   "licence": "CC BY",
+   "year": "2015",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC6272713",
+   "title": "Indole alkaloids from Catharanthus roseus: bioproduction and their effect on human health",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6272713/",
+   "licence": "CC BY",
+   "year": "2015",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC1764761",
+   "title": "Catharanthus roseus flower extract has wound-healing activity in Sprague Dawley rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1764761/",
+   "licence": "CC BY",
+   "year": "2006",
+   "evidence": "animal_or_lab"
+  }
+ ]
+}

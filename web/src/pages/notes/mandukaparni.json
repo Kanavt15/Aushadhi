@@ -1,0 +1,393 @@
+{
+ "plant": "mandukaparni",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does Centella asiatica have?",
+    "Is Centella asiatica safe in pregnancy or breastfeeding?",
+    "Can Centella asiatica harm the liver?"
+   ],
+   "claims": [
+    {
+     "text": "Studies of combination products containing Centella asiatica reported mild adverse events such as gastrointestinal discomfort, flatulence, nausea, headache, decreased appetite, sedation, and rash.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC5587720#011",
+       "title": "Effects of Centella asiatica (L.) Urb. on cognitive function and mood related outcomes: A Systematic Review and Meta-analysis",
+       "section": "Results > Adverse effects",
+       "passage": "Adverse effects or toxicity associated with C. asiatica were also evaluated based on the included articles. No adverse effects were reported in any studies looking at C. asiatica alone. However, for studies of combination products, four studies reported mild adverse events of C. asiatica-containing products. Two studies reported adverse event rates comparable to the placebo rate,, while another two studies reported lower rates of adverse event for C. asiatica-containing products,. Common adverse events were gastrointestinal discomfort, flatulence, nausea, headache, decreased appetite, sedation, and rash. Hepatotoxicity, which has been reported in one previous case report, was not observed in any of the included RCTs.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5587720/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "Centella asiatica has been reported to reshape gut microbiota, increasing α-diversity and altering microbial community composition, which may compromise the intestinal mucosal barrier and lead to diarrhea or other digestive issues.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC12689944#018",
+       "title": "Efficacy and safety of Centella asiatica (L.) Urb. [Apiaceae] as a dietary supplement for glycemic control and lipid regulation in patients with type 2 diabetes: a randomized controlled trial in Thailand",
+       "section": "Discussion",
+       "passage": "Second, a triterpenoid-like metabolite of CA called asiatic acid has been shown to cause mitochondrial dysfunction in hepatocarcinoma cell lines, causing cell death. Thus, the mitochondrial uncoupling mechanism may interfere with cellular energy metabolism, causing apoptosis in gastrointestinal cells, leading to gastrointestinal disruption. Third, CA is capable of modulating inflammatory pathways and reducing cytokine (e.g., TNF-α, IL-6, MCP-1) secretion from interactions with TLR4, CR3, CD14, and dectin-1 receptors. Although these anti-inflammatory properties are mostly beneficial, these properties may affect normative gastrointestinal homeostasis and contribute to adverse reactions. Fourth, CA has been shown to reshape gut microbiota, increasing α-diversity and altering microbial community composition. Such changes may influence metabolic signaling pathways and compromise the intestinal mucosal barrier, potentially leading to gastrointestinal disturbances, including diarrhea and other digestive issues. As prevention strategies are currently limited to managing these adverse effects, additional studies are needed to clarify the potential mechanisms underlying adverse effects and ultimately develop preventive management strategies.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12689944/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Centella asiatica has been linked to rare instances of acute liver injury with jaundice.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "livertox-Centella#000",
+       "title": "LiverTox: Centella asiatica",
+       "section": "OVERVIEW > Introduction",
+       "passage": "Centella asiatica, commonly known as gotu kola or Asian pennywort, is a herbaceous, flowering, perennial plant native to tropical areas of Southeast Asia and Australia and used as a food as well as in traditional medicine. While generally regarded as safe, Centella has been linked to rare instances of clinically apparent acute liver injury with jaundice.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Centella/",
+       "licence": "Public domain",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Centella extracts have not been linked to serum enzyme elevations during therapy, but rare cases of acute and symptomatic liver injury have been reported.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "livertox-Centella#003",
+       "title": "LiverTox: Centella asiatica",
+       "section": "OVERVIEW > Hepatotoxicity",
+       "passage": "Centella extracts have not been linked to serum enzyme elevations during therapy, although there have been few prospective studies in humans that have reported on laboratory test results during treatment. Nevertheless, rare instances of acute and symptomatic liver injury have been published, including a case series in 2008 of three Argentinian women who developed liver injury with jaundice after use of centella for weight loss (Case 1) and a single short case report from Switzerland in 2011 after its oral use for acne. The time to onset ranged from 3 to 8 weeks and the injury was described as hepatocellular, resolving completely within 1 to 2 months after stopping. Immunoallergic and autoimmune features were present in some cases. The possibility of contamination or presence of other potential hepatotoxins in the commercial products was not ruled out in the clinical reports of hepatotoxicity of centella. Likelihood score: C (probable rare cause of clinically apparent liver injury).",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Centella/",
+       "licence": "Public domain",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "No hepatotoxicity was observed in randomized controlled trials evaluating Centella asiatica alone.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC5587720#011",
+       "title": "Effects of Centella asiatica (L.) Urb. on cognitive function and mood related outcomes: A Systematic Review and Meta-analysis",
+       "section": "Results > Adverse effects",
+       "passage": "Adverse effects or toxicity associated with C. asiatica were also evaluated based on the included articles. No adverse effects were reported in any studies looking at C. asiatica alone. However, for studies of combination products, four studies reported mild adverse events of C. asiatica-containing products. Two studies reported adverse event rates comparable to the placebo rate,, while another two studies reported lower rates of adverse event for C. asiatica-containing products,. Common adverse events were gastrointestinal discomfort, flatulence, nausea, headache, decreased appetite, sedation, and rash. Hepatotoxicity, which has been reported in one previous case report, was not observed in any of the included RCTs.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5587720/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "systematic_review"
+      }
+     ]
+    }
+   ],
+   "rejected": 3
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about Centella asiatica?"
+   ],
+   "claims": [
+    {
+     "text": "Studies in people found that Centella asiatica may reduce pain in chronic anal fissures, but the results were not statistically significant until the second week of treatment.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC8956065#007",
+       "title": "A Systematic Review of the Effect of Centella asiatica on Wound Healing",
+       "section": "3. Results > 3.1. Assessment of Risk of Bias of Included Studies",
+       "passage": "The risks of bias summary in the included studies on Centella asiatica are shown in Figure 3. Notably, 100% of the studies showed a low risk of bias concerning the random sequence generation, allocation concealment, and incomplete outcome data. On the other hand, 50% of the studies demonstrated a low risk of bias with respect to the blinding of participants and personnel. The exception for this bias comes from the high bias in the case of Chiaretti et al. and the unclear risk of bias in the case of Paocharoen. In terms of blinding of outcome assessment, all the studies showed a low risk of bias except for Paocharoen’s study, which showed an unclear risk of bias in this parameter. Concerning selective reporting, all the studies showed a low risk of bias except for Saeidinia et al., which presented an unclear risk of bias. Regarding other risks of bias, 50% of the studies showed an unclear risk of bias, whereas the other half showed a low risk of bias.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8956065/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "systematic_review"
+      },
+      {
+       "id": "PMC8956065#014",
+       "title": "A Systematic Review of the Effect of Centella asiatica on Wound Healing",
+       "section": "3. Results > 3.3. Centella asiatica Extracts > 3.3.3. VAS Scores",
+       "passage": "Chiaretti et al. reported a reduction in VAS scores in people suffering from chronic anal fissure in the study group compared to the control group after one week of treatment (3.94 ± 1.62 vs. 5.37 ± 1.92 VAS scores). However, the difference between groups did not reach statistical significance (p = 0.07) until the second week of the study (3.64 ± 1.92 vs. 2.16 ± 1.03 VAS scores, p < 0.035). On the contrary, a significantly favourable effect on VAS scores was observed from day 3 in another study conducted by Saeidinia et al. on burn patients. The VAS scores in the CA group and in the control group were 1.70 ± 2.46 vs. 5.60 ± 1.63 on day 3; 0.17 ± 0.64 vs. 3.27 ± 1.70 on day 7; and 0.07 ± 0.35 vs. 1.17 ± 0.95 on day 14, (p = 0.001), respectively. Vancouver Scar Scale (VSS), including pliability, pigmentation, height and vascularity of the wound, was also studied in this trial. All the parameters were lower in the study group compared to the control group (p = 0.001). Nevertheless, pigmentation did not reach statistical significance until day 14 of the treatment (p = 0.001).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8956065/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "text": "In burn patients, Centella asiatica was associated with a significantly lower VAS score compared to the control group starting from day 3 of treatment.",
+     "evidence": "systematic_review",
+     "sources": [
+      {
+       "id": "PMC8956065#014",
+       "title": "A Systematic Review of the Effect of Centella asiatica on Wound Healing",
+       "section": "3. Results > 3.3. Centella asiatica Extracts > 3.3.3. VAS Scores",
+       "passage": "Chiaretti et al. reported a reduction in VAS scores in people suffering from chronic anal fissure in the study group compared to the control group after one week of treatment (3.94 ± 1.62 vs. 5.37 ± 1.92 VAS scores). However, the difference between groups did not reach statistical significance (p = 0.07) until the second week of the study (3.64 ± 1.92 vs. 2.16 ± 1.03 VAS scores, p < 0.035). On the contrary, a significantly favourable effect on VAS scores was observed from day 3 in another study conducted by Saeidinia et al. on burn patients. The VAS scores in the CA group and in the control group were 1.70 ± 2.46 vs. 5.60 ± 1.63 on day 3; 0.17 ± 0.64 vs. 3.27 ± 1.70 on day 7; and 0.07 ± 0.35 vs. 1.17 ± 0.95 on day 14, (p = 0.001), respectively. Vancouver Scar Scale (VSS), including pliability, pigmentation, height and vascularity of the wound, was also studied in this trial. All the parameters were lower in the study group compared to the control group (p = 0.001). Nevertheless, pigmentation did not reach statistical significance until day 14 of the treatment (p = 0.001).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8956065/",
+       "licence": "CC BY",
+       "year": 2022,
+       "evidence": "systematic_review"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about Centella asiatica?"
+   ],
+   "claims": [
+    {
+     "text": "Animal and lab studies found that ethanolic extracts of Centella asiatica have antimicrobial activity against several bacteria and fungi, including Staphylococcus aureus, Escherichia coli, Aspergillus niger, and Candida albicans.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC9966672#021",
+       "title": "Centella asiatica and Its Metabolite Asiatic Acid: Wound Healing Effects and Therapeutic Potential",
+       "section": "4. Centella asiatica Antimicrobial Activity",
+       "passage": "So, the antimicrobial activity of extracts using this solvent can be attributed to the presence of these compounds. Mudalina found that the ethanolic extract of C. asiatica has antimicrobial activity against Mycobacterium tuberculosis H37Rv, Escherichia coli, Staphylococcus aureus and Salmonella typhi. However, in a study previously developed by Sultan et al. the ethanol extract C. asiatica did not show any antimicrobial activity against Staphylococcus aureus and Escherichia coli. Extracts obtained from the root, stem and leaves of C. asiatica using ethanol, chloroform and petroleum ether, exhibited antimicrobial activity against Escherichia coli, Staphylococcus aureus, Aspergillus niger and Rhizopus stolonifer. Among the three extracts used in the study, the ethanol extracts showed the greatest inhibition. Likewise, Idris and Nadzir observed that the ethanolic extract of C. asiatica showed the highest antimicrobial activity followed by methanol and aqueous extracts for Aspergillus niger and Bacillus subtilis by the disk diffusion method. The ethanolic extract of C. asiatica also showed antimicrobial activity against C. albicans (MIC= 7.81), Aspergillus niger (MIC = 125 mg/mL), S. aureus (MBC= 15.63 mg/mL), S. typhimurium (MBC = 15.63 mg/mL), and E. coli O157:H7 (MBC = 62.50 mg/mL).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9966672/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "In vitro experiments showed that methanolic extracts of Centella asiatica have strong antimicrobial effects against various bacterial strains such as Streptococcus faecalis, Streptococcus pyogenes, and methicillin-resistant S. aureus (MRSA).",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC9966672#020",
+       "title": "Centella asiatica and Its Metabolite Asiatic Acid: Wound Healing Effects and Therapeutic Potential",
+       "section": "4. Centella asiatica Antimicrobial Activity",
+       "passage": "Medicinal plants are rich in bioactive compounds that have various antimicrobial properties. In this context, Jayaprakash and Nagarajan evaluated the antimicrobial potential of extracts obtained from the leaves of Centella asiatica. The crude extracts of acetone and methanol were highly active compared to the extract obtained using petroleum ether. The methanolic extract showed activity against clinical bacterial strains of Streptococcus faecalis, Streptococcus pyogenes, Escherichia coli and an inhibition zone of 11 mm against Staphylococcus aureus. In another study, the methanolic extract of C. asiatica showed greater inhibitory activity than acetone, ethyl acetate and aqueous extracts against different bacteria. These findings are similar to reported that the methanolic extract of C. asiatica has antimicrobial activity against both gram-positive S. aureus and methicillin-resistant S. aureus (MRSA). The methanolic extract of C. asiatica demonstrated promising antibiofilm activity against V. cholerae. The dichloromethane: methanol extract of C. asiatica showed an inhibition of S. aureus, E. coli, S. typhi, B. subtilis and Shigella sonnei. Dhinam et al. observed that methanol and ethanol extracts of C. asiatica exhibited maximum zone of inhibition against all microorganisms tested. According to Aftab et al. secondary metabolites such as alkaloids, terpenoids and tannins are extracted in solvents with higher polarity such as methanol.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9966672/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Studies indicated that the antimicrobial activity of Centella asiatica extracts can vary depending on the solvent used, with ethanol generally showing the strongest effects against a range of microorganisms.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC9966672#021",
+       "title": "Centella asiatica and Its Metabolite Asiatic Acid: Wound Healing Effects and Therapeutic Potential",
+       "section": "4. Centella asiatica Antimicrobial Activity",
+       "passage": "So, the antimicrobial activity of extracts using this solvent can be attributed to the presence of these compounds. Mudalina found that the ethanolic extract of C. asiatica has antimicrobial activity against Mycobacterium tuberculosis H37Rv, Escherichia coli, Staphylococcus aureus and Salmonella typhi. However, in a study previously developed by Sultan et al. the ethanol extract C. asiatica did not show any antimicrobial activity against Staphylococcus aureus and Escherichia coli. Extracts obtained from the root, stem and leaves of C. asiatica using ethanol, chloroform and petroleum ether, exhibited antimicrobial activity against Escherichia coli, Staphylococcus aureus, Aspergillus niger and Rhizopus stolonifer. Among the three extracts used in the study, the ethanol extracts showed the greatest inhibition. Likewise, Idris and Nadzir observed that the ethanolic extract of C. asiatica showed the highest antimicrobial activity followed by methanol and aqueous extracts for Aspergillus niger and Bacillus subtilis by the disk diffusion method. The ethanolic extract of C. asiatica also showed antimicrobial activity against C. albicans (MIC= 7.81), Aspergillus niger (MIC = 125 mg/mL), S. aureus (MBC= 15.63 mg/mL), S. typhimurium (MBC = 15.63 mg/mL), and E. coli O157:H7 (MBC = 62.50 mg/mL).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9966672/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC9966672#020",
+       "title": "Centella asiatica and Its Metabolite Asiatic Acid: Wound Healing Effects and Therapeutic Potential",
+       "section": "4. Centella asiatica Antimicrobial Activity",
+       "passage": "Medicinal plants are rich in bioactive compounds that have various antimicrobial properties. In this context, Jayaprakash and Nagarajan evaluated the antimicrobial potential of extracts obtained from the leaves of Centella asiatica. The crude extracts of acetone and methanol were highly active compared to the extract obtained using petroleum ether. The methanolic extract showed activity against clinical bacterial strains of Streptococcus faecalis, Streptococcus pyogenes, Escherichia coli and an inhibition zone of 11 mm against Staphylococcus aureus. In another study, the methanolic extract of C. asiatica showed greater inhibitory activity than acetone, ethyl acetate and aqueous extracts against different bacteria. These findings are similar to reported that the methanolic extract of C. asiatica has antimicrobial activity against both gram-positive S. aureus and methicillin-resistant S. aureus (MRSA). The methanolic extract of C. asiatica demonstrated promising antibiofilm activity against V. cholerae. The dichloromethane: methanol extract of C. asiatica showed an inhibition of S. aureus, E. coli, S. typhi, B. subtilis and Shigella sonnei. Dhinam et al. observed that methanol and ethanol extracts of C. asiatica exhibited maximum zone of inhibition against all microorganisms tested. According to Aftab et al. secondary metabolites such as alkaloids, terpenoids and tannins are extracted in solvents with higher polarity such as methanol.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9966672/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      },
+      {
+       "id": "PMC9966672#022",
+       "title": "Centella asiatica and Its Metabolite Asiatic Acid: Wound Healing Effects and Therapeutic Potential",
+       "section": "4. Centella asiatica Antimicrobial Activity",
+       "passage": "Nasution et al. evaluated the antimicrobial activity of ethanolic, aqueous and chloroform extracts of C. asiatica leaf and root against Escherichia coli, Staphylococcus aureus, Staphylococcus albus, Streptococcus pyogenes, Pseudomonas aeruginosa, Streptococcus pneumoniae, Aspergillus niger, Aspergillus flavus, Microsporum boulardii and Candida albicans. Particularly, ethanol was the best extractive solvent for antimicrobial properties of C. asiatica leaf and root followed in order by chloroform and water. The ethanolic extract of C. asiatica root is more effective as an antifungal agent than the ethanolic extract of C. asiatica leaf, however, the effectiveness of the ethanolic extract of C. asiatica leaves as an antibacterial is much better than the ethanolic extract obtained of the root of this plant. This result can be explained by the concentration of bioactives that varies from one part of the plant to another. Bacillus subtilis, Staphylococcus aureus, Escherichia coli, Pseudomonas aeruginosa and Shigella sonnei were selected to study the antibacterial activity of C. asiatica essential oil. The essential oil showed broad-spectrum antimicrobial activity against all organisms tested with MIC values ranging from 1.25 to 0.039 mg/mL.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9966672/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  },
+  "tradition": {
+   "questions": [
+    "What is Centella asiatica traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, Centella asiatica is used to treat a variety of dermatological conditions such as wounds, burn injuries, scars, lupus, leprosy, eczema, psoriasis, and varicose ulcers.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11510310#003",
+       "title": "Topical Application of Centella asiatica in Wound Healing: Recent Insights into Mechanisms and Clinical Efficacy",
+       "section": "1. Introduction",
+       "passage": "Due to its medicinal properties, C. asiatica is traditionally used to treat a variety of dermatological conditions, such as wounds, burn injuries, scars, lupus, leprosy, eczema, psoriasis, and varicose ulcers. These beneficial effects are linked to its ability to accelerate wound contraction by stimulating fibronectin and collagen synthesis. Additionally, C. asiatica may be effective in maintaining connective tissue and strengthening weakened veins, which could be advantageous in treating hypertensive microangiopathy. Titrated extracts of C. asiatica have shown positive results in treating chronic hepatic disorders, and it is also employed to treat inflammatory diseases of the urogenital system. In the traditional Ayurvedic system of medicine, C. asiatica is also used to treat psychiatric conditions, epilepsy, and hysteria. It has been commonly used as a sedative agent, which may cause sleepiness and slowed breathing. Furthermore, the alcoholic extract of the whole plant has demonstrated strong cardioprotective activity. Extracts of C. asiatica containing caffeine and L-carnitine have been noted for their slimming effects in humans. Additionally, animal and cell experiments have confirmed that madecassoside exerts anti-rheumatoid effects.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11510310/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, Centella asiatica is used to treat psychiatric conditions, epilepsy, and hysteria.",
+     "evidence": "review",
+     "sources": [
+      {
+       "id": "PMC11510310#003",
+       "title": "Topical Application of Centella asiatica in Wound Healing: Recent Insights into Mechanisms and Clinical Efficacy",
+       "section": "1. Introduction",
+       "passage": "Due to its medicinal properties, C. asiatica is traditionally used to treat a variety of dermatological conditions, such as wounds, burn injuries, scars, lupus, leprosy, eczema, psoriasis, and varicose ulcers. These beneficial effects are linked to its ability to accelerate wound contraction by stimulating fibronectin and collagen synthesis. Additionally, C. asiatica may be effective in maintaining connective tissue and strengthening weakened veins, which could be advantageous in treating hypertensive microangiopathy. Titrated extracts of C. asiatica have shown positive results in treating chronic hepatic disorders, and it is also employed to treat inflammatory diseases of the urogenital system. In the traditional Ayurvedic system of medicine, C. asiatica is also used to treat psychiatric conditions, epilepsy, and hysteria. It has been commonly used as a sedative agent, which may cause sleepiness and slowed breathing. Furthermore, the alcoholic extract of the whole plant has demonstrated strong cardioprotective activity. Extracts of C. asiatica containing caffeine and L-carnitine have been noted for their slimming effects in humans. Additionally, animal and cell experiments have confirmed that madecassoside exerts anti-rheumatoid effects.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11510310/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    }
+   ],
+   "rejected": 1
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC13029741",
+   "title": "Effects of Long-Term Supplementation with Centella asiatica (L.) Urb. Extract (CA-HE50) on Macular Pigment Optical Density: A Randomized, Double-Blind, Placebo-Controlled Trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13029741/",
+   "licence": "CC BY",
+   "year": "2026",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC13209926",
+   "title": "A Randomized, Double-Blind, Placebo-Controlled Trial Assessing the Effects of Oral Centella asiatica Extract on Skin Aging-Related Parameters in Middle-Aged Korean Women",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13209926/",
+   "licence": "CC BY",
+   "year": "2026",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC13670011",
+   "title": "Effectiveness and Safety of a Moisturizer Containing Centella Asiatica Extract, Ceramide NP, and Panthenol for Erythema and Skin Barrier in Erythematotelangiectatic Rosacea: A Randomized Controlled Trial Study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13670011/",
+   "licence": "CC BY",
+   "year": "2026",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC12655661",
+   "title": "Lactobacillus-Fermented Centella asiatica Extract Inhibits Airway Inflammation in Cigarette Smoke Extract/LPS-Induced Mice",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12655661/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC12689944",
+   "title": "Efficacy and safety of Centella asiatica (L.) Urb. [Apiaceae] as a dietary supplement for glycemic control and lipid regulation in patients with type 2 diabetes: a randomized controlled trial in Thailand",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12689944/",
+   "licence": "CC BY",
+   "year": "2025",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "livertox-Centella",
+   "title": "LiverTox: Centella asiatica",
+   "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Centella/",
+   "licence": "Public domain",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC11510310",
+   "title": "Topical Application of Centella asiatica in Wound Healing: Recent Insights into Mechanisms and Clinical Efficacy",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11510310/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC11768890",
+   "title": "Multi-Omics Analysis in Mouse Primary Cortical Neurons Reveals Complex Positive and Negative Biological Interactions Between Constituent Compounds of Centella asiatica",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11768890/",
+   "licence": "CC BY",
+   "year": "2024",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC9966672",
+   "title": "Centella asiatica and Its Metabolite Asiatic Acid: Wound Healing Effects and Therapeutic Potential",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9966672/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC8956065",
+   "title": "A Systematic Review of the Effect of Centella asiatica on Wound Healing",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8956065/",
+   "licence": "CC BY",
+   "year": "2022",
+   "evidence": "systematic_review"
+  },
+  {
+   "id": "PMC7994819",
+   "title": "Pharmacokinetics and metabolomics investigation of an orally modified formula of standardized Centella asiatica extract in healthy volunteers",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7994819/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC8627341",
+   "title": "Pharmacological Effects of Centella asiatica on Skin Diseases: Evidence and Possible Mechanisms",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8627341/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC7071208",
+   "title": "Inhibitory Effect of Centella asiatica Extract on DNCB-Induced Atopic Dermatitis in HaCaT Cells and BALB/c Mice",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7071208/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC7224176",
+   "title": "Comparison of Centella with Flavonoids for Treatment of Symptoms in Hemorrhoidal Disease and After Surgical Intervention: A Randomized Clinical Trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7224176/",
+   "licence": "CC BY",
+   "year": "2020",
+   "evidence": "human_trial"
+  },
+  {
+   "id": "PMC6839655",
+   "title": "Ethanol Extract of Centella asiatica (Gotu Kola) Attenuates Tubular Injury Through Inhibition of Inflammatory Cytokines and Enhancement of Anti-Fibrotic Factor in Mice with 5/6 Subtotal Nephrectomy",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6839655/",
+   "licence": "CC BY",
+   "year": "2019",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5587720",
+   "title": "Effects of Centella asiatica (L.) Urb. on cognitive function and mood related outcomes: A Systematic Review and Meta-analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5587720/",
+   "licence": "CC BY",
+   "year": "2017",
+   "evidence": "systematic_review"
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "plant": "bhringraj",
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "topics": {
+  "risks": {
+   "questions": [
+    "What side effects, risks or interactions with medicines does bhringraj have?",
+    "Is bhringraj safe in pregnancy or breastfeeding?",
+    "Can bhringraj harm the liver?"
+   ],
+   "claims": [],
+   "rejected": 0
+  },
+  "people": {
+   "questions": [
+    "What did studies in people find about bhringraj?"
+   ],
+   "claims": [],
+   "rejected": 0
+  },
+  "lab": {
+   "questions": [
+    "What did animal or laboratory studies find about bhringraj?"
+   ],
+   "claims": [
+    {
+     "text": "Animal or lab studies found that extracts from Eclipta alba showed antimicrobial activity against various bacteria and fungi such as Staphylococcus aureus, Escherichia coli, and Candida albicans.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC4897414#024",
+       "title": "Ethnopharmacological Significance of Eclipta alba (L.) Hassk. (Asteraceae)",
+       "section": "4. Pharmacological Activity Reports > 4.8. Antimicrobial Activity",
+       "passage": "Antimicrobial activity of petroleum ether, ethyl acetate, ethanol and aqueous extract of E. alba were screened for inhibitory activity by agar well diffusion method against B. subtilis, S. aureus, P. mirabilis, B. cereus, E. coli, Salmonella enterica serv. typhi, P. aeruginosa, S. epidermis, and C. albicans. Maximum numbers of the organisms tested were inhibited by the ethyl acetate fraction with zones of inhibition ranging from 11 ± 1 mm to 22 ± 1 mm, with maximum activity against B. cereus. The ethanol extract demonstrated maximum inhibitory activity against E. coli. Petroleum ether extract inhibited only B. cereus, while aqueous extract was found to inhibit B. subtilis, B. cereus, S. aureus, and C. albicans. The antimicrobial activity of methanol, acetone, and aqueous extracts of leaves of three morphotypes of E. alba has been examined by the disc diffusion method against the Gram positive bacteria—S. aureus and B. subtilis—and Gram negative bacteria—K. pneumoniae, E. coli, and P. aeruginosa. The extracts demonstrated inhibitory activity against all bacteria against P. aeruginosa. The aqueous extract was found to be the least effective. The acetone extract showed more antimicrobial activity against S. aureus, E. coli, and K. pneumoniae than methanol extract. The methanol extract showed maximum activity against B. subtilis.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4897414/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "The ethanol and ethyl acetate extracts of Eclipta alba leaves were active against several bacteria including E. coli, K. pneumoniae, and S. aureus with Minimum Inhibitory Concentrations (MIC) ranging from 4.5 to 90 μL/mL.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC4897414#022",
+       "title": "Ethnopharmacological Significance of Eclipta alba (L.) Hassk. (Asteraceae)",
+       "section": "4. Pharmacological Activity Reports > 4.8. Antimicrobial Activity",
+       "passage": "Various solvent (petroleum ether, benzene, chloroform, acetone, methanol, and aqueous) extracts of E. alba were found to be active against clinical isolates from oral cancer cases. These isolates included various bacteria like Staphylococcus aureus, Escherichia coli, Staphylococcus epidermis, Pseudomonas aeruginosa, Klebsiella pneumoniae, Proteus mirabilis, and Proteus vulgaris and funguses like Candida albicans and Aspergillus fumigatus. Ethanol and ethyl acetate extracts of leaves of the plant have been found to be active against E. coli, K. pneumoniae, Shigella dysenteriae, Salmonella typhi, P. aeruginosa, Bacillus subtilis, and S. aureus with Minimum Inhibitory Concentrations (MIC) ranging from 4.5 to 90 μL/mL. Hexane extract of aerial parts of the plant reportedly showed antibacterial activity against S. aureus, Bacillus cereus, E. coli, S. typhi, K. pneumoniae, Streptococcus pyogenes, and P. aeruginosa, whereas acetone, ethanol, methanol, and aqueous extracts showed intermediate activity against S. aureus, B. cereus, E. coli, S. typhi, K. pneumoniae, P. aeruginosa, P. mirabilis, and S. pyogenes. The aqueous extract showed good activity against S. pyogenes, B. cereus, E. coli, and P. aeruginosa.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4897414/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Aqueous extract of Eclipta alba was found to inhibit the fungus Fusarium oxysporum using the agar plate disc diffusion method.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC4897414#025",
+       "title": "Ethnopharmacological Significance of Eclipta alba (L.) Hassk. (Asteraceae)",
+       "section": "4. Pharmacological Activity Reports > 4.8. Antimicrobial Activity",
+       "passage": "An aqueous extract of leaves of E. alba has been shown to inhibit the fungus Fusarium oxysporum as determined by the agar plate disc diffusion method. Methanolic extract of aerial parts of the plant showed maximum inhibitory activity against S. epidermis, S. aureus, and Salmonella typhimurium. Wedelolactone, isolated from the ethyl acetate fraction of aerial parts, showed enhanced antimicrobial activity and as such can be the responsible agent behind the observed antimicrobial effects. Eclalbasaponin, another phytochemical constituent of the plant, has been shown to be responsible for the inhibitory activity of the plant against B. subtilis and P. aeruginosa. This inhibitory activity has been attributed to disruption of bacterial cell membrane leading to loss of bacterial cell viability.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4897414/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    },
+    {
+     "text": "Methanolic and aqueous extracts of Eclipta alba demonstrated antioxidant activity in hydrogen peroxide scavenging assays and through reducing ability assay.",
+     "evidence": "animal_or_lab",
+     "sources": [
+      {
+       "id": "PMC4897414#021",
+       "title": "Ethnopharmacological Significance of Eclipta alba (L.) Hassk. (Asteraceae)",
+       "section": "4. Pharmacological Activity Reports > 4.7. Antioxidant Activity",
+       "passage": "Methanolic and aqueous extracts of E. alba demonstrated antioxidant activity in hydrogen peroxide scavenging assays, total antioxidant capacity, and through reducing ability assay. The antioxidant potential of the plant methanolic extract has been shown through DPPH free radical scavenging and 2,2′-azinobis-(3-ethylbenzthiazoline-6-sulfonic acid) (ABTS) assays. The ethanolic extract of the plant also demonstrated antioxidant potential in DPPH and ABTS assays. Ethanol and ethyl acetate extracts of leaves of the plant showed antioxidant activity in the ferric thiocyanate method; aqueous and hexane extracts also showed antioxidant effects but less than ethanol and ethyl acetate extracts. The possible cerebroprotective and antioxidant effect of hydroalcoholic extract of E. alba has been evaluated in global cerebral ischemia in rats. The global cerebral ischemia-reperfusion injury was induced by occluding bilateral common carotid arteries (BCCA) for 30 min, followed by 4 h reperfusion. BCCA caused significant depletion in superoxide dismutase (SOD), glutathione peroxidase (GPx), reduced glutathione (GSH), catalase (CAT), glutathione-S-transferase (GST), and glutathione reductase (GR) and significant increase in malondialdehyde (MDA) in brain. Pretreatment with hydroalcoholic extract significantly reversed the levels of biochemical parameters and significantly reduced the edema and cerebral infarct size as compared to the ischemic control group.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4897414/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "animal_or_lab"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  },
+  "tradition": {
+   "questions": [
+    "What is bhringraj traditionally used for?"
+   ],
+   "claims": [
+    {
+     "text": "Traditionally, bhringraj is used for treatment of gastrointestinal disorders, respiratory tract disorders (including asthma), fever, hair loss and graying of hair, liver disorders (including jaundice), skin disorders, spleen enlargement, and cuts and wounds.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC4897414#001",
+       "title": "Ethnopharmacological Significance of Eclipta alba (L.) Hassk. (Asteraceae)",
+       "section": "1. Background",
+       "passage": "Eclipta alba (L.) Hassk. (also known as Eclipta prostrata Roxb.) belongs to the Asteraceae family and is commonly known as false daisy in English and bhringoraj or bhringraj in Bangladesh and India. It is regarded as a weed of ethnomedicinal significance. It is known in the three major forms of traditional medicinal systems in the Indian subcontinent, namely, Ayurveda, Unani, and Siddha, as bhringoraaja, bhangraa, and karissalaankanni, respectively. The Ayurvedic Pharmacopoeia of India considers the plant as hepatoprotective. The full taxonomic hierarchy is shown below in Table 1. Considering the ethnomedicinal significance of the plant, it was of interest to review the ethnopharmacological reports on the plant and selective phytoconstituents through data base searches (PubMed, Scopus, Google Scholar).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4897414/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "review"
+      },
+      {
+       "id": "PMC4897414#002",
+       "title": "Ethnopharmacological Significance of Eclipta alba (L.) Hassk. (Asteraceae)",
+       "section": "3. Ethnomedicinal Reports",
+       "passage": "The plant and plant parts are used fortreatment of a variety of diseasesby folk medicinal practitioners and tribal medicinal practitioners of the Indian subcontinent. Ethnomedicinal uses of the plant have been reported from Bangladesh, India, Nepal, and Pakistan (Table 3). The available ethnomedicinal reports indicate that although there are a variety of diseases treated with the plant or plant parts, the major uses are limited to treatment of gastrointestinal disorders, respiratory tract disorders (including asthma), fever, hair loss and graying of hair, liver disorders (including jaundice), skin disorders, spleen enlargement, and cuts and wounds.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4897414/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "traditional_use"
+      }
+     ]
+    },
+    {
+     "text": "Traditionally, bhringraj is used for treating various diseases of skin, liver and stomach in India, Nepal, Bangladesh, and other countries.",
+     "evidence": "traditional_use",
+     "sources": [
+      {
+       "id": "PMC8615741#000",
+       "title": "Eclipta prostrata (L.) L. (Asteraceae): Ethnomedicinal Uses, Chemical Constituents, and Biological Activities",
+       "section": "Abstract",
+       "passage": "Eclipta prostrata (L.) L. (Syn.: Eclipta alba (L.) Hassak, Family: Asteraceae) is an important medicinal plant in the tropical and subtropical regions. It is widely used in treating various diseases of skin, liver and stomach in India, Nepal, Bangladesh, and other countries. The main aim of this review was to collect and analyze the available information on traditional uses, phytoconstituents, and biological activities of E. prostrata. The scientific information was collected from the online bibliographic databases such as Scopus, MEDLINE/PubMed, Google Scholar, SciFinder, etc. and books and proceedings. The active phytochemicals were coumestan derivatives, phenolic acid derivatives, flavonoids, triterpenoid and steroid saponins, substituted thiophenes, etc. Various extracts and isolated compounds of E. prostrata showed a wide range of biological activities such as antimicrobial, anticancer, hepatoprotective, neuroprotective and hair growth promoting activities. Relatively a few studies have been performed to reveal the exact phytoconstituents responsible for their corresponding pharmacological activities. Future studies should focus on detailed mechanism based studies using animal models and clinical studies.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8615741/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "traditional_use"
+      }
+     ]
+    }
+   ],
+   "rejected": 0
+  }
+ },
+ "articles": [
+  {
+   "id": "PMC10781016",
+   "title": "Unlocking Therapeutic Potential: Comprehensive Extraction, Profiling, and Pharmacological Evaluation of Bioactive Compounds from Eclipta alba (L.) Hassk. for Dermatological Applications",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10781016/",
+   "licence": "CC BY",
+   "year": "2023",
+   "evidence": "review"
+  },
+  {
+   "id": "PMC8615741",
+   "title": "Eclipta prostrata (L.) L. (Asteraceae): Ethnomedicinal Uses, Chemical Constituents, and Biological Activities",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8615741/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "traditional_use"
+  },
+  {
+   "id": "PMC8810007",
+   "title": "The nephroprotective effects of Daucus carota and Eclipta prostrata against cisplatin-induced nephrotoxicity in rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8810007/",
+   "licence": "CC BY",
+   "year": "2021",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC5985182",
+   "title": "Wedelolactone from Vietnamese Eclipta prostrata (L) L. Protected Zymosan-induced shock in Mice",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5985182/",
+   "licence": "CC BY",
+   "year": "2018",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC4552887",
+   "title": "Osteoprotective Effect of Echinocystic Acid, a Triterpone Component from Eclipta prostrata, in Ovariectomy-Induced Osteoporotic Rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4552887/",
+   "licence": "CC BY",
+   "year": "2015",
+   "evidence": "animal_or_lab"
+  },
+  {
+   "id": "PMC4897414",
+   "title": "Ethnopharmacological Significance of Eclipta alba (L.) Hassk. (Asteraceae)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4897414/",
+   "licence": "CC BY",
+   "year": "2014",
+   "evidence": "review"
+  }
+ ]
+}
