@@ -50,7 +50,7 @@ test('dispose() frees the canvas, the frame loop and all GPU memory, every time'
 test('comparing, rain and every effect together draw without a shader error, and free their memory', async ({ page }) => {
   const problems: string[] = []
   page.on('console', m => m.type() === 'error' && problems.push(m.text()))
-  await page.setViewportSize({ width: 960, height: 300 })
+  await page.setViewportSize({ width: 480, height: 150 })
   await page.addInitScript(steppedClock)
   await page.goto(`${DEV}/tests/e2e/blank.html`)
   const seen = await page.evaluate(async () => {
@@ -64,7 +64,7 @@ test('comparing, rain and every effect together draw without a shader error, and
     garden.flyTo('ginger')
     garden.setMonsoon(true)
     garden.compare(['ginger', 'turmeric', 'ginger', 'hemlock' as never])
-    window.__advance(50, 50)
+    window.__advance(3, 50) // enough to compile and draw everything; without a GPU a frame takes seconds
     garden.compare(['neem']) // one plant is not a comparison
     garden.flyTo(null)
     window.__advance(2, 50)
