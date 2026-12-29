@@ -20,6 +20,7 @@ const plants = await page.evaluate(async () => {
   const [{ createGarden }, { PLANTS }] = await Promise.all([import('/src/garden/index.ts'), import('/src/plants/index.ts')])
   window.garden = createGarden(document.getElementById('host'), { time: 0.45, calm: true, label: 'photo' })
   window.garden.setQuality('high')
+  window.garden.setCover({ left: innerWidth * 0.26, bottom: 0 }) // the plant stands to the right, because the name board covers the left
   let share = 0
   window.garden.on('growth', g => (share = g))
   while (share < 1) {
