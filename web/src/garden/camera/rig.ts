@@ -3,7 +3,7 @@ import type { CameraView } from '../../plants/schema'
 import { smooth } from '../core/math'
 import { NO_REFLECTION } from '../core/stage'
 import { ground } from '../world/ground'
-import type { View } from './split'
+import type { Cover, View } from './split'
 
 export interface Pose {
   at: Vector3
@@ -18,17 +18,21 @@ const OPENING: Pose = { at: HOME.at, yaw: -0.5, pitch: 0.3, distance: 27 }
 export const poseFor = (origin: Vector3, { lift, yaw, pitch, distance }: CameraView): Pose =>
   ({ at: origin.clone().setY(origin.y + lift), yaw, pitch, distance })
 const pose = (p: Pose): Pose => ({ ...p, at: p.at.clone() })
+/** How much of the picture is seen from top to bottom, in degrees. */
+const ANGLE = 40
 const clamp = (x: number, min: number, max: number) => Math.min(max, Math.max(min, x))
 
 /** An orbit camera that eases toward a goal, so every move glides, whoever asked for it. */
 export class CameraRig {
-  readonly camera = new PerspectiveCamera(40, 1, 0.1, 400)
+  readonly camera = new PerspectiveCamera(ANGLE, 1, 0.1, 400)
   private readonly now: Pose
   private readonly goal = pose(HOME)
   private close = false // looking at one plant
   private clock = 0
   private touchedAt = -9
-  private shift = 0
+  /** What the panels cover now, easing toward what they will cover. */
+  private readonly covered: Cover = { left: 0, bottom: 0 }
+  private cover: Cover = { left: 0, bottom: 0 }
   private width = 1
   private height = 1
   private view: View | null = null
@@ -61,7 +65,18 @@ export class CameraRig {
   /** Starts where another camera is, so that a second view glides away from the first. */
   startFrom(other: CameraRig) {
     Object.assign(this.now, pose(other.now))
-    this.shift = 0
+  }
+
+  /** Starts where a visitor on foot stands, so that a flight begins at their eyes. */
+  startAt(eyes: Vector3, yaw: number, pitch: number) {
+    const distance = 3, flat = Math.cos(pitch) * distance
+    Object.assign(this.now, { yaw, pitch, distance })
+    this.now.at.set(eyes.x - Math.sin(yaw) * flat, eyes.y - Math.sin(pitch) * distance, eyes.z - Math.cos(yaw) * flat)
+  }
+
+  /** Moves the middle of the picture to the part that no panel covers. */
+  setCover(cover: Cover) {
+    this.cover = cover
   }
 
   /** `view` is this camera's strip of the picture when plants are shown side by side. */
@@ -85,8 +100,12 @@ export class CameraRig {
     now.pitch += (goal.pitch - now.pitch) * k
     now.distance += (goal.distance - now.distance) * k
 
-    // Tall screens see less to the sides, so stand further back.
-    const portrait = this.view?.back ?? clamp(1.25 / (width / height), 1, 1.75)
+    this.covered.left += (this.cover.left - this.covered.left) * k
+    this.covered.bottom += (this.cover.bottom - this.covered.bottom) * k
+    const { left, bottom } = this.covered
+
+    // A narrow picture shows less to the sides, so stand further back.
+    const portrait = this.view?.back ?? clamp(1.25 / ((width - left) / height), 1, 1.75) * (1 + (0.8 * bottom) / height)
     const distance = now.distance * portrait, flat = Math.cos(now.pitch)
     camera.position.set(
       now.at.x + Math.sin(now.yaw) * flat * distance,
@@ -96,11 +115,9 @@ export class CameraRig {
     const { x, y, z } = camera.position
     camera.position.y = Math.max(y, Math.max(0, ground(x, z)) + 0.55) // stay above ground and water
 
-    // Slide the picture aside to leave room for the plant card.
-    this.shift += ((this.close ? 1 : 0) - this.shift) * k
+    camera.fov = ANGLE // a visitor on foot sees wider, and shares this camera
     if (this.view) camera.setViewOffset(width, height, -this.view.shiftX, -this.view.shiftY, width, height)
-    else if (width > 760) camera.setViewOffset(width, height, -width * 0.13 * this.shift, 0, width, height)
-    else camera.setViewOffset(width, height, 0, height * 0.2 * this.shift, width, height)
+    else camera.setViewOffset(width, height, -left / 2, bottom / 2, width, height)
     camera.lookAt(now.at)
     camera.updateMatrixWorld()
   }

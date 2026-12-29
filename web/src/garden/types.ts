@@ -1,5 +1,6 @@
 import type { PlantId } from '../plants'
-import type { PlantPart } from '../plants/schema'
+import type { PlantPart, Spot } from '../plants/schema'
+import type { Cover } from './camera/split'
 
 export const EFFECTS = ['bloom', 'shafts', 'reflections', 'shadows', 'leafGlow', 'mist', 'wind'] as const
 export type Effect = (typeof EFFECTS)[number]
@@ -17,6 +18,14 @@ export interface FrameStats {
   triangles: number
 }
 
+/** Where the visitor is, for the map. */
+export interface Place {
+  x: number
+  z: number
+  /** The direction of view. 0 looks north, and it grows toward the west. */
+  yaw: number
+}
+
 /** What the garden reports. Nothing here fires on every frame. */
 export interface GardenEvents {
   /** The first frame is on screen. */
@@ -25,6 +34,12 @@ export interface GardenEvents {
   /** The lit part of the chosen plant. */
   part: PlantPart | null
   roots: boolean
+  /** On foot, or not. */
+  walk: boolean
+  /** The plant within reach of a visitor on foot. */
+  near: PlantId | null
+  /** The plant under the mouse. */
+  hover: PlantId | null
   /** The plants shown side by side. Empty when one plant, or the whole garden, is shown. */
   compare: readonly PlantId[]
   monsoon: boolean
@@ -40,8 +55,19 @@ export interface GardenEvents {
 
 /** The whole surface between the 3D engine and the rest of the app. */
 export interface Garden {
-  /** Flies to a plant, or home when given null. */
+  /**
+   * Flies to a plant, or home when given null. A flight ends a walk, unless the visitor already stands
+   * at that plant. On foot, null only turns away from the plant.
+   */
   flyTo(plant: PlantId | null): void
+  /** Starts a walk through the garden at eye height, in front of the chosen plant if there is one. False flies home. */
+  walk(on: boolean): void
+  /** Goes on foot, by the paths. At a plant the walk ends in front of it, and the plant is chosen. */
+  walkTo(to: PlantId | Spot): void
+  /** Walks for as long as the values stay the same, like a stick: forward and to the right, from -1 to 1. */
+  steer(forward: number, right: number): void
+  /** Where the visitor is now. Ask for it when it is needed; there is no event for it. */
+  where(): Place
   /** Lights up one part of a plant and flies there. Ignores parts the plant does not have. */
   highlightPart(plant: PlantId, part: PlantPart | null): void
   /** Opens the ground under the chosen plant. Ignored if that plant has no root model. */
@@ -49,6 +75,8 @@ export interface Garden {
   /** Shows two or three plants side by side. Flying anywhere ends it. Ignores repeated and unknown plants. */
   compare(plants: readonly PlantId[]): void
   partsOf(plant: PlantId): readonly PlantPart[]
+  /** Tells the camera which part of the picture the panels cover, so that a plant is shown beside them. */
+  setCover(cover: Cover): void
   /** 0 is dawn, 1 is night. */
   setTime(value: number): void
   /** Rain, cloud and wet ground. */

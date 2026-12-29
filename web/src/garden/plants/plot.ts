@@ -1,5 +1,5 @@
 import {
-  DoubleSide, Group, InstancedBufferAttribute, InstancedMesh, MeshLambertMaterial, Mesh, Vector3,
+  Box3, DoubleSide, Group, InstancedBufferAttribute, InstancedMesh, MeshLambertMaterial, Mesh, Vector3,
   type BufferGeometry, type IUniform, type Material, type Texture,
 } from 'three'
 import type { Plant, PlantPart } from '../../plants/schema'
@@ -24,7 +24,7 @@ interface Layer {
 const SWAY = /* glsl */ `
   vec3 ip=instanceMatrix[3].xyz;
   transformed.xz+=vec2(sin(uTime*1.5+ip.x*1.7+ip.y),cos(uTime*1.2+ip.z*1.9))*(.02+.09*vn(ip.xz*.2-uTime*.5))*position.y*uWind;`
-const GLOW = 'totalEmissiveRadiance+=uGlow*(.34+.16*sin(uTime*3.))*vec3(1.,.6,.12);'
+const GLOW = 'totalEmissiveRadiance+=uGlow*(.34+.16*sin(uTime*3.))*(.3+1.4*diffuseColor.g)*vec3(1.,.6,.12);' // the veins of a leaf still show
 
 /** One plant in the garden: its meshes grouped by part, with a close and a distant version. */
 export class Plot {
@@ -125,6 +125,19 @@ export class Plot {
 
   get hasRoots() {
     return this.underground.length > 0
+  }
+
+  /** The space above the ground that the plant fills. */
+  bounds() {
+    const all = new Box3()
+    for (const { mesh } of this.layers) {
+      mesh.computeBoundingBox()
+      all.union(mesh.boundingBox!)
+    }
+    all.min.y = this.origin.y
+    // A few long leaves should not make the plant seem larger than it looks.
+    const size = all.getSize(new Vector3())
+    return all.expandByVector(size.set(-size.x * 0.08, 0, -size.z * 0.08))
   }
 
   showRoots(on: boolean) {

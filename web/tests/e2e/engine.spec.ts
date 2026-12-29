@@ -71,7 +71,48 @@ test('comparing, rain and every effect together draw without a shader error, and
     garden.dispose()
     return { events, after: garden.memory() }
   })
-  expect(seen.events).toEqual(['ginger', null, ['ginger', 'turmeric'], [], null])
+  expect(seen.events).toEqual(['ginger', null, ['ginger', 'turmeric'], []])
+  expect(seen.after).toEqual({ geometries: 0, textures: 0 })
+  expect(problems).toEqual([])
+})
+
+test('a walk reports each step, follows the paths to a plant, and frees its memory', async ({ page }) => {
+  const problems: string[] = []
+  page.on('console', m => m.type() === 'error' && problems.push(m.text()))
+  await page.setViewportSize({ width: 160, height: 90 })
+  await page.addInitScript(steppedClock)
+  await page.goto(`${DEV}/tests/e2e/blank.html`)
+  const seen = await page.evaluate(async () => {
+    const path = '/src/garden/index.ts', stands = '/src/garden/walk/stands.ts'
+    const { createGarden } = (await import(path)) as typeof import('../../src/garden')
+    const { standFor } = (await import(stands)) as typeof import('../../src/garden/walk/stands')
+    const garden = createGarden(document.getElementById('host')!, { time: 0.64, calm: false, label: 'test' })
+    garden.setQuality('light')
+    const events: unknown[] = []
+    garden.on('walk', on => events.push(['walk', on]))
+    garden.on('plant', plant => events.push(['plant', plant]))
+    const far = (id: 'ginger' | 'turmeric') => Math.hypot(garden.where().x - standFor(id).at[0], garden.where().z - standFor(id).at[1])
+    garden.flyTo('ginger')
+    garden.walk(true)
+    window.__advance(1, 50)
+    const atGinger = far('ginger')
+    garden.steer(-1, 0)
+    window.__advance(6, 100)
+    garden.steer(0, 0)
+    const steppedBack = far('ginger')
+    garden.walkTo('turmeric')
+    let frames = 0
+    while (events.at(-1)?.toString() !== 'plant,turmeric' && frames++ < 120) window.__advance(1, 100)
+    const atTurmeric = far('turmeric')
+    garden.walk(false)
+    window.__advance(1, 50)
+    garden.dispose()
+    return { events, atGinger, steppedBack, atTurmeric, after: garden.memory() }
+  })
+  expect(seen.events).toEqual([['plant', 'ginger'], ['walk', true], ['plant', null], ['plant', 'turmeric'], ['walk', false], ['plant', null]])
+  expect(seen.atGinger).toBeLessThan(0.05)
+  expect(seen.steppedBack).toBeGreaterThan(0.3)
+  expect(seen.atTurmeric).toBeLessThan(0.3)
   expect(seen.after).toEqual({ geometries: 0, textures: 0 })
   expect(problems).toEqual([])
 })

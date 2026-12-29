@@ -1,16 +1,17 @@
-import { ACESFilmicToneMapping, PCFSoftShadowMap, Vector3, WebGLRenderer, type Material, type Mesh, type Texture } from 'three'
+import { ACESFilmicToneMapping, PCFSoftShadowMap, Vector3, WebGLRenderer, type Material, type Mesh, type Object3D, type Texture } from 'three'
 import { isPlantId, PLANTS, type PlantId } from '../plants'
-import { connectInput } from './camera/input'
+import { connectInput, type Hand } from './camera/input'
 import { CameraRig, poseFor } from './camera/rig'
-import { splitViews, type View } from './camera/split'
+import { splitViews, type Cover, type View } from './camera/split'
 import { QualityController, TIERS } from './core/quality'
 import { random } from './core/rng'
 import { createUniforms, installMist } from './core/shaders'
 import { Stage } from './core/stage'
+import { Picker } from './pick'
 import { buildPlant } from './plants/build'
 import { Plot } from './plants/plot'
 import { createComposer } from './post/composer'
-import type { PlantPart } from '../plants/schema'
+import type { PlantPart, Spot } from '../plants/schema'
 import type { Effect, Garden, GardenEvents } from './types'
 import { buildAltar } from './world/altar'
 import { buildBeds } from './world/beds'
@@ -24,9 +25,14 @@ import { buildParticles } from './world/particles'
 import { buildPergola } from './world/pergola'
 import { buildRain } from './world/rain'
 import { buildSky } from './world/sky'
+import { buildSigns } from './world/signs'
 import { applyTime } from './world/timeOfDay'
 import { buildWater } from './world/water'
 import { buildWildflowers } from './world/wildflowers'
+import { girth } from './walk/floor'
+import { route } from './walk/route'
+import { facing, standFor, yawTo } from './walk/stands'
+import { Walker } from './walk/walker'
 
 export type * from './types'
 
@@ -69,6 +75,7 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
   buildBeds(stage)
   buildPergola(stage)
   buildLamps(stage)
+  const signs = buildSigns(stage)
   const particles = buildParticles(stage), rain = buildRain(stage)
   const opening = buildOpening(stage)
   buildSky(stage)
@@ -77,7 +84,7 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
   /* Plants, in the order they grow: the ones in the opening view first. */
   const plots = new Map<PlantId, Plot>(PLANTS.map(p => [p.id, new Plot(stage, p)]))
   const trees = forest(stage)
-  const grown = new Set<Plot>()
+  const grown = new Set<Plot>(), picker = new Picker()
   const queue = [
     ...(['tulsi', 'lotus', 'arjuna', 'bael', 'giloy', 'amla', 'sandalwood', 'neem', 'shatavari', 'pomegranate', 'hibiscus', 'turmeric', 'aloe-vera'] as const).map(id => plots.get(id)!),
     ...trees.map(t => t.plot),
@@ -94,9 +101,18 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
     if (!waiting.delete(plot)) build(plot)
     plot.group.visible = true
     grown.add(plot)
+    const id = plot.plant.id as PlantId
+    if (plots.get(id) === plot) picker.add(id, plot) // the trees in the distance are not chosen
     renderer.shadowMap.needsUpdate = true
     emit('growth', grown.size / queue.length)
     if (grown.size === queue.length) performance.mark('garden-grown') // read by tests/speed.mjs
+  }
+  /** Shaders depend on where the picture goes, so the target must be the one used for drawing. */
+  function compile(what: Object3D) {
+    renderer.setRenderTarget(post.target)
+    const materials = renderer.compile(what, rig.camera, stage.scene)
+    renderer.setRenderTarget(null)
+    return materials
   }
   /** Builds one plant per frame and shows those that are ready, so the page never freezes. */
   function grow() {
@@ -106,10 +122,7 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
       build(next)
       next.group.visible = false
       // Compiling happens in the background only if the shaders are asked for before they are drawn.
-      // They depend on where the picture goes, so the target must be the one used for drawing.
-      renderer.setRenderTarget(post.target)
-      waiting.set(next, renderer.compile(next.group, rig.camera, stage.scene))
-      renderer.setRenderTarget(null)
+      waiting.set(next, compile(next.group))
     }
     for (const [plot, materials] of waiting)
       if ([...materials].every(m => (renderer.properties.get(m) as Compiled).currentProgram.isReady())) show(plot)
@@ -117,7 +130,11 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
 
   const rig = new CameraRig(calm)
   /** One camera for each plant while plants are compared; otherwise only the first. */
-  let rigs = [rig], views: View[] = [], compared: readonly PlantId[] = []
+  let rigs = [rig], views: View[] = [], compared: readonly PlantId[] = [], cover: Cover = { left: 0, bottom: 0 }
+  const walker = new Walker(calm)
+  let walking = false, near: PlantId | null = null, hovered: PlantId | null = null
+  /** The mouse has moved here since the last look at what is under it. */
+  let pointer: Spot | null = null, lookedAt = 0
   const post = createComposer(renderer, stage)
   const quality = new QualityController()
   const uniforms = stage.uniforms
@@ -137,7 +154,7 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
     renderer.setPixelRatio(pixelRatio)
     renderer.setSize(width, height, false)
     post.setSize(width, height, pixelRatio)
-    views = compared.length ? splitViews(width, height, compared.length) : []
+    views = compared.length ? splitViews(width, height, compared.length, cover) : []
     rigs.forEach((r, i) => r.setSize(width, height, views[i]))
     grass.setDensity(tier.grass)
     water.setSize(Math.round(tier.mirror * Math.min(1.6, width / height)), tier.mirror)
@@ -185,6 +202,17 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
       blow()
     }
     for (const r of rigs) r.update(dt)
+    if (walking) {
+      walker.update(dt)
+      if (now - lookedAt > 150) meet()
+    }
+    walker.apply(rig.camera, walking, dt)
+    if (now - lookedAt > 150) {
+      lookedAt = now
+      if (pointer) hover(...pointer)
+      pointer = null
+    }
+    signs.hide(compared.length ? compared : chosen && (!walking || rootsOpen) ? [chosen] : []) // on foot the board is what a visitor reads
     for (const plot of grown) plot.updateDetail(rigs.map(r => r.camera.position))
     if (!opening.update(dt, calm) && buried && !rootsOpen) {
       buried.showRoots(false)
@@ -206,6 +234,14 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
   }
 
   const poseOf = (plot: Plot) => poseFor(plot.origin, plot.plant.view)
+  function choose(plant: PlantId | null) {
+    if (plant === chosen) return
+    setPart(null)
+    setRoots(false)
+    chosen = plant
+    if (plant) show(plots.get(plant)!) // it may still be waiting
+    emit('plant', plant)
+  }
   function setPart(part: PlantPart | null) {
     if (chosen) plots.get(chosen)!.highlight(part)
     if (part !== lit) emit('part', (lit = part))
@@ -221,22 +257,141 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
       plot.showRoots(true)
       opening.set(plot.origin)
       rig.flyTo({ at: plot.origin.clone().add(new Vector3(0, -0.3, 0)), yaw: plot.plant.view.yaw, pitch: 0.62, distance: 4.1 })
+      if (walking) {
+        const { x, y, z } = plot.origin, [fromX, fromZ] = walker.at
+        walker.face({ yaw: yawTo(walker.at, [x, z]), pitch: Math.atan2(walker.eyes.y - y + 0.35, Math.hypot(x - fromX, z - fromZ)) })
+      }
     } else {
       opening.set(null)
       if (plot) rig.flyTo(poseOf(plot))
+      if (plot && walking) walker.face(facing(walker.at, chosen!))
     }
     emit('roots', on)
   }
   function flyTo(plant: PlantId | null) {
     if (plant !== null && !isPlantId(plant)) return
+    if (walking && (plant === null || plant === chosen)) return plant ? setRoots(false) : choose(null)
     if (plant === chosen && !rootsOpen && !compared.length) return
+    land()
     endCompare()
-    setPart(null)
+    choose(plant)
     setRoots(false)
-    chosen = plant
-    if (plant) show(plots.get(plant)!) // it may still be waiting
     rig.flyTo(plant && poseOf(plots.get(plant)!))
-    emit('plant', plant)
+  }
+
+  /* On foot */
+  /** Ends the walk where it is. The orbit camera carries on from the visitor's eyes. */
+  function land() {
+    if (!walking) return
+    walking = false
+    walker.stop()
+    walker.steer(0, 0)
+    held.clear()
+    rig.startAt(walker.eyes, walker.yaw, walker.pitch)
+    if (near) emit('near', (near = null))
+    emit('walk', false)
+  }
+  function walk(on: boolean) {
+    if (on === walking) return
+    if (!on) {
+      land()
+      choose(null)
+      rig.flyTo(null)
+      return
+    }
+    const plant = chosen
+    endCompare()
+    setRoots(false)
+    walking = true
+    if (plant) {
+      const stand = standFor(plant)
+      walker.stand(stand.at, stand)
+    }
+    emit('walk', true)
+    meet()
+  }
+  function walkTo(to: PlantId | Spot) {
+    if (typeof to === 'string' && !isPlantId(to)) return
+    if (!walking) {
+      choose(null) // start from where the last walk ended
+      walk(true)
+    }
+    const plant = typeof to === 'string' ? to : null, stand = plant && standFor(plant)
+    if (plant !== chosen) choose(null)
+    walker.go(route(walker.at, stand ? stand.at : (to as Spot)), stand, () => plant && choose(plant))
+  }
+  /** Notices the plant in front of the visitor, and lets go of the chosen one when they walk away from it. */
+  function meet() {
+    const gap = (id: PlantId) => Math.hypot(plots.get(id)!.origin.x - walker.at[0], plots.get(id)!.origin.z - walker.at[1]) - girth(id)
+    let next: PlantId | null = null, least = 2.1
+    for (const id of plots.keys()) {
+      const ahead = Math.cos(yawTo(walker.at, plots.get(id)!.plant.at as Spot) - walker.yaw)
+      const far = gap(id) + (1 - ahead) * 0.8 - (id === near ? 0.4 : 0) // a little loyal, so that it does not flicker
+      if (far < least) [next, least] = [id, far]
+    }
+    if (next !== near) emit('near', (near = next))
+    if (chosen && walker.moving && gap(chosen) > Math.max(3.4, Math.hypot(standFor(chosen).at[0] - plots.get(chosen)!.origin.x, standFor(chosen).at[1] - plots.get(chosen)!.origin.z) - girth(chosen) + 1.2)) choose(null)
+  }
+
+  /* Mouse, finger and keyboard */
+  const point = (x: number, y: number) => [(x / width) * 2 - 1, 1 - (y / height) * 2, rig.camera] as const
+  function hover(x: number, y: number) {
+    const plant = compared.length ? null : picker.plant(...point(x, y))
+    if (plant === hovered) return
+    canvas.style.cursor = plant ? 'pointer' : ''
+    emit('hover', (hovered = plant))
+  }
+  /** Keys that are held down on foot. */
+  const held = new Set<string>()
+  function stride() {
+    const on = (...keys: string[]) => +keys.some(k => held.has(k))
+    walker.steer(on('w', 'arrowup') - on('s', 'arrowdown'), on('d') - on('a'), held.has('shift'))
+    walker.turning(on('arrowleft', 'q') - on('arrowright', 'e'))
+  }
+  const WALK_KEYS = new Set(['w', 'a', 's', 'd', 'q', 'e', 'arrowup', 'arrowdown', 'arrowleft', 'arrowright', 'shift'])
+  const ORBIT_KEYS: Record<string, [yaw: number, pitch: number] | number> = {
+    ArrowLeft: [-0.1, 0], ArrowRight: [0.1, 0], ArrowUp: [0, 0.06], ArrowDown: [0, -0.06], '+': 0.9, '=': 0.9, '-': 1.1,
+  }
+  // One hand turns every plant that is being compared.
+  const orbit = (yaw: number, pitch: number) => rigs.forEach(r => r.orbit(yaw, pitch))
+  const zoom = (by: number) => rigs.forEach(r => r.zoom(by))
+  const hand: Hand = {
+    drag: (x, y) => (walking ? walker.glance(x * 0.0035, -y * 0.003) : orbit(-x * 0.005, y * 0.004)),
+    zoom: by => void (!walking && zoom(by)),
+    hover: (x, y) => void (pointer = [x, y]),
+    leave() {
+      pointer = null
+      if (hovered) emit('hover', (hovered = null))
+    },
+    tap(x, y) {
+      if (compared.length) return
+      const plant = picker.plant(...point(x, y)), spot = picker.spot(...point(x, y))
+      if (plant) (walking ? walkTo : flyTo)(plant)
+      else if (walking && spot) walkTo(spot)
+    },
+    key(key, down, shift) {
+      if (!walking) {
+        const move = down && document.activeElement === canvas && ORBIT_KEYS[key]
+        if (!move) return false
+        if (typeof move === 'number') zoom(move)
+        else orbit(...move)
+        return true
+      }
+      if (down && key === 'Enter' && document.activeElement === canvas && near) return choose(near), walker.face(facing(walker.at, near)), true
+      const name = key.toLowerCase()
+      if (!WALK_KEYS.has(name) || (!down && !held.has(name))) return false
+      if (down) held.add(name)
+      else held.delete(name)
+      if (shift) held.add('shift')
+      else held.delete('shift')
+      stride()
+      return true
+    },
+    release() {
+      if (!held.size) return
+      held.clear()
+      stride()
+    },
   }
 
   function endCompare() {
@@ -249,12 +404,12 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
   function compare(plants: readonly PlantId[]) {
     const list = [...new Set(plants)].filter(isPlantId).slice(0, 3)
     if (list.length < 2) return
-    setPart(null)
-    setRoots(false)
-    if (chosen) emit('plant', (chosen = null))
+    land()
+    choose(null)
     compared = list
     rigs = list.map((_, i) => rigs[i] ?? new CameraRig(true))
     rigs.slice(1).forEach(r => r.startFrom(rig))
+    if (hovered) emit('hover', (hovered = null))
     fit()
     list.forEach((id, i) => {
       const plot = plots.get(id)!
@@ -265,12 +420,13 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
   }
 
   const abort = new AbortController()
-  // One hand turns every plant that is being compared.
-  connectInput(canvas, { orbit: (yaw, pitch) => rigs.forEach(r => r.orbit(yaw, pitch)), zoom: by => rigs.forEach(r => r.zoom(by)) }, abort.signal)
+  connectInput(canvas, hand, abort.signal)
   let hour = time
   light()
   renderer.shadowMap.needsUpdate = true
   fit()
+  // Ask for every shader before the first frame, so that the driver compiles them side by side and not one after another.
+  compile(stage.scene)
   last = performance.now()
   request = requestAnimationFrame(frame)
 
@@ -286,6 +442,21 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
     },
     showRoots: setRoots,
     compare,
+    walk,
+    walkTo,
+    steer(forward, right) {
+      if (walking) walker.steer(forward, right)
+    },
+    where() {
+      if (walking) return { x: walker.at[0], z: walker.at[1], yaw: walker.yaw }
+      const { position } = rig.camera, ahead = rig.camera.getWorldDirection(new Vector3())
+      return { x: position.x, z: position.z, yaw: Math.atan2(-ahead.x, -ahead.z) }
+    },
+    setCover(next) {
+      cover = next
+      rig.setCover(next)
+      if (compared.length) fit()
+    },
     partsOf(plant) {
       show(plots.get(plant)!)
       return plots.get(plant)!.parts

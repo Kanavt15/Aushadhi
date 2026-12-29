@@ -5,7 +5,7 @@ import { Plot } from '../plants/plot'
 import type { Stage } from '../core/stage'
 
 /** Neem trees in the distance that frame the garden. */
-const TREES: readonly { at: Spot; seed: number; scale: number }[] = [
+export const TREES: readonly { at: Spot; seed: number; scale: number }[] = [
   { at: [-20, -15], seed: 35, scale: 1.15 },
   { at: [22, -18], seed: 24, scale: 1.2 },
   { at: [-25, 1], seed: 24, scale: 1.1 },

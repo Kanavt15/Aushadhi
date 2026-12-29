@@ -5,7 +5,7 @@ import type { Stage } from '../core/stage'
 import { ground } from './ground'
 
 const AT = { x: 0, z: -12.3 }, WIDTH = 6, DEPTH = 2.4, HEIGHT = 2.7
-const POSTS = [-1, 0, 1].flatMap(i => [-1, 1].map(j => [AT.x + (i * WIDTH) / 2, AT.z + (j * DEPTH) / 2] as const))
+export const POSTS = [-1, 0, 1].flatMap(i => [-1, 1].map(j => [AT.x + (i * WIDTH) / 2, AT.z + (j * DEPTH) / 2] as const))
 const base = () => Math.max(...POSTS.map(([x, z]) => ground(x, z)))
 
 /** The climbers' pergola behind the altar: six posts, two beams and open slats. */
