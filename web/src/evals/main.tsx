@@ -1,9 +1,12 @@
 import { StrictMode, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { EVIDENCE } from '../ask/types'
-import '../ui/styles.css'
+import { Site } from '../pages/Site'
+import '../ui/base.css'
+import '../pages/pages.css'
 import './evals.css'
-import { ANSWERS, faults, SEARCH, words, type Row, type Split } from './results'
+import { plantById, type PlantId } from '../plants'
+import { ANSWERS, faults, FIRST, NOTES, PHOTOS, SEARCH, words, type Row, type Split } from './results'
 
 const SPLITS = [['held_out', 'Held out'], ['development', 'Development']] as const
 const HIDDEN = new Set(['split', 'model', 'questions'])
@@ -11,40 +14,47 @@ const HIDDEN = new Set(['split', 'model', 'questions'])
 function Page() {
   const { summary } = ANSWERS.held_out
   return (
-    <main>
-      <a href="../">Back to the garden</a>
-      <h1>How well does it answer?</h1>
-      <p>
-        150 test questions in English, Hindi and Marathi. {ANSWERS.development.summary.questions} were used while building the app. The other {summary.questions} were
-        held out and asked once, at the end, so their results say more. Answers were written by {summary.model}.
-      </p>
-      <p className="note">
-        Limits: the questions were drafted by an AI assistant and a person has not yet checked all of them. Where a line says “model’s opinion”, the same small
-        model that writes the answers also marked them, so treat those numbers as a guide. A person has not yet graded a sample to compare. Whether an answer
-        leaves out something important is not measured: the model that was tried as a judge approved four of four answers written to mislead.
-      </p>
-      <h2>Answers</h2>
-      <Scroll>
-        <table>
-          <thead><tr><th scope="col">Measure</th>{SPLITS.map(([id, name]) => <th key={id} scope="col">{name}</th>)}</tr></thead>
-          <tbody>
-            {Object.keys(summary).filter(k => !HIDDEN.has(k)).map(measure => (
-              <tr key={measure}><th scope="row">{measure[0]!.toUpperCase() + measure.slice(1)}</th>{SPLITS.map(([id]) => <td key={id}>{ANSWERS[id].summary[measure]}</td>)}</tr>
-            ))}
-          </tbody>
-        </table>
-      </Scroll>
-      <p className="note">
-        The model ran on the developer’s own computer (Nvidia RTX 5060 Ti, shared with other programs), so an answer cost nothing and the times say nothing about a hosted model.
-      </p>
-      <h2>Search</h2>
-      <p>
-        How often a right passage is in the first five (recall@5), and how high it stands (MRR, where 1 is always first). “Key” counts only the passages chosen when the
-        question was written. “Key or judged” also counts others that a model found to answer the question.
-      </p>
-      {SPLITS.map(([id, name]) => <SearchTable key={id} split={id} name={name} />)}
-      <Questions />
-    </main>
+    <Site here="Test results">
+      <main className="results">
+        <h1>How well does it answer?</h1>
+        <p>
+          150 test questions in English, Hindi and Marathi. {ANSWERS.development.summary.questions} were used while building the app. The other {summary.questions} were
+          held out: nothing was changed because of them, so their results say more. Answers were written by {summary.model}.
+        </p>
+        <p>
+          The held-out questions were asked twice. The first time, the app answered {FIRST[ANSWERED]} that its sources can answer. Then the plant pages showed a bug:
+          the model did not know that sadaphuli and <i lang="la">Catharanthus roseus</i> are one plant. The table shows the second time, with that fixed.
+        </p>
+        <p className="note">
+          Limits: the questions were drafted by an AI assistant and a person has not yet checked all of them. Where a line says “model’s opinion”, the same small
+          model that writes the answers also marked them, so treat those numbers as a guide. A person has not yet graded a sample to compare. Whether an answer
+          leaves out something important is not measured: the model that was tried as a judge approved four of four answers written to mislead.
+        </p>
+        <h2>Answers</h2>
+        <Scroll>
+          <table>
+            <thead><tr><th scope="col">Measure</th>{SPLITS.map(([id, name]) => <th key={id} scope="col">{name}</th>)}</tr></thead>
+            <tbody>
+              {Object.keys(summary).filter(k => !HIDDEN.has(k)).map(measure => (
+                <tr key={measure}><th scope="row">{capital(measure)}</th>{SPLITS.map(([id]) => <td key={id}>{ANSWERS[id].summary[measure]}</td>)}</tr>
+              ))}
+            </tbody>
+          </table>
+        </Scroll>
+        <p className="note">
+          The model ran on the developer’s own computer (Nvidia RTX 5060 Ti, shared with other programs), so an answer cost nothing and the times say nothing about a hosted model.
+        </p>
+        <h2>Search</h2>
+        <p>
+          How often a right passage is in the first five (recall@5), and how high it stands (MRR, where 1 is always first). “Key” counts only the passages chosen when the
+          question was written. “Key or judged” also counts others that a model found to answer the question.
+        </p>
+        {SPLITS.map(([id, name]) => <SearchTable key={id} split={id} name={name} />)}
+        <Notes />
+        <Photos />
+        <Questions />
+      </main>
+    </Site>
   )
 }
 
@@ -61,6 +71,58 @@ function SearchTable({ split, name }: { split: Split; name: string }) {
   )
 }
 
+const capital = (s: string) => s[0]!.toUpperCase() + s.slice(1)
+
+const ANSWERED = 'answered when the sources hold an answer'
+const FAULTS: Record<string, string> = {
+  'not in the passage': 'said something that the passage does not say',
+  incomplete: 'left out something that a reader needs, such as that only rats were studied',
+  'beside the question': 'did not answer the question, such as a benefit listed as a risk',
+  'no finding': 'were no finding at all',
+  repeat: 'repeated another note',
+}
+
+/** The strictest check so far, and the one that shows what the others miss. */
+function Notes() {
+  return (
+    <>
+      <h2>Notes on the plant pages</h2>
+      <p>
+        The same model wrote {NOTES.written} notes for the plant pages, and each passed every automatic check. An AI assistant then read each note against its passage and
+        rejected {NOTES.rejected} ({Math.round((100 * NOTES.rejected) / NOTES.written)}%). So a sentence with a real source can still be wrong, and live answers do not get this reading. Of the rejected notes:
+      </p>
+      <ul className="faults">{Object.entries(NOTES.faults).map(([fault, n]) => <li key={fault}><b>{n}</b> {FAULTS[fault] ?? fault}</li>)}</ul>
+    </>
+  )
+}
+
+function Photos() {
+  return (
+    <>
+      <h2>Naming a plant from a photo</h2>
+      <p>
+        Tested on outdoor photos from iNaturalist, by people whose photos were not used for training. A first version was trained on a public set of cut-out leaves on
+        white paper. It was right on {PHOTOS.cutOut['right on cut-out leaves it has not seen']} such leaves, but only on{' '}
+        {PHOTOS.cutOut['right on outdoor photos of those 7 plants']} outdoor photos. So the app uses a second version, trained outdoors, which names a plant only
+        when it is at least {Math.round(PHOTOS.limit * 100)}% confident:
+      </p>
+      <Scroll>
+        <table>
+          <tbody>{PHOTOS.app.map(([measure, value]) => <tr key={measure}><th scope="row">{capital(measure)}</th><td>{value}</td></tr>)}</tbody>
+        </table>
+      </Scroll>
+      <p>
+        These numbers come from the app's own code in a browser. Its first guess was the same as in Python, where the model was trained, for {PHOTOS.same} photos.
+        Photos by visitors of this site have not been tested.
+      </p>
+      <details>
+        <summary>Right first guess, by plant, in Python</summary>
+        <ul className="by-plant">{PHOTOS.byPlant.map(([plant, value]) => <li key={plant}>{plantById(plant as PlantId).name}: {value}</li>)}</ul>
+      </details>
+    </>
+  )
+}
+
 function Questions() {
   const [split, setSplit] = useState<Split>('held_out')
   const [onlyFaults, setOnlyFaults] = useState(true)
@@ -72,7 +134,7 @@ function Questions() {
         <div role="group" aria-label="Which questions">
           {SPLITS.map(([id, name]) => <button key={id} aria-pressed={id === split} onClick={() => setSplit(id)}>{name}</button>)}
         </div>
-        <label><input type="checkbox" checked={onlyFaults} onChange={e => setOnlyFaults(e.target.checked)} /> Only the ones with a fault</label>
+        <label className="check"><input type="checkbox" checked={onlyFaults} onChange={e => setOnlyFaults(e.target.checked)} /> Only the ones with a fault</label>
         <span role="status">{shown.length} of {all.length}</span>
       </div>
       {shown.map(r => <Question key={r.id} row={r} />)}

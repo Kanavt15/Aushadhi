@@ -1,7 +1,11 @@
 import developmentAnswers from '../../../evals/results/answers-development.json'
 import heldOutAnswers from '../../../evals/results/answers-held_out.json'
+import firstHeldOut from '../../../evals/results/answers-held_out-first.json'
+import notes from '../../../evals/results/notes.json'
 import developmentSearch from '../../../evals/results/search-development.json'
 import heldOutSearch from '../../../evals/results/search-held_out.json'
+import inBrowser from '../../../leaf/browser.json'
+import photoResults from '../../../leaf/results.json'
 import type { Evidence } from '../ask/types'
 
 /** One question of the test and what the app did with it. evals/answers.py writes these. */
@@ -45,3 +49,21 @@ export function faults(r: Row): string[] {
 
 export const words = (outcome: string) =>
   ({ answered: 'an answer', not_found: '"not found"', refused: 'a refusal', emergency: 'the 112 notice', which_plant: 'the choice of plant', off_topic: '"off topic"', error: 'an error', limit: 'the limit notice' })[outcome] ?? outcome
+
+/** The first time the held-out questions were asked, before a bug fix that came from the plant pages. */
+export const FIRST: Record<string, string | number> = firstHeldOut.summary
+/** What the reading of the notes on the plant pages found. evals/save_notes.py counts them. */
+export const NOTES = notes
+
+const BY_PLANT = 'right first guess, by plant'
+const [cutOut, outdoor] = Object.values(photoResults) as Record<string, string | number | Record<string, string>>[]
+const SAME = 'same first guess as in Python'
+/** The plant photo model, tested on photos by people whose photos it was not trained on. leaf/train.py writes the results of the training,
+ *  web/tests/leaf.mjs those of the app's own code in a browser. */
+export const PHOTOS = {
+  cutOut: cutOut as Record<string, string | number>,
+  app: Object.entries(inBrowser).filter(([measure]) => measure !== SAME),
+  same: inBrowser[SAME],
+  limit: outdoor!['limit below which it says not sure'] as number,
+  byPlant: Object.entries(outdoor![BY_PLANT] as Record<string, string>),
+}
