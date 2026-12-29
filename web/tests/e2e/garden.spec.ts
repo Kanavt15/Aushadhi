@@ -242,8 +242,9 @@ test('photographs show the living plant, each with its photographer and licence'
   await openPlant(garden, 'Neem')
   const real = sheet(garden, 'Neem').getByRole('region', { name: 'Neem in real life' })
   await expect(real.getByRole('img')).toHaveCount(3)
-  await expect(real.getByRole('img').first()).toHaveJSProperty('complete', true)
-  expect(await real.getByRole('img').first().evaluate((img: HTMLImageElement) => img.naturalWidth)).toBe(640)
+  await sheet(garden, 'Neem').getByRole('link', { name: 'Photographs 3' }).click()
+  await expect(real.getByRole('heading')).toBeInViewport()
+  await expect(real.getByRole('img').first()).toHaveJSProperty('naturalWidth', 640)
   await expect(real.getByRole('link', { name: /^CC/ })).toHaveCount(3)
 })
 
@@ -358,7 +359,7 @@ test('a shared link asks the same question about the same plant, and its address
   await expect(answer(garden)).toContainText('Is it safe in pregnancy?')
   await expect(answer(garden).getByRole('button', { name: 'All about Neem' })).toBeVisible({ timeout: 60_000 })
   await expect(answer(garden).getByRole('button', { name: 'Share this question' })).toBeVisible()
-  expect(sent.filter(url => /safe/.test(url))).toEqual([])
+  expect(sent.filter(url => /pregnan|neem=|ask=/.test(url))).toEqual([])
 })
 
 test('when the server fails, the device answers instead', async ({ garden }) => {

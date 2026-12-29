@@ -91,17 +91,17 @@ header p { margin: 8px 0 0; max-width: 29ch; font-size: 20px; line-height: 1.35;
 .asks button { width: 100%; min-height: 44px; padding: 7px 14px 5px; justify-content: flex-start; text-align: left; line-height: 1.3; border: 0; border-left: 6px solid var(--board); border-radius: 0; background: #fff6d6; }
 .asks button:hover { background: #ffebac; }
 
-.sheet .real h2 { font-size: 24px; margin-bottom: 12px; }
+.sheet .real h2 { font-size: 24px; margin-bottom: 12px; scroll-margin-top: 100px; }
 .sheet .real ul { margin-right: -24px; padding-right: 24px; }
 
 .jump { display: flex; flex-wrap: wrap; gap: 0 18px; position: sticky; top: -12px; z-index: 1; margin: 0 -24px !important; padding: 10px 24px 8px; background: var(--wash); border-bottom: 1px solid var(--line); }
 .jump a { text-decoration: none; padding: 4px 0; }
 .jump a:hover { text-decoration: underline; }
 .jump b { color: var(--leaf); }
-.sheet .topic h2, .sheet .articles h2 { font-size: 24px; scroll-margin-top: 78px; }
+.sheet .topic h2, .sheet .articles h2 { font-size: 24px; scroll-margin-top: 100px; }
 .sheet .topic.risks { margin-inline: -24px; padding: 0 24px 22px; }
 .sheet .topic.risks h2 { margin: 0 -24px 16px; padding: 14px 24px 10px; }
-.sheet .topic + .topic { margin-top: 34px; }
+.sheet .topic + :is(.topic, .real), .sheet .real + .topic { margin-top: 34px; }
 .sheet .articles section { padding: 14px 0; border-top: 1px solid var(--line); }
 .sheet .articles section p { margin: 0 0 8px; color: var(--soft); font-size: 16px; }
 .sheet .articles ul { display: grid; gap: 8px; }

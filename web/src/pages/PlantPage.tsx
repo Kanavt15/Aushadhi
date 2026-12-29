@@ -30,7 +30,7 @@ export function PlantPage({ id }: { id: PlantId }) {
 
         <div className="body">
           <div className="about">
-            <p>{plant.description}</p>
+            <p>{plant.description} <a href="#real">See photographs</a></p>
             <div className="actions">
               <a className="button ask" href={links.inGarden(id, 'ask')}>Ask about {plant.name}</a>
               <a className="button" href={links.inGarden(id, 'walk')}>Stand in front of it</a>
@@ -40,15 +40,10 @@ export function PlantPage({ id }: { id: PlantId }) {
           </div>
           <div><Names id={id} /></div>
         </div>
-        <RealPhotos id={id} />
-
         {failed && <p className="body">The notes did not load. Check your connection and reload the page.</p>}
-        {notes && (
-          <>
-            <div className="notes"><Topics id={id} notes={notes} /><Made notes={notes} /></div>
-            <Articles id={id} articles={notes.articles} />
-          </>
-        )}
+        {notes && <div className="notes"><Topics id={id} notes={notes} /><Made notes={notes} /></div>}
+        <RealPhotos id={id} />
+        {notes && <Articles id={id} articles={notes.articles} />}
 
         <section className="neighbours" aria-labelledby="near">
           <h2 id="near">Also growing here: {AREA_NAMES[plant.area].toLowerCase()}</h2>

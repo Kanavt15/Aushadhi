@@ -1,4 +1,5 @@
 import type { PlantPart } from '../plants/schema'
+import { realPhotos } from '../plants/real'
 import { isPlantId, plantById, PLANTS, type PlantId } from '../plants'
 import { TOPICS } from '../notes'
 import { useStore } from '../store'
@@ -41,16 +42,16 @@ export function PlantSheet({ id }: { id: PlantId }) {
         )}
       </div>
 
-      <RealPhotos id={id} />
-
       {failed && <p>The notes did not load. Check your connection, then open the plant again.</p>}
       {notes && (
         <>
           <nav className="jump" aria-label="On this sheet">
             {TOPICS.map(t => <a key={t} href={`#${t}`} onClick={jump}>{TOPIC_NAMES[t][1]} <b>{notes.topics[t].claims.length}</b></a>)}
+            <a href="#real" onClick={jump}>Photographs <b>{realPhotos(id).length}</b></a>
             <a href="#sources" onClick={jump}>Sources <b>{notes.articles.length}</b></a>
           </nav>
           <Topics id={id} notes={notes} />
+          <RealPhotos id={id} />
           <section aria-labelledby="names" className="topic"><h2 id="names">Names and origin</h2><Names id={id} onPlant={visit} /></section>
           <Articles id={id} articles={notes.articles} />
           <Made notes={notes} />
