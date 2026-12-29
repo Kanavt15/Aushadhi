@@ -1,10 +1,12 @@
-import { useEffect, useState } from 'react'
+import { Fragment, useEffect, useState } from 'react'
 import { EVIDENCE, type Evidence } from '../ask/types'
 import { loadNotes, TOPICS, type Article, type Notes, type Topic } from '../notes'
 import { AREA_NAMES, plantById, type PlantId } from '../plants'
 import { namesOf } from '../plants/names'
+import { originOf, relativesOf } from '../plants/origin'
 import { Mark, TESTED } from './Evidence'
 import { Finding } from './Finding'
+import { links } from './links'
 
 /** The notes of a plant, null while they load. */
 export function useNotes(id: PlantId) {
@@ -67,10 +69,12 @@ export const Made = ({ notes }: { notes: Notes }) => (
 /** The list of names also holds substances from the plants, because visitors ask about those. They are not names of the plant. */
 const COMPOUNDS = /curcumin|glycyrrhizin|andrographolide|gugulipid|guggulsterone/
 
-export function Names({ id }: { id: PlantId }) {
-  const plant = plantById(id), names = namesOf(id)
+/** `onPlant` is left out where a plant is a link to its page. */
+export function Names({ id, onPlant }: { id: PlantId; onPlant?: (id: PlantId) => void }) {
+  const plant = plantById(id), names = namesOf(id), { family, growth, climate, native } = originOf(id), relatives = relativesOf(id)
   const others = names.en.filter(n => n !== plant.name.toLowerCase() && !COMPOUNDS.test(n)).map(n => n[0]!.toUpperCase() + n.slice(1))
   return (
+    <>
     <dl className="names">
       <div>
         <dt>Botanical name</dt>
@@ -83,8 +87,20 @@ export function Names({ id }: { id: PlantId }) {
       <div><dt>Hindi</dt><dd lang="hi">{names.hi.join(', ')}</dd></div>
       {others.length > 0 && <div><dt>Also called</dt><dd>{others.join(', ')}</dd></div>}
       {plant.synonyms.length > 0 && <div><dt>Other botanical names</dt><dd><i lang="la">{plant.synonyms.join(', ')}</i></dd></div>}
+      <div>
+        <dt>Family</dt>
+        <dd>
+          <i lang="la">{family}</i>
+          {relatives.length > 0 && <>, like {relatives.map((r, i) => <Fragment key={r.id}>{i > 0 && (i === relatives.length - 1 ? ' and ' : ', ')}{onPlant ? <button className="link" onClick={() => onPlant(r.id)}>{r.name}</button> : <a href={links.plant(r.id)}>{r.name}</a>}</Fragment>)}</>}
+        </dd>
+      </div>
+      <div><dt>Native to</dt><dd>{native}</dd></div>
+      <div><dt>Grows as</dt><dd>{growth}</dd></div>
+      <div><dt>Climate</dt><dd>{climate}</dd></div>
       <div><dt>In the garden</dt><dd>{AREA_NAMES[plant.area]}</dd></div>
     </dl>
+    <p className="made">Family, origin, growth and climate: World Checklist of Vascular Plants 16, Royal Botanic Gardens, Kew, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noreferrer">CC BY 3.0</a>.</p>
+    </>
   )
 }
 

@@ -3,6 +3,7 @@ import { AREA_NAMES, plantById, PLANTS, type PlantId } from '../plants'
 import { Board } from '../ui/Board'
 import { Articles, Made, Names, Topics, useNotes } from '../ui/facts'
 import { links } from '../ui/links'
+import { RealPhotos } from '../ui/RealPhotos'
 import { PlantTile } from './PlantTile'
 import { Site } from './Site'
 
@@ -36,8 +37,9 @@ export function PlantPage({ id }: { id: PlantId }) {
               <a className="button" href={links.inGarden(id)}>See it in the garden</a>
             </div>
           </div>
-          <Names id={id} />
+          <div><Names id={id} /></div>
         </div>
+        <RealPhotos id={id} />
 
         {failed && <p className="body">The notes did not load. Check your connection and reload the page.</p>}
         {notes && (

@@ -16,7 +16,7 @@ export function Site({ here, children }: { here: 'Plants' | 'Test results'; chil
       {children}
       <footer className="site-foot">
         <p>For education only. Aushadhi does not diagnose, prescribe or give doses. In an emergency, call <a href="tel:112">112</a>.</p>
-        <p>The pictures are made by the garden itself. They are models, not photographs, so do not use them to identify a wild plant.</p>
+        <p>The large pictures are made by the garden itself: they are models. The photographs are labelled. Do not use either to identify a wild plant.</p>
       </footer>
     </>
   )

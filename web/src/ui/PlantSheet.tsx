@@ -7,7 +7,9 @@ import { questionsAbout } from '../ask/questions'
 import { Board } from './Board'
 import { Articles, Made, Names, TOPIC_NAMES, Topics, useNotes } from './facts'
 import { links } from './links'
+import { RealPhotos } from './RealPhotos'
 import { Sheet } from './Sheet'
+import { visit } from './view'
 
 export const PART_NAMES: Record<PlantPart, string> = {
   leaf: 'Leaves', flower: 'Flowers', fruit: 'Fruit', stem: 'Stems', bark: 'Bark', resin: 'Resin', root: 'Roots',
@@ -38,6 +40,8 @@ export function PlantSheet({ id }: { id: PlantId }) {
         )}
       </div>
 
+      <RealPhotos id={id} />
+
       {failed && <p>The notes did not load. Check your connection, then open the plant again.</p>}
       {notes && (
         <>
@@ -46,7 +50,7 @@ export function PlantSheet({ id }: { id: PlantId }) {
             <a href="#sources" onClick={jump}>Sources <b>{notes.articles.length}</b></a>
           </nav>
           <Topics id={id} notes={notes} />
-          <section aria-labelledby="names" className="topic"><h2 id="names">Names</h2><Names id={id} /></section>
+          <section aria-labelledby="names" className="topic"><h2 id="names">Names and origin</h2><Names id={id} onPlant={visit} /></section>
           <Articles id={id} articles={notes.articles} />
           <Made notes={notes} />
         </>

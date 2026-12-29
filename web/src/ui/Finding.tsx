@@ -3,6 +3,7 @@ import { toggleKept, useKept } from '../kept'
 import type { PlantId } from '../plants'
 import { EvidenceLabel } from './Evidence'
 import { Icon } from './Icon'
+import { Words } from './Words'
 
 type Shown = Omit<Claim, 'language'> & { language?: string }
 
@@ -11,7 +12,7 @@ export function Finding({ claim, plant, meaning = false }: { claim: Shown; plant
   const { text, quote, language, evidence, sources } = claim, about = claim.plant ?? plant
   return (
     <li className="finding">
-      <p lang={language}>{quote ? `“${text}”` : text}</p>
+      <p lang={language}><Words text={quote ? `“${text}”` : text} /></p>
       <EvidenceLabel evidence={evidence} meaning={meaning} />
       <div className="finding-more">
         {sources.length > 0 && (

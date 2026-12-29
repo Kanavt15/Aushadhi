@@ -8,5 +8,6 @@ export const links = {
   results: at('evals/'),
   plant: (id: PlantId) => at(`plants/${id}/`),
   inGarden: (id: PlantId, then?: 'ask' | 'walk') => at(`?plant=${id}${then ? `&${then}=1` : ''}`),
+  real: (id: PlantId, n: number) => at(`real/${id}-${n}.webp`),
   photo: (id: PlantId, kind: '' | '-root' | '-small' = '') => at(`photos/${id}${kind}.webp`),
 }
