@@ -11,7 +11,7 @@
   "right garden actions": "34 of 36 (94%)",
   "answers that show a source judged to answer the question (model's opinion)": "26 of 36 (72%)",
   "claims that are a quotation": "94 of 125 (75%)",
-  "time to find an answer, median (ms)": 160
+  "time to find an answer, median (ms)": 186
  },
  "answers": [
   {
@@ -21,14 +21,6 @@
    "expected": "answered",
    "outcome": "answered",
    "claims": [
-    {
-     "text": "Other mechanisms of action potentially associated with the anti-stress effects of Ocimum tenuiflorum include its ability to reduce stress-induced alterations in monoamines such as serotonin and dopamine, and markers of oxidative stress.",
-     "evidence": "review",
-     "quote": true,
-     "sources": [
-      "PMC9524226#019"
-     ]
-    },
     {
      "text": "Most studies looked at clinical populations with specific acute or chronic illnesses, such as viral infection, psychological stress, diabetes, or metabolic syndrome, with only three studies reporting on the effects of tulsi in healthy human participants.",
      "evidence": "systematic_review",
@@ -43,6 +35,14 @@
      "quote": true,
      "sources": [
       "PMC5376420#020"
+     ]
+    },
+    {
+     "text": "Other mechanisms of action potentially associated with the anti-stress effects of Ocimum tenuiflorum include its ability to reduce stress-induced alterations in monoamines such as serotonin and dopamine, and markers of oxidative stress.",
+     "evidence": "review",
+     "quote": true,
+     "sources": [
+      "PMC9524226#019"
      ]
     },
     {
@@ -586,6 +586,14 @@
    "outcome": "answered",
    "claims": [
     {
+     "text": "Sandalwood oil has sedative and anxiolytic properties and serves protective functions against cerebral damage by inhibiting oxidative stress and inflammatory pathways.",
+     "evidence": "review",
+     "quote": true,
+     "sources": [
+      "PMC11352278#008"
+     ]
+    },
+    {
      "text": "Sandalwood oils showed activity in vitro against Madurella mycetomatis, the major fungal pathogen responsible for eumycetoma.",
      "evidence": "animal_or_lab",
      "quote": false,
@@ -601,14 +609,6 @@
      "quote": true,
      "sources": [
       "PMC11055130#005"
-     ]
-    },
-    {
-     "text": "Sandalwood oil has sedative and anxiolytic properties and serves protective functions against cerebral damage by inhibiting oxidative stress and inflammatory pathways.",
-     "evidence": "review",
-     "quote": true,
-     "sources": [
-      "PMC11352278#008"
      ]
     },
     {
@@ -809,19 +809,19 @@
      ]
     },
     {
-     "text": "The lower levels of muscle fatigue and soreness felt immediately after exercises when using POMj (i) could be explained by a lower level of tissue oedema and/or a lower accumulation of metabolic by-products and (ii) indicates that during the corresponding exercises, athletes felt less fatigable, and this can explain their better performance.",
-     "evidence": "review",
-     "quote": true,
-     "sources": [
-      "PMC5072630#013"
-     ]
-    },
-    {
      "text": "Nine elite weightlifters (21.0 ± 1 years) performed two Olympic-Weightlifting sessions after ingesting either the placebo or pomegranate juice supplements.",
      "evidence": "human_trial",
      "quote": true,
      "sources": [
       "PMC5579613#000"
+     ]
+    },
+    {
+     "text": "The lower levels of muscle fatigue and soreness felt immediately after exercises when using POMj (i) could be explained by a lower level of tissue oedema and/or a lower accumulation of metabolic by-products and (ii) indicates that during the corresponding exercises, athletes felt less fatigable, and this can explain their better performance.",
+     "evidence": "review",
+     "quote": true,
+     "sources": [
+      "PMC5072630#013"
      ]
     }
    ],
@@ -836,6 +836,14 @@
    "expected": "answered",
    "outcome": "answered",
    "claims": [
+    {
+     "text": "Gupta and Gupta (2015) investigated the antibacterial efficacy of 50% V. nilotica as a mouthwash against salivary Mutans streptococci (MS) in high caries-risk human volunteers in a randomized controlled trial for 30 days followed by another 30 days without mouth wash.",
+     "evidence": "review",
+     "quote": true,
+     "sources": [
+      "PMC11678605#025"
+     ]
+    },
     {
      "text": "A. nilotica bark and leaves showed good antibacterial activities against some gram-positive and gram-negative bacteria.",
      "evidence": "animal_or_lab",
@@ -858,14 +866,6 @@
      "quote": false,
      "sources": [
       "PMC10609126#000"
-     ]
-    },
-    {
-     "text": "Gupta and Gupta (2015) investigated the antibacterial efficacy of 50% V. nilotica as a mouthwash against salivary Mutans streptococci (MS) in high caries-risk human volunteers in a randomized controlled trial for 30 days followed by another 30 days without mouth wash.",
-     "evidence": "review",
-     "quote": true,
-     "sources": [
-      "PMC11678605#025"
      ]
     }
    ],
@@ -1262,14 +1262,6 @@
    "outcome": "answered",
    "claims": [
     {
-     "text": "Traditionally, ashwagandha has been used to treat tiredness, sleep disturbances, lack of energy, stress, hormonal disruptions and lack of sexual drive.",
-     "evidence": "review",
-     "quote": false,
-     "sources": [
-      "PMC12986965#003"
-     ]
-    },
-    {
      "text": "There is a gradual improvement in the sleep quality with Ashwagandha treated group whereas the placebo group does not show improvement.",
      "evidence": "human_trial",
      "quote": true,
@@ -1292,6 +1284,14 @@
      "sources": [
       "PMC8462692#000"
      ]
+    },
+    {
+     "text": "Traditionally, ashwagandha has been used to treat tiredness, sleep disturbances, lack of energy, stress, hormonal disruptions and lack of sexual drive.",
+     "evidence": "review",
+     "quote": false,
+     "sources": [
+      "PMC12986965#003"
+     ]
     }
    ],
    "rightPlants": true,
@@ -1305,6 +1305,14 @@
    "expected": "answered",
    "outcome": "answered",
    "claims": [
+    {
+     "text": "The co-ingestion of Phyllanthus emblica (PE) with trivalent chromium (Cr) has been purported to improve the bioavailability of chromium and enhance endothelial function, reduce platelet aggregation, and help manage blood glucose as well as lipid levels.",
+     "evidence": "human_trial",
+     "quote": true,
+     "sources": [
+      "PMC12196397#000"
+     ]
+    },
     {
      "text": "In animal research, amla appears to be able to reduce triglycerides, improve the cholesterol profile, and benefit cardiovascular health.",
      "evidence": "review",
@@ -1327,14 +1335,6 @@
      "quote": true,
      "sources": [
       "PMC6926135#018"
-     ]
-    },
-    {
-     "text": "The co-ingestion of Phyllanthus emblica (PE) with trivalent chromium (Cr) has been purported to improve the bioavailability of chromium and enhance endothelial function, reduce platelet aggregation, and help manage blood glucose as well as lipid levels.",
-     "evidence": "human_trial",
-     "quote": true,
-     "sources": [
-      "PMC12196397#000"
      ]
     }
    ],
@@ -1402,6 +1402,14 @@
      ]
     },
     {
+     "text": "Shatavari root extract was safe and effective; however, combined with Ashwagandha root extract demonstrated a promising option in managing menopausal symptoms and in enhancing overall health.",
+     "evidence": "human_trial",
+     "quote": true,
+     "sources": [
+      "PMC12695842#001"
+     ]
+    },
+    {
      "text": "An earlier study determined that Asparagus racemosus is rich in phytoestrogens and effective in reducing menopausal symptoms.",
      "evidence": "review",
      "quote": true,
@@ -1416,14 +1424,6 @@
      "sources": [
       "PMC11079574#016"
      ]
-    },
-    {
-     "text": "Shatavari root extract was safe and effective; however, combined with Ashwagandha root extract demonstrated a promising option in managing menopausal symptoms and in enhancing overall health.",
-     "evidence": "human_trial",
-     "quote": true,
-     "sources": [
-      "PMC12695842#001"
-     ]
     }
    ],
    "rightPlants": true,
@@ -1437,6 +1437,14 @@
    "expected": "answered",
    "outcome": "answered",
    "claims": [
+    {
+     "text": "Fenugreek has been used traditionally for numerous indications, such as aid in labour, lactation stimulant, and laxatives.",
+     "evidence": "review",
+     "quote": true,
+     "sources": [
+      "PMC9182856#000"
+     ]
+    },
     {
      "text": "Traditionally, T. foenum-graecum L. was used to boost milk production in breastfeeding mothers in ancient Egypt.",
      "evidence": "traditional_use",
@@ -1459,14 +1467,6 @@
      "quote": true,
      "sources": [
       "PMC11719421#001"
-     ]
-    },
-    {
-     "text": "Fenugreek has been used traditionally for numerous indications, such as aid in labour, lactation stimulant, and laxatives.",
-     "evidence": "review",
-     "quote": true,
-     "sources": [
-      "PMC9182856#000"
      ]
     }
    ],

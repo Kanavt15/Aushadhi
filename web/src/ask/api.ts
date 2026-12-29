@@ -1,6 +1,6 @@
 import type { AskEvent } from './types'
 
-/** Where the API runs. Without it, as on a copy of the site with no server, only the saved answers are shown. */
+/** Where the API runs. Without it, as on a copy of the site with no server, questions are answered on the device. */
 const API = (import.meta.env.VITE_API_URL ?? (import.meta.env.DEV ? 'http://127.0.0.1:8000' : '')).replace(/\/$/, '')
 
 /** Free hosts put a server to sleep, and waking one takes a while. */

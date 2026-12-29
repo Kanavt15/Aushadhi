@@ -2,7 +2,7 @@ import PARTS from '../../../../data/plant_parts.json'
 import { loadNotes, type Notes, type Topic } from '../../notes'
 import { plantById, PLANTS, type PlantId } from '../../plants'
 import type { PlantPart } from '../../plants/schema'
-import type { AskEvent } from '../types'
+import type { AskEvent, Evidence } from '../types'
 import { openModel } from '../../model'
 import { almost, asBotanical, botanical, CALLED_BRAHMI, findClear, without } from './names'
 import { readerFrom, type Reader } from './reader'
@@ -68,6 +68,9 @@ function actionsFor(plants: readonly PlantId[], part: PlantPart | null): unknown
   const plantId = plants[0]!
   return [{ action: 'flyTo', plantId }, ...(part ? [{ action: 'highlightPart', plantId, part }] : []), ...(part === 'root' ? [{ action: 'showRoots', on: true }] : [])]
 }
+
+/** How close the evidence is to a test in people: 0 is one. */
+const STRENGTH: Record<Evidence, number> = { systematic_review: 0, human_trial: 0, review: 1, case_report: 1, animal_or_lab: 2, traditional_use: 2 }
 
 /** What was understood, for tests and for the evaluation. */
 export interface Trace {
@@ -145,6 +148,8 @@ export async function* askDevice(question: string, about: { plant?: string; view
   if (notes.length) yield { event: 'safety', text: notes.join(' ') }
   // Risks before anything else, when the question is about them.
   if (RISK.test(question)) found.sort((a, b) => +(b.topic === 'risks') - +(a.topic === 'risks'))
+  // Otherwise what was tested in people comes before what was not.
+  else if (wanted.topic !== 'tradition') found.sort((a, b) => STRENGTH[a.evidence] - STRENGTH[b.evidence])
   for (const { score: _, cover: __, topic: ___, ...claim } of found) yield { event: 'claim', ...claim }
   const shown = plants.length ? plants : [...new Set(found.map(f => f.plant))]
   const part = shown.length === 1 ? partNamed(text, shown[0]!) ?? partNamed(found.map(f => f.text).join(' '), shown[0]!) : null

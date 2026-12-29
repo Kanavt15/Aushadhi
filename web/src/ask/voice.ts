@@ -1,6 +1,6 @@
 import { create } from 'zustand'
 import type { Answer } from './answer'
-import { EVIDENCE } from './types'
+import { EVIDENCE, type Claim } from './types'
 
 export const VOICE_LANGUAGES = { en: ['en-IN', 'English'], hi: ['hi-IN', 'हिन्दी'], mr: ['mr-IN', 'मराठी'] } as const
 export type VoiceLanguage = keyof typeof VOICE_LANGUAGES
@@ -57,33 +57,51 @@ export function stopListening() {
   useVoice.setState({ listening: false })
 }
 
+export const spokenClaim = ({ evidence, text }: Pick<Claim, 'evidence' | 'text'>, language = 'en'): Spoken[] =>
+  [{ text: `${EVIDENCE[evidence][0]}.`, language: 'en' }, { text, language }]
+
 /** What is read aloud: each piece with its language. The kind of evidence is always read with its claim. */
-export function spoken(answer: Answer): { text: string; language: string }[] {
+export function spoken(answer: Answer): Spoken[] {
   const { urgent, safety, text, claims } = answer
   const own = (s: string) => ({ text: s, language: /[\u0900-\u097f]/.test(s) ? devanagari(answer.question) : 'en' })
   return [
     ...[urgent, text, safety].filter(s => s !== null).map(own),
-    ...claims.flatMap(c => [{ text: `${EVIDENCE[c.evidence][0]}.`, language: 'en' }, { text: c.text, language: c.language }]),
+    ...claims.flatMap(c => spokenClaim(c, c.language)),
   ]
 }
 /** The app's own notes are in the language of the question. Marathi has a letter that Hindi does not use, and different small words. */
 const devanagari = (question: string) => (/ळ|आहे|का\s*\?|साठी|मुळे/.test(question) ? 'mr' : 'hi')
 
-export function read(answer: Answer) {
-  speechSynthesis.cancel()
-  const parts = spoken(answer), voices = speechSynthesis.getVoices()
+export interface Spoken {
+  text: string
+  language: string
+}
+export const canRead = typeof speechSynthesis !== 'undefined'
+
+/** Reads the pieces aloud, one after the other. `done` is not called when another reading or a stop comes first. */
+export function read(parts: readonly Spoken[], done: () => void = () => {}) {
+  if (!canRead || !parts.length) return done()
+  stopReading()
+  const mine = ++turn, voices = speechSynthesis.getVoices()
   const missing = parts.find(p => voices.length && !voices.some(v => v.lang.toLowerCase().startsWith(p.language)))
-  useVoice.setState({ reading: true, problem: missing ? 'This device has no voice for part of the answer, so that part may sound wrong or be skipped.' : null })
+  useVoice.setState({ reading: true, problem: missing ? 'This device has no voice for part of the text, so that part may sound wrong or be skipped.' : null })
   parts.forEach(({ text, language }, i) => {
     const words = new SpeechSynthesisUtterance(text)
     words.lang = VOICE_LANGUAGES[language as VoiceLanguage][0]
     words.voice = voices.find(v => v.lang.replace('_', '-') === words.lang) ?? voices.find(v => v.lang.toLowerCase().startsWith(language)) ?? null
-    if (i === parts.length - 1) words.onend = words.onerror = () => useVoice.setState({ reading: false })
+    if (i === parts.length - 1)
+      words.onend = words.onerror = () => {
+        if (mine !== turn) return
+        useVoice.setState({ reading: false })
+        done()
+      }
     speechSynthesis.speak(words)
   })
 }
+let turn = 0
 export function stopReading() {
-  if (typeof speechSynthesis === 'undefined') return
+  if (!canRead) return
+  turn++ // the reading that is cut off is not done
   speechSynthesis.cancel()
   useVoice.setState({ reading: false })
 }

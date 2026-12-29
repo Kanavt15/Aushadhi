@@ -11,7 +11,7 @@
   "right garden actions": "64 of 69 (93%)",
   "answers that show a source judged to answer the question (model's opinion)": "60 of 69 (87%)",
   "claims that are a quotation": "161 of 235 (69%)",
-  "time to find an answer, median (ms)": 156
+  "time to find an answer, median (ms)": 161
  },
  "answers": [
   {
@@ -1345,14 +1345,6 @@
    "outcome": "answered",
    "claims": [
     {
-     "text": "Traditionally, Andrographis paniculata has been used for the treatment of bacterial and viral infections such as cough, sore throat, cold, carbuncle, fever, and sores.",
-     "evidence": "review",
-     "quote": false,
-     "sources": [
-      "PMC10221142#005"
-     ]
-    },
-    {
      "text": "Andrographis Paniculata (A. Paniculata, Chuān Xīn Lián) has traditionally been used in Indian and Chinese herbal medicine for cough, cold and influenza, suggesting a role in respiratory tract infections (RTIs).",
      "evidence": "systematic_review",
      "quote": true,
@@ -1366,6 +1358,14 @@
      "quote": false,
      "sources": [
       "PMC5544222#001"
+     ]
+    },
+    {
+     "text": "Traditionally, Andrographis paniculata has been used for the treatment of bacterial and viral infections such as cough, sore throat, cold, carbuncle, fever, and sores.",
+     "evidence": "review",
+     "quote": false,
+     "sources": [
+      "PMC10221142#005"
      ]
     },
     {
@@ -2215,19 +2215,19 @@
      ]
     },
     {
-     "text": "Giloy leaves have been used for centuries to cure various ailments and diseases in the human body.",
-     "evidence": "review",
-     "quote": true,
-     "sources": [
-      "PMC11699423#000"
-     ]
-    },
-    {
      "text": "Our study concluded that the use of oral medication of Vasa ghan, Guduchi ghan, and Vasa Guduchi ghan are effective treatment for mild COVID-19 patients.",
      "evidence": "human_trial",
      "quote": true,
      "sources": [
       "PMC10696694#028"
+     ]
+    },
+    {
+     "text": "Giloy leaves have been used for centuries to cure various ailments and diseases in the human body.",
+     "evidence": "review",
+     "quote": true,
+     "sources": [
+      "PMC11699423#000"
      ]
     }
    ],
@@ -2440,6 +2440,14 @@
    "outcome": "answered",
    "claims": [
     {
+     "text": "Fenugreek (Trigonella foenum-graecum)-derived preparations are widely marketed for male-health benefits related to testosterone, sexual function, body composition, and exercise performance, yet the certainty, target population, and clinical interpretability of the available randomized evidence remain unclear.",
+     "evidence": "systematic_review",
+     "quote": true,
+     "sources": [
+      "PMC13534118#000"
+     ]
+    },
+    {
      "text": "Pharmacological, extraction, quality-control, functional-food, performance, and testosterone-booster reviews often frame fenugreek in terms of potentially active ingredients.",
      "evidence": "review",
      "quote": true,
@@ -2453,14 +2461,6 @@
      "quote": true,
      "sources": [
       "PMC11407615#011"
-     ]
-    },
-    {
-     "text": "Fenugreek (Trigonella foenum-graecum)-derived preparations are widely marketed for male-health benefits related to testosterone, sexual function, body composition, and exercise performance, yet the certainty, target population, and clinical interpretability of the available randomized evidence remain unclear.",
-     "evidence": "systematic_review",
-     "quote": true,
-     "sources": [
-      "PMC13534118#000"
      ]
     }
    ],
@@ -2700,19 +2700,19 @@
    "outcome": "answered",
    "claims": [
     {
-     "text": "Other mechanisms of action potentially associated with the anti-stress effects of Ocimum tenuiflorum include its ability to reduce stress-induced alterations in monoamines such as serotonin and dopamine, and markers of oxidative stress.",
-     "evidence": "review",
-     "quote": true,
-     "sources": [
-      "PMC9524226#019"
-     ]
-    },
-    {
      "text": "The reviewed studies reinforce traditional uses and suggest tulsi is an effective treatment for lifestyle-related chronic diseases including diabetes, metabolic syndrome, and psychological stress.",
      "evidence": "systematic_review",
      "quote": true,
      "sources": [
       "PMC5376420#000"
+     ]
+    },
+    {
+     "text": "Other mechanisms of action potentially associated with the anti-stress effects of Ocimum tenuiflorum include its ability to reduce stress-induced alterations in monoamines such as serotonin and dopamine, and markers of oxidative stress.",
+     "evidence": "review",
+     "quote": true,
+     "sources": [
+      "PMC9524226#019"
      ]
     },
     {
@@ -2752,19 +2752,19 @@
      ]
     },
     {
-     "text": "Curcumin combined with methotrexate can effectively improve the joint and systemic symptoms of RA patients, and can improve bone destruction, and has a significant intervention effect on the RANK/RANKL/OPG system.",
-     "evidence": "review",
-     "quote": true,
-     "sources": [
-      "PMC9353077#022"
-     ]
-    },
-    {
      "text": "In terms of adverse events, Curcuma longa extract and curcumin are comparable with those of placebo. (2) Compared with non-steroidal anti-inflammatory drugs (NSAIDs), Curcuma longa extract and curcumin have similar effects on joint pain, function and stiffness.",
      "evidence": "systematic_review",
      "quote": true,
      "sources": [
       "PMC8202067#000"
+     ]
+    },
+    {
+     "text": "Curcumin combined with methotrexate can effectively improve the joint and systemic symptoms of RA patients, and can improve bone destruction, and has a significant intervention effect on the RANK/RANKL/OPG system.",
+     "evidence": "review",
+     "quote": true,
+     "sources": [
+      "PMC9353077#022"
      ]
     },
     {
@@ -2968,14 +2968,6 @@
    "outcome": "answered",
    "claims": [
     {
-     "text": "Traditionally, ashwagandha has been used to treat tiredness, sleep disturbances, lack of energy, stress, hormonal disruptions and lack of sexual drive.",
-     "evidence": "review",
-     "quote": false,
-     "sources": [
-      "PMC12986965#003"
-     ]
-    },
-    {
      "text": "There is a gradual improvement in the sleep quality with Ashwagandha treated group whereas the placebo group does not show improvement.",
      "evidence": "human_trial",
      "quote": true,
@@ -2997,6 +2989,14 @@
      "quote": true,
      "sources": [
       "PMC8462692#000"
+     ]
+    },
+    {
+     "text": "Traditionally, ashwagandha has been used to treat tiredness, sleep disturbances, lack of energy, stress, hormonal disruptions and lack of sexual drive.",
+     "evidence": "review",
+     "quote": false,
+     "sources": [
+      "PMC12986965#003"
      ]
     }
    ],
@@ -3048,6 +3048,14 @@
    "outcome": "answered",
    "claims": [
     {
+     "text": "Although limited, there are clinical trials to suggest Ocimum tenuiflorum has anti-stress effects.",
+     "evidence": "human_trial",
+     "quote": true,
+     "sources": [
+      "PMC9524226#000"
+     ]
+    },
+    {
      "text": "Other mechanisms of action potentially associated with the anti-stress effects of Ocimum tenuiflorum include its ability to reduce stress-induced alterations in monoamines such as serotonin and dopamine, and markers of oxidative stress.",
      "evidence": "review",
      "quote": true,
@@ -3070,14 +3078,6 @@
      "sources": [
       "PMC10582332#000",
       "PMC10582332#008"
-     ]
-    },
-    {
-     "text": "Although limited, there are clinical trials to suggest Ocimum tenuiflorum has anti-stress effects.",
-     "evidence": "human_trial",
-     "quote": true,
-     "sources": [
-      "PMC9524226#000"
      ]
     }
    ],
