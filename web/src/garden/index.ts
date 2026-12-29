@@ -213,7 +213,6 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
       pointer = null
     }
     signs.hide(compared.length ? compared : chosen && (!walking || rootsOpen) ? [chosen] : []) // on foot the board is what a visitor reads
-    for (const plot of grown) plot.updateDetail(rigs.map(r => r.camera.position))
     if (!opening.update(dt, calm) && buried && !rootsOpen) {
       buried.showRoots(false)
       buried = null

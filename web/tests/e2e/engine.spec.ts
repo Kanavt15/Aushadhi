@@ -117,6 +117,41 @@ test('a walk reports each step, follows the paths to a plant, and frees its memo
   expect(problems).toEqual([])
 })
 
+test('a plant keeps all its leaves and flowers, however far away the camera is', async ({ page }) => {
+  await page.setViewportSize({ width: 160, height: 90 })
+  await page.addInitScript(steppedClock)
+  await page.addInitScript(() => {
+    // Remembers how many copies of each shape are drawn. A shape is known by its vertex array.
+    const gl = WebGL2RenderingContext.prototype, { bindVertexArray, drawElementsInstanced } = gl, drawn = new Map<WebGLVertexArrayObject | null, Set<number>>()
+    let shape: WebGLVertexArrayObject | null = null
+    gl.bindVertexArray = function (array) {
+      shape = array
+      bindVertexArray.call(this, array)
+    }
+    gl.drawElementsInstanced = function (mode, count, type, offset, copies) {
+      drawn.set(shape, (drawn.get(shape) ?? new Set()).add(copies))
+      drawElementsInstanced.call(this, mode, count, type, offset, copies)
+    }
+    Object.assign(window, { drawn })
+  })
+  await page.goto(`${DEV}/tests/e2e/blank.html`)
+  const seen = await page.evaluate(async () => {
+    const path = '/src/garden/index.ts'
+    const { createGarden } = (await import(path)) as typeof import('../../src/garden')
+    const garden = createGarden(document.getElementById('host')!, { time: 0.64, calm: true, label: 'test' })
+    garden.setQuality('light')
+    for (const id of ['tulsi', 'lotus', 'hibiscus'] as const) garden.partsOf(id) // builds a plant at once
+    window.__advance(3, 50)
+    garden.flyTo('tulsi')
+    window.__advance(20, 50)
+    garden.dispose()
+    const { drawn } = window as unknown as { drawn: Map<unknown, Set<number>> }
+    return [...drawn.values()].map(copies => [...copies])
+  })
+  expect(seen.length).toBeGreaterThan(10)
+  expect(seen.filter(copies => copies.length > 1)).toEqual([])
+})
+
 test('mounting twice, as React does in development, leaves one garden', async ({ page }) => {
   await page.goto(DEV)
   await expect(page.getByText('Growing the garden')).toBeHidden({ timeout: 60_000 })

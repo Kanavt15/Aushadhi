@@ -110,6 +110,7 @@ the word lists of the search on the device, and a few words that matter only for
 | The safety rules are one file, `data/safety.json`, read by the server and the browser | Two copies would drift apart |
 | An answer on the device is quoted, not written | A model small enough for every phone would write worse than the sources do |
 | The panel tells the engine which part of the picture it covers | The plant then stands beside the panel, and not behind it |
+| A plant has the same leaves and flowers from near and far | It once had fewer, larger leaves from far away. That saved 0.2 ms a frame on the computer named in the README, but the plant changed shape as the camera came closer |
 | The tour takes its facts from the checked notes | A guide who tells more than the sources would undo the point of the app |
 | Notes on the plant pages are made ahead of time by the same answer flow | They pass the same checks as a live answer, can be read before they are published, and need no server |
 | Each section of a plant page searches only its own kinds of evidence | "What studies in people found" cannot be answered from a mouse study |

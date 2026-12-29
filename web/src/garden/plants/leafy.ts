@@ -44,7 +44,6 @@ function addLeaves(plot: Plot, spec: LeafSpec, joints: readonly Joint[], options
   perJoint: number
   tilt: readonly [number, number]
   jitter?: number
-  far?: number
   thin?: number
 }) {
   const { rng } = plot, list: LeafInstance[] = []
@@ -69,21 +68,23 @@ function addLeaves(plot: Plot, spec: LeafSpec, joints: readonly Joint[], options
       })
     }
   }
-  const card = blade(spec.length, spec.width, { droop: spec.droop ?? 0.5, fold: 0.1, rows: 4, cols: 2, profile: () => 1 })
-  plot.leaves(card, plot.leafSkin(leafTexture(spec), options.thin ?? 2, spec.gloss), list, options.far ?? 0.3)
+  const card = blade(spec.length, spec.width, { droop: spec.droop ?? 0.5, fold: 0.1, rows: 3, cols: 2, profile: () => 1 })
+  plot.leaves(card, plot.leafSkin(leafTexture(spec), options.thin ?? 2, spec.gloss), list)
 }
 
-/** Sets flowers or fruit at the tips or joints. */
-function addSites(plot: Plot, part: PlantPart, spec: FlowerSpec | FruitSpec, shape: BufferGeometry, joints: readonly Joint[], budget = 1600) {
+/** Sets flowers or fruit at the tips or joints. `green` is the colour of the plant's own stems. */
+function addSites(plot: Plot, part: PlantPart, spec: FlowerSpec | FruitSpec, shape: BufferGeometry, joints: readonly Joint[], green: string, budget = 1600) {
   const { rng } = plot, { size, stalk, perSite = 1, spread = 0.6 } = spec
   let places = joints.filter(j => (spec.on === 'tips' ? j.tip : !j.tip) && rng() < spec.share)
   const each = perSite, most = Math.max(1, Math.floor(budget / each))
   if (places.length > most) places = places.filter((_, i) => i % Math.ceil(places.length / most) === 0)
   if (!places.length) places = joints.slice(-1)
   const items: Instance[] = [], stalks: Instance[] = []
-  for (const joint of places)
+  for (const joint of places) {
+    const up = spec.hang ? vec(0, -1, 0) : joint.along.clone().add(vec(0, 0.5, 0)).normalize()
+    if (spec.spike) stalks.push({ matrix: place(joint.at, pointAlong(up), spec.spike) }) // the stem that carries the spike
     for (let k = 0; k < each; k++) {
-      const a = k * 2.4 + rng(), up = spec.hang ? vec(0, -1, 0) : joint.along.clone().add(vec(0, 0.5, 0)).normalize()
+      const a = k * 2.4 + rng()
       let from = joint.at.clone(), out: Vector3
       if (spec.spike) {
         const t = k / each
@@ -98,8 +99,9 @@ function addSites(plot: Plot, part: PlantPart, spec: FlowerSpec | FruitSpec, sha
       }
       items.push({ matrix: place(from, pointAlong(out), s), color: color('#fff').multiplyScalar(rng.in(0.88, 1.08)) })
     }
-  plot.scatter(shape, plot.paintedSkin(part), items, 0.6)
-  if (stalk) plot.scatter(stalkShape(1, stalk.color), plot.paintedSkin(part), stalks, 0, false)
+  }
+  plot.scatter(shape, plot.paintedSkin(part), items)
+  if (stalks.length) plot.scatter(stalkShape(1, stalk?.color ?? green), plot.paintedSkin(part, true), stalks, false)
 }
 
 const stemSkin = (plot: Plot, tint: string) => plot.skin('stem', new MeshLambertMaterial({ color: tint }), {
@@ -156,7 +158,7 @@ function branching(plot: Plot, model: BranchingModel & { leaf: LeafSpec }) {
   const tree = model.form === 'tree'
   addLeaves(plot, model.leaf, joints, {
     arrangement: model.arrangement, perJoint: model.leavesPerJoint ?? (tree ? 3 : 2), tilt: [0.15, 0.55],
-    jitter: tree ? 0.32 : 0.06, far: tree ? 0.35 : 0.3, thin: tree ? 2.4 : 2,
+    jitter: tree ? 0.32 : 0.06, thin: tree ? 2.4 : 2,
   })
   if (model.spines) {
     const { length, paired, color: tint } = model.spines, list: Instance[] = []
@@ -165,7 +167,7 @@ function branching(plot: Plot, model: BranchingModel & { leaf: LeafSpec }) {
       for (const s of paired ? [-1, 1] : [1])
         list.push({ matrix: place(joint.at, pointAlong(across.clone().multiplyScalar(s).addScaledVector(joint.along, 0.35).normalize()), length * rng.in(0.7, 1.2)) })
     }
-    plot.scatter(thorn(), plot.skin('stem', new MeshLambertMaterial({ color: tint })), list, 0, false)
+    plot.scatter(thorn(), plot.skin('stem', new MeshLambertMaterial({ color: tint })), list, false)
   }
   if (model.bark.style === 'papery') {
     // Loose curls of bark on the lower stems
@@ -175,7 +177,7 @@ function branching(plot: Plot, model: BranchingModel & { leaf: LeafSpec }) {
       const p = new Vector3().fromBufferAttribute(points, k).addScaledVector(n, 0.012)
       list.push({ matrix: place(p, new Quaternion().setFromUnitVectors(vec(0, 0, 1), n.add(vec(0, rng.in(-0.6, 0.6), 0)).normalize()), rng.in(0.03, 0.075)) })
     }
-    plot.scatter(strip(), plot.skin('bark', new MeshLambertMaterial({ color: '#d9c08a', side: 2 })), list, 0, false)
+    plot.scatter(strip(), plot.skin('bark', new MeshLambertMaterial({ color: '#d9c08a', side: 2 })), list, false)
   }
   if (model.resin) {
     const list: Instance[] = [], points = wood.attributes.position!, normals = wood.attributes.normal!
@@ -183,7 +185,7 @@ function branching(plot: Plot, model: BranchingModel & { leaf: LeafSpec }) {
       const k = Math.floor(rng() * points.count * 0.6), n = new Vector3().fromBufferAttribute(normals, k)
       list.push({ matrix: place(new Vector3().fromBufferAttribute(points, k).addScaledVector(n, 0.01), new Quaternion(), rng.in(0.022, 0.05)) })
     }
-    plot.scatter(drop(), plot.skin('resin', new MeshLambertMaterial({ color: model.resin, emissive: model.resin, emissiveIntensity: 0.35 })), list, 0, false)
+    plot.scatter(drop(), plot.skin('resin', new MeshLambertMaterial({ color: model.resin, emissive: model.resin, emissiveIntensity: 0.35 })), list, false)
   }
   return joints
 }
@@ -206,7 +208,7 @@ function creeper(plot: Plot, model: CreeperModel & { leaf: LeafSpec }) {
     wood.push(tube(points, points.map(() => radius), 4))
   }
   plot.solid(mergeGeometries([...wood, ...stalks]), stemSkin(plot, model.runners.color))
-  addLeaves(plot, model.leaf, joints, { arrangement: 'pairs', perJoint: model.leavesPerJoint, tilt: [0.05, 0.3], far: 0.45 })
+  addLeaves(plot, model.leaf, joints, { arrangement: 'pairs', perJoint: model.leavesPerJoint, tilt: [0.05, 0.3] })
   return joints
 }
 
@@ -230,7 +232,7 @@ function climber(plot: Plot, model: ClimberModel & { leaf: LeafSpec }) {
     }
     plot.solid(mergeGeometries(hanging), stemSkin(plot, tint))
   }
-  addLeaves(plot, model.leaf, joints, { arrangement: 'spiral', perJoint: model.leavesPerJoint, tilt: [-0.1, 0.4], far: 0.4 })
+  addLeaves(plot, model.leaf, joints, { arrangement: 'spiral', perJoint: model.leavesPerJoint, tilt: [-0.1, 0.4] })
   return joints
 }
 
@@ -241,8 +243,9 @@ export function buildLeafy(plot: Plot, model: LeafyModel) {
       : model.form === 'creeper' ? creeper(plot, model)
         : model.form === 'climber' ? climber(plot, model)
           : branching(plot, model)
-  if (model.flower) addSites(plot, 'flower', model.flower, flowerShape(model.flower), joints)
-  if (model.fruit) addSites(plot, 'fruit', model.fruit, fruitShape(model.fruit), joints, 160)
+  const green = model.form === 'herb' ? model.stems.color : model.form === 'creeper' ? model.runners.color : model.form === 'climber' ? model.stem.color : model.bark.color
+  if (model.flower) addSites(plot, 'flower', model.flower, flowerShape(model.flower), joints, green)
+  if (model.fruit) addSites(plot, 'fruit', model.fruit, fruitShape(model.fruit), joints, green, 160)
   const { root } = plot.plant.model
   if (root) buildRoots(plot, root, [plot.origin])
 }

@@ -36,7 +36,7 @@ export function flowerShape(f: FlowerSpec): BufferGeometry {
   const parts: BufferGeometry[] = []
   switch (f.kind) {
     case 'open':
-      parts.push(...ring(f.petals, 0.5, f.petalWidth, f.open, f.throat, f.petal, { wide: true }), ball(0.07, f.center, 6, 5).translate(0, 0.03, 0))
+      parts.push(...ring(f.petals, 0.5, f.petalWidth, f.open, f.throat, f.petal, { wide: true }), ball(0.07, f.center, 5, 3).translate(0, 0.03, 0))
       break
     case 'hibiscus': {
       parts.push(...ring(5, 0.56, 0.52, 1.05, f.throat, f.petal, { wide: true, droop: 0.55 }))
@@ -63,7 +63,7 @@ export function flowerShape(f: FlowerSpec): BufferGeometry {
       const rng = random(2)
       for (let i = 0; i < 70; i++) {
         const y = 1 - (i / 69) * 2, a = i * 2.4
-        const spike = tint(new ConeGeometry(0.03, 0.24, 3).translate(0, rng.in(0.4, 0.46), 0), f.color)
+        const spike = tint(new ConeGeometry(0.03, 0.24, 3, 1, true).translate(0, rng.in(0.4, 0.46), 0), f.color)
         spike.rotateZ(-Math.acos(y)).rotateY(a)
         parts.push(spike)
       }

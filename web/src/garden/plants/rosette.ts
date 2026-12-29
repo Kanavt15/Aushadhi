@@ -54,6 +54,6 @@ export function buildRosette(plot: Plot, model: RosetteModel) {
       float af=step(.8,h21(floor(ac)))*smoothstep(.5,.2,length(fract(ac)-.5));
       diffuseColor.rgb=mix(diffuseColor.rgb*(.55+.6*vL.y),vec3(.72,.85,.66),af*.5);`,
   })
-  plot.scatter(shape, skin, leaves, 1)
-  plot.scatter(new ConeGeometry(0.006, 0.026, 4), plot.skin('leaf', new MeshLambertMaterial({ color: leaf.toothColor })), teeth, 0, false)
+  plot.scatter(shape, skin, leaves)
+  plot.scatter(new ConeGeometry(0.006, 0.026, 4), plot.skin('leaf', new MeshLambertMaterial({ color: leaf.toothColor })), teeth, false)
 }

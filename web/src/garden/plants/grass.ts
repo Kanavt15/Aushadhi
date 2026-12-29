@@ -23,5 +23,5 @@ export function buildGrassClump(plot: Plot, model: GrassModel) {
     vertex: 'vT=uv.y;transformed.z+=sin(uTime*1.4+instanceMatrix[3].x*3.+instanceMatrix[0].x*5.)*.05*position.y*position.y*uWind;',
     // Pale, slightly red at the base
     color: 'diffuseColor.rgb*=mix(vec3(1.15,.8,.7),vec3(1.),smoothstep(0.,.22,vT))*(.5+.65*vT);',
-  }), list, 0.4)
+  }), list)
 }

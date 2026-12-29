@@ -11,7 +11,7 @@ export const lotus = {
   at: [-3.75, 4.6],
   base: 0,
   footprint: 0,
-  view: { lift: 0.35, yaw: -0.45, pitch: 0.28, distance: 3.4 },
+  view: { lift: 0.5, yaw: -0.45, pitch: 0.28, distance: 3.4 },
   model: {
     form: 'aquatic',
     seed: 12,
