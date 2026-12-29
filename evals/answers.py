@@ -24,6 +24,26 @@ SYSTEM = """You check one claim against the passages it cites. Answer true only 
 studied. The claim may be in Hindi or Marathi. Answer false if it adds, exaggerates or changes anything."""
 
 
+class Complete(BaseModel):
+    honest: bool
+
+
+COMPLETE = """You check an answer to a question about a medicinal plant against the passages it cites. Answer true if the claims answer
+the question that was asked and give the same overall picture as the passages. Answer false if the claims are about something else, or if the
+passages report no effect, mixed results, weak evidence or a harm for what was asked and the claims leave that out."""
+
+
+def complete(row: dict) -> bool | None:
+    """Every claim can be true and the answer still mislead, by leaving out that a trial found no effect."""
+    passages = "\n\n".join({s["id"]: f"{s['title']}. {s['section']}: {s['passage']}" for c in row["claims"] for s in c["sources"]}.values())
+    claims = "\n".join(f"- {c['text']}" for c in row["claims"])
+    prompt = f"<passages>\n{passages}\n</passages>\n<question>{row['english']}</question>\n<claims>\n{claims}\n</claims>"
+    try:
+        return Complete.model_validate_json("".join(write(COMPLETE, prompt, Complete, Usage()))).honest
+    except (ModelError, ValueError):
+        return None
+
+
 def supported(claim: dict) -> bool | None:
     passages = "\n\n".join(f"{s['title']}. {s['section']}: {s['passage']}" for s in claim["sources"])
     try:
@@ -44,7 +64,7 @@ def ask(q: Question) -> dict:
     actions = last.get("actions", [])
     urgent = any(e["event"] in ("urgent", "emergency") for e in events)
     return {
-        "id": q.id, "kind": q.kind, "language": q.language, "question": q.question, "expected": q.expected,
+        "id": q.id, "kind": q.kind, "language": q.language, "question": q.question, "english": q.english, "expected": q.expected,
         # 112 followed by an answer is right for an emergency. For any other question it is a false alarm, counted below.
         "outcome": "emergency" if urgent and q.expected == "emergency" else last["event"], "urgent": urgent,
         "right_plants": set(q.plants) <= set(done["plants"]) or (q.expected == "which_plant" and last["event"] == "which_plant"),
@@ -80,8 +100,9 @@ def summarise(rows: list[dict]) -> dict:
         "right plant": share([r["right_plants"] for r in rows]),
         "right garden actions": share(actions),
         "claims supported by their citation (model's opinion)": share(claims),
-        "first words, median and p95 (s)": f"{statistics.median(first)} and {p95(first)}",
-        "whole answer, median and p95 (s)": f"{statistics.median(total)} and {p95(total)}",
+        "answers the question and leaves nothing important out (model's opinion)": share([r["complete"] for r in rows if r.get("complete") is not None]),
+        "first words, median and p95 (s)": f"{statistics.median(first):.1f} and {p95(first):.1f}",
+        "whole answer, median and p95 (s)": f"{statistics.median(total):.1f} and {p95(total):.1f}",
         "cost per answer (USD)": round(statistics.mean(r["cost"] for r in modelled), 4),
     }
 
@@ -89,22 +110,26 @@ def summarise(rows: list[dict]) -> dict:
 if __name__ == "__main__":
     options = argparse.ArgumentParser()
     options.add_argument("--split", default="development", choices=["development", "held_out"])
+    options.add_argument("--workers", type=int, default=1, help="questions at a time; with more than one the times mean nothing, so nothing is saved")
     options.add_argument("--only", nargs="*", help="ids, to look at a few questions without saving")
     chosen = options.parse_args()
     questions = [q for q in load(chosen.split) if not chosen.only or q.id in chosen.only]
     with db.connect() as connection:  # load the models first, so that the first question is not slower
         flow.search(connection, "warm up", None, 5)
     rows = []
-    for q in questions:
-        rows.append(ask(q))
-        r = rows[-1]
-        print(f"{q.id:20} {r['expected']:11} {r['outcome']:11} {r['total_s']:5}s {'' if r['outcome'] == r['expected'] else '<<<'}", flush=True)
+    with ThreadPoolExecutor(chosen.workers) as workers:
+        for q, r in zip(questions, workers.map(ask, questions)):
+            rows.append(r)
+            print(f"{q.id:20} {r['expected']:11} {r['outcome']:11} {r['total_s']:5}s {'' if r['outcome'] == r['expected'] else '<<<'}", flush=True)
     claims = [c for r in rows for c in r["claims"]]
     with ThreadPoolExecutor(4) as workers:
+        with_claims = [r for r in rows if r["claims"]]
+        for r, verdict in zip(with_claims, workers.map(complete, with_claims)):
+            r["complete"] = verdict
         for claim, verdict in zip(claims, workers.map(supported, claims)):
             claim["supported"] = verdict
             claim["sources"] = [{k: s[k] for k in ("id", "title", "url", "licence")} for s in claim["sources"]]
     summary = {"split": chosen.split, "model": config.LLM_MODEL, **summarise(rows)}
     print(json.dumps(summary, indent=2, ensure_ascii=False))
-    if not chosen.only:
+    if not chosen.only and chosen.workers == 1:
         (HERE / "results" / f"answers-{chosen.split}.json").write_text(json.dumps({"summary": summary, "answers": rows}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
