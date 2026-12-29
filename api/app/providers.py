@@ -56,7 +56,8 @@ def _ollama(system: str, prompt: str, shape: type[BaseModel], usage: Usage, effo
         "model": config.LLM_MODEL, "think": False, "keep_alive": "10m", "format": shape.model_json_schema(),
         "messages": [{"role": "system", "content": system}, {"role": "user", "content": prompt}],
         # Small models can repeat themselves without end in Marathi, so repeats cost and the length is limited.
-        "options": {"temperature": 0, "num_ctx": 12288, "num_predict": 1200, "repeat_penalty": 1.1, "repeat_last_n": 128},
+        # use_mmap reads the weights from the disk cache. Without it, Windows also held a second copy in memory: 14.9 GB, not 7.4.
+        "options": {"temperature": 0, "num_ctx": 12288, "use_mmap": True, "num_predict": 1200, "repeat_penalty": 1.1, "repeat_last_n": 128},
     }
     try:
         with httpx.stream("POST", f"{config.OLLAMA_URL}/api/chat", json=body, timeout=180) as reply:
