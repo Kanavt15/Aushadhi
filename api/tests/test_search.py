@@ -50,6 +50,11 @@ def test_only_passages_of_the_chosen_plant_are_searched(filled):
     assert {h.source_id for h in search(filled, "liver injury", ["turmeric"])} == {"PMC3"}
 
 
+@pytest.mark.parametrize("method", [*SQL, "reranked"])
+def test_only_the_chosen_kinds_of_evidence_are_searched(filled, method):
+    assert {h.source_id for h in search(filled, "ginger liver nausea", ["ginger"], 5, method, ["human_trial"])} == {"PMC1"}
+
+
 def test_a_question_is_a_value_and_never_sql(filled):
     assert search(filled, "'; DROP TABLE chunks; -- liver | & !", None, 5, "keyword")
     assert filled.execute("SELECT count(*) AS n FROM chunks").fetchone()["n"] == 3

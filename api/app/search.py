@@ -35,6 +35,7 @@ _KEYWORD = """
     SELECT c.id, c.keywords, w.word, ln(p.total::float / count(*) OVER (PARTITION BY w.word)) AS rarity
     FROM (SELECT quote_literal(lexeme)::tsquery AS word FROM unnest(to_tsvector('english', %(question)s))) w
     JOIN chunks c ON c.keywords @@ w.word AND (%(plants)s::text[] IS NULL OR c.plant_ids && %(plants)s::text[])
+      AND (%(kinds)s::text[] IS NULL OR c.evidence_type = ANY(%(kinds)s::text[]))
     CROSS JOIN (SELECT count(*) AS total FROM chunks WHERE %(plants)s::text[] IS NULL OR plant_ids && %(plants)s::text[]) p
   ) matches
   GROUP BY id
@@ -45,6 +46,7 @@ _VECTOR = """
   SELECT c.id, row_number() OVER (ORDER BY c.embedding <=> %(vector)s::vector, c.id) AS place
   FROM chunks c
   WHERE (%(plants)s::text[] IS NULL OR c.plant_ids && %(plants)s::text[])
+    AND (%(kinds)s::text[] IS NULL OR c.evidence_type = ANY(%(kinds)s::text[]))
   ORDER BY place LIMIT %(pool)s"""
 
 _ONE = f"""
@@ -69,11 +71,11 @@ _MERGED = f"""
 SQL = {"keyword": _ONE.format(search=_KEYWORD), "vector": _ONE.format(search=_VECTOR), "merged": _MERGED}
 
 
-def search(db: psycopg.Connection, question: str, plants: list[str] | None = None, limit: int = 5, method: str = "reranked") -> list[Hit]:
-    """`plants` keeps only passages about those plants. Without it, all passages are searched."""
+def search(db: psycopg.Connection, question: str, plants: list[str] | None = None, limit: int = 5, method: str = "reranked", kinds: list[str] | None = None) -> list[Hit]:
+    """`plants` keeps only passages about those plants, and `kinds` only those kinds of evidence. Without them, all passages are searched."""
     reranked = method == "reranked"
     values = {
-        "question": question, "plants": plants or None, "pool": POOL, "limit": RERANKED if reranked else limit,
+        "question": question, "plants": plants or None, "kinds": kinds, "pool": POOL, "limit": RERANKED if reranked else limit,
         "vector": None if method == "keyword" else str(embed([question])[0]),
     }
     hits = [Hit(**{**row, "score": float(row["score"])}) for row in db.execute(SQL["merged" if reranked else method], values)]

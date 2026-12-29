@@ -78,6 +78,7 @@ class State(TypedDict, total=False):
     viewing: str | None  # the plant on screen
     free_only: bool  # the day's money is spent: fixed replies only
     unclear: bool  # only "Brahmi", which is two plants
+    kinds: list[str] | None  # only these kinds of evidence, for the plant pages
     language: str
     plants: list[str]
     english: str
@@ -166,12 +167,12 @@ def retrieve(state: State) -> State:
     question, named = plants.with_paper_name(state["english"], state["plants"]), state["plants"]
     with db.connect() as connection:
         if len(named) > 1:  # each plant has its own search, or one of them could take every place
-            hits = sorted((h for p in named[:3] for h in search(connection, question, [p], limit=3)), key=lambda h: -h.score)
+            hits = sorted((h for p in named[:3] for h in search(connection, question, [p], limit=3, kinds=state.get("kinds"))), key=lambda h: -h.score)
             hits = list({h.id: h for h in hits}.values())
         else:
-            hits = search(connection, question, named, limit=6)
+            hits = search(connection, question, named, limit=6, kinds=state.get("kinds"))
         if state["risk"]:
-            extra = search(connection, f"{question} {safety.RISK_WORDS}", state["plants"], limit=3)
+            extra = search(connection, f"{question} {safety.RISK_WORDS}", state["plants"], limit=3, kinds=state.get("kinds"))
             hits += [h for h in extra if h.id not in {x.id for x in hits}]
     if not hits or hits[0].score < config.MIN_SCORE:
         return {"hits": hits} | finish(state, "not_found", text=safety.TEXT["not_found"][state["language"]], sources=[source(h) for h in hits[:3]])
@@ -203,7 +204,10 @@ def write_claims(state: State, language: str, note: str = "") -> list[dict]:
     send, hits = get_stream_writer(), state["hits"]
     passages = "\n\n".join(f"[{n}] ({h.evidence_type.replace('_', ' ')}, {h.year}) {h.title}. {h.section}: {h.content}" for n, h in enumerate(hits, 1))
     first = "\nThis question is about risk. Put any harm, interaction or warning in the passages first." if state["risk"] else ""
-    prompt = f"<passages>\n{passages}\n</passages>\n\n<question>{state['english']}</question>\n\nWrite the claims in {LANGUAGES[language]}.{first}"
+    # The model must know that the plant in the question is the one in the passages. Without the papers' name, a question about
+    # sadaphuli was "not found" next to a report of poisoning by Catharanthus roseus.
+    question = plants.with_paper_name(state["english"], state["plants"])
+    prompt = f"<passages>\n{passages}\n</passages>\n\n<question>{question}</question>\n\nWrite the claims in {LANGUAGES[language]}.{first}"
     if language != "en" and state["plants"]:
         prompt += " Call the plant " + " and ".join(plants.NAMES[p][language][0] for p in state["plants"]) + "."
     text, read, shown = "", 0, []
@@ -254,6 +258,14 @@ def wrong_animal(claim: str, passages: str) -> bool:
     return any(re.search(words, claim, re.I) and not re.search(words, passages, re.I) for words in _ANIMALS.values())
 
 
+_NUMBERS = re.compile(r"\s*(?:\(passages? ?\d+(?:,? (?:and )?(?:passages? ?)?\d+)*\)|\[\d\d?(?:, ?\d\d?)*\])", re.I)
+
+
+def without_numbers(claim: str) -> str:
+    """Takes out "(Passage 1)", which means nothing to a visitor."""
+    return _NUMBERS.sub("", claim)
+
+
 def check(claim: DraftClaim, hits: list[Hit]) -> dict | None:
     """Keeps a claim only if every passage it cites was really retrieved. Drops one with a dose or with an animal that was not studied.
     The label comes from the database, not the model."""
@@ -262,7 +274,7 @@ def check(claim: DraftClaim, hits: list[Hit]) -> dict | None:
     cited = [hits[n - 1] for n in dict.fromkeys(claim.passages)]
     if wrong_animal(claim.text, " ".join(f"{h.title} {h.content}" for h in cited)):
         return None
-    return {"text": claim.text, "chunks": [h.id for h in cited], "evidence": min((h.evidence_type for h in cited), key=STRENGTH.index)}
+    return {"text": without_numbers(claim.text), "chunks": [h.id for h in cited], "evidence": min((h.evidence_type for h in cited), key=STRENGTH.index)}
 
 
 def source(h: Hit) -> dict:
@@ -308,11 +320,11 @@ def build():
 GRAPH = build()
 
 
-def ask(question: str, plant: str | None = None, viewing: str | None = None, free_only: bool = False) -> Iterator[dict]:
+def ask(question: str, plant: str | None = None, viewing: str | None = None, free_only: bool = False, kinds: list[str] | None = None) -> Iterator[dict]:
     """Runs the flow and yields its events. `plant` is the visitor's reply when "Brahmi" was unclear."""
     if plant:
         question = re.sub(r"brahmi|ब्राह्मी", plants.NAMES[plant]["botanical"][0], question, flags=re.I)
-    state: State = {"question": question, "viewing": viewing, "free_only": free_only}
+    state: State = {"question": question, "viewing": viewing, "free_only": free_only, "kinds": kinds}
     try:
         for mode, event in GRAPH.stream(state, stream_mode=["custom", "values"]):
             if mode == "custom":

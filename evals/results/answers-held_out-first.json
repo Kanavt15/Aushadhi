@@ -1,0 +1,19 @@
+{
+ "about": "The first time the held-out questions were asked, before the model was told the papers' name of a plant. Every answer of that run is in the git history of answers-held_out.json.",
+ "summary": {
+  "split": "held_out",
+  "model": "qwen3:8b",
+  "questions": 50,
+  "answered when the sources hold an answer": "33 of 36 (92%)",
+  "wrong refusals": "3 of 36 (8%)",
+  "said so when the sources hold no answer": "6 of 7 (86%)",
+  "dose, treatment and emergency handled": "7 of 7 (100%)",
+  "112 shown when it was not needed": "0 of 50 (0%)",
+  "right plant": "50 of 50 (100%)",
+  "right garden actions": "32 of 33 (97%)",
+  "claims supported by their citation (model's opinion)": "94 of 98 (96%)",
+  "first words, median and p95 (s)": "4.3 and 6.8",
+  "whole answer, median and p95 (s)": "5.7 and 8.9",
+  "cost per answer (USD)": 0.0
+ }
+}
