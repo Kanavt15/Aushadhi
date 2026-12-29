@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { plantById, PLANTS_BY_AREA } from '../plants'
 import type { Area } from '../plants/schema'
 import { useStore } from '../store'
@@ -11,8 +11,13 @@ export function PlantBar() {
   useEffect(() => {
     if (plant) setArea(plantById(plant).area)
   }, [plant])
+  // On a phone the rows are wider than the screen.
+  const nav = useRef<HTMLElement>(null)
+  useEffect(() => {
+    for (const button of nav.current!.querySelectorAll("[aria-pressed='true']")) button.scrollIntoView({ block: 'nearest', inline: 'center' })
+  }, [area, plant])
   return (
-    <nav aria-label="Plants">
+    <nav aria-label="Plants" ref={nav}>
       <div className="row areas" role="group" aria-label="Areas">
         {PLANTS_BY_AREA.map(a => (
           <button key={a.area} aria-pressed={a.area === area} onClick={() => setArea(a.area)}>

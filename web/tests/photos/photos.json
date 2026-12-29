@@ -1,0 +1,19 @@
+{
+  "about": "Two test photos from leaf/photos.csv, both CC0. `percent` is what leaf/train.py, where the model was tested, gives the best plant.",
+  "photos": [
+    {
+      "file": "spearmint.jpg",
+      "source": "https://www.inaturalist.org/observations/227286579",
+      "plant": "pudina",
+      "percent": 90,
+      "sure": true
+    },
+    {
+      "file": "tulsi-flower.jpg",
+      "source": "https://www.inaturalist.org/observations/264288899",
+      "plant": "tulsi",
+      "percent": 17,
+      "sure": false
+    }
+  ]
+}

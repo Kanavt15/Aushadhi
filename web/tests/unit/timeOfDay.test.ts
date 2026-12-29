@@ -1,6 +1,7 @@
 import { Color } from 'three'
 import { expect, test } from 'vitest'
-import { KEYS, sampleTime } from '../../src/garden/world/timeOfDay'
+import { KEYS } from '../../src/garden/world/skyKeys'
+import { sampleTime } from '../../src/garden/world/timeOfDay'
 
 test('each row of the table is reached exactly at its own time', () => {
   for (const key of KEYS) {

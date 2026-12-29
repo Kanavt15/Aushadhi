@@ -18,8 +18,6 @@ interface State {
   monsoon: boolean
   /** Share of the garden that has grown so far. */
   growth: number
-  /** The plain list instead of the 3D garden. */
-  list: boolean
   time: { value: number; label: string }
   effects: Record<Effect, boolean>
   quality: Quality
@@ -39,7 +37,6 @@ export const useStore = create<State>(() => ({
   compared: [],
   monsoon: false,
   growth: 0,
-  list: false,
   time: START_TIME,
   effects: { bloom: true, shafts: true, reflections: true, shadows: true, leafGlow: true, mist: true, wind: !calm },
   quality: 'auto',

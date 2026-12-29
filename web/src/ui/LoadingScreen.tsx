@@ -7,7 +7,7 @@ export function LoadingScreen() {
       {loading && (
         <>
           <h2>Growing the garden</h2>
-          <p>Loading the 3D engine…</p>
+          <p>30 plants, built leaf by leaf on your device.</p>
         </>
       )}
     </div>

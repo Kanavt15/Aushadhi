@@ -2,10 +2,13 @@ import { useEffect, useRef, useState } from 'react'
 import savedAnswers from '../ask/saved.json'
 import type { Answer } from '../ask/answer'
 import { ask, openAsk, showSaved, useAsk } from '../ask/store'
-import { EVIDENCE, type AskEvent, type Evidence, type Source } from '../ask/types'
+import type { AskEvent, Source } from '../ask/types'
 import { canListen, listen, read, stopListening, stopReading, useVoice, VOICE_LANGUAGES, type VoiceLanguage } from '../ask/voice'
 import { plantById } from '../plants'
 import { useStore } from '../store'
+import { EvidenceLabel } from './Evidence'
+import { IdentifyView } from './IdentifyView'
+import { links } from './links'
 
 /** Real answers, recorded with evals/save_answers.py. */
 const saved = savedAnswers as { recorded: string; model: string; answers: { question: string; events: unknown[] }[] }
@@ -19,7 +22,7 @@ const PROBLEMS: Partial<Record<string, string>> = {
 export function AskButton() {
   const open = useAsk(s => s.open)
   return (
-    <button className="ask-button" aria-expanded={open} aria-controls="ask" onClick={() => (open ? useAsk.setState({ open: false }) : void openAsk())}>
+    <button className="primary" aria-expanded={open} aria-controls="ask" onClick={() => (open ? useAsk.setState({ open: false }) : void openAsk())}>
       Ask
     </button>
   )
@@ -30,6 +33,7 @@ export function AskPanel() {
   const { listening, problem } = useVoice()
   const setDraft = (text: string) => useAsk.setState({ draft: text })
   const [source, setSource] = useState<Source | null>(null)
+  const [photo, setPhoto] = useState(false)
   const input = useRef<HTMLInputElement>(null)
   useEffect(() => {
     if (open) input.current?.focus()
@@ -53,19 +57,24 @@ export function AskPanel() {
         <h2>Ask the garden</h2>
         <button aria-label="Close" onClick={() => useAsk.setState({ open: false })}>✕</button>
       </div>
-      {api === 'saved' ? (
+      <div className="tabs" role="group" aria-label="Ask or identify">
+        <button aria-pressed={!photo} onClick={() => setPhoto(false)}>Question</button>
+        <button aria-pressed={photo} onClick={() => setPhoto(true)}>Photo of a plant</button>
+      </div>
+      {photo ? null : api === 'saved' ? (
         <p className="note">Live answers are not available right now. These are saved answers, written by {saved.model} on {saved.recorded}.</p>
       ) : (
         <>
           <form onSubmit={e => (e.preventDefault(), send(draft))}>
             <input ref={input} value={draft} maxLength={300} onChange={e => setDraft(e.target.value)} aria-label="Your question" placeholder="English, हिन्दी or मराठी" />
-            <button type="submit">Ask</button>
+            <button className="primary" type="submit">Ask</button>
           </form>
           {canListen && <Voice onQuestion={send} onWords={setDraft} />}
         </>
       )}
-      {problem && !listening && <p className="note" role="status">{problem}</p>}
-      <div className="ask-body">
+      {problem && !listening && !photo && <p className="note" role="status">{problem}</p>}
+      {photo && <div className="ask-body"><IdentifyView /></div>}
+      <div className="ask-body" hidden={photo}>
         {api === 'waking' && !answer && <p className="note" role="status">Waking the server…</p>}
         {source ? <SourceView source={source} onBack={() => setSource(null)} /> : answer && <AnswerView answer={answer} onSource={setSource} />}
         {!source && (api === 'saved' || !answer) && (
@@ -76,7 +85,7 @@ export function AskPanel() {
           </ul>
         )}
       </div>
-      <p className="ask-foot">For education only. It does not diagnose, prescribe or give doses. In an emergency, call <a href="tel:112">112</a>. <a href={`${import.meta.env.BASE_URL}evals/`}>How well does it answer?</a></p>
+      <p className="ask-foot">For education only. It does not diagnose, prescribe or give doses. In an emergency, call <a href="tel:112">112</a>. <a href={links.results}>How well does it answer?</a></p>
     </section>
   )
 }
@@ -129,9 +138,11 @@ function AnswerView({ answer, onSource }: { answer: Answer; onSource: (source: S
             <li key={c.text}>
               <p lang={c.language}>{c.text}</p>
               <EvidenceLabel evidence={c.evidence} />
-              {c.sources.map(s => (
-                <button key={s.id} className="cite" aria-label={`Source ${number(s)}: ${s.title}`} title={s.title} onClick={() => onSource(s)}>{number(s)}</button>
-              ))}
+              <div className="cites">
+                {c.sources.map(s => (
+                  <button key={s.id} className="cite" aria-label={`Source ${number(s)}: ${s.title}`} title={s.title} onClick={() => onSource(s)}>Source {number(s)}</button>
+                ))}
+              </div>
             </li>
           ))}
         </ul>
@@ -155,11 +166,6 @@ function AnswerView({ answer, onSource }: { answer: Answer; onSource: (source: S
       )}
     </article>
   )
-}
-
-function EvidenceLabel({ evidence }: { evidence: Evidence }) {
-  const [name, meaning] = EVIDENCE[evidence]
-  return <span className={`evidence ${evidence}`}><b>{name}</b> {meaning}</span>
 }
 
 function SourceView({ source, onBack }: { source: Source; onBack: () => void }) {
