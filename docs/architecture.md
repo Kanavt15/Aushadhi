@@ -5,10 +5,10 @@
 ```mermaid
 flowchart LR
   subgraph Browser
-    UI["React panels<br/>ask, compare, voice, photo"]
-    Garden["3D engine<br/>three.js, plain TypeScript"]
+    UI["React panels<br/>ask, plants, tour, map, notes"]
+    Garden["3D engine<br/>three.js, plain TypeScript,<br/>flying and walking"]
+    Device["Answers on the device<br/>word search, a 4.5 MB reading model,<br/>quotations"]
     Leaf["Plant photo model<br/>runs on the device"]
-    Saved["Five saved answers"]
     Pages["Plant pages<br/>30, one for each plant"]
   end
   subgraph Server
@@ -25,7 +25,9 @@ flowchart LR
   UI --> Leaf
   Pages -- "?plant=neem&ask=1" --> UI
   Garden -. "pictures" .-> Pages
-  UI -. "API away" .-> Saved
+  UI -- "no server, or it failed" --> Device
+  Device -- "the same events as the API" --> UI
+  DB -. "passages, published once as files" .-> Device
   API --> Flow
   Flow --> DB
   Flow --> Models
@@ -33,7 +35,7 @@ flowchart LR
   Sources -- "ingestion: licence check, sections, evidence type" --> DB
 ```
 
-## One question, step by step
+## One question, step by step, with the API
 
 ```mermaid
 flowchart TD
@@ -52,6 +54,36 @@ flowchart TD
   V --> G["Garden flies to the plant,<br/>lights the part, opens the ground for a root"]
 ```
 
+## The same question on the device
+
+The live site has no server for questions, so the browser answers them itself. `web/src/ask/device/index.ts` sends the same events as the API, so the panels cannot
+tell the difference, except for one line under the answer that says who found it.
+
+```mermaid
+flowchart TD
+  Q["Question"] --> Screen{"The same safety rules<br/>data/safety.json"}
+  Screen -- "emergency, dose, only 'Brahmi'" --> E["The same replies as the API"]
+  Screen --> P["Find the plants named, in three languages"]
+  P --> W["Turn everyday words into search words<br/>sugar, शुगर, साखर: blood glucose"]
+  W --> S["Score the checked notes and passages<br/>by the share of rare words they cover"]
+  S --> R["A small reading model judges<br/>question and text together"]
+  R -- "nothing fits" --> N["Say so; show the closest passages"]
+  R --> V["Checked notes, and sentences of a source<br/>word for word, with evidence type and source"]
+  V --> G["The garden shows the plant and the part"]
+```
+
+It cannot summarise or join sources, because nothing on the device writes text. In return, it cannot make up a sentence.
+
+## Walking
+
+| Part | How |
+|---|---|
+| Where a visitor can go (`walk/floor.ts`) | Every plant, tree and post is a circle, and the pond, the stones and the altar are simple shapes. A step into a circle is pushed out again, so the visitor slides along it |
+| The way to a plant (`walk/route.ts`) | A* on a grid of half metres. Grass costs 1.8 times as much as a path, so the way keeps to the paths unless that is a long way round. It never squeezes between two things that touch at a corner |
+| Following the way (`walk/walker.ts`) | The walker aims at a point a little ahead, which rounds the corners. A key, a drag or the stick takes over at once |
+| One camera | The orbit camera and the eyes of the walker are blended for 1.5 seconds, so that starting a walk is a movement and not a cut |
+| Reduced motion | There is no walk to watch: the visitor is there at once |
+
 ## Decisions worth knowing
 
 | Decision | Why |
@@ -62,7 +94,11 @@ flowchart TD
 | Each claim is checked and shown as soon as it is complete | The first words arrive before the answer is finished, but nothing unchecked is ever shown |
 | Questions are translated to English before the search; answers are written in the visitor's language | The sources are English, and the reranker reads only English |
 | No index on the vectors | 7,554 passages are few enough to compare with every one. An index is faster on millions, but can miss the best match |
-| Emergencies are matched by rules before any model runs | A model can be slow, down or wrong |
+| Emergencies are matched by rules before any model runs, and in the browser, before the server is even asked | A model can be slow, down or wrong, and a server can be asleep |
+| The safety rules are one file, `data/safety.json`, read by the server and the browser | Two copies would drift apart |
+| An answer on the device is quoted, not written | A model small enough for every phone would write worse than the sources do |
+| The panel tells the engine which part of the picture it covers | The plant then stands beside the panel, and not behind it |
+| The tour takes its facts from the checked notes | A guide who tells more than the sources would undo the point of the app |
 | Notes on the plant pages are made ahead of time by the same answer flow | They pass the same checks as a live answer, can be read before they are published, and need no server |
 | Each section of a plant page searches only its own kinds of evidence | "What studies in people found" cannot be answered from a mouse study |
 | The plant photo model runs in the browser | The photo never leaves the device, and it works without a server |

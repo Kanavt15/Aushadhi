@@ -17,9 +17,11 @@ const gpu = await page.evaluate(() => {
   return gl.getParameter(info.UNMASKED_RENDERER_WEBGL)
 })
 await page.getByText('Growing the garden').waitFor({ state: 'hidden', timeout: 60000 })
-const first = await page.evaluate(() => Math.round(performance.now()))
+// Counted from when the page has arrived: a browser that has just started can take seconds to ask for it.
+const arrived = await page.evaluate(() => Math.round(performance.getEntriesByType('navigation')[0].responseEnd))
+const first = await page.evaluate(() => Math.round(performance.now())) - arrived
 await page.waitForFunction(() => performance.getEntriesByName('garden-grown').length, null, { timeout: 60000 })
-const full = await page.evaluate(() => Math.round(performance.getEntriesByName('garden-grown')[0].startTime))
+const full = await page.evaluate(() => Math.round(performance.getEntriesByName('garden-grown')[0].startTime)) - arrived
 const long = await page.evaluate(() => window.long)
 const measure = async name => {
   await page.evaluate(() => void (window.gaps = []))
@@ -29,13 +31,19 @@ const measure = async name => {
 }
 console.log({ gpu, size: `${width}x${height}`, firstViewMs: first, allPlantsMs: full, longTasks: long })
 await measure('home')
-for (const [area, plant] of [['Tree grove', 'Neem'], ['Shade', 'Turmeric']]) {
-  await page.getByRole('button', { name: area, exact: true }).click()
-  await page.getByRole('button', { name: plant, exact: true }).click()
+for (const plant of ['Neem', 'Turmeric']) {
+  await page.getByLabel('Your question').fill(plant)
+  await page.getByRole('list', { name: 'Suggestions' }).getByRole('button', { name: new RegExp(`^${plant}`) }).first().click()
   await page.waitForTimeout(3000)
   await measure(plant)
 }
-await page.getByRole('button', { name: 'Effects' }).click()
+await page.getByRole('button', { name: 'Close' }).click()
+await page.getByRole('button', { name: 'Walk', exact: true }).click()
+await page.waitForTimeout(2000)
+await page.keyboard.down('ArrowUp')
+await page.keyboard.down('ArrowLeft') // round in a circle, so that everything comes into view
+await measure('on foot')
+await page.getByRole('button', { name: 'Picture' }).click()
 await page.waitForTimeout(900)
 console.log(await page.getByText(/draw calls/).innerText())
-await browser.close()
+process.exit() // the browser goes with it
