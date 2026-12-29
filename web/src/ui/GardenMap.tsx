@@ -15,7 +15,9 @@ const ring = `M${Array.from({ length: 72 }, (_, i) => {
 const spokes = SPOKES.map(a => `M${at(a, 9.3)}L${at(a, RING.radius)}`).join('')
 const south = `M${Array.from({ length: 9 }, (_, i) => 9.6 + i * 1.6).map(z => `${pathX(z).toFixed(2)} ${z}`).join('L')}`
 /** Where the name of each part of the garden is written: on the grass outside the ring. */
-const AREAS: Record<Area, [x: number, z: number]> = { water: [-17.8, 1.5], shade: [-14.5, 15.2], dry: [15.5, 14], kitchen: [17.8, -1.5], pergola: [0, -18.6], grove: [-14.5, -17.5] }
+const AREAS: Record<Area, [x: number, z: number, from?: 'start' | 'end']> = {
+  water: [-21.2, 1.5, 'start'], shade: [-14.5, 15.2], dry: [15.5, 14], kitchen: [21.2, -1.5, 'end'], pergola: [0, -18.6], grove: [-14.5, -17.5],
+}
 
 /** The garden from above, with the visitor on it. North is up, away from the entrance. */
 export function GardenMap({ names = false }: { /** Writes the name beside each plant; there is room for that only on the large map. */ names?: boolean }) {
@@ -49,7 +51,10 @@ export function GardenMap({ names = false }: { /** Writes the name beside each p
       <circle className="map-pond" r={POND_RADIUS} />
       <path className="map-stones" d="M0 3.500V9.500" />
       <path className="map-altar" d="M-1.400 -3.300H1.400L3.300 -1.400V1.400L1.400 3.300H-1.400L-3.300 1.400V-1.400Z" />
-      {!names && PLANTS_BY_AREA.map(a => <text key={a.area} className="map-area" textAnchor="middle" x={AREAS[a.area][0]} y={AREAS[a.area][1]}>{a.name.split(' ').map((w, i) => <tspan key={w} x={AREAS[a.area][0]} dy={i ? '1.05em' : 0}>{w}</tspan>)}</text>)}
+      {!names && PLANTS_BY_AREA.map(({ area, name }) => {
+        const [x, z, from = 'middle'] = AREAS[area]
+        return <text key={area} className="map-area" textAnchor={from} x={x} y={z}>{name.split(' ').map((w, i) => <tspan key={w} x={x} dy={i ? '1.05em' : 0}>{w}</tspan>)}</text>
+      })}
       {PLANTS.map(({ id, name, at: [x, z] }) => (
         <g key={id} className={chosen.has(id) ? 'map-plant chosen' : 'map-plant'} {...(names && {
           role: 'button', tabIndex: 0, 'aria-label': name,
