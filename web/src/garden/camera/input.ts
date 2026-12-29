@@ -1,6 +1,9 @@
 import type { CameraRig } from './rig'
 
-const KEYS: Record<string, (rig: CameraRig) => void> = {
+/** What a visitor's hand can do to a camera. */
+type Turnable = Pick<CameraRig, 'orbit' | 'zoom'>
+
+const KEYS: Record<string, (rig: Turnable) => void> = {
   ArrowLeft: rig => rig.orbit(-0.1, 0),
   ArrowRight: rig => rig.orbit(0.1, 0),
   ArrowUp: rig => rig.orbit(0, 0.06),
@@ -11,7 +14,7 @@ const KEYS: Record<string, (rig: CameraRig) => void> = {
 }
 
 /** Drag, pinch, wheel and keyboard. All listeners end when the signal aborts. */
-export function connectInput(canvas: HTMLCanvasElement, rig: CameraRig, signal: AbortSignal) {
+export function connectInput(canvas: HTMLCanvasElement, rig: Turnable, signal: AbortSignal) {
   const pointers = new Map<number, [x: number, y: number]>()
   let pinch = 0
   canvas.addEventListener('pointerdown', e => {

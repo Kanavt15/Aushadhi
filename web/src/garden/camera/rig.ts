@@ -3,6 +3,7 @@ import type { CameraView } from '../../plants/schema'
 import { smooth } from '../core/math'
 import { NO_REFLECTION } from '../core/stage'
 import { ground } from '../world/ground'
+import type { View } from './split'
 
 export interface Pose {
   at: Vector3
@@ -30,6 +31,7 @@ export class CameraRig {
   private shift = 0
   private width = 1
   private height = 1
+  private view: View | null = null
 
   constructor(private readonly calm: boolean) {
     this.now = pose(calm ? HOME : OPENING)
@@ -56,10 +58,18 @@ export class CameraRig {
     this.touchedAt = this.clock
   }
 
-  setSize(width: number, height: number) {
-    this.width = width
+  /** Starts where another camera is, so that a second view glides away from the first. */
+  startFrom(other: CameraRig) {
+    Object.assign(this.now, pose(other.now))
+    this.shift = 0
+  }
+
+  /** `view` is this camera's strip of the picture when plants are shown side by side. */
+  setSize(width: number, height: number, view: View | null = null) {
+    this.view = view
+    this.width = view?.width ?? width
     this.height = height
-    this.camera.aspect = width / height
+    this.camera.aspect = this.width / height
     this.camera.updateProjectionMatrix()
   }
 
@@ -76,7 +86,7 @@ export class CameraRig {
     now.distance += (goal.distance - now.distance) * k
 
     // Tall screens see less to the sides, so stand further back.
-    const portrait = clamp(1.25 / (width / height), 1, 1.75)
+    const portrait = this.view?.back ?? clamp(1.25 / (width / height), 1, 1.75)
     const distance = now.distance * portrait, flat = Math.cos(now.pitch)
     camera.position.set(
       now.at.x + Math.sin(now.yaw) * flat * distance,
@@ -88,7 +98,8 @@ export class CameraRig {
 
     // Slide the picture aside to leave room for the plant card.
     this.shift += ((this.close ? 1 : 0) - this.shift) * k
-    if (width > 760) camera.setViewOffset(width, height, -width * 0.13 * this.shift, 0, width, height)
+    if (this.view) camera.setViewOffset(width, height, -this.view.shiftX, -this.view.shiftY, width, height)
+    else if (width > 760) camera.setViewOffset(width, height, -width * 0.13 * this.shift, 0, width, height)
     else camera.setViewOffset(width, height, 0, height * 0.2 * this.shift, width, height)
     camera.lookAt(now.at)
     camera.updateMatrixWorld()

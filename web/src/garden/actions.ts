@@ -37,7 +37,6 @@ export function perform(garden: Garden, actions: readonly unknown[]) {
     else if (a?.action === 'highlightPart') garden.highlightPart(a.plantId, a.part)
     else if (a?.action === 'showRoots') garden.showRoots(a.on)
     else if (a?.action === 'setTime') garden.setTime(a.value)
-    // There is no view of two plants yet, so go to the first. The answer has a button for each.
-    else if (a?.action === 'compare') garden.flyTo(a.plantIds[0]!)
+    else if (a?.action === 'compare') garden.compare(a.plantIds)
   }
 }

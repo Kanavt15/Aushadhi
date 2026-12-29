@@ -38,17 +38,22 @@ header p { margin: 4px 0 0; color: var(--soft); text-shadow: 0 1px 3px #000c, 0 
 .card h2 { font-size: 30px; }
 .card p { margin: 8px 0 0; }
 .card i, .list i { color: var(--marigold); }
-.card button { margin-top: 12px; }
+.card button, .card select { margin-top: 12px; }
+.card-actions { display: flex; flex-wrap: wrap; gap: 0 8px; }
+select { font: inherit; color: inherit; min-height: 44px; border: 1px solid var(--line); background: #1d2320; border-radius: 12px; padding: 0 12px; }
 .parts { display: flex; flex-wrap: wrap; gap: 6px; }
 .parts button { min-height: 36px; padding: 0 12px; font-size: 15px; border-radius: 10px; }
 
 .ask-button { background: var(--marigold); color: #2b1a00; border-color: var(--marigold); font-weight: 600; }
-.ask { position: fixed; left: 24px; top: 96px; bottom: 138px; width: min(420px, calc(100vw - 48px)); display: flex; flex-direction: column; gap: 10px; background: #1d2320f2; border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px 12px; }
+.ask, .panel { position: fixed; left: 24px; top: 96px; bottom: 138px; width: min(420px, calc(100vw - 48px)); display: flex; flex-direction: column; gap: 10px; background: #1d2320f2; border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px 12px; }
 .ask-head { display: flex; justify-content: space-between; align-items: center; }
 .ask-head button { padding: 0; width: 44px; background: none; border-color: transparent; }
 .ask form { display: flex; gap: 8px; }
 .ask form input { flex: 1; min-height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid #ffffff59; background: #0f1412; }
 .ask form button { background: var(--marigold); color: #2b1a00; border-color: var(--marigold); }
+.voice { display: flex; align-items: center; gap: 8px; }
+.voice button, .voice select { min-height: 36px; flex: none; }
+.voice .note { font-size: 13px; line-height: 1.3; }
 .ask-body { flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; }
 .ask-body ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .ask-body p { margin: 8px 0; }
@@ -75,12 +80,22 @@ header p { margin: 4px 0 0; color: var(--soft); text-shadow: 0 1px 3px #000c, 0 
 .source blockquote { margin: 6px 0; padding: 0 0 0 14px; border-left: 2px solid var(--line); }
 .source .evidence { margin-top: 8px; }
 
+.compare { border-collapse: collapse; width: 100%; font-size: 15px; line-height: 1.4; }
+.compare th, .compare td { text-align: left; vertical-align: top; padding: 7px 10px 7px 0; border-top: 1px solid var(--line); font-weight: 400; }
+.compare thead > tr > * { border: 0; font-size: 17px; }
+.compare tbody th { color: var(--soft); width: 27%; }
+.compare .group th { padding-top: 16px; color: var(--ink); font-weight: 600; }
+.labels { position: fixed; inset: 0; pointer-events: none; }
+.labels span { position: absolute; top: 92px; transform: translateX(-50%); font: 26px/1.1 'Yatra One', Mukta, serif; text-align: center; text-shadow: 0 2px 14px #000b; }
+.labels hr { position: absolute; top: 0; bottom: 0; margin: 0; border: 0; width: 2px; background: #fff8ec66; }
+
 footer { position: fixed; left: 24px; right: 24px; bottom: 22px; display: flex; gap: 20px; justify-content: space-between; align-items: flex-end; }
 nav { display: grid; gap: 4px; }
 .row { display: flex; gap: 8px; overflow-x: auto; padding: 3px; scrollbar-width: none; }
 .row button { flex: none; }
 .areas button { min-height: 36px; padding: 0 12px; font-size: 15px; border-radius: 18px; }
-.time { flex: 0 1 340px; }
+.time { flex: 0 1 440px; display: flex; gap: 14px; align-items: flex-end; }
+.time label { flex: 1; }
 .time output { display: block; text-align: right; text-shadow: 0 1px 8px #000; }
 .time input { width: 100%; height: 44px; margin: 0; accent-color: var(--marigold); }
 
@@ -101,11 +116,17 @@ nav { display: grid; gap: 4px; }
   footer { left: 16px; right: 16px; bottom: 12px; flex-direction: column-reverse; align-items: stretch; gap: 2px; }
   .time { flex: none; }
   .time input { height: 32px; }
+  .time button { min-height: 36px; margin-bottom: 4px; }
   .card { left: 16px; bottom: 178px; width: calc(100vw - 32px); padding: 14px 16px; }
   .card h2 { font-size: 24px; }
   .card p { font-size: 15px; margin-top: 5px; }
   .effects { right: 16px; top: 70px; }
-  .ask { left: 8px; right: 8px; top: 42vh; bottom: 8px; width: auto; padding: 10px 14px; gap: 8px; }
+  h1 { font-size: 27px; }
+  .tools { gap: 6px; }
+  .tools button { padding: 0 12px; }
+  .labels span { top: 66px; font-size: 19px; width: 45vw; }
+  .labels hr { bottom: 58vh; }
+  .ask, .panel { left: 8px; right: 8px; top: 42vh; bottom: 8px; width: auto; padding: 10px 14px; gap: 8px; }
   footer.asking { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {

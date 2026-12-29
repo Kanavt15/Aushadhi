@@ -2,6 +2,7 @@ import { ACESFilmicToneMapping, PCFSoftShadowMap, Vector3, WebGLRenderer, type M
 import { isPlantId, PLANTS, type PlantId } from '../plants'
 import { connectInput } from './camera/input'
 import { CameraRig, poseFor } from './camera/rig'
+import { splitViews, type View } from './camera/split'
 import { QualityController, TIERS } from './core/quality'
 import { random } from './core/rng'
 import { createUniforms, installMist } from './core/shaders'
@@ -21,6 +22,7 @@ import { buildLights } from './world/lights'
 import { buildOpening } from './world/opening'
 import { buildParticles } from './world/particles'
 import { buildPergola } from './world/pergola'
+import { buildRain } from './world/rain'
 import { buildSky } from './world/sky'
 import { applyTime } from './world/timeOfDay'
 import { buildWater } from './world/water'
@@ -67,7 +69,7 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
   buildBeds(stage)
   buildPergola(stage)
   buildLamps(stage)
-  const particles = buildParticles(stage)
+  const particles = buildParticles(stage), rain = buildRain(stage)
   const opening = buildOpening(stage)
   buildSky(stage)
   const water = buildWater(stage)
@@ -114,10 +116,12 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
   }
 
   const rig = new CameraRig(calm)
-  const post = createComposer(renderer, stage, rig.camera)
+  /** One camera for each plant while plants are compared; otherwise only the first. */
+  let rigs = [rig], views: View[] = [], compared: readonly PlantId[] = []
+  const post = createComposer(renderer, stage)
   const quality = new QualityController()
   const uniforms = stage.uniforms
-  let shaftsOn = true
+  let shaftsOn = true, windOn = !calm, monsoon = false, raining = 0
   let chosen: PlantId | null = null, lit: PlantPart | null = null, rootsOpen = false, buried: Plot | null = null
 
   /* Events */
@@ -133,7 +137,8 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
     renderer.setPixelRatio(pixelRatio)
     renderer.setSize(width, height, false)
     post.setSize(width, height, pixelRatio)
-    rig.setSize(width, height)
+    views = compared.length ? splitViews(width, height, compared.length) : []
+    rigs.forEach((r, i) => r.setSize(width, height, views[i]))
     grass.setDensity(tier.grass)
     water.setSize(Math.round(tier.mirror * Math.min(1.6, width / height)), tier.mirror)
     particles.setPixelScale((height * pixelRatio) / 900)
@@ -153,8 +158,13 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
     },
     leafGlow: on => void (uniforms.uBack.value = on ? 1 : 0),
     mist: on => void (uniforms.uFog.value = on ? 1 : 0),
-    wind: on => void (uniforms.uWind.value = on ? 1 : 0),
+    wind: on => {
+      windOn = on
+      blow()
+    },
   }
+  const blow = () => void (uniforms.uWind.value = windOn ? 1 + 0.7 * raining : 0)
+  const light = () => applyTime(hour, raining, stage, lights, renderer)
 
   /* The frame loop */
   let request = 0, last = performance.now(), statsAt = 0, ready = false
@@ -167,16 +177,23 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
     const dt = Math.min((now - last) / 1000, 0.05) // after a pause, continue instead of jumping ahead
     last = now
     uniforms.uTime.value += dt
-    rig.update(dt)
-    for (const plot of grown) plot.updateDetail(rig.camera.position)
+    if (raining !== +monsoon) {
+      // The weather changes over about two seconds.
+      raining = calm ? +monsoon : Math.min(1, Math.max(0, raining + (monsoon ? dt : -dt) / 2))
+      rain.visible = raining > 0 && !calm
+      light()
+      blow()
+    }
+    for (const r of rigs) r.update(dt)
+    for (const plot of grown) plot.updateDetail(rigs.map(r => r.camera.position))
     if (!opening.update(dt, calm) && buried && !rootsOpen) {
       buried.showRoots(false)
       buried = null
     }
     const sun = rig.sunOnScreen(uniforms.uSun.value)
-    post.shafts.setSun(sun.x, sun.y, sun.visible, shaftsOn ? 1 - uniforms.uNight.value * 0.7 : 0)
+    post.shafts.setSun(sun.x, sun.y, sun.visible, shaftsOn && !views.length ? (1 - uniforms.uNight.value * 0.7) * (1 - raining) : 0)
     renderer.info.reset()
-    post.render(dt)
+    post.render(rigs.map((r, i) => ({ camera: r.camera, left: (views[i]?.left ?? 0) / width, width: (views[i]?.width ?? width) / width })), dt)
     if (listeners.stats?.size && now - statsAt > 500) {
       statsAt = now
       const { calls, triangles } = renderer.info.render
@@ -212,7 +229,8 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
   }
   function flyTo(plant: PlantId | null) {
     if (plant !== null && !isPlantId(plant)) return
-    if (plant === chosen && !rootsOpen) return
+    if (plant === chosen && !rootsOpen && !compared.length) return
+    endCompare()
     setPart(null)
     setRoots(false)
     chosen = plant
@@ -221,9 +239,37 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
     emit('plant', plant)
   }
 
+  function endCompare() {
+    if (!compared.length) return
+    compared = []
+    rigs = [rig]
+    fit()
+    emit('compare', compared)
+  }
+  function compare(plants: readonly PlantId[]) {
+    const list = [...new Set(plants)].filter(isPlantId).slice(0, 3)
+    if (list.length < 2) return
+    setPart(null)
+    setRoots(false)
+    if (chosen) emit('plant', (chosen = null))
+    compared = list
+    rigs = list.map((_, i) => rigs[i] ?? new CameraRig(true))
+    rigs.slice(1).forEach(r => r.startFrom(rig))
+    fit()
+    list.forEach((id, i) => {
+      const plot = plots.get(id)!
+      show(plot)
+      rigs[i]!.flyTo(poseOf(plot))
+    })
+    emit('compare', list)
+  }
+
   const abort = new AbortController()
-  connectInput(canvas, rig, abort.signal)
-  applyTime(time, stage, lights, renderer)
+  // One hand turns every plant that is being compared.
+  connectInput(canvas, { orbit: (yaw, pitch) => rigs.forEach(r => r.orbit(yaw, pitch)), zoom: by => rigs.forEach(r => r.zoom(by)) }, abort.signal)
+  let hour = time
+  light()
+  renderer.shadowMap.needsUpdate = true
   fit()
   last = performance.now()
   request = requestAnimationFrame(frame)
@@ -239,12 +285,18 @@ export function createGarden(host: HTMLElement, { time, calm, label }: GardenOpt
       else if (part) setRoots(false)
     },
     showRoots: setRoots,
+    compare,
     partsOf(plant) {
       show(plots.get(plant)!)
       return plots.get(plant)!.parts
     },
     setTime(value) {
-      emit('time', { value, label: applyTime(value, stage, lights, renderer) })
+      hour = value
+      renderer.shadowMap.needsUpdate = true // the sun moved, so draw the shadows once more
+      emit('time', { value, label: light() })
+    },
+    setMonsoon(on) {
+      emit('monsoon', (monsoon = on))
     },
     setEffect(effect, on) {
       effects[effect](on)

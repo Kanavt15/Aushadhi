@@ -16,6 +16,8 @@ export type Uniforms = {
   uBack: IUniform<number>
   /** The window into the ground: x, z and radius. A radius of 0 is closed. */
   uOpen: IUniform<Vector3>
+  /** From 0, dry, to 1, monsoon rain. */
+  uRain: IUniform<number>
 }
 
 export const createUniforms = (calm: boolean): Uniforms => ({
@@ -30,6 +32,7 @@ export const createUniforms = (calm: boolean): Uniforms => ({
   uHor: { value: new Color('#fff') },
   uBack: { value: 1 },
   uOpen: { value: new Vector3() },
+  uRain: { value: 0 },
 })
 
 // h21: random number per grid cell. vn: smooth value noise. fbm: five layers of vn.

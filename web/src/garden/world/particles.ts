@@ -14,12 +14,12 @@ export function buildParticles(stage: Stage) {
   const points = new Points(g, new ShaderMaterial({
     uniforms: { ...stage.uniforms, uPx }, transparent: true, depthWrite: false, blending: AdditiveBlending,
     vertexShader: /* glsl */ `
-      uniform float uTime,uPx,uNight;varying float a,k;
+      uniform float uTime,uPx,uNight,uRain;varying float a,k;
       void main(){
         vec3 p=position;float s=p.x*3.7+p.z*5.1;k=step(.62,fract(s*7.13));
         p+=vec3(sin(uTime*.3+s),sin(uTime*.42+s*2.)*.5,cos(uTime*.26+s))*(.5+uNight);
         vec4 v=viewMatrix*vec4(p,1.);
-        a=mix(.3,k*pow(.5+.5*sin(uTime*1.4+s*5.),3.)*2.6,uNight);
+        a=mix(.3,k*pow(.5+.5*sin(uTime*1.4+s*5.),3.)*2.6,uNight)*(1.-uRain);
         gl_PointSize=uPx*mix(10.,58.,uNight)*(.6+.8*fract(s))/-v.z;
         gl_Position=projectionMatrix*v;
       }`,

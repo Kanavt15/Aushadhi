@@ -25,6 +25,9 @@ export interface GardenEvents {
   /** The lit part of the chosen plant. */
   part: PlantPart | null
   roots: boolean
+  /** The plants shown side by side. Empty when one plant, or the whole garden, is shown. */
+  compare: readonly PlantId[]
+  monsoon: boolean
   /** How much of the garden has grown, from 0 to 1. */
   growth: number
   time: { value: number; label: string }
@@ -43,9 +46,13 @@ export interface Garden {
   highlightPart(plant: PlantId, part: PlantPart | null): void
   /** Opens the ground under the chosen plant. Ignored if that plant has no root model. */
   showRoots(on: boolean): void
+  /** Shows two or three plants side by side. Flying anywhere ends it. Ignores repeated and unknown plants. */
+  compare(plants: readonly PlantId[]): void
   partsOf(plant: PlantId): readonly PlantPart[]
   /** 0 is dawn, 1 is night. */
   setTime(value: number): void
+  /** Rain, cloud and wet ground. */
+  setMonsoon(on: boolean): void
   setEffect(effect: Effect, on: boolean): void
   setQuality(quality: Quality): void
   setFrameRate(rate: FrameRate): void

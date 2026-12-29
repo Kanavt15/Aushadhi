@@ -1,8 +1,8 @@
-import { plantById } from '../plants'
+import { isPlantId, plantById, PLANTS } from '../plants'
 import type { PlantPart } from '../plants/schema'
 import { useStore } from '../store'
 
-const PART_NAMES: Record<PlantPart, string> = {
+export const PART_NAMES: Record<PlantPart, string> = {
   leaf: 'Leaves', flower: 'Flowers', fruit: 'Fruit', stem: 'Stems', bark: 'Bark', resin: 'Resin', root: 'Roots',
 }
 
@@ -23,7 +23,13 @@ export function PlantCard() {
               </button>
             ))}
           </div>
-          <button onClick={() => garden.flyTo(null)}>Back to the garden</button>
+          <div className="card-actions">
+            <button onClick={() => garden.flyTo(null)}>Back to the garden</button>
+            <select aria-label={`Compare ${plant.name} with`} value="" onChange={e => isPlantId(e.target.value) && garden.compare([id, e.target.value])}>
+              <option value="" disabled>Compare with…</option>
+              {PLANTS.filter(p => p.id !== id).map(p => <option key={p.id} value={p.id}>{p.name}</option>)}
+            </select>
+          </div>
         </section>
       )}
     </div>

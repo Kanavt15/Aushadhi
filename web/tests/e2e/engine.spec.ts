@@ -47,6 +47,35 @@ test('dispose() frees the canvas, the frame loop and all GPU memory, every time'
   }
 })
 
+test('comparing, rain and every effect together draw without a shader error, and free their memory', async ({ page }) => {
+  const problems: string[] = []
+  page.on('console', m => m.type() === 'error' && problems.push(m.text()))
+  await page.setViewportSize({ width: 960, height: 300 })
+  await page.addInitScript(steppedClock)
+  await page.goto(`${DEV}/tests/e2e/blank.html`)
+  const seen = await page.evaluate(async () => {
+    const path = '/src/garden/index.ts'
+    const { createGarden } = (await import(path)) as typeof import('../../src/garden')
+    const garden = createGarden(document.getElementById('host')!, { time: 0.64, calm: false, label: 'test' })
+    garden.setQuality('light')
+    const events: unknown[] = []
+    garden.on('compare', plants => events.push(plants))
+    garden.on('plant', plant => events.push(plant))
+    garden.flyTo('ginger')
+    garden.setMonsoon(true)
+    garden.compare(['ginger', 'turmeric', 'ginger', 'hemlock' as never])
+    window.__advance(50, 50)
+    garden.compare(['neem']) // one plant is not a comparison
+    garden.flyTo(null)
+    window.__advance(2, 50)
+    garden.dispose()
+    return { events, after: garden.memory() }
+  })
+  expect(seen.events).toEqual(['ginger', null, ['ginger', 'turmeric'], [], null])
+  expect(seen.after).toEqual({ geometries: 0, textures: 0 })
+  expect(problems).toEqual([])
+})
+
 test('mounting twice, as React does in development, leaves one garden', async ({ page }) => {
   await page.goto(DEV)
   await expect(page.getByText('Growing the garden')).toBeHidden({ timeout: 60_000 })

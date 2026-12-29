@@ -138,8 +138,8 @@ export class Plot {
   }
 
   /** Switches between the close and distant versions. The gap between the limits stops flicker. */
-  updateDetail(camera: Vector3) {
-    const limit = 8 + this.plant.footprint * 4, distance = camera.distanceTo(this.origin)
+  updateDetail(cameras: readonly Vector3[]) {
+    const limit = 8 + this.plant.footprint * 4, distance = Math.min(...cameras.map(c => c.distanceTo(this.origin)))
     const near = this.near ? distance < limit * 1.15 : distance < limit
     if (near === this.near) return
     this.near = near

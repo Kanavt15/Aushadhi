@@ -39,7 +39,7 @@ export function buildGround(stage: Stage) {
   const spokes = SPOKES.map(a => `d=min(d,mix(9.,abs(p.x*${Math.cos(a).toFixed(4)}-p.y*${Math.sin(a).toFixed(4)})-.42,step(0.,p.x*${Math.sin(a).toFixed(4)}+p.y*${Math.cos(a).toFixed(4)})*step(9.3,r)*step(r,${RING.radius.toFixed(1)})));`)
   const soil = stage.grow(new MeshLambertMaterial({ color: '#4c6126' }), {
     fragmentHead: /* glsl */ `
-      uniform vec3 uOpen;
+      uniform vec3 uOpen;uniform float uRain;
       float pathD(vec2 p){float r=length(p);float d=abs(r-${RING.radius.toFixed(1)}-.35*sin(atan(p.x,p.y)*5.))-${RING.half};${spokes.join('')}return d;}`,
     color: /* glsl */ `
       if(length(vWP.xz-uOpen.xy)<uOpen.z)discard; // the roots view looks through here
@@ -47,7 +47,10 @@ export function buildGround(stage: Stage) {
       diffuseColor.rgb*=.55+.75*n;
       diffuseColor.rgb=mix(vec3(.10,.065,.035),diffuseColor.rgb,smoothstep(8.6,10.2,gr+n*1.2));
       float path=1.-smoothstep(-.12,.14,pathD(vWP.xz)+(vn(vWP.xz*5.)-.5)*.3);
-      diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.34,.235,.14)*(.75+.5*vn(vWP.xz*17.)),path);`,
+      diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.34,.235,.14)*(.75+.5*vn(vWP.xz*17.)),path);
+      // Wet ground is darker, with puddles of sky on the paths
+      float puddle=uRain*path*smoothstep(.5,.62,vn(vWP.xz*1.3+9.));
+      diffuseColor.rgb=mix(diffuseColor.rgb*(1.-.32*uRain),fogColor*.55,puddle*.6);`,
   })
   stage.mesh(plane, soil, 0, 0, 0, false)
 }

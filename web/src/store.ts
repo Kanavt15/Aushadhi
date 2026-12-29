@@ -13,6 +13,9 @@ interface State {
   plant: PlantId | null
   part: PlantPart | null
   roots: boolean
+  /** Plants shown side by side. */
+  compared: readonly PlantId[]
+  monsoon: boolean
   /** Share of the garden that has grown so far. */
   growth: number
   /** The plain list instead of the 3D garden. */
@@ -33,6 +36,8 @@ export const useStore = create<State>(() => ({
   plant: null,
   part: null,
   roots: false,
+  compared: [],
+  monsoon: false,
   growth: 0,
   list: false,
   time: START_TIME,
@@ -47,6 +52,8 @@ export function connect(garden: Garden) {
   garden.on('plant', plant => set({ plant }))
   garden.on('part', part => set({ part }))
   garden.on('roots', roots => set({ roots }))
+  garden.on('compare', compared => set({ compared }))
+  garden.on('monsoon', monsoon => set({ monsoon }))
   garden.on('growth', growth => set({ growth }))
   garden.on('time', time => set({ time }))
   garden.on('effect', ({ effect, on }) => set(s => ({ effects: { ...s.effects, [effect]: on } })))
