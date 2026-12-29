@@ -1,0 +1,182 @@
+{
+ "aloe-vera": {
+  "family": "Asphodelaceae",
+  "growth": "Perennial with thick, juicy leaves",
+  "climate": "Desert or dry shrubland",
+  "native": "Northern Oman (Hajar Mountains)"
+ },
+ "amla": {
+  "family": "Phyllanthaceae",
+  "growth": "Tree",
+  "climate": "Wet tropical",
+  "native": "Tropical and subtropical Asia"
+ },
+ "arjuna": {
+  "family": "Combretaceae",
+  "growth": "Tree",
+  "climate": "Seasonally dry tropical",
+  "native": "Indian subcontinent to Myanmar"
+ },
+ "ashwagandha": {
+  "family": "Solanaceae",
+  "growth": "Small shrub or shrub",
+  "climate": "Subtropical",
+  "native": "Southern Europe to central China, Africa to Myanmar"
+ },
+ "babul": {
+  "family": "Fabaceae",
+  "growth": "Scrambling shrub or tree",
+  "climate": "Desert or dry shrubland",
+  "native": "Dry parts of Africa, Arabian Peninsula, Indian subcontinent to Myanmar"
+ },
+ "bael": {
+  "family": "Rutaceae",
+  "growth": "Tree",
+  "climate": "Wet tropical",
+  "native": "Indian subcontinent"
+ },
+ "bhringraj": {
+  "family": "Asteraceae",
+  "growth": "Annual or perennial",
+  "climate": "Temperate",
+  "native": "Temperate and subtropical America"
+ },
+ "brahmi": {
+  "family": "Plantaginaceae",
+  "growth": "Annual or small shrub",
+  "climate": "Subtropical",
+  "native": "Tropics and subtropics"
+ },
+ "giloy": {
+  "family": "Menispermaceae",
+  "growth": "Woody climber",
+  "climate": "Wet tropical",
+  "native": "Indian subcontinent to Indo-China"
+ },
+ "ginger": {
+  "family": "Zingiberaceae",
+  "growth": "Perennial that rests as a rhizome under the ground",
+  "climate": "Seasonally dry tropical",
+  "native": "Eastern Himalaya to south-central China"
+ },
+ "guggulu": {
+  "family": "Burseraceae",
+  "growth": "Shrub",
+  "climate": "Desert or dry shrubland",
+  "native": "Oman, southern Pakistan to north-western and western India"
+ },
+ "hibiscus": {
+  "family": "Malvaceae",
+  "growth": "Shrub",
+  "climate": "Seasonally dry tropical",
+  "native": "Known only as a cultivated plant, derived from artificial hybrids in the southern Pacific"
+ },
+ "kalmegh": {
+  "family": "Acanthaceae",
+  "growth": "Annual",
+  "climate": "Seasonally dry tropical",
+  "native": "Indian subcontinent"
+ },
+ "lemongrass": {
+  "family": "Poaceae",
+  "growth": "Perennial",
+  "climate": "Wet tropical",
+  "native": "Southern India, Sri Lanka"
+ },
+ "lotus": {
+  "family": "Nelumbonaceae",
+  "growth": "Water plant that rests as a rhizome in the mud",
+  "climate": "Subtropical",
+  "native": "Ukraine to northern Iran, Russian Far East to tropical Asia and northern and north-eastern Australia"
+ },
+ "mandukaparni": {
+  "family": "Apiaceae",
+  "growth": "Perennial",
+  "climate": "Subtropical or tropical",
+  "native": "Caucasus, tropical and subtropical Old World to eastern Australia and western Pacific"
+ },
+ "mehndi": {
+  "family": "Lythraceae",
+  "growth": "Shrub or tree",
+  "climate": "Subtropical",
+  "native": "North-eastern tropical Africa, Arabian Peninsula, southern Pakistan to India"
+ },
+ "methi": {
+  "family": "Fabaceae",
+  "growth": "Annual",
+  "climate": "Temperate",
+  "native": "Iraq to northern Pakistan"
+ },
+ "mulethi": {
+  "family": "Fabaceae",
+  "growth": "Perennial or small shrub",
+  "climate": "Temperate",
+  "native": "Central Mediterranean to Mongolia and Pakistan"
+ },
+ "neem": {
+  "family": "Meliaceae",
+  "growth": "Tree",
+  "climate": "Wet tropical",
+  "native": "Assam to Indo-China"
+ },
+ "pomegranate": {
+  "family": "Lythraceae",
+  "growth": "Tree",
+  "climate": "Temperate",
+  "native": "North-eastern Türkiye to western and northern Pakistan"
+ },
+ "pudina": {
+  "family": "Lamiaceae",
+  "growth": "Perennial",
+  "climate": "Temperate",
+  "native": "Europe to China"
+ },
+ "punarnava": {
+  "family": "Nyctaginaceae",
+  "growth": "Annual or small shrub",
+  "climate": "Seasonally dry tropical",
+  "native": "Tropics and subtropics"
+ },
+ "sadaphuli": {
+  "family": "Apocynaceae",
+  "growth": "Small shrub or shrub",
+  "climate": "Seasonally dry tropical",
+  "native": "Eastern and southern Madagascar"
+ },
+ "sandalwood": {
+  "family": "Santalaceae",
+  "growth": "Shrub or tree",
+  "climate": "Wet tropical",
+  "native": "Java to northern Australia"
+ },
+ "sarpagandha": {
+  "family": "Apocynaceae",
+  "growth": "Small shrub or shrub",
+  "climate": "Wet tropical",
+  "native": "Indian subcontinent to south-central China and western Malesia"
+ },
+ "shatavari": {
+  "family": "Asparagaceae",
+  "growth": "Climber",
+  "climate": "Seasonally dry tropical",
+  "native": "Tropical Africa to northern Australia"
+ },
+ "tulsi": {
+  "family": "Lamiaceae",
+  "growth": "Perennial or small shrub",
+  "climate": "Seasonally dry tropical",
+  "native": "Tropical and subtropical Asia to western Pacific"
+ },
+ "turmeric": {
+  "family": "Zingiberaceae",
+  "growth": "Perennial that rests as a rhizome under the ground",
+  "climate": "Seasonally dry tropical",
+  "native": "Known only as a cultivated plant, from south-western India"
+ },
+ "vasaka": {
+  "family": "Acanthaceae",
+  "growth": "Shrub or tree",
+  "climate": "Seasonally dry tropical",
+  "native": "Afghanistan to Indo-China"
+ }
+}
