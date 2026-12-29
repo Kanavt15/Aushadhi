@@ -10,11 +10,13 @@ interface AskState {
   /** `saved` means the API cannot be reached, so only recorded answers are offered. */
   api: 'unknown' | 'waking' | 'live' | 'saved'
   answer: Answer | null
+  /** The question being written. */
+  draft: string
 }
-export const useAsk = create<AskState>(() => ({ open: false, api: 'unknown', answer: null }))
+export const useAsk = create<AskState>(() => ({ open: false, api: 'unknown', answer: null, draft: '' }))
 
-export async function openAsk() {
-  useAsk.setState({ open: true })
+export async function openAsk(draft?: string) {
+  useAsk.setState({ open: true, ...(draft !== undefined && { draft }) })
   if (useAsk.getState().api === 'live' || useAsk.getState().api === 'waking') return
   useAsk.setState({ api: 'waking' })
   useAsk.setState({ api: (await isAwake()) ? 'live' : 'saved' })

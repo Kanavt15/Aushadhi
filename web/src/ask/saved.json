@@ -1,1 +1,455 @@
-{ "recorded": "", "answers": [] }
+{
+ "recorded": "29 December 2026",
+ "model": "qwen3:8b",
+ "answers": [
+  {
+   "question": "Does ashwagandha root extract help people sleep?",
+   "events": [
+    {
+     "event": "claim",
+     "text": "Ashwagandha root extract improves sleep quality in patients with insomnia.",
+     "chunks": [
+      "PMC6827862#016",
+      "PMC6827862#015"
+     ],
+     "evidence": "review",
+     "language": "en",
+     "sources": [
+      {
+       "id": "PMC6827862#016",
+       "title": "Efficacy and Safety of Ashwagandha (Withania somnifera) Root Extract in Insomnia and Anxiety: A Double-blind, Randomized, Placebo-controlled Study",
+       "section": "Conclusions",
+       "passage": "Available conventional therapies of insomnia are known to develop drug dependency and exert side effects. Ashwagandha extract is a natural compound with sleep-inducing potential is well tolerated and improves sleep quality and sleep onset latency in patients with insomnia at a dose of 300 mg extract twice daily. It could be a potential candidate for treatment of insomnia and anxiety.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6827862/",
+       "licence": "CC BY",
+       "year": 2019,
+       "evidence": "human_trial"
+      },
+      {
+       "id": "PMC6827862#015",
+       "title": "Efficacy and Safety of Ashwagandha (Withania somnifera) Root Extract in Insomnia and Anxiety: A Double-blind, Randomized, Placebo-controlled Study",
+       "section": "Discussion",
+       "passage": "The present 10 weeks study reports the demonstrated impact of the significant improvement in the sleep parameters SOL, SE, PSQI and anxiety parameters HAM-A. The obtained differences with the placebo group were found statistically significant, suggesting a substantial effect of Ashwagandha in improving the sleep and reducing the anxiety of the subjects. Limitations The accommodated sample size of the study was large enough to extract statistical inference but was not enough to draw a general conclusion on the impact of the supplement used. A large randomized controlled study may yield further information related to the population-wide safety and efficacy of the herbal product. Furthermore, though the enrolled subjects had sleep issues, none had any psychological illness or any other systemic illness. Studies using a wider set of clinical backgrounds would be illuminating. Similarly, the study duration should be increased to understand the long-term effect of Ashwagandha in patients with insomnia and anxiety.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6827862/",
+       "licence": "CC BY",
+       "year": 2019,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "event": "claim",
+     "text": "Ashwagandha root extract may improve sleep by modulating GABAergic system activity in female athletes.",
+     "chunks": [
+      "PMC11829707#014"
+     ],
+     "evidence": "review",
+     "language": "en",
+     "sources": [
+      {
+       "id": "PMC11829707#014",
+       "title": "Effects of Root Extract of Ashwagandha (Withania somnifera) on Perception of Recovery and Muscle Strength in Female Athletes",
+       "section": "Discussion > Primary Outcomes",
+       "passage": "By promoting better sleep, ashwagandha may contribute to optimised athletic performance, with enhanced sleep factors suggested to be beneficial for sport‐specific skills such as sprint times and jump performance (Mah et al.; Cullen et al.). Furthermore, the ability to enhance sleep quality may have the added benefit of reducing the risk of fatigue‐related injuries and enhancing overall training effectiveness. The potential mechanism for the improvement in sleep after ashwagandha supplementation may be linked to its modulation of the GABAergic system (Candelario et al.). Ashwagandha has been shown to interact with GABA receptors, which are crucial for regulating sleep, by activating both ionotropic GABAA and GABAρ1 receptors, which help inhibit neuronal activity. Research suggests ashwagandha may enhance GABAρ1 receptor activity more than GABAA receptors, indicating that compounds in ashwagandha may specifically target these receptors to induce relaxation from reduced neuronal activity, resulting in improved sleep quality (Park et al.).",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11829707/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "event": "answered",
+     "actions": [
+      {
+       "action": "flyTo",
+       "plantId": "ashwagandha"
+      },
+      {
+       "action": "highlightPart",
+       "plantId": "ashwagandha",
+       "part": "root"
+      },
+      {
+       "action": "showRoots",
+       "on": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Can aloe vera harm the liver?",
+   "events": [
+    {
+     "event": "safety",
+     "text": "Known risks are shown first. If this is about you or someone in your care, ask a doctor or pharmacist before using any herb."
+    },
+    {
+     "event": "claim",
+     "text": "Oral forms of aloe vera have been linked to rare instances of clinically apparent liver injury.",
+     "chunks": [
+      "livertox-AloeVera#000"
+     ],
+     "evidence": "review",
+     "language": "en",
+     "sources": [
+      {
+       "id": "livertox-AloeVera#000",
+       "title": "LiverTox: Aloe Vera",
+       "section": "OVERVIEW > Introduction",
+       "passage": "Aloe vera is a cactus-like plant belonging to the Lily family, extracts of which are used topically for skin care and orally as a component of many herbal mixtures claimed to have medicinal benefits. Oral forms of aloe vera have been linked to rare instances of clinically apparent liver injury.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/AloeVera/",
+       "licence": "Public domain",
+       "year": 2022,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "event": "claim",
+     "text": "Liver injury attributable to oral preparations of aloe vera was first reported in 2005 and at least a dozen cases of clinically apparent liver injury have been published or mentioned in the literature.",
+     "chunks": [
+      "livertox-AloeVera#002"
+     ],
+     "evidence": "review",
+     "language": "en",
+     "sources": [
+      {
+       "id": "livertox-AloeVera#002",
+       "title": "LiverTox: Aloe Vera",
+       "section": "OVERVIEW > Hepatotoxicity",
+       "passage": "Liver injury attributable to oral preparations of aloe vera was first reported in 2005 and at least a dozen cases of clinically apparent liver injury have been published or mentioned in the literature. The injury typically arises between 3 and 24 weeks after starting oral aloe vera, usually provided in high doses to treat constipation, dyspepsia, aging, weight loss or to improve wellness. The typical pattern of injury is hepatocellular and the clinical course resembles acute viral hepatitis (Case 1). Immunoallergic and autoimmune features are rare. Liver biopsy shows changes typical of hepatitis with spotty cell injury and lobular and portal inflammation. The injury is rarely severe and fatal cases have not been reported. Likelihood score: B (likely but rare cause of clinically apparent liver injury).",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/AloeVera/",
+       "licence": "Public domain",
+       "year": 2022,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "event": "claim",
+     "text": "A case report described an elderly woman who developed acute hepatitis-like syndrome after taking an oral aloe vera extract for a month, with liver biopsy showing changes typical of hepatitis.",
+     "chunks": [
+      "livertox-AloeVera#006"
+     ],
+     "evidence": "case_report",
+     "language": "en",
+     "sources": [
+      {
+       "id": "livertox-AloeVera#006",
+       "title": "LiverTox: Aloe Vera",
+       "section": "CASE REPORTS > Case 1. Acute hepatitis due to aloe vera extract. > Comment",
+       "passage": "This was the first published report of hepatitis from aloe vera. An elderly woman with no exposures to viral hepatitis or other reasons to have liver disease developed an acute hepatitis-like syndrome after taking an oral aloe vera extract for a month. Most other causes of acute hepatitis were adequately excluded. A liver biopsy showed an acute hepatitis with cholestasis and eosinophils suggestive of a drug induced liver injury. Biochemical recovery was somewhat prolonged. While there did not appear to be other possible causes for liver injury in this case, the issue of possible contamination is always present and the aloe vera product being used had been purchased outside of Germany.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/AloeVera/",
+       "licence": "Public domain",
+       "year": 2022,
+       "evidence": "case_report"
+      }
+     ]
+    },
+    {
+     "event": "claim",
+     "text": "Another case report described recurrent acute hepatitis due to aloe vera, with symptoms improving after stopping the product and worsening again upon reexposure.",
+     "chunks": [
+      "livertox-AloeVera#008"
+     ],
+     "evidence": "case_report",
+     "language": "en",
+     "sources": [
+      {
+       "id": "livertox-AloeVera#008",
+       "title": "LiverTox: Aloe Vera",
+       "section": "CASE REPORTS > Case 2. Recurrent acute hepatitis due to aloe vera. > Comment",
+       "passage": "This is one of the better documented cases of acute liver injury due to an aloe vera product in the literature. The latency to onset was 3 months initially and the patient developed fairly severe jaundice. Serum aminotransferase levels were quite high and the pattern of injury was clearly hepatocellular. A week after the aloe vera was stopped, liver tests began to improve and they were almost normal 6 weeks later. This patient was an herbal salesperson and restarted the aloe vera on her own, despite having been told that it probably caused the liver injury. The latency on reexposure was only one month, although the injury was somewhat less severe, with enzyme elevations without jaundice. However, six months later she returned with jaundice and a similar pattern of serum enzyme elevations, but refused further evaluation. While recurrent toxic hepatitis due to reexposure was the most likely diagnosis, the other possibility was a relapsing, acute onset of autoimmune hepatitis.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/AloeVera/",
+       "licence": "Public domain",
+       "year": 2022,
+       "evidence": "case_report"
+      }
+     ]
+    },
+    {
+     "event": "answered",
+     "actions": [
+      {
+       "action": "flyTo",
+       "plantId": "aloe-vera"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Does ginger help with nausea in pregnancy?",
+   "events": [
+    {
+     "event": "safety",
+     "text": "Known risks are shown first. If this is about you or someone in your care, ask a doctor or pharmacist before using any herb."
+    },
+    {
+     "event": "claim",
+     "text": "Ginger did not pose a significant risk for spontaneous abortion compared to placebo.",
+     "chunks": [
+      "PMC3995184#036",
+      "PMC3995184#001"
+     ],
+     "evidence": "systematic_review",
+     "language": "en",
+     "sources": [
+      {
+       "id": "PMC3995184#036",
+       "title": "A systematic review and meta-analysis of the effect and safety of ginger in the treatment of pregnancy-associated nausea and vomiting",
+       "section": "Conclusion",
+       "passage": "This review suggests potential benefits of ginger in reducing nausea symptoms in pregnancy (bearing in mind the limited number of studies, variable outcome reporting and low quality of evidence). Subgroup analyses seemed to favor the lower daily dosage of <1500 mg ginger for nausea relief. Ginger did not have a significant impact on vomiting episodes, nor pose a risk for side-effects or adverse events during pregnancy. Based on evidence from this SR, ginger could be considered a harmless and possibly effective alternative option for women suffering from the symptoms of NVP. Large standardized randomized controlled trials are necessary to confirm the possible benefit of ginger as treatment for NVP.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3995184/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "systematic_review"
+      },
+      {
+       "id": "PMC3995184#001",
+       "title": "A systematic review and meta-analysis of the effect and safety of ginger in the treatment of pregnancy-associated nausea and vomiting",
+       "section": "Abstract",
+       "passage": "Ginger did not pose a significant risk for spontaneous abortion compared to placebo (RR 3.14, 95% CI 0.65-15.11, p = 0.15; I2 = 0%), or to vitamin B6 (RR 0.49, 95% CI 0.17-1.42, p = 0.19, I2 = 40%). Similarly, ginger did not pose a significant risk for the side-effects of heartburn or drowsiness. This review suggests potential benefits of ginger in reducing nausea symptoms in pregnancy (bearing in mind the limited number of studies, variable outcome reporting and low quality of evidence). Ginger did not significantly affect vomiting episodes, nor pose a risk for side-effects or adverse events during pregnancy. Based on evidence from this SR, ginger could be considered a harmless and possibly effective alternative option for women suffering from NVP. International Prospective Register of Systematic Reviews (PROSPERO) registration number: CRD42011001237.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3995184/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "event": "claim",
+     "text": "Ginger did not significantly affect vomiting episodes during pregnancy.",
+     "chunks": [
+      "PMC3995184#036",
+      "PMC3995184#001"
+     ],
+     "evidence": "systematic_review",
+     "language": "en",
+     "sources": [
+      {
+       "id": "PMC3995184#036",
+       "title": "A systematic review and meta-analysis of the effect and safety of ginger in the treatment of pregnancy-associated nausea and vomiting",
+       "section": "Conclusion",
+       "passage": "This review suggests potential benefits of ginger in reducing nausea symptoms in pregnancy (bearing in mind the limited number of studies, variable outcome reporting and low quality of evidence). Subgroup analyses seemed to favor the lower daily dosage of <1500 mg ginger for nausea relief. Ginger did not have a significant impact on vomiting episodes, nor pose a risk for side-effects or adverse events during pregnancy. Based on evidence from this SR, ginger could be considered a harmless and possibly effective alternative option for women suffering from the symptoms of NVP. Large standardized randomized controlled trials are necessary to confirm the possible benefit of ginger as treatment for NVP.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3995184/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "systematic_review"
+      },
+      {
+       "id": "PMC3995184#001",
+       "title": "A systematic review and meta-analysis of the effect and safety of ginger in the treatment of pregnancy-associated nausea and vomiting",
+       "section": "Abstract",
+       "passage": "Ginger did not pose a significant risk for spontaneous abortion compared to placebo (RR 3.14, 95% CI 0.65-15.11, p = 0.15; I2 = 0%), or to vitamin B6 (RR 0.49, 95% CI 0.17-1.42, p = 0.19, I2 = 40%). Similarly, ginger did not pose a significant risk for the side-effects of heartburn or drowsiness. This review suggests potential benefits of ginger in reducing nausea symptoms in pregnancy (bearing in mind the limited number of studies, variable outcome reporting and low quality of evidence). Ginger did not significantly affect vomiting episodes, nor pose a risk for side-effects or adverse events during pregnancy. Based on evidence from this SR, ginger could be considered a harmless and possibly effective alternative option for women suffering from NVP. International Prospective Register of Systematic Reviews (PROSPERO) registration number: CRD42011001237.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3995184/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "event": "claim",
+     "text": "Ginger may help reduce nausea symptoms in pregnancy, as it was more effective than placebo in relieving nausea intensity.",
+     "chunks": [
+      "PMC3995184#028"
+     ],
+     "evidence": "review",
+     "language": "en",
+     "sources": [
+      {
+       "id": "PMC3995184#028",
+       "title": "A systematic review and meta-analysis of the effect and safety of ginger in the treatment of pregnancy-associated nausea and vomiting",
+       "section": "Discussion > Primary outcomes > Symptomatic relief of nausea, number of vomiting episodes and general response to treatment",
+       "passage": "Ginger versus placebo was assessed in seven of the included studies. Individually, all seven studies concluded that ginger was more effective than the placebo in relieving the intensity of nausea, or NVP in general. One meta-analysis of two studies in this SR showed that ginger significantly decreased nausea symptoms when compared to placebo. When taking into account that other SRs as well as the above-mentioned 7 concluded that ginger had beneficial effects on nausea during pregnancy (together with the findings of this SR), it is probably safe to assume that ginger has potential as a possible anti-emetic drug-alternative during pregnancy. The theoretical physiological mechanism by which ginger affects the digestive system also supports this theory. Ginger can increase gastric contractility, speeding up gastric emptying, and therefore increasing the gastro-intestinal transit time of meals, which can decrease the feeling of nausea.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3995184/",
+       "licence": "CC BY",
+       "year": 2014,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "event": "answered",
+     "actions": [
+      {
+       "action": "flyTo",
+       "plantId": "ginger"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Does gotu kola improve memory?",
+   "events": [
+    {
+     "event": "claim",
+     "text": "Traditionally, gotu kola has been used to treat a wide variety of conditions including minor wounds, psoriasis, cellulitis, chronic venous insufficiency, ulcers, hypertension, bronchitis, asthma, kidney disorders, urethritis, edema, diabetic microangiopathy, obesity, leprosy, smallpox, syphilis, and miscellaneous liver, kidney, pulmonary, and heart diseases.",
+     "chunks": [
+      "livertox-Centella#001"
+     ],
+     "evidence": "review",
+     "language": "en",
+     "sources": [
+      {
+       "id": "livertox-Centella#001",
+       "title": "LiverTox: Centella asiatica",
+       "section": "OVERVIEW > Background",
+       "passage": "Centella also known as gotu kola, tiger grass or Indian pennywort is made from fresh or dried leaves of Centella asiatica a creeping herbaceous, flowering plant native to tropical swampy areas of Southeast Asia and Australia but now found in many tropical and subtropical areas of the world. It is eaten as a vegetable and in salads and has been used for centuries in traditional Ayurvedic and Chinese medicine for a large variety of conditions. Centella extracts contain more than 100 constituents including polyacetylenes, flavonoids, flavones, sterols and lipids. The active ingredients are thought to be the pentacyclic triterpenoid glycosides, asiaticoside, centelloside, and madecassoside, and their aglycones, asiatic acid and madecassic acid. In vitro and in vivo studies suggest that these triterpenoids have anxiolytic, antiinflammatory, antioxidant, antiulcer, anticancer, neuroprotective, and wound healing properties. In traditional medicine, gotu kola has been used to treat a wide variety of conditions including minor wounds, psoriasis, cellulitis, chronic venous insufficiency, ulcers, hypertension, bronchitis, asthma, kidney disorders, urethritis, edema, diabetic microangiopathy, obesity, leprosy, smallpox, syphilis, and miscellaneous liver, kidney, pulmonary, and heart diseases. It is purported to promote immune function, to extend longevity, and to boost memory and cognitive function.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Centella/",
+       "licence": "Public domain",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "event": "claim",
+     "text": "In vitro and in vivo studies suggest that the triterpenoids in gotu kola have anxiolytic, anti-inflammatory, antioxidant, antiulcer, anticancer, neuroprotective, and wound healing properties.",
+     "chunks": [
+      "livertox-Centella#001"
+     ],
+     "evidence": "review",
+     "language": "en",
+     "sources": [
+      {
+       "id": "livertox-Centella#001",
+       "title": "LiverTox: Centella asiatica",
+       "section": "OVERVIEW > Background",
+       "passage": "Centella also known as gotu kola, tiger grass or Indian pennywort is made from fresh or dried leaves of Centella asiatica a creeping herbaceous, flowering plant native to tropical swampy areas of Southeast Asia and Australia but now found in many tropical and subtropical areas of the world. It is eaten as a vegetable and in salads and has been used for centuries in traditional Ayurvedic and Chinese medicine for a large variety of conditions. Centella extracts contain more than 100 constituents including polyacetylenes, flavonoids, flavones, sterols and lipids. The active ingredients are thought to be the pentacyclic triterpenoid glycosides, asiaticoside, centelloside, and madecassoside, and their aglycones, asiatic acid and madecassic acid. In vitro and in vivo studies suggest that these triterpenoids have anxiolytic, antiinflammatory, antioxidant, antiulcer, anticancer, neuroprotective, and wound healing properties. In traditional medicine, gotu kola has been used to treat a wide variety of conditions including minor wounds, psoriasis, cellulitis, chronic venous insufficiency, ulcers, hypertension, bronchitis, asthma, kidney disorders, urethritis, edema, diabetic microangiopathy, obesity, leprosy, smallpox, syphilis, and miscellaneous liver, kidney, pulmonary, and heart diseases. It is purported to promote immune function, to extend longevity, and to boost memory and cognitive function.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Centella/",
+       "licence": "Public domain",
+       "year": 2024,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "event": "claim",
+     "text": "C. asiatica could improve alertness and relieve anger.",
+     "chunks": [
+      "PMC5587720#000"
+     ],
+     "evidence": "systematic_review",
+     "language": "en",
+     "sources": [
+      {
+       "id": "PMC5587720#000",
+       "title": "Effects of Centella asiatica (L.) Urb. on cognitive function and mood related outcomes: A Systematic Review and Meta-analysis",
+       "section": "Abstract",
+       "passage": "Centella asiatica (L.) Urb. has been used as an herbal brain tonic for mental disorders and enhancing memory, but no review of the overall evidence of C. asiatica and cognitive function has been conducted. This study aims to determine the effects of C. asiatica on cognitive function and its related properties. The current systematic review includes five randomized controlled trials (RCTs) conducted to determine the effect of C. asiatica alone and six RCTs conducted to determine the effect of C. asiatica-containing products. Meta-analysis indicated that there are no significant differences in all cognitive function domains of C. asiatica when compared to placebo. However, it could improve mood by increasing alert scores [SMD: 0.71 (95% CI; 0.01 to 1.41); I2 = 30.5%] and decreasing anger scores at 1 hour after treatment [SMD: −0.81 (95%CI; −1.51 to −0.09); I2 = 36.6%]. None of the studies reported adverse effects of C. asiatica. In conclusion, there is not strong evidence to support the use of C. asiatica for cognitive function improvement in each cognitive domain. C. asiatica could improve alertness and relieve anger. However, some limitations should be aware including dose regimen, plant preparation, standardization, and product variation. Future well-designed clinical trials using suitable doses of standardized C. asiatica are still needed.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5587720/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "event": "answered",
+     "actions": [
+      {
+       "action": "flyTo",
+       "plantId": "mandukaparni"
+      },
+      {
+       "action": "highlightPart",
+       "plantId": "mandukaparni",
+       "part": "leaf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "क्या गिलोय से लिवर को नुकसान हो सकता है?",
+   "events": [
+    {
+     "event": "safety",
+     "text": "इस जवाब को हिंदी में लिखा नहीं जा सका, इसलिए यह अंग्रेज़ी में है। ज्ञात जोखिम पहले दिखाए गए हैं। अगर यह आपके या आपके किसी अपने के बारे में है, तो कोई भी जड़ी-बूटी लेने से पहले डॉक्टर या फार्मासिस्ट से पूछें।"
+    },
+    {
+     "event": "claim",
+     "text": "Giloy can cause liver injury, as indicated by a case report where Tinospora cordifolia (Giloy) was associated with severe elevation of transaminases and suspected liver damage.",
+     "chunks": [
+      "PMC10238282#000"
+     ],
+     "evidence": "case_report",
+     "language": "en",
+     "sources": [
+      {
+       "id": "PMC10238282#000",
+       "title": "Tinospora cordifolia (Guduchi/Giloy)-Induced Liver Injury: A Case Review",
+       "section": "Abstract",
+       "passage": "Tinospora cordifolia (Guduchi/Giloy) is a relatively common herbal supplement whose use has recently become prominent in Southeast Asia. It was promoted to the public in India as an immunity booster, especially against the novel COVID-19. There have been reports, mostly from India, of an association between Guduchi/Giloy and liver injury. We present a 50-year-old female with a history of Hashimoto thyroiditis, who presented with abdominal discomfort and nausea of two weeks duration, which coincided with starting HistaEzeTM supplement containing Tinospora cordifolia. The vital signs upon presentation showed no significant abnormalities. Labs were significant for severely elevated transaminases; however, viral panels, autoimmune serologies, and imaging studies were unremarkable. Roussel Uclaf causality assessment method (RUCAM) score was at 6, which was indicative of probable drug/herb-induced liver injury. HistaEzeTM was discontinued, and the patient took a three-day course of oral steroids with significant interval improvement in clinical status, as evidenced by progressive normalization of the transaminases level. The transaminases decreased by greater than 50% within two weeks of discontinuation and trended back to baseline within three months. This case highlights the worldwide availability and use of Tinospora cordifolia, which can cause liver injury that appears to be idiosyncratic and possibly immune-mediated.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238282/",
+       "licence": "CC BY",
+       "year": 2023,
+       "evidence": "case_report"
+      }
+     ]
+    },
+    {
+     "event": "claim",
+     "text": "There are concerns that prolonged or excessive consumption of Giloy leaves powder may lead to liver damage, known as hepatotoxicity.",
+     "chunks": [
+      "PMC11699423#025"
+     ],
+     "evidence": "review",
+     "language": "en",
+     "sources": [
+      {
+       "id": "PMC11699423#025",
+       "title": "Immunomodulatory properties of Giloy (Tinospora cordifolia) leaves and its applications in value-added products",
+       "section": "Safety and toxicity",
+       "passage": "Tinospora cordifolia, also known as Giloy, is a revered medicinal plant in the Indian Ayurvedic tradition, renowned for its diverse therapeutic applications. However, recent studies have raised concerns about the potential hepatotoxic effects associated with the consumption of giloy leaves powder. The traditional use of giloy in Ayurveda has been well-established, with the plant being recognized for its anti-pyretic, anti-inflammatory, and hepatoprotective properties. However, a growing body of evidence suggests that prolonged or excessive consumption of Giloy leaves powder may lead to liver damage, a phenomenon known as hepatotoxicity.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11699423/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "event": "claim",
+     "text": "In vitro and animal studies suggest that exposure to Giloy extracts can result in increased lipid peroxidation, lactate dehydrogenase release, and decreased glutathione-S-transferase activity, which are indicators of cellular stress and potential liver injury.",
+     "chunks": [
+      "PMC11699423#026"
+     ],
+     "evidence": "review",
+     "language": "en",
+     "sources": [
+      {
+       "id": "PMC11699423#026",
+       "title": "Immunomodulatory properties of Giloy (Tinospora cordifolia) leaves and its applications in value-added products",
+       "section": "Safety and toxicity",
+       "passage": "Several in vitro and animal studies have investigated the potential hepatotoxic effects of giloy. Researchers have observed that exposure to giloy extracts can result in increased lipid peroxidation, lactate dehydrogenase release, and a decline in glutathione-S-transferase activity, all of which are indicative of cellular stress and potential liver injury. Alkaloids (berberine, palmatine, and jatrorrhizine) and sinapic acid are believed to contribute to its hepatoprotective effects. Berberine, for instance, has been shown to reduce inflammation by inhibiting TNF-α-mediated proinflammatory pathways and nitrosative stress by suppressing iNOS activity. Beyond its hepatoprotective properties, Tinospora cordifolia exhibits a broad spectrum of biological activities, including anticancer, anti-inflammatory, antimicrobial, and antioxidant effects. It is generally considered safe at doses up to 2000 mg/kg. The pharmacological actions of Tinospora cordifolia are attributed to a diverse array of phytochemicals, including polyphenols, alkaloids, steroids, terpenoids, and glycosides. Hepatotoxicity, or liver damage, can be caused by a variety of factors, including the ingestion of toxic substances, overdose of medications, and even certain herbal preparations.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11699423/",
+       "licence": "CC BY",
+       "year": 2025,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
+     "event": "answered",
+     "actions": [
+      {
+       "action": "flyTo",
+       "plantId": "giloy"
+      },
+      {
+       "action": "highlightPart",
+       "plantId": "giloy",
+       "part": "leaf"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -22,6 +22,12 @@ describe('garden actions from the API', () => {
     { action: 'setTime', value: NaN }, { action: 'compare', plantIds: ['neem'] }, { action: 'compare', plantIds: ['neem', 'hemlock'] },
   ])('ignores %j', action => expect(parseAction(action)).toBeNull())
 
+  it('sends a comparison to the garden', () => {
+    const garden = { compare: vi.fn() } as unknown as Garden
+    perform(garden, [{ action: 'compare', plantIds: ['ginger', 'turmeric'] }])
+    expect(garden.compare).toHaveBeenCalledWith(['ginger', 'turmeric'])
+  })
+
   it('runs the good ones in order and skips the rest', () => {
     const garden = { flyTo: vi.fn(), highlightPart: vi.fn(), showRoots: vi.fn() } as unknown as Garden
     perform(garden, [{ action: 'flyTo', plantId: 'ginger' }, { action: 'nonsense' }, { action: 'highlightPart', plantId: 'ginger', part: 'root' }])

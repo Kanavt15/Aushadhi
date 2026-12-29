@@ -3,11 +3,12 @@ import savedAnswers from '../ask/saved.json'
 import type { Answer } from '../ask/answer'
 import { ask, openAsk, showSaved, useAsk } from '../ask/store'
 import { EVIDENCE, type AskEvent, type Evidence, type Source } from '../ask/types'
+import { canListen, listen, read, stopListening, stopReading, useVoice, VOICE_LANGUAGES, type VoiceLanguage } from '../ask/voice'
 import { plantById } from '../plants'
 import { useStore } from '../store'
 
 /** Real answers, recorded with evals/save_answers.py. */
-const saved = savedAnswers as { recorded: string; answers: { question: string; events: unknown[] }[] }
+const saved = savedAnswers as { recorded: string; model: string; answers: { question: string; events: unknown[] }[] }
 const EXAMPLES = ['Does ashwagandha help people sleep?', 'क्या हल्दी से लिवर को नुकसान हो सकता है?', 'गुळवेल कशासाठी वापरतात?']
 const STEPS = { understanding: 'Reading the question…', searching: 'Searching the sources…', answering: 'Writing from the sources…' }
 const PROBLEMS: Partial<Record<string, string>> = {
@@ -25,20 +26,26 @@ export function AskButton() {
 }
 
 export function AskPanel() {
-  const { open, api, answer } = useAsk()
-  const [question, setQuestion] = useState('')
+  const { open, api, answer, draft } = useAsk()
+  const { listening, problem } = useVoice()
+  const setDraft = (text: string) => useAsk.setState({ draft: text })
   const [source, setSource] = useState<Source | null>(null)
   const input = useRef<HTMLInputElement>(null)
   useEffect(() => {
     if (open) input.current?.focus()
+    else {
+      stopListening()
+      stopReading()
+    }
   }, [open])
   useEffect(() => setSource(null), [answer?.question])
   if (!open) return null
 
   const send = (text: string) => {
     if (text.trim().length < 2) return
+    stopListening()
     void ask(text.trim())
-    setQuestion('') // the question stays above its answer
+    setDraft('') // the question stays above its answer
   }
   return (
     <section id="ask" className="ask" aria-label="Ask the garden" onKeyDown={e => e.key === 'Escape' && useAsk.setState({ open: false })}>
@@ -47,13 +54,17 @@ export function AskPanel() {
         <button aria-label="Close" onClick={() => useAsk.setState({ open: false })}>✕</button>
       </div>
       {api === 'saved' ? (
-        <p className="note">Live answers are not available right now. These are saved answers, recorded on {saved.recorded}.</p>
+        <p className="note">Live answers are not available right now. These are saved answers, written by {saved.model} on {saved.recorded}.</p>
       ) : (
-        <form onSubmit={e => (e.preventDefault(), send(question))}>
-          <input ref={input} value={question} maxLength={300} onChange={e => setQuestion(e.target.value)} aria-label="Your question" placeholder="English, हिन्दी or मराठी" />
-          <button type="submit">Ask</button>
-        </form>
+        <>
+          <form onSubmit={e => (e.preventDefault(), send(draft))}>
+            <input ref={input} value={draft} maxLength={300} onChange={e => setDraft(e.target.value)} aria-label="Your question" placeholder="English, हिन्दी or मराठी" />
+            <button type="submit">Ask</button>
+          </form>
+          {canListen && <Voice onQuestion={send} onWords={setDraft} />}
+        </>
       )}
+      {problem && !listening && <p className="note" role="status">{problem}</p>}
       <div className="ask-body">
         {api === 'waking' && !answer && <p className="note" role="status">Waking the server…</p>}
         {source ? <SourceView source={source} onBack={() => setSource(null)} /> : answer && <AnswerView answer={answer} onSource={setSource} />}
@@ -65,9 +76,32 @@ export function AskPanel() {
           </ul>
         )}
       </div>
-      <p className="ask-foot">For education only. It does not diagnose, prescribe or give doses. In an emergency, call <a href="tel:112">112</a>.</p>
+      <p className="ask-foot">For education only. It does not diagnose, prescribe or give doses. In an emergency, call <a href="tel:112">112</a>. <a href={`${import.meta.env.BASE_URL}evals/`}>How well does it answer?</a></p>
     </section>
   )
+}
+
+/** Speech in one of three languages. It fills the text box, so a visitor sees what was understood. */
+function Voice({ onQuestion, onWords }: { onQuestion: (text: string) => void; onWords: (text: string) => void }) {
+  const listening = useVoice(s => s.listening)
+  const [language, setLanguage] = useState<VoiceLanguage>(() => (['hi', 'mr'] as const).find(l => navigator.language.startsWith(l)) ?? 'en')
+  return (
+    <div className="voice">
+      <button aria-pressed={listening} onClick={() => (listening ? stopListening() : listen(language, (text, final) => (final ? onQuestion(text) : onWords(text))))}>
+        {listening ? 'Stop' : 'Speak'}
+      </button>
+      <select aria-label="Language to speak in" value={language} disabled={listening} onChange={e => setLanguage(e.target.value as VoiceLanguage)}>
+        {Object.entries(VOICE_LANGUAGES).map(([id, [, name]]) => <option key={id} value={id}>{name}</option>)}
+      </select>
+      <span className="note" role="status">{listening ? 'Listening…' : 'Your browser’s speech service hears you, not this app.'}</span>
+    </div>
+  )
+}
+
+function ReadAloud({ answer }: { answer: Answer }) {
+  const reading = useVoice(s => s.reading)
+  if (typeof speechSynthesis === 'undefined') return null
+  return <button onClick={() => (reading ? stopReading() : read(answer))}>{reading ? 'Stop reading' : 'Read aloud'}</button>
 }
 
 function AnswerView({ answer, onSource }: { answer: Answer; onSource: (source: Source) => void }) {
@@ -113,9 +147,10 @@ function AnswerView({ answer, onSource }: { answer: Answer; onSource: (source: S
           {answer.closest.map(s => <li key={s.id}><button onClick={() => onSource(s)}>{s.title}</button></li>)}
         </ul>
       )}
-      {garden && answer.plants.length > 0 && (
-        <div className="options" role="group" aria-label="Show in the garden">
-          {answer.plants.map(p => <button key={p} onClick={() => garden.flyTo(p)}>Show {plantById(p).name}</button>)}
+      {answer.step === null && (
+        <div className="options" role="group" aria-label="More">
+          <ReadAloud answer={answer} />
+          {garden && answer.plants.map(p => <button key={p} onClick={() => garden.flyTo(p)}>Show {plantById(p).name}</button>)}
         </div>
       )}
     </article>
