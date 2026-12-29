@@ -27,6 +27,32 @@ jobs:
       - run: npm run typecheck
       - run: npm test
 
+  api:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      db:
+        image: pgvector/pgvector:pg16
+        env: { POSTGRES_PASSWORD: ci-only }
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://postgres:ci-only@localhost:5432/postgres
+    defaults:
+      run:
+        working-directory: api
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.13" }
+      - run: pip install uv && uv sync --frozen
+      - run: uv run pytest -q
+      # Fails when the app finds clearly fewer of the right passages than recorded
+      - uses: actions/cache@v5
+        with: { path: api/.cache/models, key: reranker-ms-marco-MiniLM-L-6-v2 }
+      - run: uv run python ../evals/ci_gate.py
+      - run: docker build -f Dockerfile ..
+
   browser:
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -43,7 +69,7 @@ jobs:
 
   deploy:
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
-    needs: [check, browser]
+    needs: [check, api, browser]
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -62,6 +88,8 @@ jobs:
       - run: npm run build
         env:
           BASE_PATH: /${{ github.event.repository.name }}/
+          # The address of the API, once it is hosted. Empty: the site shows saved answers.
+          VITE_API_URL: ${{ vars.API_URL }}
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with: { path: web/dist }
