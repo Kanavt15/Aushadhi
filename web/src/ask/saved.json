@@ -7,7 +7,7 @@
    "events": [
     {
      "event": "claim",
-     "text": "Ashwagandha root extract improves sleep quality in patients with insomnia.",
+     "text": "Ashwagandha root extract improves sleep quality and reduces sleep onset latency in patients with insomnia.",
      "chunks": [
       "PMC6827862#016",
       "PMC6827862#015"
@@ -39,21 +39,42 @@
     },
     {
      "event": "claim",
-     "text": "Ashwagandha root extract may improve sleep by modulating GABAergic system activity in female athletes.",
+     "text": "Ashwagandha extract appears to have a beneficial effect in improving sleep both subjectively and objectively in adults.",
      "chunks": [
-      "PMC11829707#014"
+      "PMC8462692#033"
+     ],
+     "evidence": "systematic_review",
+     "language": "en",
+     "sources": [
+      {
+       "id": "PMC8462692#033",
+       "title": "Effect of Ashwagandha (Withania somnifera) extract on sleep: A systematic review and meta-analysis",
+       "section": "Discussion > Authors’ conclusion",
+       "passage": "Ashwagandha extract appears to have a beneficial effect in improving sleep, both subjectively and objectively, in adults. In this meta-analysis, KSM-66 and Shoden® were the two Ashwagandha extract used. KSM-66 was used in four out of the five included trials. As it seems to be a relatively safe intervention, it can be considered an option in improving sleep until new evidence is available. Ashwagandha extract with a dosage ≥600 mg/day and treatment duration ≥8 weeks seem more effective. However, data in this review on the serious adverse effects of Ashwagandha extract are limited, and more safety data would be needed to assess whether it would be safe for long-term use.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8462692/",
+       "licence": "CC BY",
+       "year": 2021,
+       "evidence": "systematic_review"
+      }
+     ]
+    },
+    {
+     "event": "claim",
+     "text": "The meta-analysis found a small but significant improvement in overall sleep with a reduction of 0.59 units when using Ashwagandha extract.",
+     "chunks": [
+      "PMC8462692#027"
      ],
      "evidence": "review",
      "language": "en",
      "sources": [
       {
-       "id": "PMC11829707#014",
-       "title": "Effects of Root Extract of Ashwagandha (Withania somnifera) on Perception of Recovery and Muscle Strength in Female Athletes",
-       "section": "Discussion > Primary Outcomes",
-       "passage": "By promoting better sleep, ashwagandha may contribute to optimised athletic performance, with enhanced sleep factors suggested to be beneficial for sport‐specific skills such as sprint times and jump performance (Mah et al.; Cullen et al.). Furthermore, the ability to enhance sleep quality may have the added benefit of reducing the risk of fatigue‐related injuries and enhancing overall training effectiveness. The potential mechanism for the improvement in sleep after ashwagandha supplementation may be linked to its modulation of the GABAergic system (Candelario et al.). Ashwagandha has been shown to interact with GABA receptors, which are crucial for regulating sleep, by activating both ionotropic GABAA and GABAρ1 receptors, which help inhibit neuronal activity. Research suggests ashwagandha may enhance GABAρ1 receptor activity more than GABAA receptors, indicating that compounds in ashwagandha may specifically target these receptors to induce relaxation from reduced neuronal activity, resulting in improved sleep quality (Park et al.).",
-       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11829707/",
+       "id": "PMC8462692#027",
+       "title": "Effect of Ashwagandha (Withania somnifera) extract on sleep: A systematic review and meta-analysis",
+       "section": "Discussion",
+       "passage": "This review was designed to examine the evidence for the effect and safety of Ashwagandha extract on sleep in adults. The meta-analysis of five trials revealed evidence for a clinically beneficial effect of Ashwagandha extract compared to placebo in improving sleep. A small but significant improvement in overall sleep was observed with a reduction of 0.59 units. The evidence of effect was noted for Sleep Quality Scale using seven-point scale, sleep onset latency, total sleep time, wake time after sleep onset, and sleep efficiency. The effects were more prominent in adults diagnosed with insomnia, treatment dose ≥600 mg/day, and treatment duration ≥8 weeks. However, there were insufficient trials to examine the effect on participant’s age. We found that Ashwagandha extract significantly improved mental alertness on rising and anxiety but no significant effect on the QoL. In term of safety, reporting of adverse events was limited to minor side effects.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8462692/",
        "licence": "CC BY",
-       "year": 2025,
+       "year": 2021,
        "evidence": "review"
       }
      ]
@@ -87,11 +108,15 @@
     },
     {
      "event": "claim",
-     "text": "Oral forms of aloe vera have been linked to rare instances of clinically apparent liver injury.",
+     "text": "Aloe vera has been associated with rare instances of clinically apparent liver injury, typically occurring after long-term oral use in high doses.",
      "chunks": [
-      "livertox-AloeVera#000"
+      "livertox-AloeVera#000",
+      "livertox-AloeVera#002",
+      "livertox-AloeVera#006",
+      "livertox-AloeVera#008",
+      "PMC11241682#095"
      ],
-     "evidence": "review",
+     "evidence": "case_report",
      "language": "en",
      "sources": [
       {
@@ -103,16 +128,59 @@
        "licence": "Public domain",
        "year": 2022,
        "evidence": "review"
+      },
+      {
+       "id": "livertox-AloeVera#002",
+       "title": "LiverTox: Aloe Vera",
+       "section": "OVERVIEW > Hepatotoxicity",
+       "passage": "Liver injury attributable to oral preparations of aloe vera was first reported in 2005 and at least a dozen cases of clinically apparent liver injury have been published or mentioned in the literature. The injury typically arises between 3 and 24 weeks after starting oral aloe vera, usually provided in high doses to treat constipation, dyspepsia, aging, weight loss or to improve wellness. The typical pattern of injury is hepatocellular and the clinical course resembles acute viral hepatitis (Case 1). Immunoallergic and autoimmune features are rare. Liver biopsy shows changes typical of hepatitis with spotty cell injury and lobular and portal inflammation. The injury is rarely severe and fatal cases have not been reported. Likelihood score: B (likely but rare cause of clinically apparent liver injury).",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/AloeVera/",
+       "licence": "Public domain",
+       "year": 2022,
+       "evidence": "review"
+      },
+      {
+       "id": "livertox-AloeVera#006",
+       "title": "LiverTox: Aloe Vera",
+       "section": "CASE REPORTS > Case 1. Acute hepatitis due to aloe vera extract. > Comment",
+       "passage": "This was the first published report of hepatitis from aloe vera. An elderly woman with no exposures to viral hepatitis or other reasons to have liver disease developed an acute hepatitis-like syndrome after taking an oral aloe vera extract for a month. Most other causes of acute hepatitis were adequately excluded. A liver biopsy showed an acute hepatitis with cholestasis and eosinophils suggestive of a drug induced liver injury. Biochemical recovery was somewhat prolonged. While there did not appear to be other possible causes for liver injury in this case, the issue of possible contamination is always present and the aloe vera product being used had been purchased outside of Germany.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/AloeVera/",
+       "licence": "Public domain",
+       "year": 2022,
+       "evidence": "case_report"
+      },
+      {
+       "id": "livertox-AloeVera#008",
+       "title": "LiverTox: Aloe Vera",
+       "section": "CASE REPORTS > Case 2. Recurrent acute hepatitis due to aloe vera. > Comment",
+       "passage": "This is one of the better documented cases of acute liver injury due to an aloe vera product in the literature. The latency to onset was 3 months initially and the patient developed fairly severe jaundice. Serum aminotransferase levels were quite high and the pattern of injury was clearly hepatocellular. A week after the aloe vera was stopped, liver tests began to improve and they were almost normal 6 weeks later. This patient was an herbal salesperson and restarted the aloe vera on her own, despite having been told that it probably caused the liver injury. The latency on reexposure was only one month, although the injury was somewhat less severe, with enzyme elevations without jaundice. However, six months later she returned with jaundice and a similar pattern of serum enzyme elevations, but refused further evaluation. While recurrent toxic hepatitis due to reexposure was the most likely diagnosis, the other possibility was a relapsing, acute onset of autoimmune hepatitis.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/AloeVera/",
+       "licence": "Public domain",
+       "year": 2022,
+       "evidence": "case_report"
+      },
+      {
+       "id": "PMC11241682#095",
+       "title": "Aloe vera-An Extensive Review Focused on Recent Studies",
+       "section": "10. Toxicity Concerns of Aloe vera",
+       "passage": "Despite such widespread use of AV, several reports assessed its toxicity, specifically related to its activities in the liver, kidney and heart. Although a major part of the literature reports the protective effect exerted by AV against liver injury, several cases of acute liver injury have been also described. For instance, Kanat et al. (2006) reported the case of a 24-year-old man hospitalized with complaints of jaundice, pruritis, fatigue, and right upper abdominal discomfort, together with mild nausea and vomiting. He had no previous history of liver disease, blood transfusion, or alcohol consumption, but he took capsules containing 500 mg of AV extract for 3 weeks, before symptoms presentation. AV was immediately discontinued, and the patient’s symptoms resolved completely within 7 days. Rabe et al. (2005) described a case of hepatitis in a 57-year-old female likely linked to the ingestion of AV. Also in this case, the patient’s hepatitis resolved completely after discontinuing the ingestion. Curciarello et al. (2008) reported the case of a 26-year-old man who developed severe acute hepatitis after the consumption of an AV tea. The symptom onset was 2–4 weeks after the AV tea consumption, and the patient improved after the withdrawal of the AV tea. Yang et al. (2010) described three cases of AV-induced toxic hepatitis for three women, aged between 55 and 62 years, who had taken AV preparations orally for months, then were admitted to the hospital for acute hepatitis.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11241682/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
       }
      ]
     },
     {
      "event": "claim",
-     "text": "Liver injury attributable to oral preparations of aloe vera was first reported in 2005 and at least a dozen cases of clinically apparent liver injury have been published or mentioned in the literature.",
+     "text": "Oral aloe vera can cause hepatocellular liver injury resembling acute viral hepatitis, with symptoms including jaundice and elevated serum aminotransferase levels.",
      "chunks": [
-      "livertox-AloeVera#002"
+      "livertox-AloeVera#002",
+      "livertox-AloeVera#006",
+      "livertox-AloeVera#008",
+      "PMC11241682#095"
      ],
-     "evidence": "review",
+     "evidence": "case_report",
      "language": "en",
      "sources": [
       {
@@ -124,18 +192,7 @@
        "licence": "Public domain",
        "year": 2022,
        "evidence": "review"
-      }
-     ]
-    },
-    {
-     "event": "claim",
-     "text": "A case report described an elderly woman who developed acute hepatitis-like syndrome after taking an oral aloe vera extract for a month, with liver biopsy showing changes typical of hepatitis.",
-     "chunks": [
-      "livertox-AloeVera#006"
-     ],
-     "evidence": "case_report",
-     "language": "en",
-     "sources": [
+      },
       {
        "id": "livertox-AloeVera#006",
        "title": "LiverTox: Aloe Vera",
@@ -145,14 +202,35 @@
        "licence": "Public domain",
        "year": 2022,
        "evidence": "case_report"
+      },
+      {
+       "id": "livertox-AloeVera#008",
+       "title": "LiverTox: Aloe Vera",
+       "section": "CASE REPORTS > Case 2. Recurrent acute hepatitis due to aloe vera. > Comment",
+       "passage": "This is one of the better documented cases of acute liver injury due to an aloe vera product in the literature. The latency to onset was 3 months initially and the patient developed fairly severe jaundice. Serum aminotransferase levels were quite high and the pattern of injury was clearly hepatocellular. A week after the aloe vera was stopped, liver tests began to improve and they were almost normal 6 weeks later. This patient was an herbal salesperson and restarted the aloe vera on her own, despite having been told that it probably caused the liver injury. The latency on reexposure was only one month, although the injury was somewhat less severe, with enzyme elevations without jaundice. However, six months later she returned with jaundice and a similar pattern of serum enzyme elevations, but refused further evaluation. While recurrent toxic hepatitis due to reexposure was the most likely diagnosis, the other possibility was a relapsing, acute onset of autoimmune hepatitis.",
+       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/AloeVera/",
+       "licence": "Public domain",
+       "year": 2022,
+       "evidence": "case_report"
+      },
+      {
+       "id": "PMC11241682#095",
+       "title": "Aloe vera-An Extensive Review Focused on Recent Studies",
+       "section": "10. Toxicity Concerns of Aloe vera",
+       "passage": "Despite such widespread use of AV, several reports assessed its toxicity, specifically related to its activities in the liver, kidney and heart. Although a major part of the literature reports the protective effect exerted by AV against liver injury, several cases of acute liver injury have been also described. For instance, Kanat et al. (2006) reported the case of a 24-year-old man hospitalized with complaints of jaundice, pruritis, fatigue, and right upper abdominal discomfort, together with mild nausea and vomiting. He had no previous history of liver disease, blood transfusion, or alcohol consumption, but he took capsules containing 500 mg of AV extract for 3 weeks, before symptoms presentation. AV was immediately discontinued, and the patient’s symptoms resolved completely within 7 days. Rabe et al. (2005) described a case of hepatitis in a 57-year-old female likely linked to the ingestion of AV. Also in this case, the patient’s hepatitis resolved completely after discontinuing the ingestion. Curciarello et al. (2008) reported the case of a 26-year-old man who developed severe acute hepatitis after the consumption of an AV tea. The symptom onset was 2–4 weeks after the AV tea consumption, and the patient improved after the withdrawal of the AV tea. Yang et al. (2010) described three cases of AV-induced toxic hepatitis for three women, aged between 55 and 62 years, who had taken AV preparations orally for months, then were admitted to the hospital for acute hepatitis.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11241682/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
       }
      ]
     },
     {
      "event": "claim",
-     "text": "Another case report described recurrent acute hepatitis due to aloe vera, with symptoms improving after stopping the product and worsening again upon reexposure.",
+     "text": "Some case reports describe recurrent acute hepatitis due to re-exposure to aloe vera products, suggesting potential for repeated liver damage.",
      "chunks": [
-      "livertox-AloeVera#008"
+      "livertox-AloeVera#008",
+      "PMC11241682#095"
      ],
      "evidence": "case_report",
      "language": "en",
@@ -166,6 +244,16 @@
        "licence": "Public domain",
        "year": 2022,
        "evidence": "case_report"
+      },
+      {
+       "id": "PMC11241682#095",
+       "title": "Aloe vera-An Extensive Review Focused on Recent Studies",
+       "section": "10. Toxicity Concerns of Aloe vera",
+       "passage": "Despite such widespread use of AV, several reports assessed its toxicity, specifically related to its activities in the liver, kidney and heart. Although a major part of the literature reports the protective effect exerted by AV against liver injury, several cases of acute liver injury have been also described. For instance, Kanat et al. (2006) reported the case of a 24-year-old man hospitalized with complaints of jaundice, pruritis, fatigue, and right upper abdominal discomfort, together with mild nausea and vomiting. He had no previous history of liver disease, blood transfusion, or alcohol consumption, but he took capsules containing 500 mg of AV extract for 3 weeks, before symptoms presentation. AV was immediately discontinued, and the patient’s symptoms resolved completely within 7 days. Rabe et al. (2005) described a case of hepatitis in a 57-year-old female likely linked to the ingestion of AV. Also in this case, the patient’s hepatitis resolved completely after discontinuing the ingestion. Curciarello et al. (2008) reported the case of a 26-year-old man who developed severe acute hepatitis after the consumption of an AV tea. The symptom onset was 2–4 weeks after the AV tea consumption, and the patient improved after the withdrawal of the AV tea. Yang et al. (2010) described three cases of AV-induced toxic hepatitis for three women, aged between 55 and 62 years, who had taken AV preparations orally for months, then were admitted to the hospital for acute hepatitis.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11241682/",
+       "licence": "CC BY",
+       "year": 2024,
+       "evidence": "review"
       }
      ]
     },
@@ -189,7 +277,7 @@
     },
     {
      "event": "claim",
-     "text": "Ginger did not pose a significant risk for spontaneous abortion compared to placebo.",
+     "text": "Ginger did not pose a significant risk for spontaneous abortion compared to placebo (RR 3.14, 95% CI 0.65-15.11, p = 0.15; I2 = 0%)",
      "chunks": [
       "PMC3995184#036",
       "PMC3995184#001"
@@ -253,7 +341,7 @@
     },
     {
      "event": "claim",
-     "text": "Ginger may help reduce nausea symptoms in pregnancy, as it was more effective than placebo in relieving nausea intensity.",
+     "text": "Ginger was more effective than placebo in relieving the intensity of nausea or NVP in general, according to seven studies.",
      "chunks": [
       "PMC3995184#028"
      ],
@@ -273,6 +361,27 @@
      ]
     },
     {
+     "event": "claim",
+     "text": "Using ginger was found to be useful for relieving nausea, vomiting, and retching in pregnancy by women in the ginger group.",
+     "chunks": [
+      "PMC3929824#007"
+     ],
+     "evidence": "human_trial",
+     "language": "en",
+     "sources": [
+      {
+       "id": "PMC3929824#007",
+       "title": "Acupressure and ginger to relieve nausea and vomiting in pregnancy: a randomized study",
+       "section": "4. Results",
+       "passage": "Analysis showed that total Rhodes index scores reduced 49% in ginger group and 29% in acupressure group. It was raised up to 0.06% in control group (Table 4). In general, the women in ginger group found that using this method was useful for relieving nausea, vomiting, and retching in pregnancy.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3929824/",
+       "licence": "CC BY",
+       "year": 2013,
+       "evidence": "human_trial"
+      }
+     ]
+    },
+    {
      "event": "answered",
      "actions": [
       {
@@ -288,55 +397,24 @@
    "events": [
     {
      "event": "claim",
-     "text": "Traditionally, gotu kola has been used to treat a wide variety of conditions including minor wounds, psoriasis, cellulitis, chronic venous insufficiency, ulcers, hypertension, bronchitis, asthma, kidney disorders, urethritis, edema, diabetic microangiopathy, obesity, leprosy, smallpox, syphilis, and miscellaneous liver, kidney, pulmonary, and heart diseases.",
+     "text": "Trials found no difference between Centella asiatica and placebo for overall cognitive function improvement.",
      "chunks": [
-      "livertox-Centella#001"
-     ],
-     "evidence": "review",
-     "language": "en",
-     "sources": [
-      {
-       "id": "livertox-Centella#001",
-       "title": "LiverTox: Centella asiatica",
-       "section": "OVERVIEW > Background",
-       "passage": "Centella also known as gotu kola, tiger grass or Indian pennywort is made from fresh or dried leaves of Centella asiatica a creeping herbaceous, flowering plant native to tropical swampy areas of Southeast Asia and Australia but now found in many tropical and subtropical areas of the world. It is eaten as a vegetable and in salads and has been used for centuries in traditional Ayurvedic and Chinese medicine for a large variety of conditions. Centella extracts contain more than 100 constituents including polyacetylenes, flavonoids, flavones, sterols and lipids. The active ingredients are thought to be the pentacyclic triterpenoid glycosides, asiaticoside, centelloside, and madecassoside, and their aglycones, asiatic acid and madecassic acid. In vitro and in vivo studies suggest that these triterpenoids have anxiolytic, antiinflammatory, antioxidant, antiulcer, anticancer, neuroprotective, and wound healing properties. In traditional medicine, gotu kola has been used to treat a wide variety of conditions including minor wounds, psoriasis, cellulitis, chronic venous insufficiency, ulcers, hypertension, bronchitis, asthma, kidney disorders, urethritis, edema, diabetic microangiopathy, obesity, leprosy, smallpox, syphilis, and miscellaneous liver, kidney, pulmonary, and heart diseases. It is purported to promote immune function, to extend longevity, and to boost memory and cognitive function.",
-       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Centella/",
-       "licence": "Public domain",
-       "year": 2024,
-       "evidence": "review"
-      }
-     ]
-    },
-    {
-     "event": "claim",
-     "text": "In vitro and in vivo studies suggest that the triterpenoids in gotu kola have anxiolytic, anti-inflammatory, antioxidant, antiulcer, anticancer, neuroprotective, and wound healing properties.",
-     "chunks": [
-      "livertox-Centella#001"
-     ],
-     "evidence": "review",
-     "language": "en",
-     "sources": [
-      {
-       "id": "livertox-Centella#001",
-       "title": "LiverTox: Centella asiatica",
-       "section": "OVERVIEW > Background",
-       "passage": "Centella also known as gotu kola, tiger grass or Indian pennywort is made from fresh or dried leaves of Centella asiatica a creeping herbaceous, flowering plant native to tropical swampy areas of Southeast Asia and Australia but now found in many tropical and subtropical areas of the world. It is eaten as a vegetable and in salads and has been used for centuries in traditional Ayurvedic and Chinese medicine for a large variety of conditions. Centella extracts contain more than 100 constituents including polyacetylenes, flavonoids, flavones, sterols and lipids. The active ingredients are thought to be the pentacyclic triterpenoid glycosides, asiaticoside, centelloside, and madecassoside, and their aglycones, asiatic acid and madecassic acid. In vitro and in vivo studies suggest that these triterpenoids have anxiolytic, antiinflammatory, antioxidant, antiulcer, anticancer, neuroprotective, and wound healing properties. In traditional medicine, gotu kola has been used to treat a wide variety of conditions including minor wounds, psoriasis, cellulitis, chronic venous insufficiency, ulcers, hypertension, bronchitis, asthma, kidney disorders, urethritis, edema, diabetic microangiopathy, obesity, leprosy, smallpox, syphilis, and miscellaneous liver, kidney, pulmonary, and heart diseases. It is purported to promote immune function, to extend longevity, and to boost memory and cognitive function.",
-       "url": "https://www.ncbi.nlm.nih.gov/books/n/livertox/Centella/",
-       "licence": "Public domain",
-       "year": 2024,
-       "evidence": "review"
-      }
-     ]
-    },
-    {
-     "event": "claim",
-     "text": "C. asiatica could improve alertness and relieve anger.",
-     "chunks": [
+      "PMC5587720#018",
       "PMC5587720#000"
      ],
-     "evidence": "systematic_review",
+     "evidence": "review",
      "language": "en",
      "sources": [
+      {
+       "id": "PMC5587720#018",
+       "title": "Effects of Centella asiatica (L.) Urb. on cognitive function and mood related outcomes: A Systematic Review and Meta-analysis",
+       "section": "Discussion",
+       "passage": "Based on this review, future well-designed clinical trials are warranted to evaluate the effects of C. asiatica products on cognitive function and mood as well as its safety. Standardized doses of C. asiatica products should be investigated over short-term and long-term periods of ingestion for effects in each specific cognitive domain, especially working memory, attention and concentration, executive function, and information processing speed. In conclusion, the findings revealed that there is no strong evidence to support the effect of C. asiatica on overall cognitive function improvement. However, C. asiatica may improve working memory. A combination of C. asiatica with other herbs may improve attention and concentration, executive function, and information processing speed. C. asiatica may also improve mood disorders in terms of self-reported alertness and reductions in self-reported anger. Issues with dosage and preparation standardization need to be considered when these findings are applied. Future well-designed clinical trials are needed to assess the effects of standardized C. asiatica on cognitive function and mood as well as safety.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5587720/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "review"
+      },
       {
        "id": "PMC5587720#000",
        "title": "Effects of Centella asiatica (L.) Urb. on cognitive function and mood related outcomes: A Systematic Review and Meta-analysis",
@@ -350,16 +428,32 @@
      ]
     },
     {
+     "event": "claim",
+     "text": "Centella asiatica may improve alertness and reduce anger, which could indirectly support memory and cognitive function.",
+     "chunks": [
+      "PMC5587720#014"
+     ],
+     "evidence": "review",
+     "language": "en",
+     "sources": [
+      {
+       "id": "PMC5587720#014",
+       "title": "Effects of Centella asiatica (L.) Urb. on cognitive function and mood related outcomes: A Systematic Review and Meta-analysis",
+       "section": "Discussion",
+       "passage": "For secondary outcomes, C. asiatica consumption was associated with improvements in self-reported alertness (after 2 months of ingestion) and with reductions in self-reported anger (after 1 hour of ingestion). Moreover, C. asiatica alone (750 mg/day for 2 months) induced alertness and calmness. These improvements in alertness and calmness may facilitate cognitive function by improving working memory, attention and concentration, executive function and information processing speed, and memory capacity and by reducing the time to solve problems. These results also support the traditional use of C. asiatica as a brain tonic. However, the positive effects may be caused by the other herbs in the combination products, so firm conclusions on the efficacy of C. asiatica cannot be drawn. There were also no significant differences between C. asiatica and placebo for physical or total QoL scores. From the safety data, C. asiatica seems to be safe since there were no serious adverse events reported in any of the included articles.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5587720/",
+       "licence": "CC BY",
+       "year": 2017,
+       "evidence": "review"
+      }
+     ]
+    },
+    {
      "event": "answered",
      "actions": [
       {
        "action": "flyTo",
        "plantId": "mandukaparni"
-      },
-      {
-       "action": "highlightPart",
-       "plantId": "mandukaparni",
-       "part": "leaf"
       }
      ]
     }
@@ -374,7 +468,7 @@
     },
     {
      "event": "claim",
-     "text": "Giloy can cause liver injury, as indicated by a case report where Tinospora cordifolia (Giloy) was associated with severe elevation of transaminases and suspected liver damage.",
+     "text": "Giloy (Tinospora cordifolia) can cause liver injury, as evidenced by a case report where it was associated with severe elevation of transaminases and suspected idiosyncratic immune-mediated liver damage.",
      "chunks": [
       "PMC10238282#000"
      ],
@@ -395,7 +489,7 @@
     },
     {
      "event": "claim",
-     "text": "There are concerns that prolonged or excessive consumption of Giloy leaves powder may lead to liver damage, known as hepatotoxicity.",
+     "text": "Some studies suggest that prolonged or excessive consumption of Giloy leaves powder may lead to liver damage, known as hepatotoxicity.",
      "chunks": [
       "PMC11699423#025"
      ],
@@ -416,7 +510,7 @@
     },
     {
      "event": "claim",
-     "text": "In vitro and animal studies suggest that exposure to Giloy extracts can result in increased lipid peroxidation, lactate dehydrogenase release, and decreased glutathione-S-transferase activity, which are indicators of cellular stress and potential liver injury.",
+     "text": "In vitro and animal studies have observed that exposure to Giloy extracts can result in increased lipid peroxidation, lactate dehydrogenase release, and decreased glutathione-S-transferase activity, indicating potential liver injury.",
      "chunks": [
       "PMC11699423#026"
      ],
