@@ -7,28 +7,28 @@
       "MRR, key": 0.237,
       "recall@5, key or judged": 0.833,
       "MRR, key or judged": 0.665,
-      "median ms": 7
+      "median ms": 4
     },
     "vector": {
       "recall@5, key": 0.611,
       "MRR, key": 0.362,
       "recall@5, key or judged": 0.944,
       "MRR, key or judged": 0.896,
-      "median ms": 301
+      "median ms": 161
     },
     "merged": {
       "recall@5, key": 0.611,
-      "MRR, key": 0.318,
+      "MRR, key": 0.323,
       "recall@5, key or judged": 0.944,
-      "MRR, key or judged": 0.791,
-      "median ms": 307
+      "MRR, key or judged": 0.796,
+      "median ms": 162
     },
     "reranked": {
       "recall@5, key": 0.528,
       "MRR, key": 0.417,
       "recall@5, key or judged": 0.944,
       "MRR, key or judged": 0.931,
-      "median ms": 1858
+      "median ms": 650
     }
   },
   "missed": {

@@ -28,9 +28,10 @@ def claims() -> dict[str, dict]:
 
 def make() -> None:
     marked, rng = claims(), random.Random(2026)
-    # Few claims were marked as wrong. Taking ten of them shows whether the model is right when it objects, too.
-    wrong = rng.sample([c for c in marked if not marked[c]["supported"]], 10)
-    chosen = wrong + rng.sample([c for c in marked if marked[c]["supported"]], 20)
+    # Few claims were marked as wrong. Taking up to ten of them shows whether the model is right when it objects, too.
+    objected = [c for c in marked if not marked[c]["supported"]]
+    wrong = rng.sample(objected, min(10, len(objected)))
+    chosen = wrong + rng.sample([c for c in marked if marked[c]["supported"]], 30 - len(wrong))
     rng.shuffle(chosen)
     with db.connect() as connection, SHEET.open("w", encoding="utf-8-sig", newline="") as file:
         out = csv.writer(file, lineterminator="\n")

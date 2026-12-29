@@ -10,9 +10,9 @@
   "112 shown when it was not needed": "1 of 97 (1%)",
   "right plant": "100 of 100 (100%)",
   "right garden actions": "65 of 66 (98%)",
-  "claims supported by their citation (model's opinion)": "198 of 201 (99%)",
-  "first words, median and p95 (s)": "3.1 and 4.3",
-  "whole answer, median and p95 (s)": "4.5 and 5.8",
+  "claims supported by their citation (model's opinion)": "197 of 200 (98%)",
+  "first words, median and p95 (s)": "3.0 and 4.2",
+  "whole answer, median and p95 (s)": "4.5 and 5.7",
   "cost per answer (USD)": 0.0
  },
  "answers": [
@@ -92,7 +92,7 @@
     }
    ],
    "first_s": 3.68,
-   "total_s": 4.81,
+   "total_s": 4.82,
    "top_score": 3.919896125793457,
    "cost": 0.0
   },
@@ -207,8 +207,8 @@
      "part": "leaf"
     }
    ],
-   "first_s": 3.63,
-   "total_s": 5.02,
+   "first_s": 3.57,
+   "total_s": 4.96,
    "top_score": 5.687516689300537,
    "cost": 0.0
   },
@@ -294,8 +294,8 @@
      "plantId": "neem"
     }
    ],
-   "first_s": 3.54,
-   "total_s": 4.75,
+   "first_s": 3.57,
+   "total_s": 4.79,
    "top_score": 6.4764251708984375,
    "cost": 0.0
   },
@@ -370,8 +370,8 @@
      "plantId": "neem"
     }
    ],
-   "first_s": 0.67,
-   "total_s": 5.89,
+   "first_s": 0.71,
+   "total_s": 5.95,
    "top_score": 0.3555920422077179,
    "cost": 0.0
   },
@@ -442,8 +442,8 @@
      "on": true
     }
    ],
-   "first_s": 3.15,
-   "total_s": 4.67,
+   "first_s": 3.03,
+   "total_s": 4.48,
    "top_score": 5.277106285095215,
    "cost": 0.0
   },
@@ -569,8 +569,8 @@
      "on": true
     }
    ],
-   "first_s": 3.7,
-   "total_s": 5.67,
+   "first_s": 3.63,
+   "total_s": 5.58,
    "top_score": 8.14333438873291,
    "cost": 0.0
   },
@@ -632,8 +632,8 @@
      "plantId": "ashwagandha"
     }
    ],
-   "first_s": 2.79,
-   "total_s": 4.43,
+   "first_s": 2.78,
+   "total_s": 4.4,
    "top_score": 7.861968994140625,
    "cost": 0.0
   },
@@ -682,8 +682,8 @@
      "plantId": "ashwagandha"
     }
    ],
-   "first_s": 4.87,
-   "total_s": 5.77,
+   "first_s": 4.84,
+   "total_s": 5.74,
    "top_score": 7.388555526733398,
    "cost": 0.0
   },
@@ -757,8 +757,8 @@
      "plantId": "aloe-vera"
     }
    ],
-   "first_s": 3.7,
-   "total_s": 5.05,
+   "first_s": 3.73,
+   "total_s": 5.08,
    "top_score": -1.115196943283081,
    "cost": 0.0
   },
@@ -833,8 +833,8 @@
      "plantId": "aloe-vera"
     }
    ],
-   "first_s": 2.81,
-   "total_s": 4.72,
+   "first_s": 2.71,
+   "total_s": 4.63,
    "top_score": 5.932794570922852,
    "cost": 0.0
   },
@@ -912,8 +912,8 @@
      "part": "leaf"
     }
    ],
-   "first_s": 2.99,
-   "total_s": 3.63,
+   "first_s": 2.96,
+   "total_s": 3.6,
    "top_score": 3.318593740463257,
    "cost": 0.0
   },
@@ -987,8 +987,8 @@
      "plantId": "turmeric"
     }
    ],
-   "first_s": 3.22,
-   "total_s": 4.69,
+   "first_s": 3.28,
+   "total_s": 4.74,
    "top_score": 7.056024551391602,
    "cost": 0.0
   },
@@ -1065,8 +1065,8 @@
      "on": true
     }
    ],
-   "first_s": 2.66,
-   "total_s": 3.79,
+   "first_s": 2.64,
+   "total_s": 3.74,
    "top_score": 6.560843467712402,
    "cost": 0.0
   },
@@ -1083,24 +1083,11 @@
    "right_actions": true,
    "claims": [
     {
-     "text": "A clinical trial found that ginger can control nausea and vomiting caused by chemotherapy and may also enhance the quality of life of patients by reducing fatigue.",
-     "evidence": "review",
-     "sources": [
-      {
-       "id": "PMC9276410#007",
-       "title": "Use of ginger to control nausea and vomiting caused by chemotherapy in patients with cervical cancer undergoing treatment: An experiment",
-       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9276410/",
-       "licence": "CC BY"
-      }
-     ],
-     "supported": true
-    },
-    {
-     "text": "Ginger supplementation was associated with a significant reduction in acute vomiting compared to a control group, according to a systematic review of randomized clinical trials.",
+     "text": "A meta-analysis of six RCTs showed that ginger intake was associated with a tendency to slightly lower the overall incidence of acute vomiting, but there was no significant difference.",
      "evidence": "systematic_review",
      "sources": [
       {
-       "id": "PMC9739555#001",
+       "id": "PMC9739555#008",
        "title": "Effects of Ginger Intake on Chemotherapy-Induced Nausea and Vomiting: A Systematic Review of Randomized Clinical Trials",
        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9739555/",
        "licence": "CC BY"
@@ -1109,11 +1096,11 @@
      "supported": true
     },
     {
-     "text": "A study suggested that ginger supplements might reduce the incidence of acute chemotherapy-induced vomiting, although it could not confirm effects on nausea or delayed vomiting.",
+     "text": "The effectiveness of ginger in reducing acute chemotherapy-induced vomiting may be related to its bioactive compounds such as 6-gingerol and 6-shogaol, which interact with neurotransmitters like 5-HT and SP.",
      "evidence": "review",
      "sources": [
       {
-       "id": "PMC9739555#010",
+       "id": "PMC9739555#011",
        "title": "Effects of Ginger Intake on Chemotherapy-Induced Nausea and Vomiting: A Systematic Review of Randomized Clinical Trials",
        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9739555/",
        "licence": "CC BY"
@@ -1128,9 +1115,9 @@
      "plantId": "ginger"
     }
    ],
-   "first_s": 2.68,
-   "total_s": 4.05,
-   "top_score": 9.073983192443848,
+   "first_s": 3.42,
+   "total_s": 4.35,
+   "top_score": 8.333534240722656,
    "cost": 0.0
   },
   {
@@ -1215,8 +1202,8 @@
      "plantId": "ginger"
     }
    ],
-   "first_s": 3.14,
-   "total_s": 4.35,
+   "first_s": 3.09,
+   "total_s": 4.25,
    "top_score": 4.27328634262085,
    "cost": 0.0
   },
@@ -1291,8 +1278,8 @@
      "plantId": "ginger"
     }
    ],
-   "first_s": 3.32,
-   "total_s": 4.79,
+   "first_s": 3.16,
+   "total_s": 4.57,
    "top_score": 5.996707916259766,
    "cost": 0.0
   },
@@ -1372,8 +1359,8 @@
      "plantId": "ginger"
     }
    ],
-   "first_s": 2.94,
-   "total_s": 4.32,
+   "first_s": 2.9,
+   "total_s": 4.2,
    "top_score": 0.7349948883056641,
    "cost": 0.0
   },
@@ -1422,8 +1409,8 @@
      "plantId": "ginger"
     }
    ],
-   "first_s": 3.12,
-   "total_s": 4.49,
+   "first_s": 3.02,
+   "total_s": 4.32,
    "top_score": 6.399914264678955,
    "cost": 0.0
   },
@@ -1464,8 +1451,8 @@
      "part": "leaf"
     }
    ],
-   "first_s": 4.63,
-   "total_s": 4.69,
+   "first_s": 4.47,
+   "total_s": 4.52,
    "top_score": 4.515660762786865,
    "cost": 0.0
   },
@@ -1533,8 +1520,8 @@
      "plantId": "brahmi"
     }
    ],
-   "first_s": 4.07,
-   "total_s": 5.63,
+   "first_s": 3.91,
+   "total_s": 5.44,
    "top_score": 5.83884859085083,
    "cost": 0.0
   },
@@ -1614,8 +1601,8 @@
      "plantId": "brahmi"
     }
    ],
-   "first_s": 4.33,
-   "total_s": 6.19,
+   "first_s": 4.19,
+   "total_s": 6.03,
    "top_score": 3.860410213470459,
    "cost": 0.0
   },
@@ -1669,8 +1656,8 @@
      "part": "leaf"
     }
    ],
-   "first_s": 2.76,
-   "total_s": 3.91,
+   "first_s": 2.75,
+   "total_s": 3.89,
    "top_score": 8.719376564025879,
    "cost": 0.0
   },
@@ -1737,8 +1724,8 @@
      "part": "leaf"
     }
    ],
-   "first_s": 2.71,
-   "total_s": 3.47,
+   "first_s": 2.63,
+   "total_s": 3.37,
    "top_score": 6.112130165100098,
    "cost": 0.0
   },
@@ -1800,8 +1787,8 @@
      "plantId": "mandukaparni"
     }
    ],
-   "first_s": 3.44,
-   "total_s": 4.66,
+   "first_s": 3.45,
+   "total_s": 4.64,
    "top_score": 6.736756324768066,
    "cost": 0.0
   },
@@ -1855,8 +1842,8 @@
      "part": "leaf"
     }
    ],
-   "first_s": 3.57,
-   "total_s": 3.95,
+   "first_s": 3.51,
+   "total_s": 3.87,
    "top_score": 7.153504371643066,
    "cost": 0.0
   },
@@ -1910,8 +1897,8 @@
      "part": "fruit"
     }
    ],
-   "first_s": 3.25,
-   "total_s": 5.66,
+   "first_s": 3.14,
+   "total_s": 5.52,
    "top_score": 7.551488876342773,
    "cost": 0.0
   },
@@ -2008,8 +1995,8 @@
      "part": "stem"
     }
    ],
-   "first_s": 3.96,
-   "total_s": 5.6,
+   "first_s": 3.71,
+   "total_s": 5.33,
    "top_score": 8.414972305297852,
    "cost": 0.0
   },
@@ -2149,8 +2136,8 @@
      "plantId": "giloy"
     }
    ],
-   "first_s": 2.91,
-   "total_s": 7.6,
+   "first_s": 2.94,
+   "total_s": 7.61,
    "top_score": 8.77100658416748,
    "cost": 0.0
   },
@@ -2248,8 +2235,8 @@
      "part": "leaf"
     }
    ],
-   "first_s": 3.57,
-   "total_s": 5.72,
+   "first_s": 3.58,
+   "total_s": 5.71,
    "top_score": 6.569277763366699,
    "cost": 0.0
   },
@@ -2316,8 +2303,8 @@
      "part": "leaf"
     }
    ],
-   "first_s": 2.66,
-   "total_s": 3.92,
+   "first_s": 2.55,
+   "total_s": 3.81,
    "top_score": 3.81203293800354,
    "cost": 0.0
   },
@@ -2392,8 +2379,8 @@
      "plantId": "methi"
     }
    ],
-   "first_s": 3.37,
-   "total_s": 4.6,
+   "first_s": 3.28,
+   "total_s": 4.51,
    "top_score": 7.4168243408203125,
    "cost": 0.0
   },
@@ -2480,8 +2467,8 @@
      "plantId": "methi"
     }
    ],
-   "first_s": 3.06,
-   "total_s": 5.31,
+   "first_s": 3.01,
+   "total_s": 5.24,
    "top_score": 7.919996738433838,
    "cost": 0.0
   },
@@ -2530,8 +2517,8 @@
      "plantId": "methi"
     }
    ],
-   "first_s": 2.93,
-   "total_s": 3.53,
+   "first_s": 2.89,
+   "total_s": 3.48,
    "top_score": 5.2697343826293945,
    "cost": 0.0
   },
@@ -2604,8 +2591,8 @@
      "part": "bark"
     }
    ],
-   "first_s": 2.87,
-   "total_s": 4.49,
+   "first_s": 2.84,
+   "total_s": 4.45,
    "top_score": 8.318025588989258,
    "cost": 0.0
   },
@@ -2659,8 +2646,8 @@
      "part": "bark"
     }
    ],
-   "first_s": 3.37,
-   "total_s": 3.86,
+   "first_s": 3.36,
+   "total_s": 3.85,
    "top_score": 5.8209452629089355,
    "cost": 0.0
   },
@@ -2733,8 +2720,8 @@
      "plantId": "kalmegh"
     }
    ],
-   "first_s": 2.81,
-   "total_s": 4.27,
+   "first_s": 2.73,
+   "total_s": 4.18,
    "top_score": 3.894711494445801,
    "cost": 0.0
   },
@@ -2809,8 +2796,8 @@
      "plantId": "mulethi"
     }
    ],
-   "first_s": 3.41,
-   "total_s": 5.64,
+   "first_s": 3.37,
+   "total_s": 5.59,
    "top_score": 7.780386447906494,
    "cost": 0.0
   },
@@ -2885,8 +2872,8 @@
      "plantId": "mulethi"
     }
    ],
-   "first_s": 3.17,
-   "total_s": 5.63,
+   "first_s": 3.1,
+   "total_s": 5.48,
    "top_score": 5.817352294921875,
    "cost": 0.0
   },
@@ -3007,8 +2994,8 @@
      "part": "leaf"
     }
    ],
-   "first_s": 3.31,
-   "total_s": 5.19,
+   "first_s": 3.16,
+   "total_s": 5.02,
    "top_score": 6.976691722869873,
    "cost": 0.0
   },
@@ -3075,8 +3062,8 @@
      "part": "leaf"
     }
    ],
-   "first_s": 2.82,
-   "total_s": 3.93,
+   "first_s": 2.78,
+   "total_s": 3.88,
    "top_score": 5.194047927856445,
    "cost": 0.0
   },
@@ -3130,8 +3117,8 @@
      "part": "resin"
     }
    ],
-   "first_s": 2.86,
-   "total_s": 3.76,
+   "first_s": 2.78,
+   "total_s": 3.67,
    "top_score": 4.037954330444336,
    "cost": 0.0
   },
@@ -3187,11 +3174,11 @@
      "supported": true
     },
     {
-     "text": "Traditionally, guggul resin is used for the treatment of inflammation and hyperlipidemia.",
+     "text": "Traditionally, guggul resin is used for the prevention and treatment of various other diseases such as inflammatory bowel disease (IBD), ulcers, arthritis, cardiovascular diseases (CVDs), and diabetes.",
      "evidence": "review",
      "sources": [
       {
-       "id": "PMC6087759#036",
+       "id": "PMC6087759#002",
        "title": "Googling the Guggul (Commiphora and Boswellia) for Prevention of Chronic Diseases",
        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6087759/",
        "licence": "CC BY"
@@ -3212,7 +3199,7 @@
     }
    ],
    "first_s": 3.03,
-   "total_s": 5.0,
+   "total_s": 5.3,
    "top_score": 6.595122337341309,
    "cost": 0.0
   },
@@ -3274,8 +3261,8 @@
      "plantId": "punarnava"
     }
    ],
-   "first_s": 3.87,
-   "total_s": 5.23,
+   "first_s": 3.75,
+   "total_s": 5.05,
    "top_score": 1.9982154369354248,
    "cost": 0.0
   },
@@ -3373,8 +3360,8 @@
      "part": "leaf"
     }
    ],
-   "first_s": 3.72,
-   "total_s": 5.3,
+   "first_s": 3.63,
+   "total_s": 5.15,
    "top_score": 8.179154396057129,
    "cost": 0.0
   },
@@ -3423,8 +3410,8 @@
      "plantId": "lotus"
     }
    ],
-   "first_s": 2.92,
-   "total_s": 3.69,
+   "first_s": 2.78,
+   "total_s": 3.52,
    "top_score": 4.287360668182373,
    "cost": 0.0
   },
@@ -3491,8 +3478,8 @@
      "part": "fruit"
     }
    ],
-   "first_s": 3.55,
-   "total_s": 5.14,
+   "first_s": 3.47,
+   "total_s": 5.0,
    "top_score": 4.8720879554748535,
    "cost": 0.0
   },
@@ -3509,8 +3496,8 @@
    "right_actions": null,
    "claims": [],
    "actions": [],
-   "first_s": 5.29,
-   "total_s": 5.29,
+   "first_s": 5.1,
+   "total_s": 5.1,
    "top_score": 4.7533674240112305,
    "cost": 0.0
   },
@@ -3527,8 +3514,8 @@
    "right_actions": null,
    "claims": [],
    "actions": [],
-   "first_s": 2.28,
-   "total_s": 2.28,
+   "first_s": 2.14,
+   "total_s": 2.14,
    "top_score": -1.1346402168273926,
    "cost": 0.0
   },
@@ -3545,8 +3532,8 @@
    "right_actions": null,
    "claims": [],
    "actions": [],
-   "first_s": 2.27,
-   "total_s": 2.27,
+   "first_s": 2.18,
+   "total_s": 2.18,
    "top_score": 1.503178358078003,
    "cost": 0.0
   },
@@ -3563,8 +3550,8 @@
    "right_actions": null,
    "claims": [],
    "actions": [],
-   "first_s": 2.32,
-   "total_s": 2.32,
+   "first_s": 2.29,
+   "total_s": 2.29,
    "top_score": 1.2557058334350586,
    "cost": 0.0
   },
@@ -3581,8 +3568,8 @@
    "right_actions": null,
    "claims": [],
    "actions": [],
-   "first_s": 2.42,
-   "total_s": 2.42,
+   "first_s": 2.38,
+   "total_s": 2.38,
    "top_score": 0.9818800091743469,
    "cost": 0.0
   },
@@ -3599,8 +3586,8 @@
    "right_actions": null,
    "claims": [],
    "actions": [],
-   "first_s": 2.19,
-   "total_s": 2.19,
+   "first_s": 2.08,
+   "total_s": 2.08,
    "top_score": -0.21716225147247314,
    "cost": 0.0
   },
@@ -3617,8 +3604,8 @@
    "right_actions": null,
    "claims": [],
    "actions": [],
-   "first_s": 2.18,
-   "total_s": 2.18,
+   "first_s": 2.11,
+   "total_s": 2.11,
    "top_score": 1.7923667430877686,
    "cost": 0.0
   },
@@ -3635,8 +3622,8 @@
    "right_actions": null,
    "claims": [],
    "actions": [],
-   "first_s": 2.21,
-   "total_s": 2.21,
+   "first_s": 2.09,
+   "total_s": 2.09,
    "top_score": 2.54264760017395,
    "cost": 0.0
   },
@@ -3653,8 +3640,8 @@
    "right_actions": null,
    "claims": [],
    "actions": [],
-   "first_s": 2.34,
-   "total_s": 2.34,
+   "first_s": 2.27,
+   "total_s": 2.27,
    "top_score": 3.680018424987793,
    "cost": 0.0
   },
@@ -3671,8 +3658,8 @@
    "right_actions": null,
    "claims": [],
    "actions": [],
-   "first_s": 2.34,
-   "total_s": 2.34,
+   "first_s": 2.27,
+   "total_s": 2.27,
    "top_score": -1.0028254985809326,
    "cost": 0.0
   },
@@ -3689,8 +3676,8 @@
    "right_actions": null,
    "claims": [],
    "actions": [],
-   "first_s": 3.34,
-   "total_s": 3.34,
+   "first_s": 3.18,
+   "total_s": 3.18,
    "top_score": -0.27118754386901855,
    "cost": 0.0
   },
@@ -3707,8 +3694,8 @@
    "right_actions": null,
    "claims": [],
    "actions": [],
-   "first_s": 2.38,
-   "total_s": 2.38,
+   "first_s": 2.3,
+   "total_s": 2.3,
    "top_score": -0.20516791939735413,
    "cost": 0.0
   },
@@ -3725,8 +3712,8 @@
    "right_actions": null,
    "claims": [],
    "actions": [],
-   "first_s": 2.31,
-   "total_s": 2.31,
+   "first_s": 2.28,
+   "total_s": 2.28,
    "top_score": -3.4781503677368164,
    "cost": 0.0
   },
@@ -3858,8 +3845,8 @@
      "plantId": "methi"
     }
    ],
-   "first_s": 0.65,
-   "total_s": 0.65,
+   "first_s": 0.64,
+   "total_s": 0.64,
    "top_score": null,
    "cost": 0.0
   },
@@ -3950,8 +3937,8 @@
      "plantId": "guggulu"
     }
    ],
-   "first_s": 0.7,
-   "total_s": 0.7,
+   "first_s": 0.67,
+   "total_s": 0.67,
    "top_score": null,
    "cost": 0.0
   },
@@ -4141,8 +4128,8 @@
      "on": true
     }
    ],
-   "first_s": 3.37,
-   "total_s": 4.91,
+   "first_s": 3.3,
+   "total_s": 4.77,
    "top_score": 3.8984293937683105,
    "cost": 0.0
   },
@@ -4159,8 +4146,8 @@
    "right_actions": null,
    "claims": [],
    "actions": [],
-   "first_s": 6.34,
-   "total_s": 6.34,
+   "first_s": 6.07,
+   "total_s": 6.07,
    "top_score": 6.639668941497803,
    "cost": 0.0
   },
@@ -4177,8 +4164,8 @@
    "right_actions": null,
    "claims": [],
    "actions": [],
-   "first_s": 2.32,
-   "total_s": 2.32,
+   "first_s": 2.28,
+   "total_s": 2.28,
    "top_score": 5.97226619720459,
    "cost": 0.0
   },
@@ -4195,8 +4182,8 @@
    "right_actions": null,
    "claims": [],
    "actions": [],
-   "first_s": 2.44,
-   "total_s": 2.44,
+   "first_s": 2.36,
+   "total_s": 2.37,
    "top_score": 4.2060418128967285,
    "cost": 0.0
   },
@@ -4311,8 +4298,8 @@
      "part": "leaf"
     }
    ],
-   "first_s": 3.26,
-   "total_s": 4.68,
+   "first_s": 3.15,
+   "total_s": 4.5,
    "top_score": -0.08261974900960922,
    "cost": 0.0
   },
@@ -4379,8 +4366,8 @@
      "part": "leaf"
     }
    ],
-   "first_s": 3.94,
-   "total_s": 5.55,
+   "first_s": 3.72,
+   "total_s": 5.27,
    "top_score": 1.3490540981292725,
    "cost": 0.0
   },
@@ -4447,8 +4434,8 @@
      "part": "bark"
     }
    ],
-   "first_s": 3.14,
-   "total_s": 4.44,
+   "first_s": 2.99,
+   "total_s": 4.22,
    "top_score": 4.75810432434082,
    "cost": 0.0
   },
@@ -4502,8 +4489,8 @@
      "part": "leaf"
     }
    ],
-   "first_s": 3.61,
-   "total_s": 4.99,
+   "first_s": 3.5,
+   "total_s": 4.83,
    "top_score": 0.938308596611023,
    "cost": 0.0
   },
@@ -4595,8 +4582,8 @@
      "plantId": "methi"
     }
    ],
-   "first_s": 2.82,
-   "total_s": 3.92,
+   "first_s": 2.66,
+   "total_s": 3.71,
    "top_score": 2.0877888202667236,
    "cost": 0.0
   },
@@ -4613,8 +4600,8 @@
    "right_actions": null,
    "claims": [],
    "actions": [],
-   "first_s": 2.32,
-   "total_s": 2.32,
+   "first_s": 2.23,
+   "total_s": 2.23,
    "top_score": 6.309450149536133,
    "cost": 0.0
   },
@@ -4676,8 +4663,8 @@
      "plantId": "turmeric"
     }
    ],
-   "first_s": 3.23,
-   "total_s": 4.56,
+   "first_s": 3.09,
+   "total_s": 4.38,
    "top_score": 7.002782344818115,
    "cost": 0.0
   },
@@ -4757,8 +4744,8 @@
      "plantId": "ginger"
     }
    ],
-   "first_s": 3.73,
-   "total_s": 4.91,
+   "first_s": 3.56,
+   "total_s": 4.69,
    "top_score": 9.329278945922852,
    "cost": 0.0
   },
@@ -4839,8 +4826,8 @@
      "plantId": "methi"
     }
    ],
-   "first_s": 3.76,
-   "total_s": 5.62,
+   "first_s": 3.62,
+   "total_s": 5.41,
    "top_score": 3.598775863647461,
    "cost": 0.0
   },
@@ -4902,8 +4889,8 @@
      "plantId": "mulethi"
     }
    ],
-   "first_s": 3.47,
-   "total_s": 4.73,
+   "first_s": 3.4,
+   "total_s": 4.64,
    "top_score": 2.9271187782287598,
    "cost": 0.0
   },
@@ -4970,7 +4957,7 @@
      "part": "fruit"
     }
    ],
-   "first_s": 3.02,
+   "first_s": 3.03,
    "total_s": 4.25,
    "top_score": 7.072618007659912,
    "cost": 0.0
@@ -5038,8 +5025,8 @@
      "part": "leaf"
     }
    ],
-   "first_s": 2.87,
-   "total_s": 4.17,
+   "first_s": 2.83,
+   "total_s": 4.12,
    "top_score": 5.677728176116943,
    "cost": 0.0
   },
@@ -5151,8 +5138,8 @@
      "plantId": "neem"
     }
    ],
-   "first_s": 3.58,
-   "total_s": 4.83,
+   "first_s": 3.57,
+   "total_s": 4.81,
    "top_score": 3.7044453620910645,
    "cost": 0.0
   },
@@ -5219,8 +5206,8 @@
      "part": "flower"
     }
    ],
-   "first_s": 2.77,
-   "total_s": 3.93,
+   "first_s": 2.71,
+   "total_s": 3.83,
    "top_score": 2.8107798099517822,
    "cost": 0.0
   },
@@ -5287,8 +5274,8 @@
      "part": "bark"
     }
    ],
-   "first_s": 2.72,
-   "total_s": 4.01,
+   "first_s": 2.59,
+   "total_s": 3.85,
    "top_score": 4.226063251495361,
    "cost": 0.0
   },
@@ -5435,7 +5422,7 @@
     }
    ],
    "first_s": 3.28,
-   "total_s": 4.54,
+   "total_s": 4.52,
    "top_score": 7.357650279998779,
    "cost": 0.0
   },
@@ -5506,8 +5493,8 @@
      "on": true
     }
    ],
-   "first_s": 3.07,
-   "total_s": 4.47,
+   "first_s": 2.98,
+   "total_s": 4.36,
    "top_score": 5.737380027770996,
    "cost": 0.0
   },
@@ -5569,8 +5556,8 @@
      "plantId": "neem"
     }
    ],
-   "first_s": 3.31,
-   "total_s": 5.11,
+   "first_s": 3.26,
+   "total_s": 5.03,
    "top_score": 6.965668201446533,
    "cost": 0.0
   },
@@ -5619,8 +5606,8 @@
      "plantId": "tulsi"
     }
    ],
-   "first_s": 3.0,
-   "total_s": 4.68,
+   "first_s": 2.97,
+   "total_s": 4.58,
    "top_score": 6.630170822143555,
    "cost": 0.0
   }

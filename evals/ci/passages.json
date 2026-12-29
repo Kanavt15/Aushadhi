@@ -626,19 +626,6 @@
 "fetched_on": "2026-12-29"
 },
 {
-"id": "PMC11487230",
-"title": "Comparative evaluation of efficacy of Trayodashang Guggul versus Rasona Pinda as an adjuvant with Katibasti in the management of Grudhrasi (Sciatica): A randomized controlled trial",
-"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11487230/",
-"licence": "CC BY",
-"year": 2024,
-"citation": "F1000Res. 2024 Jan 3;13:9. [Version 1] doi: 10.12688/f1000research.139568.1",
-"evidence_type": "human_trial",
-"plant_ids": [
-"guggulu"
-],
-"fetched_on": "2026-12-29"
-},
-{
 "id": "PMC11510310",
 "title": "Topical Application of Centella asiatica in Wound Healing: Recent Insights into Mechanisms and Clinical Efficacy",
 "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11510310/",
@@ -1120,19 +1107,6 @@
 "fetched_on": "2026-12-29"
 },
 {
-"id": "PMC3310777",
-"title": "A randomized controlled trial investigating the effect of Pycnogenol and Bacopa CDRI08 herbal medicines on cognitive, cardiovascular, and biochemical functioning in cognitively healthy elderly people: the Australian Research Council Longevity Intervention (ARCLI) study protocol (ANZCTR12611000487910)",
-"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3310777/",
-"licence": "CC BY",
-"year": 2012,
-"citation": "Nutr J. 2012 Mar 6;11:11. doi: 10.1186/1475-2891-11-11",
-"evidence_type": "human_trial",
-"plant_ids": [
-"brahmi"
-],
-"fetched_on": "2026-12-29"
-},
-{
 "id": "PMC3346674",
 "title": "A randomized comparative trial on the therapeutic efficacy of topical aloe vera and Calendula officinalis on diaper dermatitis in children",
 "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3346674/",
@@ -1324,19 +1298,6 @@
 "evidence_type": "human_trial",
 "plant_ids": [
 "amla"
-],
-"fetched_on": "2026-12-29"
-},
-{
-"id": "PMC4690059",
-"title": "A Randomized Controlled Trial Investigating the Effects of a Special Extract of Bacopa monnieri (CDRI 08) on Hyperactivity and Inattention in Male Children and Adolescents: BACHI Study Protocol (ANZCTRN12612000827831)",
-"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4690059/",
-"licence": "CC BY",
-"year": 2015,
-"citation": "Nutrients. 2015 Dec 2;7(12):9931–45. doi: 10.3390/nu7125507",
-"evidence_type": "human_trial",
-"plant_ids": [
-"brahmi"
 ],
 "fetched_on": "2026-12-29"
 },
@@ -2329,6 +2290,19 @@
 "fetched_on": "2026-12-29"
 },
 {
+"id": "PMC9071811",
+"title": "Protective effect of ginger (Zingiber officinale) against PCB-induced acute hepatotoxicity in male rats",
+"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9071811/",
+"licence": "CC BY",
+"year": 2019,
+"citation": "RSC Adv. 2019 Sep 17;9(50):29120–30. doi: 10.1039/c9ra03136g",
+"evidence_type": "animal_or_lab",
+"plant_ids": [
+"ginger"
+],
+"fetched_on": "2026-12-29"
+},
+{
 "id": "PMC9097504",
 "title": "Livogrit, a herbal formulation of Boerhavia diffusa, Phyllanthus niruri and Solanum nigrum reverses the thioacetamide induced hepatocellular toxicity in zebrafish model",
 "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9097504/",
@@ -2416,19 +2390,6 @@
 "evidence_type": "animal_or_lab",
 "plant_ids": [
 "lotus"
-],
-"fetched_on": "2026-12-29"
-},
-{
-"id": "PMC9276410",
-"title": "Use of ginger to control nausea and vomiting caused by chemotherapy in patients with cervical cancer undergoing treatment: An experiment",
-"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9276410/",
-"licence": "CC BY",
-"year": 2022,
-"citation": "Medicine (Baltimore). 2022 Jun 17;101(24):e29403. doi: 10.1097/MD.0000000000029403",
-"evidence_type": "human_trial",
-"plant_ids": [
-"ginger"
 ],
 "fetched_on": "2026-12-29"
 },
@@ -3108,6 +3069,19 @@
 "evidence_type": "case_report",
 "language": "en",
 "content_hash": "7b46fd6dd7e483682318c1d4c1fdcac6258b1c65a2e4fe6c2c0b2c08f666509f"
+},
+{
+"id": "livertox-Turmeric#013",
+"source_id": "livertox-Turmeric",
+"plant_ids": [
+"turmeric",
+"ginger"
+],
+"section": "CASE REPORTS > Case 3. Fatal case of acute liver injury attributed to turmeric.",
+"content": "A 62 year old woman developed fatigue and nausea followed by dark urine and jaundice having taken a turmeric root extract (Rite Aid: Turmeric, 500 mg) once daily for wellbeing and arthritis for the previous 14 months. She had no history of liver disease, excessive alcohol intake, or risk factors for viral hepatitis. Her medical conditions included osteoarthritis, season allergies, menopausal symptoms, and uterine fibroids. Her medications included estrogens, pseudoephedrine, diphenhydramine, salbutamol, tramadol, magnesium, fish oil, ginger, glucosamine, vitamins C and D, and a multivitamin, all of which she had taken for more than a year. She stopped the turmeric and 3 days later was seen and found to have abnormal liver tests (bilirubin 2.5 mg/dL, ALT 1230 U/L, AST 1628 U/L, alkaline phosphatase 329 U/L). She was admitted to the hospital briefly. Tests for hepatitis A, B, C and E and for CMV and HSV infection were negative as were routine autoantibody and serum IgG levels. She was discharged and followed as an outpatient, but her condition worsened with bilirubin rising to 13.5 mg/dL and INR to 2.0. She was readmitted. Imaging of the liver showed evidence of diffuse hepatocellular disease, a nodular liver, and ascites. She was listed for emergency liver transplantation but suffered an acute myocardial infarction and ultimately developed multiorgan failure and died one month after initial presentation.",
+"evidence_type": "case_report",
+"language": "en",
+"content_hash": "dd16ad8ec4560a36fd94afa16052be5b8d0ff852550a09c1abd8d5ece78f1dad"
 },
 {
 "id": "livertox-Turmeric#014",
@@ -5033,34 +5007,6 @@
 "content_hash": "5bf4e503fbd8390a386e33583a6eaaeea9203daf4d70a140755950881f64a37e"
 },
 {
-"id": "PMC11487230#006",
-"source_id": "PMC11487230",
-"plant_ids": [
-"guggulu",
-"shatavari",
-"ashwagandha",
-"giloy"
-],
-"section": "Discussion",
-"content": "This study will compare the therapeutic efficacy of Trayodashang guggul and Rasonapinda adjuvant to katibasti (oil pooling therapy) in individuals with grudhrasi (sciatica). Grudhrasi has been mentioned in classics in ayurveda under vatavyadhi (neurological disorders caused by Vata, one of the bodily humour) where there is radiating pain along with stiffness in buttocks (sphik) that gradually encroaches posterior aspect of lumbosacral region radiating to the thigh, popliteal area, calf up to the foot sequentially. In ayurveda, treatment means to disintegrates the pathogenesis (samprapti). In grudhrasi there is mainly vitiation of vata humour along with kapha humour. Also, there is derangement of digestive strength with vitiation of bones and muscles and ligaments by their improper nourishment which gives rise to the above-mentioned symptoms. The quality of drugs for disintegration of disease pathogenesis should include vata and kapha pacifying action and which also nourishes the body tissues. Trayodashang Guggul is a polyherbal formulation mentioned in ayurveda in which 13 herbs, including guggul, are combined to make Trayodashang Guggul, which is then processed in ghrut (Ghee). Specifically, constituents like Asparagus racemosus (shatavari), Winthania somnifera (Ashvagandha) and Tinospora cordifolia (guduchi) are known as rejuvenators and provides strength to body tissues. Trayodashang guggul also have proven anti-inflammatory action.",
-"evidence_type": "review",
-"language": "en",
-"content_hash": "ae02d5b73477f1615e198f35f641fbd41064874ff3ae7592b4cb8235240c77a9"
-},
-{
-"id": "PMC11487230#007",
-"source_id": "PMC11487230",
-"plant_ids": [
-"guggulu",
-"ginger"
-],
-"section": "Discussion",
-"content": "Additionally Ghrut (Ghee) with its catalytic and synergistic action helps in better penetration and absorption of drug. Thus trayodashng guggul directly has an impact in disintegration of disease pathogenesis and pacifying vata humour. Rasona Pinda has been mentioned in Bhaisajya Ratnavali (Ayurveda classics) which consists of Rasona ( Allium sativum), Trikatu (combination of zingiber officinale, Piper nigrum and Piper longum) and errand ( Ricinus communis) as chief ingredients possessing a mainly pungent taste (katu, one of the six taste in ayurveda) and hot in potency. Allium sativum is a well-known Kapha and Vata humour pacifying drug. Rasona has rejuvenating action ( Rasayan). Being rejuvenating, this medication raise the standard of healthy body tissue production and restored normalcy to the vitiation of bone and tissues. Trikatu (combination of zingiber officinale, Piper nigrum and Piper longum) helps in Ama toxin (undigested food) digestion and enhances digestive fire with its hot potency. Trikatu (combination of zingiber officinale, Piper nigrum and Piper longum) has also been shown to be helpful for musculoskeletal diseases, reducing stiffness and swelling. Additionally Rasona Pinda tablet given is tritutrated with decoction of roots of Ricinus communis ( erandmula). Ricinus communis (erandmula) being sweet, pungent, astringent in taste and unctuous in nature with hot potency will help in combating vitiated vata-kapha bodily humour.",
-"evidence_type": "review",
-"language": "en",
-"content_hash": "2685bc4103f32bf41e85f08d22863e54a383e7f22f2993fe5822e3dd1cadf083"
-},
-{
 "id": "PMC11510310#000",
 "source_id": "PMC11510310",
 "plant_ids": [
@@ -6769,6 +6715,18 @@
 "content_hash": "59e7a8b9425bbe36c259398f6a82f7edc9e7d448fe2ecfb5f63349d8c45ce4ee"
 },
 {
+"id": "PMC13110477#028",
+"source_id": "PMC13110477",
+"plant_ids": [
+"brahmi"
+],
+"section": "AUTHORS’ CONTRIBUTIONS",
+"content": "SS: Conducted the study, drafted the initial manuscript, developed the methodology, collected the data, and carried out the formal analysis. SG: Contributed to conceptualization, reviewed and edited the manuscript, wrote specific sections, curated the data, and performed the formal analysis. RM: Provided supervision, authored, reviewed, and edited the manuscript, and conducted biochemical analyses. MR: Contributed to writing, reviewing, and editing the manuscript, as well as preparing and analyzing histological reports. SK: Offered supervision and participated in writing, reviewing, and editing. SA also provided supervision and contributed to drafting and revising the manuscript. SC: Helped with the study, performed formal analysis, and assisted in editing. MB: Carried out formal analysis and contributed to writing, reviewing, and editing. All authors have read and approved the final manuscript.",
+"evidence_type": "animal_or_lab",
+"language": "en",
+"content_hash": "5beb9f642f52b987a468b3a2e68914603eb1546c4daca53de804e7948364992c"
+},
+{
 "id": "PMC13209926#010",
 "source_id": "PMC13209926",
 "plant_ids": [
@@ -7295,18 +7253,6 @@
 "evidence_type": "animal_or_lab",
 "language": "en",
 "content_hash": "0335dd46bb1d2784e4ebba63d1b8b44f79a88f32999768bed8e3b98267eb7a1b"
-},
-{
-"id": "PMC3310777#012",
-"source_id": "PMC3310777",
-"plant_ids": [
-"brahmi"
-],
-"section": "Conclusions",
-"content": "Given our currently ageing population, research addressing the issue of cognitive decline in aged individuals is critical. This issue is further reinforced by the fact that such cognitive decline frequently precedes various forms of dementia. The proposed study will be the largest and most definitive yet assessing the role of the cognitive enhancers Bacopa and Pycnogenol on combined cognitive and biological measures in elderly participants. Improving the cognitive functioning of elderly citizens will have significant benefits at the societal, economic and personal levels. Cognitive capacity is strongly correlated with performance in many occupations and ameliorating the decline in fluid intelligence, memory and reasoning will allow many elderly people to continue to work and to continue to contribute to our society as they age. Coupled with the large sample size, ARCLI is one of the most definitive studies to explore the effects of Bacopa and Pycnogenol on cognitive ageing. Results from this study may help guide policies and preventative health practices in the elderly.",
-"evidence_type": "human_trial",
-"language": "en",
-"content_hash": "dc983a967f580d14fe78e608fca010c921ab3ebfad7edbe11f670b402e9d7bcd"
 },
 {
 "id": "PMC3346674#007",
@@ -8423,18 +8369,6 @@
 "evidence_type": "review",
 "language": "en",
 "content_hash": "513e1013f4828ceb9fc46a803d44f1a7da91cf76faf8eaf02316efc2aefce886"
-},
-{
-"id": "PMC4690059#013",
-"source_id": "PMC4690059",
-"plant_ids": [
-"brahmi"
-],
-"section": "2. Experimental Section > 2.3. Participants",
-"content": "Participation is dependent on the child and parent/guardian being able to participate in all scheduled visits, treatment plans, tests and other trial procedures according to the protocol. The child will be excluded if they do not meet the minimum cut-off on the WISC-IV-SF (<80). Finally, the child will be excluded if they are currently participating or have participated in another clinical trial during the last 2 months prior to beginning this study. Following the conclusion of the study, all participants will receive a 14 week supply of CDRI 08 to ensure participants allocated to the placebo group have the opportunity to take the extract for the same duration. The study was ethically approved by the Swinburne University Human Research Ethics Committee (SUHREC 2011/283) in collaboration with the Royal Children’s Hospital Research Ethics Committee (RCH HREC 32205 F) and all participants will provide written informed consent. The trial has been registered with the Australian and New Zealand Clinical Trials Registry (ANZCTR: 12612000827831). Laboratories are body protected and meet the requirements of the Australian standard AS:3003:1999. Biomedical equipment also conforms to the Australian standard AS:3551:1996.",
-"evidence_type": "human_trial",
-"language": "en",
-"content_hash": "b77ce0525d7e61e528759afe53e947500b6edffb8fc074fa6e7afd22f5647014"
 },
 {
 "id": "PMC4710907#000",
@@ -9799,6 +9733,30 @@
 "content_hash": "2194c13938346fbb7367d9b8fecd6f4cc3dd5bb2afca76fc1eac06dceac2ae50"
 },
 {
+"id": "PMC6087759#008",
+"source_id": "PMC6087759",
+"plant_ids": [
+"guggulu"
+],
+"section": "Source and chemical constituents of commiphora and boswellia",
+"content": "B. serrata, commonly known as salai guggul, Indian olibanum, loban, or kundur, belongs to the Burseraceae family and is found in dry mountainous regions of India, Northern Africa, and the Middle East. Burseraceae family includes 17 genera and 600 species of plants. The genus Boswellia has 25 different species distributed throughout the tropical regions. B. serrata is one such medicinal plant which exhibits immense potential to combat various chronic disorders. The active pharmacological principle of the oleo gum resin from the trees of different Boswellia species is the BA (Büchele et al.,; Du et al.,; Roy et al.,). The gum resin of the Boswellia species mainly consists of mucus, resin acids, and volatile oil with different quantitative composition from species to species. The gum resin of salai guggul contains pentacyclic triterpenic acids, namely α-boswellic acids, β-boswellic acids, γ-boswellic acid, acetyl-β-boswellic acid, 11-keto-β-boswellic acid (KBA), acetyl-11-keto-β-boswellic acid (AKBA), and tetracyclic triterpenic acids like tirucallic acids viz 3-oxotirucallic acid, 3-hydroxytirucallic acid, and 3-acetoxytirucallic acid (Figure 2B). Other oleo gum resin compounds which display biological activities are: betulinic acid, lupenoic acid, epi-lupeol, isoincensole, isoincensole acetate and 1-ursene-2-diketone-incensole acetate along with few other terpenes that can be found in volatile oil (Du et al.,; Ammon,; Roy et al.,).",
+"evidence_type": "review",
+"language": "en",
+"content_hash": "c0a8a1b9d37509e74b219b9a9496f54e8bc5ab7c7efec9e97520ad770672f5ac"
+},
+{
+"id": "PMC6087759#017",
+"source_id": "PMC6087759",
+"plant_ids": [
+"guggulu"
+],
+"section": "In vitro studies with commiphora and boswellia and their role in different chronic diseases",
+"content": "In case of uveitis, treatment with GS inhibited LPS-induced expression of inflammatory proteins in human primary non-pigment ciliary epithelial cells (Kalariya et al.,). As guggul is an FXR antagonist, it is used extensively as a cholesterol-lowering agent (Rizzo et al.,; Shah et al.,). GS eliminated the effect of chenodeoxycholic acid (CDCA), an FXR agonist on the expression of Cdx2 and MUC2 and thus prevented bile acid induced gastric intestinal metaplasia and carcinogenesis (Xu et al.,). Oswley and Chiang reported that GS antagonizes FXR induction of BSEP but activates pregnane X receptor to inhibit CYP7A1 gene (Owsley and Chiang,). In addition, Commiphora and Boswellia showed potent cardioprotective as well as thyroid-stimulatory effects (Singh et al.,; Deng,). For instance, GS inhibited DOX induced cytotoxicity, reduced apoptosis, and intracellular ROS and formation of MDA in DOX-treated H9C2 cells (Wang et al.,). In addition, triterpenes and prenylaromadendrane-type diterpenes from the gum resin of B. carterii was shown to exert hepatoprotective effect against d-galactosamine-induced liver cell damage (Wang et al.,,).",
+"evidence_type": "animal_or_lab",
+"language": "en",
+"content_hash": "ee3834a370bd4b455e0a9c07f2eb8152dd1b8c42e15a1f829a4779b75de35564"
+},
+{
 "id": "PMC6087759#021",
 "source_id": "PMC6087759",
 "plant_ids": [
@@ -11060,6 +11018,18 @@
 "content_hash": "fa6a59a8132d97bcb57d78c361b38d2bce8241c81f527a5c042ade56d780c894"
 },
 {
+"id": "PMC7019938#012",
+"source_id": "PMC7019938",
+"plant_ids": [
+"ginger"
+],
+"section": "3. Results > 3.3. Clinical Effects of Ginger > 3.3.3. Analgesic Function",
+"content": "Seven RCTs examined the effect of ginger on primary dysmenorrhea. Four trials compared the analgesic effect with other medications such as mefenamic acid, ibuprofen, and zinc sulfate, which displayed similar efficiencies to ginger. Three trials adopted a placebo as a control group, reporting the reduction of pain by the level of visual analog scale. For example, Rahnama et al. reported that ginger significantly improved primary dysmenorrhea in ginger-treated patients for five days, beginning two days before the onset of menstruation. Only one study concluded that ginger was an insufficient pain reliever upon comparison with stretching and exercising for alleviation. Four RCTs administered ginger to a group of participants with muscular pain, with varied result observed. Two studies reported a lack of evidence regarding the effect of ginger, and the other two reported that ginger partially attenuated muscular pain compared to the placebo group. Migraines and headaches were examined to assess the pain-relieving attributes of ginger in three RCTs. Maghbooli et al. and Martins et al. compared the effects of sumatriptan and placebo, respectively, both showing there was a significant difference in symptom attenuation (p < 0.05). Patients with low back pain and chest pain caused by percutaneous transluminal coronary angioplasty were also selected to assess the analgesic effects of ginger, and both studies concluded that ginger was a useful option for pain relief.",
+"evidence_type": "systematic_review",
+"language": "en",
+"content_hash": "10256f3ea7b45c5e01c512765bdc337e080a42ddfa6616619afcff003cec67b7"
+},
+{
 "id": "PMC7019938#017",
 "source_id": "PMC7019938",
 "plant_ids": [
@@ -11166,6 +11136,18 @@
 "evidence_type": "animal_or_lab",
 "language": "en",
 "content_hash": "b2c095a2fab7e4df892193afc82dde65a5f5cd51cc1707364c1ab72c40f23a47"
+},
+{
+"id": "PMC7171779#000",
+"source_id": "PMC7171779",
+"plant_ids": [
+"ginger"
+],
+"section": "Abstract",
+"content": "Allergic rhinitis (AR) is a non-infectious immune disease and incidents of the disease has continuously increased in Thailand. Ginger, a Thai herb, is used in food and Thai traditional medicine. This study was designed to assess efficacy and safety of ginger extract in comparison with loratadine for AR treatment. AR patients were treated with ginger extract 500 mg (n = 40) against those treated with loratadine 10 mg (n = 40) in a randomized, double-blind, controlled trial for 3 and 6 weeks. The efficacy was evaluated from clinical examinations i.e. total nasal symptom scores (TNSS), cross-sectional area of the nasal cavity with acoustic rhinometry (ARM) and rhinoconjunctivitis quality of life questionnaire (RQLQ). The safety of treatment was measured by blood pressure, blood analysis and history-taking for side effects. The results showed both ginger extract and loratadine treated groups significantly decreased TNSS scores but there was no significant difference between the two groups. In acoustic rhinometry measurement, the ginger treated group significantly gradually increased the estimated volume of the nasal cavity and decreased distances from the nostril, but the loratadine treated group did not cause a change. Both groups gave significantly improvement in every aspect of the RQLQ at third weeks. The treatment with ginger extract was as safe as loratadine as shown by renal and liver function results obtained from blood analysis.",
+"evidence_type": "human_trial",
+"language": "en",
+"content_hash": "8932eebf34e4fae97a78b8f68269b2c04735c2e8fadaad8bb63f05907e40c443"
 },
 {
 "id": "PMC7171779#001",
@@ -12332,6 +12314,18 @@
 "content_hash": "259b544017af8b327f5bc83da08f4ac6a0aaa5b32238377c87a37f853697564c"
 },
 {
+"id": "PMC9071811#000",
+"source_id": "PMC9071811",
+"plant_ids": [
+"ginger"
+],
+"section": "Abstract",
+"content": "After absorption by the organism, polychlorinated biphenyls (PCBs) cross cellular membranes and pass into blood vessels and the lymphatic system. It is generally in the liver, adipose tissues, brain and skin that we find the strongest concentrations of PCBs. Herbal medicine remains as a discipline intended to treat and to prevent certain functional disorders and/or pathologies caused by oxidative stress, which can be induced by pesticides, medicines or pollutants. The objective of this study is to verify the toxic and oxidative effects of PCBs and to investigate the protective effect of ginger (Zingiber officinale) in the liver of male rats of the “Wistar” strain. These rats are divided into 6 groups: a control group (T), two groups treated with PCB at two different concentrations (P1 and P2), a group treated with ginger extract (G), a group pretreated with ginger extract and then injected with the first concentration of PCBs (P1G), and a group pretreated with ginger and then injected with the second concentration of PCBs (P2G). The results showed that the administration of PCBs led to an increase in the relative weight of the liver, and a significant increase in all of the hepatic biomarker levels (glucose, cholesterol, triglycerides, AST, ALT, and LDH) in the serum.",
+"evidence_type": "animal_or_lab",
+"language": "en",
+"content_hash": "8e17d6bcbfe646dd1e50c99bf0d360d3e524eee62201ab1bf926ed21527ec1ce"
+},
+{
 "id": "PMC9097504#010",
 "source_id": "PMC9097504",
 "plant_ids": [
@@ -12582,66 +12576,6 @@
 "evidence_type": "animal_or_lab",
 "language": "en",
 "content_hash": "ca4bb9d480b3c3d943463ab15135507b643d19b34b64777b6260a5d78fb274cd"
-},
-{
-"id": "PMC9276410#000",
-"source_id": "PMC9276410",
-"plant_ids": [
-"ginger"
-],
-"section": "Abstract",
-"content": "Uterine cervix tumors have an invasive nature, with the capacity to proliferate to surrounding organs such as the vagina, bladder, and rectum, as well as the capacity for dissemination and involvement of structures distant from its place of origin. According to the International Federation of Gynecology and Obstetrics, patients with stages IB I, IB I microscopic (small dimension <4 cm) are indicated for radiotherapy or adjuvant chemoradiotherapy with cisplatin (40 mg/m2). However, cisplatin has side effects such as hematological implications (anemia, neutropenia, and thrombocytopenia), gastrointestinal disorders (nausea, vomiting, diarrhea, constipation), and fatigue. Zingiber officinale contains bioactive compounds that act on pregnancy and postoperative nausea, chemotherapy-induced nausea and vomiting, and also in the management of fatigue, myalgia, and insomnia. This study aimed to evaluate the effects of ginger on chemotherapy-induced nausea and vomiting in patients with cervical cancer undergoing treatment with cisplatin and radiotherapy. A randomized intervention clinical and controlled trial with a triple-blind design is described, comparing the effects of institutional antiemetic therapy alone, as well as in combination with 2 different ginger concentrations. Due to the nature of the study, we obtained approval from the Division Ethics Committee of Liga Contra o Câncer. All participants signed an informed consent form prior to randomization.",
-"evidence_type": "human_trial",
-"language": "en",
-"content_hash": "b36118d8d1203ced0edc60c4a14b245426b2130879a9faf9d302f4ca65d4a746"
-},
-{
-"id": "PMC9276410#001",
-"source_id": "PMC9276410",
-"plant_ids": [
-"ginger"
-],
-"section": "Abstract",
-"content": "The results of this study will be published in peer-reviewed journals. The data collected will also be available in a public repository of data. This study is registered in the Brazilian Registry of Clinical Trials under number RBR-47yx6p9. This study was approved by the Division Ethics Committee of Liga Contra o Câncer under CAAE 40602320.0.0000.5293.",
-"evidence_type": "human_trial",
-"language": "en",
-"content_hash": "2f0a5c0520b3d12d5a0504ab77fba5432bc5393717eb35ac7fae8896c2bb3d96"
-},
-{
-"id": "PMC9276410#002",
-"source_id": "PMC9276410",
-"plant_ids": [
-"ginger"
-],
-"section": "Text",
-"content": "STRENGTHS AND LIMITATIONS OF THIS STUDYThis is the first randomized controlled trial comparing ginger doses with placebo doses for controlling chemotherapy-induced nausea and vomiting (CINV).Inclusion criteria allow for homogeneity of subjects and less risk of bias.Blinding of assessors and standardization of protocols enhance this trial's internal validity.The primary outcome includes controlling nausea and vomiting or common terminology criteria for adverse events (CTCAE) (gastrointestinal disorders - nausea/vomiting).",
-"evidence_type": "human_trial",
-"language": "en",
-"content_hash": "2bf2fa175b5a5cd86f643ab2909da72eca99cc049202617a958f19906d56e0cd"
-},
-{
-"id": "PMC9276410#006",
-"source_id": "PMC9276410",
-"plant_ids": [
-"ginger"
-],
-"section": "Discussion",
-"content": "This protocol entails a randomized trial that will determine the effects of antiemetic therapy associated or isolated with ginger on CINV is described. The strengths of this research include a triple-blind study method, which avoids ethical deviations and placebo-controlled randomization, and the ability to evaluate several simultaneous clinical outcomes. The limitations include the lack of adherence to the use of the proposed drugs, and lack of follow-up after the treatment. Subsequently, reduction of neutrophils beyond the minimum limit (neutropenia), although not a factor disconnection from the search, will delay the progress of the search and changes to the chemotherapy protocol may be required to ensure project completion. Few studies with the same methodological design show positive results associated with the use of ginger. A randomized clinical study revealed that ginger supplementation at doses 0.5 g and 1.0 g significantly relieves the severity of acute nausea (within 24 hours). In addition, it delays CINV when associated with ondansetron and dexamethasone in a chemotherapy regimen with high emetogenic power.",
-"evidence_type": "review",
-"language": "en",
-"content_hash": "9d28faa57c40ce077c603d322cfb53d9fad00c6fcd4eabe5790e066c246920d6"
-},
-{
-"id": "PMC9276410#007",
-"source_id": "PMC9276410",
-"plant_ids": [
-"ginger"
-],
-"section": "Discussion",
-"content": "However, an experimental study that compared the effectiveness of ginger and chamomile in the management of cancer treatment induced gastrointestinal effects revealed that both herbal medicines reduce the frequency of vomiting with no significant difference between the 2 groups; however, ginger offered a notable reduction in the frequency of nausea. Furthermore, a clinical trial revealed that ginger can not only control nausea and vomiting, but can also enhance the quality of life of chemotherapy patients by reducing fatigue by up to 80%.",
-"evidence_type": "review",
-"language": "en",
-"content_hash": "7ed6c8359cf4907ce952b05b732f38e2f6a64e0213edcdf7fed26c13d73d18e1"
 },
 {
 "id": "PMC9353077#000",
@@ -12966,6 +12900,18 @@
 "evidence_type": "review",
 "language": "en",
 "content_hash": "67fa47aa29c8a71d93da82c70bc78ef1039f881f1fa9910c88192f15d1e57166"
+},
+{
+"id": "PMC9739555#013",
+"source_id": "PMC9739555",
+"plant_ids": [
+"ginger"
+],
+"section": "4. Discussion",
+"content": "In addition to 5-HT and SP systems, the activation of the dopamine (DA) signaling pathway also leads to CINV. Tyrosine hydroxylase (TH) is the rate-limiting enzyme in DA synthesis, and DA activates D2-like dopamine receptors (D2R) through the dopamine transporter (DAT) resulting in an emetic response. The effect of gingerols against CINV is partially due to the inhibition of DA synthesis and D2R activation caused by increasing TH and reducing DAT. Chemotherapy may affect gastrointestinal motility, as well as that of neurotransmitters. It was reported that the delayed gastric emptying caused by chemotherapy may also be an important factor in explaining CINV. The gingerols in ginger markedly improved delayed gastric emptying induced by cisplatin in a dose-dependent manner. Despite several proposed mechanisms, further research is warranted to elucidate the underlying mechanism of the antiemetic action of ginger against CINV.",
+"evidence_type": "review",
+"language": "en",
+"content_hash": "ad51fa1e8febfe9e9e0ee09869bb1b949a524beb170a8d409535281d8c64284b"
 },
 {
 "id": "PMC9739555#014",

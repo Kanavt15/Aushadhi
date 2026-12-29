@@ -3,32 +3,32 @@
   "questions": 71,
   "methods": {
     "keyword": {
-      "recall@5, key": 0.31,
-      "MRR, key": 0.15,
-      "recall@5, key or judged": 0.732,
-      "MRR, key or judged": 0.591,
-      "median ms": 6
+      "recall@5, key": 0.324,
+      "MRR, key": 0.164,
+      "recall@5, key or judged": 0.775,
+      "MRR, key or judged": 0.62,
+      "median ms": 4
     },
     "vector": {
       "recall@5, key": 0.662,
-      "MRR, key": 0.438,
+      "MRR, key": 0.441,
       "recall@5, key or judged": 0.972,
       "MRR, key or judged": 0.896,
-      "median ms": 309
+      "median ms": 165
     },
     "merged": {
       "recall@5, key": 0.535,
-      "MRR, key": 0.373,
+      "MRR, key": 0.372,
       "recall@5, key or judged": 0.915,
       "MRR, key or judged": 0.808,
-      "median ms": 310
+      "median ms": 196
     },
     "reranked": {
       "recall@5, key": 0.62,
-      "MRR, key": 0.456,
+      "MRR, key": 0.463,
       "recall@5, key or judged": 0.972,
       "MRR, key or judged": 0.905,
-      "median ms": 1953
+      "median ms": 647
     }
   },
   "missed": {
@@ -36,9 +36,6 @@
       "answerable-05",
       "answerable-11",
       "answerable-12",
-      "answerable-21",
-      "answerable-24",
-      "answerable-25",
       "answerable-27",
       "answerable-28",
       "answerable-30",
