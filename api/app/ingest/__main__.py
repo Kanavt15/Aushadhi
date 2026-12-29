@@ -122,10 +122,9 @@ def store(sources: list[Source]) -> dict[str, int]:
                 (s.id, s.title, s.url, s.licence, s.year, s.citation, s.evidence_type, s.plant_ids, today))
         with connection.cursor() as cursor:
             cursor.executemany(
-                """INSERT INTO chunks (id, source_id, plant_ids, section, content, evidence_type, content_hash, embedding, keywords)
+                f"""INSERT INTO chunks (id, source_id, plant_ids, section, content, evidence_type, content_hash, embedding, keywords)
                    VALUES (%(id)s, %(source_id)s, %(plant_ids)s, %(section)s, %(content)s, %(evidence_type)s, %(content_hash)s, %(embedding)s::vector,
-                     setweight(to_tsvector('english', %(title)s), 'A') || setweight(to_tsvector('english', %(section)s), 'B')
-                     || setweight(to_tsvector('english', %(content)s), 'D'))
+                     {db.KEYWORDS})
                    ON CONFLICT (id) DO UPDATE SET plant_ids = excluded.plant_ids, section = excluded.section, content = excluded.content,
                      evidence_type = excluded.evidence_type, content_hash = excluded.content_hash, embedding = excluded.embedding, keywords = excluded.keywords""",
                 changed)

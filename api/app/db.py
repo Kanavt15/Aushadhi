@@ -7,6 +7,11 @@ from psycopg.rows import dict_row
 from . import config
 
 
+# The words a passage is found by. The title and section count more than the body.
+KEYWORDS = """setweight(to_tsvector('english', %(title)s), 'A') || setweight(to_tsvector('english', %(section)s), 'B')
+  || setweight(to_tsvector('english', %(content)s), 'D')"""
+
+
 def url() -> str:
     if config.DATABASE_URL:
         return config.DATABASE_URL
