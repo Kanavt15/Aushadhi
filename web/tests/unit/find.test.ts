@@ -8,6 +8,10 @@ import { loadNotes, TOPICS } from '../../src/notes'
 import { PLANTS } from '../../src/plants'
 
 const FILE = 'src/find/topics.json'
+/** Words that matter only in a note about risks, besides those that the search knows. */
+const RISKY: Partial<Record<Word, RegExp>> = {
+  pregnancy: /\bteratogen/i, allergy: /\banaphyla/i, bleeding: /\bplatelet/i, sugar: /\bantidiabetic/i, medicine: /\binteract|\bpharmaceutical/i,
+}
 
 test('the index of topics fits the notes', async () => {
   const index = { studied: {}, risks: {} } as { studied: Record<string, Place[]>; risks: Record<string, Place[]> }
@@ -16,12 +20,40 @@ test('the index of topics fits the notes', async () => {
     for (const topic of TOPICS)
       topics[topic].claims.forEach(({ text }, at) => {
         const words = new Set(terms(text).filter(t => t[0] === '#').map(t => t.slice(1) as Word))
+        if (topic === 'risks') for (const [word, pattern] of Object.entries(RISKY)) if (pattern.test(text)) words.add(word as Word)
         for (const word of words) ((topic === 'risks' ? index.risks : index.studied)[word] ??= []).push([id, topic, at])
       })
   }
   // After the notes or the table of words have changed: WRITE_TOPICS=1 npx vitest run tests/unit/find.test.ts
   if (process.env.WRITE_TOPICS) writeFileSync(FILE, JSON.stringify(index).replace(/("[a-z]+":\[\[)/g, '\n $1') + '\n')
   expect(JSON.parse(readFileSync(FILE, 'utf8')) as TopicIndex).toEqual(index)
+})
+
+/** Parts of words that are wider than the index, and the notes in which they mean something else. */
+const WIDER: [Word, RegExp, notMeant: string[]][] = [
+  ['pregnancy', /pregnan|abort|miscarr|f(o)?etal|teratogen|uter(us|ine)/i, []],
+  ['milk', /lactat|breast|milk/i, []],
+  ['child', /child|infant|pa?ediatr|newborn|neonat|toddler/i, []],
+  ['surgery', /surg|operation|ana?esth/i, []],
+  ['liver', /liver|hepat/i, []],
+  ['kidney', /kidney|renal|nephro/i, []],
+  ['heart', /heart|cardi|arr?hythm|palpitat/i, ['ginger: heartburn']],
+  ['sugar', /glyca?em|glucos|diabet|insulin|sugar/i, ['hibiscus: In non-diabetic pregnant rats']],
+  ['pressure', /blood pressure|hypotens|hypertens/i, []],
+  ['bleeding', /bleed|coagul|platelet|warfarin|ha?emorrhag|aspirin|clot/i, []],
+  ['medicine', /interact|drug|medicat|pharmac(?!op)|cytochrome/i, []],
+  ['allergy', /allerg|anaphyl|hypersens|\brash|urticaria/i, []],
+]
+test('"No note mentions it" is never said about a plant with a note that does', async () => {
+  const missed: string[] = []
+  for (const { id } of PLANTS)
+    (await loadNotes(id)).topics.risks.claims.forEach(({ text }, at) => {
+      for (const [word, pattern, notMeant] of WIDER)
+        if (pattern.test(text) && !riskPlaces(word).some(([plant, , i]) => plant === id && i === at) && !notMeant.some(n => id === n.split(': ')[0] && text.includes(n.split(': ')[1]!)))
+          missed.push(`${word}, ${id}: ${text}`)
+    })
+  expect(WIDER.map(([word]) => word).sort()).toEqual(SITUATIONS.map(s => s.word).sort())
+  expect(missed).toEqual([])
 })
 
 test('every situation leads to all notes about risks that mention it, and to no others', async () => {
