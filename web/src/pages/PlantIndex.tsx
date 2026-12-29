@@ -1,22 +1,32 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { matches } from '../find/names'
-import { AREA_NAMES, PLANTS, PLANTS_BY_AREA } from '../plants'
+import { AREA_NAMES, isPlantId, PLANTS, PLANTS_BY_AREA } from '../plants'
 import type { Area } from '../plants/schema'
 import { sourcesOf } from '../ui/counts'
 import { Mark, TESTED_NAMES } from '../ui/Evidence'
+import { Check } from '../ui/Check'
 import { ByTopic, Ways } from '../ui/Finder'
-import { useView } from '../ui/view'
+import { openCheck, useView } from '../ui/view'
 import { PlantTile } from './PlantTile'
 import { Site } from './Site'
 
+/** The page of a plant links here with #check=neem. */
+function useLink() {
+  useEffect(() => {
+    const plant = new URLSearchParams(location.hash.slice(1)).get('check')
+    if (isPlantId(plant)) openCheck(plant)
+  }, [])
+}
+
 export function PlantIndex() {
   const by = useView(s => s.by)
+  useLink()
   return (
     <Site here="Plants">
       <main className="index">
         <h1>Plants of the garden</h1>
         <Ways />
-        {by === 'place' ? <ByPlace /> : <div className="column"><ByTopic key={by} kind={by === 'topic' ? 'studied' : 'risks'} onPlant={undefined} /></div>}
+        {by === 'place' ? <ByPlace /> : <div className="column">{by === 'topic' ? <ByTopic /> : <Check />}</div>}
       </main>
     </Site>
   )

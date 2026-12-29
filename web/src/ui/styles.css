@@ -84,7 +84,6 @@ header p { margin: 8px 0 0; max-width: 29ch; font-size: 20px; line-height: 1.35;
 .sheet-body > * { margin: 18px 0; }
 .sheet-foot { flex: none; padding: 11px 24px 12px; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.4; color: var(--soft); }
 .sheet-foot p { margin: 0; }
-.row { display: flex; flex-wrap: wrap; gap: 8px; }
 .row select { flex: 1; }
 .lead { font-size: 20px; line-height: 1.4; }
 /* Questions are written on yellow wherever they can be asked. */
@@ -257,12 +256,10 @@ header p { margin: 8px 0 0; max-width: 29ch; font-size: 20px; line-height: 1.35;
   .labels hr { bottom: 62vh; }
 }
 
-/* Only the kept notes are worth paper. */
+/* Only the sheet is worth paper. */
 @media print {
   html, body { height: auto; overflow: visible; background: none; }
-  .app > :not(.sheet), .noprint, .close { display: none !important; }
+  .app > :not(.sheet), .close, .tabs { display: none !important; }
   .sheet { position: static; width: auto; background: none; overflow: visible; display: block; }
   .sheet-body { overflow: visible; }
-  .finding { break-inside: avoid; }
-  .from a::after { content: ' ' attr(href); }
 }

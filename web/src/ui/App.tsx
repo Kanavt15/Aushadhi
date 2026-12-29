@@ -78,11 +78,23 @@ export function App() {
   )
 }
 
+let asked = ''
+/** A shared link holds a question after the #. */
+function askFromLink() {
+  if (location.hash === asked) return
+  asked = location.hash
+  const shared = new URLSearchParams(asked.slice(1)), question = shared.get('ask'), about = shared.get('about')
+  if (question) askNow(question.slice(0, 300), isPlantId(about) ? about : undefined)
+}
+
 /** A plant page links here with ?plant=neem, with &ask=1 to ask about it, or with &walk=1 to stand in front of it. */
 function useLink() {
   const garden = useStore(s => s.garden)
   useEffect(() => {
     if (new URLSearchParams(location.search).has('ask')) openSheet('ask')
+    askFromLink()
+    addEventListener('hashchange', askFromLink)
+    return () => removeEventListener('hashchange', askFromLink)
   }, [])
   useEffect(() => {
     const wanted = new URLSearchParams(location.search), plant = wanted.get('plant')

@@ -21,6 +21,7 @@ export function Finding({ claim, plant, meaning = false }: { claim: Shown; plant
             {sources.map(s => <Passage key={s.id} source={s} quote={quote ? text : undefined} />)}
           </details>
         )}
+        <p className="paper">{[...new Map(sources.map(s => [s.url, s])).values()].map(s => <a key={s.url} href={s.url}>{s.title}</a>)}</p>
         {about && <Keep plant={about} claim={claim} />}
       </div>
     </li>

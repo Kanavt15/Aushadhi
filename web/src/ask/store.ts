@@ -41,10 +41,11 @@ const begin = (answer: Answer) => useAsk.setState(s => ({ answers: [...s.answers
 /** Starts the last answer again, without what has arrived so far. */
 const restart = (question: string, by: Answer['by']) => useAsk.setState(s => ({ answers: [...s.answers.slice(0, -1), newAnswer(question, by)] }))
 
+/** `plant` is the one the question was chosen at or shared with, for "Is it safe?" and for a name that two plants share. */
 export async function ask(question: string, plant?: string) {
   running?.abort()
   const { signal } = (running = new AbortController())
-  const viewing = useStore.getState().plant ?? lastPlant()
+  const viewing = plant ?? useStore.getState().plant ?? lastPlant()
   const run = async (events: AsyncIterable<AskEvent>) => {
     for await (const event of events) {
       if (signal.aborted) return // the visitor asked something else

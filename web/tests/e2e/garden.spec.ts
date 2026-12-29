@@ -199,16 +199,52 @@ test.describe('with reduced motion, a visitor on foot is there at once', () => {
   })
 })
 
-test('health topics and situations lead to the notes that mention them', async ({ garden }) => {
+test('a health topic leads to the notes that mention it', async ({ garden }) => {
   await tools(garden).getByRole('button', { name: 'Plants' }).click()
   const list = sheet(garden, 'Plants')
   await list.getByRole('button', { name: 'By health topic' }).click()
   await list.getByRole('button', { name: /^Blood sugar/ }).click()
   await expect(list.getByRole('region', { name: 'Ginger' }).getByRole('listitem').first()).toContainText('sugar')
-  await list.getByRole('button', { name: 'Take care if…' }).click()
-  await list.getByRole('button', { name: /^Pregnancy/ }).click()
+})
+
+test('the risks of several plants can be checked at once, and nothing of it is stored or sent', async ({ garden }) => {
+  await openPlant(garden, 'Turmeric')
+  const sent: string[] = []
+  garden.on('request', r => sent.push(r.url() + (r.postData() ?? '')))
+  await sheet(garden, 'Turmeric').getByRole('button', { name: 'Check it with my medicines' }).click()
+  const list = sheet(garden, 'Plants')
+  await list.getByLabel('Add a plant').selectOption('ashwagandha')
+  await list.getByRole('button', { name: 'A liver problem' }).click()
+  await list.getByRole('button', { name: 'An operation' }).click()
+  await expect(list.getByRole('heading', { name: 'Ashwagandha and Turmeric' }).or(list.getByRole('heading', { name: 'Turmeric and Ashwagandha' }))).toBeVisible()
   await expect(list).toContainText('ask a doctor or a pharmacist')
-  await expect(list).toContainText('That does not mean they are safe.')
+  await expect(list.getByRole('region', { name: 'Turmeric' }).getByRole('listitem').first()).toContainText('liver')
+  await expect(list.getByRole('region', { name: 'Turmeric' })).toContainText('No note about Turmeric mentions “an operation”. That does not mean it is safe.')
+  await expect(list).toContainText('The notes about more than one of your plants mention:')
+  await list.getByRole('button', { name: 'Remove Turmeric' }).click()
+  await expect(list.getByRole('region', { name: 'Turmeric' })).toHaveCount(0)
+  expect(sent.filter(url => /liver|operation|surgery/i.test(url))).toEqual([])
+  expect(await garden.evaluate(() => JSON.stringify({ ...localStorage, ...sessionStorage }))).not.toMatch(/liver|surgery/)
+})
+
+test('a medical word opens its explanation, with a link to the dictionary', async ({ garden }) => {
+  await openPlant(garden, 'Turmeric')
+  const risks = sheet(garden, 'Turmeric').getByRole('region', { name: 'Risks and interactions' })
+  const word = risks.getByRole('button', { name: 'anticoagulants' })
+  await word.click()
+  await expect(risks.getByRole('status').filter({ hasText: 'anticoagulants:' })).toContainText('prevent and treat blood clots')
+  await expect(risks.getByRole('link', { name: 'NCI Dictionary, National Cancer Institute' })).toHaveAttribute('href', /^https:\/\/www\.cancer\.gov\//)
+  await word.click()
+  await expect(risks.getByRole('status').filter({ hasText: 'anticoagulants:' })).toHaveCount(0)
+})
+
+test('photographs show the living plant, each with its photographer and licence', async ({ garden }) => {
+  await openPlant(garden, 'Neem')
+  const real = sheet(garden, 'Neem').getByRole('region', { name: 'Neem in real life' })
+  await expect(real.getByRole('img')).toHaveCount(3)
+  await expect(real.getByRole('img').first()).toHaveJSProperty('complete', true)
+  expect(await real.getByRole('img').first().evaluate((img: HTMLImageElement) => img.naturalWidth)).toBe(640)
+  await expect(real.getByRole('link', { name: /^CC/ })).toHaveCount(3)
 })
 
 test('a finding can be kept, is there after a reload, and can be removed', async ({ garden }) => {
@@ -310,6 +346,19 @@ test('without a server, the device answers in the words of a source, in three la
   await askQuestion(garden, 'My child swallowed neem oil')
   await expect(garden.getByRole('alert').getByRole('link', { name: 'Call 112' })).toBeVisible()
   expect(sent.filter(url => !url.includes('/health'))).toEqual([])
+})
+
+test('a shared link asks the same question about the same plant, and its address does not go to any server', async ({ garden }) => {
+  await garden.route('**/health', route => route.abort())
+  const sent: string[] = []
+  garden.on('request', r => sent.push(r.url()))
+  await garden.goto('./plants/')
+  await garden.goto('./#ask=Is+it+safe+in+pregnancy%3F&about=neem')
+  await grown(garden)
+  await expect(answer(garden)).toContainText('Is it safe in pregnancy?')
+  await expect(answer(garden).getByRole('button', { name: 'All about Neem' })).toBeVisible({ timeout: 60_000 })
+  await expect(answer(garden).getByRole('button', { name: 'Share this question' })).toBeVisible()
+  expect(sent.filter(url => /safe/.test(url))).toEqual([])
 })
 
 test('when the server fails, the device answers instead', async ({ garden }) => {

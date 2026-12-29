@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { Answer } from '../ask/answer'
 import { questionsAbout, STARTERS } from '../ask/questions'
 import savedAnswers from '../ask/saved.json'
@@ -13,7 +13,7 @@ import { Mark, TESTED, TESTED_NAMES } from './Evidence'
 import { Finding, Passage } from './Finding'
 import { links } from './links'
 import { Sheet } from './Sheet'
-import { openSheet, visit } from './view'
+import { openCheck, openSheet, visit } from './view'
 
 /** Answers of the language model, recorded with evals/save_answers.py. */
 const saved = savedAnswers as { recorded: string; model: string; answers: { question: string; events: unknown[] }[] }
@@ -116,7 +116,9 @@ function AnswerView({ answer, last }: { answer: Answer; last: boolean }) {
           <div className="row" role="group" aria-label="With this answer">
             {garden && answer.actions.length > 0 && <button onClick={() => perform(garden, answer.actions)}>Show it in the garden</button>}
             {only && <button onClick={() => openPlant(only)}>All about {plantById(only).name}</button>}
+            {answer.safety && <button onClick={() => openCheck(only)}>Check my plants and medicines</button>}
             {claims.length > 0 && canRead && <ReadAloud answer={answer} />}
+            {outcome !== 'emergency' && answer.by !== 'saved' && <Share question={answer.question} plant={only} />}
           </div>
           {claims.length > 0 && <p className="by">{BY[answer.by]}</p>}
           {last && only && outcome !== 'emergency' && (
@@ -146,6 +148,19 @@ function Tally({ claims }: { claims: readonly Claim[] }) {
       })}
     </p>
   )
+}
+
+/** A link that asks the same question again. It is made only when the visitor asks for it, because it holds their question. */
+function Share({ question, plant }: { question: string; plant: PlantId | undefined }) {
+  const [copied, setCopied] = useState(false)
+  const share = async () => {
+    const url = links.question(question, plant)
+    // Phones have a menu of their own for this. Closing it is not an error.
+    if ('share' in navigator && matchMedia('(pointer: coarse)').matches) return navigator.share({ url }).catch(() => {})
+    await navigator.clipboard.writeText(url)
+    setCopied(true)
+  }
+  return <button onClick={() => void share()}>{copied ? 'Link copied, with your question in it' : 'Share this question'}</button>
 }
 
 function ReadAloud({ answer }: { answer: Answer }) {

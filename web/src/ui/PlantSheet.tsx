@@ -9,7 +9,7 @@ import { Articles, Made, Names, TOPIC_NAMES, Topics, useNotes } from './facts'
 import { links } from './links'
 import { RealPhotos } from './RealPhotos'
 import { Sheet } from './Sheet'
-import { visit } from './view'
+import { openCheck, visit } from './view'
 
 export const PART_NAMES: Record<PlantPart, string> = {
   leaf: 'Leaves', flower: 'Flowers', fruit: 'Fruit', stem: 'Stems', bark: 'Bark', resin: 'Resin', root: 'Roots',
@@ -32,6 +32,7 @@ export function PlantSheet({ id }: { id: PlantId }) {
       <ul className="asks" aria-label={`Ask about ${plant.name}`}>{questionsAbout(id).map(q => <li key={q}><button onClick={() => askNow(q, id)}>{q}</button></li>)}</ul>
       <div className="row">
         {garden && !walking && <button onClick={() => garden.walk(true)}>Stand in front of it</button>}
+        <button onClick={() => openCheck(id)}>Check it with my medicines</button>
         {garden && (
           <select aria-label={`Compare ${plant.name} with`} value="" onChange={e => isPlantId(e.target.value) && garden.compare([id, e.target.value])}>
             <option value="" disabled>Compare with…</option>

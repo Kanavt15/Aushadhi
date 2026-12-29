@@ -101,3 +101,7 @@ input[type='checkbox'] { width: 20px; height: 20px; accent-color: var(--leaf); }
 @media (max-width: 420px) {
   .names div { grid-template-columns: 1fr; }
 }
+@media print {
+  body { background: none; }
+  .site-head, .site-foot, .index h1, .index .tabs { display: none; }
+}

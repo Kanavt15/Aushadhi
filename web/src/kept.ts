@@ -40,11 +40,15 @@ export const clearKept = () => save([])
 /** By plant, in the order of the garden. */
 export const byPlant = (kept: readonly Kept[]) => PLANTS.map(p => ({ id: p.id as PlantId, kept: kept.filter(k => k.plant === p.id) })).filter(p => p.kept.length)
 
+/** A note with its kind of evidence and its sources, as plain text. */
+export const asLines = (k: Pick<NoteClaim, 'text' | 'evidence'> & { sources: { title: string; url: string }[] }) =>
+  [`- ${k.text}`, `  ${EVIDENCE[k.evidence].join('. ')}.`, ...new Set(k.sources.map(s => `  ${s.title} ${s.url}`))].join('\n')
+
 /** For the clipboard: every note with its kind of evidence and its sources. */
 export const asText = (kept: readonly Kept[]) => [
   'Notes from Aushadhi. For education only, not medical advice.',
   ...byPlant(kept).map(({ id, kept }) => [
     `${plantById(id).name} (${plantById(id).botanicalName})`,
-    ...kept.map(k => [`- ${k.text}`, `  ${EVIDENCE[k.evidence].join('. ')}.`, ...k.sources.map(s => `  ${s.title} ${s.url}`)].join('\n')),
+    ...kept.map(asLines),
   ].join('\n')),
 ].join('\n\n')

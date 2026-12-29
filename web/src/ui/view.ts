@@ -1,4 +1,5 @@
 import { create } from 'zustand'
+import { useCheck } from '../find/check'
 import type { PlantId } from '../plants'
 import { useStore } from '../store'
 import { useTour } from '../tour/store'
@@ -6,7 +7,7 @@ import { useTour } from '../tour/store'
 /** What the sheet beside the garden shows. Only one thing at a time. */
 export type Sheet = 'plant' | 'ask' | 'photo' | 'plants' | 'compare' | 'notes' | 'map' | 'picture'
 
-export const useView = create<{ sheet: Sheet | null; /** The way of looking through the plants. */ by: 'place' | 'topic' | 'care' }>(() => ({ sheet: null, by: 'place' }))
+export const useView = create<{ sheet: Sheet | null; /** The way of looking through the plants. */ by: 'place' | 'topic' | 'check' }>(() => ({ sheet: null, by: 'place' }))
 export const openSheet = (sheet: Sheet) => useView.setState({ sheet })
 
 /** Closes the sheet, and puts away what it was about. */
@@ -19,6 +20,12 @@ export function closeSheet() {
 export function toggleSheet(sheet: Sheet) {
   if (useView.getState().sheet === sheet) closeSheet()
   else openSheet(sheet)
+}
+
+/** Opens the check of risks, with a plant already in it. */
+export function openCheck(plant?: PlantId) {
+  if (plant) useCheck.setState(s => ({ plants: [...new Set([...s.plants, plant])] }))
+  useView.setState({ sheet: 'plants', by: 'check' })
 }
 
 /** Shows a plant: on foot the visitor walks there, otherwise the camera flies. */

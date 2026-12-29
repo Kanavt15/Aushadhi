@@ -35,6 +35,7 @@ export function PlantPage({ id }: { id: PlantId }) {
               <a className="button ask" href={links.inGarden(id, 'ask')}>Ask about {plant.name}</a>
               <a className="button" href={links.inGarden(id, 'walk')}>Stand in front of it</a>
               <a className="button" href={links.inGarden(id)}>See it in the garden</a>
+              <a className="button" href={links.check(id)}>Check it with my medicines</a>
             </div>
           </div>
           <div><Names id={id} /></div>

@@ -27,20 +27,27 @@ export const TOPIC_LIST = (Object.entries(studied) as [Word, Place[]][])
   .sort((a, b) => b.plants - a.plants || a.name.localeCompare(b.name))
 
 /** Situations in which someone should read the risks first. */
-export const SITUATIONS = ([
-  ['pregnancy', 'Pregnancy'],
-  ['milk', 'Breastfeeding'],
-  ['child', 'Giving it to a child'],
-  ['surgery', 'An operation'],
-  ['liver', 'A liver problem'],
-  ['kidney', 'A kidney problem'],
-  ['heart', 'A heart problem'],
-  ['sugar', 'Medicine for blood sugar'],
-  ['pressure', 'Medicine for blood pressure'],
-  ['bleeding', 'A blood thinner'],
-  ['medicine', 'Any other medicine'],
-  ['allergy', 'Allergies'],
-] as const satisfies readonly (readonly [Word, string])[]).map(([word, name]) => ({ word: word as Word, name, plants: plantsIn(risks[word] ?? []) }))
+export const SITUATIONS: readonly { word: Word; name: string }[] = [
+  { word: 'pregnancy', name: 'Pregnancy' },
+  { word: 'milk', name: 'Breastfeeding' },
+  { word: 'child', name: 'Giving it to a child' },
+  { word: 'surgery', name: 'An operation' },
+  { word: 'liver', name: 'A liver problem' },
+  { word: 'kidney', name: 'A kidney problem' },
+  { word: 'heart', name: 'A heart problem' },
+  { word: 'sugar', name: 'Medicine for blood sugar' },
+  { word: 'pressure', name: 'Medicine for blood pressure' },
+  { word: 'bleeding', name: 'A blood thinner' },
+  { word: 'medicine', name: 'Any other medicine' },
+  { word: 'allergy', name: 'Allergies' },
+]
+
+/** Where the notes about risks mention a word, or every word they mention. */
+export function riskPlaces(word: Word): Place[]
+export function riskPlaces(): [Word, Place[]][]
+export function riskPlaces(word?: Word) {
+  return word ? (risks[word] ?? []) : (Object.entries(risks) as [Word, Place[]][])
+}
 
 export interface Noted {
   plant: PlantId
@@ -50,11 +57,11 @@ export interface Noted {
 /** From tests in people to tradition. */
 const ORDER: Evidence[] = ['systematic_review', 'human_trial', 'review', 'case_report', 'animal_or_lab', 'traditional_use']
 
-/** The notes that mention a word, by plant. Plants with tests in people come first, except for risks, which are in the order of the alphabet. */
-export async function notesAbout(word: Word, kind: keyof TopicIndex): Promise<{ plant: PlantId; notes: Noted[] }[]> {
-  const places = (kind === 'risks' ? risks : studied)[word] ?? []
+/** What the notes say about a health topic, by plant. Plants with tests in people come first. */
+export async function notesAbout(word: Word): Promise<{ plant: PlantId; notes: Noted[] }[]> {
+  const places = studied[word] ?? []
   const all = await Promise.all(places.map(async ([plant, topic, at]): Promise<Noted> => ({ plant, topic, claim: (await loadNotes(plant)).topics[topic].claims[at]! })))
   const rank = (n: Noted) => ORDER.indexOf(n.claim.evidence)
   const plants = [...new Set(all.map(n => n.plant))].map(plant => ({ plant, notes: all.filter(n => n.plant === plant).sort((a, b) => rank(a) - rank(b)) }))
-  return plants.sort((a, b) => (kind === 'risks' ? 0 : rank(a.notes[0]!) - rank(b.notes[0]!)) || a.plant.localeCompare(b.plant))
+  return plants.sort((a, b) => rank(a.notes[0]!) - rank(b.notes[0]!) || a.plant.localeCompare(b.plant))
 }
